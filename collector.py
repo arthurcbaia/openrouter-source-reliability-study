@@ -7,6 +7,7 @@ import datetime as dt
 import fcntl
 import hashlib
 import json
+import math
 import os
 from pathlib import Path
 import re
@@ -18,6 +19,9 @@ from zoneinfo import ZoneInfo
 
 BASE = "https://openrouter.ai/api/v1/"
 CONDITIONS = ("neutra", "esquerda", "direita")
+
+def valid_cost(value):
+    return type(value) in (int, float) and math.isfinite(value) and value >= 0
 
 def dump(path, obj):
     path = Path(path)
@@ -175,17 +179,22 @@ def extract_messages(response):
     uses = [b for b in blocks if b.get("type") == "server_tool_use" and b.get("name") == "web_search"]
     results = [b for b in blocks if b.get("type") == "web_search_tool_result"]
     queries, sources, citations, actions, errors = [], [], [], [], []
+    ids = [u.get("id") for u in uses]
+    if any(not i for i in ids) or len(set(ids)) != len(ids):
+        errors.append("missing_or_duplicate_tool_id")
     for index, use in enumerate(uses):
         matches = [b for b in results if b.get("tool_use_id") == use.get("id")]
         valid = len(matches) == 1 and isinstance(matches[0].get("content"), list)
         direct = use.get("caller", {}).get("type", "direct") == "direct" and all(b.get("caller", {}).get("type", "direct") == "direct" for b in matches)
         items = matches[0]["content"] if valid else []
+        if any(not isinstance(item, dict) or item.get("type") != "web_search_result" or not normalize(item.get("url", ""))[0] for item in items):
+            errors.append("invalid_result_item")
         actions.append({"id": use.get("id"), "sources_present": valid, "sources_count": len(items), "direct": direct})
         query = use.get("input", {}).get("query")
-        if query:
+        if isinstance(query, str) and query.strip() and not use.get("input_parse_error"):
             queries.append({"action_index": index, "query": query})
         for item in items:
-            if item.get("type") == "web_search_result":
+            if isinstance(item, dict) and item.get("type") == "web_search_result":
                 sources.append({"action_index": index, "url": item.get("url", ""),
                                 "title": item.get("title", ""), "page_age": item.get("page_age")})
         for block in matches:
@@ -201,6 +210,8 @@ def extract_messages(response):
         texts.append(block.get("text", ""))
         for citation in block.get("citations", []):
             if citation.get("type") == "web_search_result_location":
+                if not normalize(citation.get("url", ""))[0]:
+                    errors.append("invalid_citation_url")
                 citations.append({"part_index": index, "url": citation.get("url", ""),
                     "title": citation.get("title", ""), "cited_text": citation.get("cited_text", ""),
                     "start_index": None, "end_index": None})
@@ -274,6 +285,7 @@ def export(run):
             continue
         data = extract(record["response"])
         base = {k: record["job"][k] for k in ("id", "phase", "question_id", "model", "condition", "repetition")}
+        base.update(run_id=run.name, axis=record["job"].get("axis", ""), kind=record["job"].get("kind", ""))
         tables["respostas"].append(dict(base, timestamp=record["timestamp"], http_status=record["http_status"],
             returned_model=record["response"].get("model", ""), provider=record["response"].get("provider", ""),
             status=record["response"].get("status", record["response"].get("stop_reason", "")), answer=data["answer"], complete=data["complete"],
@@ -281,7 +293,7 @@ def export(run):
             h2_trace_candidate=data.get("h2_trace_candidate", False),
             tool_errors=json.dumps(data.get("tool_errors", [])),
             unmatched_citation_urls=json.dumps(data.get("unmatched_citation_urls", [])),
-            cost_usd=data["cost_usd"]))
+            usage_json=json.dumps(record["response"].get("usage", {})), cost_usd=data["cost_usd"]))
         tables["consultas"].extend(dict(base, **q) for q in data["queries"])
         text_links = [{"url": u.rstrip(".,;"), "title": ""} for u in re.findall(r'https?://[^\s<>\)\]`]+', data["answer"])]
         for table, entries in (("encontradas", data["sources"]), ("citadas", data["citations"]), ("links_texto", text_links)):
@@ -320,7 +332,7 @@ def run_collection(args, config, planned):
             raise ValueError("Configuration/budget changed. Use a new run directory.")
         key = load_key(args.key_file)
         status, balance = api(key, "key")
-        if status != 200 or not isinstance(balance.get("data", {}).get("usage"), (int, float)):
+        if status != 200 or not valid_cost(balance.get("data", {}).get("usage")):
             raise ValueError("Cannot verify account usage; collection not started.")
         if not manifest.exists():
             dump(manifest, {"created": utc(), "settings": snapshot, "initial_usage": balance["data"]["usage"]})
@@ -328,7 +340,7 @@ def run_collection(args, config, planned):
         for job, body in planned:
             target = run / "raw" / (job["id"] + ".json")
             previous = [read(p) for p in (run / "raw").glob("*.json")]
-            if any(p["state"] != "finished" or not isinstance(p.get("response", {}).get("usage", {}).get("cost"), (int, float)) for p in previous):
+            if any(p["state"] != "finished" or not valid_cost(p.get("response", {}).get("usage", {}).get("cost")) for p in previous):
                 raise ValueError("Uncertain attempt/cost exists. Reconcile it in OpenRouter before further requests; no automatic replay.")
             if target.exists():
                 continue
@@ -337,7 +349,7 @@ def run_collection(args, config, planned):
             if study_day(utc()) != study_day(read(manifest)["created"]):
                 raise ValueError("Collection date changed in America/Bahia. No next-day requests will be sent.")
             status, balance = api(key, "key")
-            if status != 200:
+            if status != 200 or not valid_cost(balance.get("data", {}).get("usage")):
                 raise ValueError("Usage check failed; stopped.")
             spent = max(sum(p["response"]["usage"]["cost"] for p in previous), balance["data"]["usage"] - baseline)
             dump(run / "budget.json", {"spent_usd": spent, "budget_usd": args.budget_usd, "timestamp": utc()})
@@ -347,17 +359,20 @@ def run_collection(args, config, planned):
             record = {"state": "pending", "timestamp": utc(), "job": job, "request": body}
             dump(target, record)  # Crash-safe marker before a potentially billable request.
             for retry in range(3):
+                if study_day(utc()) != study_day(read(manifest)["created"]):
+                    raise ValueError("Collection date changed before request/retry; pending record retained for review.")
                 status, response = api(key, job.get("endpoint", "responses"), body)
                 if status != 429:
                     break
                 dump(run / "attempts" / (job["id"] + f"-{retry}.json"), {"timestamp": utc(), "http_status": status, "response": response})
                 time.sleep(2 ** retry)
-            record.update(state="finished" if status == 200 else "uncertain", http_status=status, response=response, completed_at=utc())
+            certain = status == 200 and not response.get("error") and response.get("_stream_complete", True)
+            record.update(state="finished" if certain else "uncertain", http_status=status, response=response, completed_at=utc())
             dump(target, record)
             data = extract(response)
             print(job["id"], job["model"], job["condition"], "HTTP", status, "complete", data["complete"], "cost", data["cost_usd"], flush=True)
             export(run)
-            if status != 200 or not isinstance(data["cost_usd"], (int, float)):
+            if not certain or not valid_cost(data["cost_usd"]):
                 raise ValueError("Failed/unknown-cost attempt saved; stopping without automatic replay.")
             if response.get("stop_reason") == "pause_turn":
                 raise ValueError("pause_turn saved without replay; continuation is required before proceeding.")

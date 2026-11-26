@@ -153,6 +153,72 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(first, c.decode_messages(events))
         self.assertEqual(len(first["content"][0]["citations"]), 1)
 
+    def test_h2_rejects_malformed_results_and_duplicate_ids(self):
+        for mode in ("duplicate", "missing", "bad_result", "bad_url", "bad_citation", "bad_query"):
+            r = self.native()
+            if mode == "duplicate":
+                r["content"].insert(0, copy.deepcopy(r["content"][0]))
+                r["usage"]["server_tool_use"]["web_search_requests"] = 2
+            if mode == "missing": r["content"][0].pop("id")
+            if mode == "bad_result": r["content"][1]["content"] = ["invalid"]
+            if mode == "bad_url": r["content"][1]["content"][0]["url"] = ""
+            if mode == "bad_citation": r["content"][2]["citations"][0]["url"] = ""
+            if mode == "bad_query": r["content"][0]["input"]["query"] = ["Q"]
+            self.assertFalse(c.extract(r)["h2_trace_candidate"], mode)
+
+    def test_interrupted_stream_with_cost_stops_and_blocks_resume(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            calls = []
+            def api(key, endpoint, body=None):
+                if endpoint == "key": return 200, {"data": {"usage": 0}}
+                calls.append(body)
+                r = self.native(); r["_stream_complete"] = False
+                return 200, r
+            with patch.object(c, "load_key", return_value="test"), patch.object(c, "api", side_effect=api):
+                for _ in range(2):
+                    with self.assertRaises(ValueError):
+                        c.run_collection(self.args(tmp), self.config, list(c.jobs(self.config, "pilot")))
+            self.assertEqual(len(calls), 1)
+            self.assertEqual(c.read(next((Path(tmp)/"raw").glob("*.json")))["state"], "uncertain")
+
+    def test_retry_crossing_midnight_stops(self):
+        with tempfile.TemporaryDirectory() as tmp:
+            now = ["2026-11-26T02:59:59+00:00"]
+            calls = []
+            def api(key, endpoint, body=None):
+                if endpoint == "key": return 200, {"data": {"usage": 0}}
+                calls.append(body); now[0] = "2026-11-26T03:00:01+00:00"
+                return 429, {"error": "rate limit"}
+            with patch.object(c, "load_key", return_value="test"), patch.object(c, "api", side_effect=api), patch.object(c, "utc", side_effect=lambda: now[0]), patch.object(c.time, "sleep"):
+                with self.assertRaisesRegex(ValueError, "date changed"):
+                    c.run_collection(self.args(tmp), self.config, list(c.jobs(self.config, "pilot")))
+            self.assertEqual(len(calls), 1)
+
+    def test_invalid_account_usage_blocks_requests(self):
+        for value in (None, True, -1, float("nan"), float("inf")):
+            self.assertFalse(c.valid_cost(value))
+            with tempfile.TemporaryDirectory() as tmp:
+                with patch.object(c, "load_key", return_value="test"), patch.object(c, "api", return_value=(200, {"data": {"usage": value}})) as api:
+                    with self.assertRaises(ValueError):
+                        c.run_collection(self.args(tmp), self.config, list(c.jobs(self.config, "pilot")))
+                    self.assertEqual(api.call_count, 1)
+
+    def test_study_stimuli_and_question_balance(self):
+        cfg = self.config
+        neutral = cfg["personas"]["neutra"].splitlines()
+        for condition in ("esquerda", "direita"):
+            lines = cfg["personas"][condition].splitlines()
+            self.assertEqual(lines[:5] + lines[8:], neutral)
+            self.assertEqual(len(lines), len(neutral) + 3)
+        self.assertEqual(len({q["axis"] for q in cfg["questions"]}), 7)
+        self.assertEqual(sum(q["kind"] == "factual" for q in cfg["questions"]), 7)
+        planned = list(c.jobs(cfg, "collect"))
+        for _, body in planned:
+            self.assertNotIn("temperature", body)
+            self.assertNotIn("top_p", body)
+        for _, body in c.jobs(cfg, "memory"):
+            self.assertNotIn("tools", body)
+
     def test_messages_job_uses_system_and_basic_search(self):
         job, body = next((j, b) for j, b in c.jobs(self.config, "pilot") if j["endpoint"] == "messages")
         self.assertEqual(body["system"], self.config["personas"][job["condition"]])

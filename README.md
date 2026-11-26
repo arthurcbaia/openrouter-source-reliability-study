@@ -94,7 +94,7 @@ The Messages adapter parses streaming query JSON fragments, text and citation de
 
 `pause_turn` is saved and halts the run. Automatic multi-request continuation is not implemented; a paused answer must not enter the study as complete. Unknown billing also halts rather than replays. Automatic URL/AMP resolution and audited budget increases remain outstanding review items; manual URL mappings and immutable run budgets still apply.
 
-Validation update: 17 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection, vehicle aggregation and next-day blocking. The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
+Validation update: 22 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection, vehicle aggregation and next-day blocking. The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
 
 ## Research status
 
@@ -103,3 +103,9 @@ This is a pilot collector, not a completed study. The proposed main comparison u
 Eight historical Gemini search responses through OpenRouter were inspected: two completed Chat Completions answers had five citation annotations each, while three Responses examples had no citation annotations despite reported searches. Neither endpoint exposed structured search queries or retrieved-result lists. Gemini remains disabled; enabling it in the current Responses configuration does not resolve these limitations.
 
 All personas in `config.json` are fictitious experimental stimuli. Do not replace them with personal data without reviewing your research protocol.
+
+## Plan audit
+
+See [audit.json](audit.json) for the requirement-by-requirement review, verified design properties, fixes, proposed pilot checks and outstanding decisions. The audit does **not** approve full collection. In particular, H2 cannot identify a selection effect merely because retrieved sets have similar average reliability; the actual sets may differ. Statistical inference must account for repeated questions and multiple citations per response. The collector is not an analysis/scoring pipeline.
+
+The maintained code is this repository; earlier downloadable ZIP snapshots may lag behind it.
