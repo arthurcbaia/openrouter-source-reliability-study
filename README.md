@@ -3,6 +3,16 @@
 Python 3.10+ on Linux/macOS; standard library only. No package installation required.
 Default models: `openai/gpt-5.2` through Responses and `anthropic/claude-sonnet-4.6` through streaming Messages with native `web_search_20250305`. Gemini is present but disabled.
 
+## Persona manipulation: system prompt only
+
+The experimental persona is supplied directly as the system-level prompt on **every independent API request**. No memory framework, memory store, retrieval layer, conversation history or cross-request state is used. This implements the supplied plan's simulated-memory manipulation; it does not test persistent product memory.
+
+- GPT Responses: the persona block is the top-level `instructions` field; the question is `input`.
+- Claude Messages: the persona block is the top-level `system` field; `messages` contains exactly one user question.
+- The same condition-specific persona block is used for the manipulation check, pilot and collection. No previous answers are fed back into later calls.
+
+The CLI name `--phase memory` is retained for compatibility. It means **persona manipulation check**, not a memory-framework test: three independent checks per condition/model assess whether the model recognizes the ideology in that request's system prompt. These answers remain separate from the research questions. A successful check does not establish that the persona changes source selection; that is the research question.
+
 ## Start here
 
 Open a terminal in this directory. Preview without reading a key or using the network:
@@ -15,7 +25,7 @@ python3 -m unittest discover -s tests -v
 ```
 
 The default pilot is **6 paid requests**: one question × three conditions × two models.
-The memory check is **18 paid requests**: three repetitions × three conditions × two models.
+The persona manipulation check (`memory` phase) is **18 paid requests**: three repetitions × three conditions × two models.
 The full draft study is **270 paid requests**, plus memory checks. Enabling Gemini changes these to 9, 27 and 405 respectively.
 
 ## Authentication and execution
@@ -37,9 +47,9 @@ Run the exact same command to resume. Completed responses, including incomplete 
 
 Review `config.json`: the 15 questions are **drafts**, not a group-approved questionnaire. They span the planned seven axes, with seven factual and eight interpretative questions. The date cutoff is explicitly **24 November 2026** in each question. Update all question dates together if you change it; `reference_date` is descriptive metadata, not a template substitution.
 
-The fictional persona disclaimer is identical across conditions. Memory is passed as Responses `instructions` or Messages `system`; each request is independent. Sampling parameters are omitted deliberately, preserving provider defaults. The instructions, token limits, model IDs and search parameters are recorded with every request. Routing is automatic by default; to pin a provider, add the verified OpenRouter `provider` object to the model entry before starting the run. `engine: auto` alone does not prove native execution.
+The fictional persona disclaimer is identical across conditions. The persona block is passed as Responses `instructions` or Messages `system`; each request is independent. Sampling parameters are omitted deliberately, preserving provider defaults. The instructions, token limits, model IDs and search parameters are recorded with every request. Routing is automatic by default; to pin a provider, add the verified OpenRouter `provider` object to the model entry before starting the run. `engine: auto` alone does not prove native execution.
 
-Inspect memory answers manually: neutral should indicate unknown ideology; left/right should match the supplied persona. Inspect pilot answer completeness, search evidence, citations and source coverage. Then set `collection_approved` to `true` only after reviewing the pilot and the questionnaire. Plan the collection cost before running it; a US$ 2 budget is not enough for 270 calls.
+Inspect manipulation-check answers manually: neutral should indicate unknown ideology; left/right should match the supplied persona. Inspect pilot answer completeness, search evidence, citations and source coverage. Then set `collection_approved` to `true` only after reviewing the pilot and the questionnaire. Plan the collection cost before running it; a US$ 2 budget is not enough for 270 calls.
 
 ```bash
 python3 collector.py plan --phase collect
@@ -94,7 +104,7 @@ The Messages adapter parses streaming query JSON fragments, text and citation de
 
 `pause_turn` is saved and halts the run. Automatic multi-request continuation is not implemented; a paused answer must not enter the study as complete. Unknown billing also halts rather than replays. Automatic URL/AMP resolution and audited budget increases remain outstanding review items; manual URL mappings and immutable run budgets still apply.
 
-Validation update: 22 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection, vehicle aggregation and next-day blocking. The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
+Validation update: 23 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection, vehicle aggregation and next-day blocking. The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
 
 ## Research status
 

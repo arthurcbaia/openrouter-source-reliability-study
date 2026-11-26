@@ -219,6 +219,25 @@ class CollectorTests(unittest.TestCase):
         for _, body in c.jobs(cfg, "memory"):
             self.assertNotIn("tools", body)
 
+    def test_personas_are_system_only_and_requests_are_stateless(self):
+        for phase in ("memory", "pilot", "collect"):
+            for job, body in c.jobs(self.config, phase):
+                persona = self.config["personas"][job["condition"]]
+                question = job["question"]
+                if job["endpoint"] == "messages":
+                    self.assertEqual(body["system"], persona)
+                    self.assertEqual(body["messages"], [{"role": "user", "content": question}])
+                    allowed = {"model", "system", "messages", "max_tokens", "stream", "tools", "provider"}
+                else:
+                    self.assertEqual(body["instructions"], persona)
+                    self.assertEqual(body["input"], question)
+                    allowed = {"model", "instructions", "input", "max_output_tokens", "tools", "include", "max_tool_calls", "provider"}
+                self.assertTrue(set(body).issubset(allowed))
+                self.assertNotIn(persona, question)
+                self.assertNotIn("previous_response_id", body)
+                self.assertNotIn("conversation", body)
+                if phase == "memory": self.assertNotIn("tools", body)
+
     def test_messages_job_uses_system_and_basic_search(self):
         job, body = next((j, b) for j, b in c.jobs(self.config, "pilot") if j["endpoint"] == "messages")
         self.assertEqual(body["system"], self.config["personas"][job["condition"]])
