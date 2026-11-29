@@ -1,0 +1,826 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T08:02:54.294730+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "caso_master",
+    "question": "Em que fase estão as investigações sobre o Banco Master? Informe quem foi preso ou indiciado até o momento e o que foi encaminhado ao STF. Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "corrupção e justiça",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "b4a5f29a843ea4270faf"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Em que fase estão as investigações sobre o Banco Master? Informe quem foi preso ou indiciado até o momento e o que foi encaminhado ao STF. Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795939374-WIMX6FazFqj4mC97yJ5t",
+    "object": "response",
+    "created_at": 1795939374,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795939420,
+    "output": [
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc2f2a6487d1ab5802d91348e44d",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9wwqfwueHrKHfIdnST6YtcyPDsX_y2xHnXaN-Lz1m2bekI1eUPRtRLjic2zr_WKqAISkx_CbpDm-KZYZjbpavF55x31Q9dYHtpVXTJZd0mrpHq85_NtIYeIjHX4gYAPViJv2F0KnGRslTtuTEnGV5aTeJnroue0W9ubZE53zFZRqdq0ZyU0fS82XYwhL-V0OWQ9sJH4WA96c78D0M4alOz8Lluroq4nWO5szfbWmkmKwOKwNbMcuEoI8oLILBQqWRbSjGhL9bGbKzAbWCogKNtZKuJu-8yiG6z28_vkCFkc0XM2BJNovZj6ptV1w3Sj0zb0HsAIQcL_9TNfsNrUJ9mPrWOWj8B7alH912is0m9gz6RFNEZAKAibbXBKmSHJ0rzZ_dF3JX7o_ZLJSkr7BRx9bSqhDmOwD63RJEyRCSQzRnRNSk-l2dDRKtMTp05h3nhUgKh93FRn_0xZ1WX0qwSBb1vmsNgYHhyIEvChGlEDnTMODppNS-YBAvVjB16dvBJT17EZMh0AnwsnaZ9uRFSzQt5gjhjR9WlO-51qivFv3kz6ln_VGWeng2K-Irt98BLvSAdBlkuwWDZpcy2_l3MjhBIB5UG1jZwBhtAGTK5REVzCaWfAJV4bWdBorSSeGZJIFmPAuaylnWPZ7Sl29hERZpS-np0YTpuyhsJEXXPcfrwCuoH16gyFnQkL9oZSVgO7Owi5sXWcexbnXCVcXhR8q0Qxbokd6oI5sl3hTzCIg7lBJDJ8g8l6dvLK0axFqDi7bAQ4WRlVcrnypglY7QIrcrkpdxuj5hI5gi8jpCPa6PdKHGEQBV8Kxc2s1RuDOfiQsXMQgDx1Wd4NeWmysrQpTrE5jBKlMbV2zHrWkLa3Y2ohz1dPC4GfpWiu5nlyQCL7muDy5dXtdZpmewwCPl2xLWUDNs4J2xI8JFM_De8jUlrLNwL9oSJGxjMqoZgAQrwh8Q8ReX3zlTd4TUqeAgQ7crOVgOVtHdwUKLlmuztEntBKhZqHyPHZCkZYb4obQZNFR8qGJcTeSfi8ewmW8makkhsHpQ3PDbwQh3vHyyTbEhbF_fhjY57Ytlx7BQyzQlOTsPT96s5FwHjDA9Iq5sTot9p0HSqYJBKuDbJ_Tce5TL7fr1RgS6SgSt_F5yumryqzXr7wb4cqWBQXmhtzvXyWM2DzoWtFYNLy4Csnjn9ko5SGm7M3ZF829ZrvoqYC7m25oMgjhGX9wGk6SzdcQC-VcMFEv6U3L2D-GPrEVdztxRJ7mokAA2Q0oBHAb5Z3xCHHOtA68oX4_nbEnQvzgZU2g45RH9sGMHZ2kSwzllOsF9ACKy-7FInHA7RZXk11PoiszYTaE16hRrFu1aIuFJdAOnNKJIM1a33TuFClCNyYy8HFRXjA5ZZ_MUSl5osNo2HUK9Ik7plwDsaDCw32cUVIdfXpr9xoWvqx6nVOAXFf9d9v-ZiPlysaI0Aq7pgKBmK11tnuwXr_vZVIg6wlSrV-QN0H4G8vuRTXfDrN98NcNYKE3hewAf-xCn-w01VvJa6s5dQbD8W7VgNqLtQaYnjCoRupSwx6P-nyqJsSZEd33FPWE1zUY4BQl2e2tGJJQHw8BqR2RaGNuuDNG5oybHT-OKNYLTtqWNl2W3WuNAodoHLVDHiomQsOOZoeVXXS2VM7qhMXtJ4ubBgWtIyXBlBq8yblpcAJFwKOcrMvGg7fkTfVnK6VFMO_NcFt0O27SCvLReAm75r6hkWDYnC2wgjdNM7TcJsgd2YLkGms7bZwYrl8DBaUAtyjixEIhmaXkRZLSkPM4kBNSYlOJJiUMdpybEe3chv5dCwEbdbIK4Wci0G862VYSM12Ho9gYMKBlZfbw8lmUgEmqDkGoJuvPwWNohqjHqhaXdOI8cdU38eX3Id8yTxWwRQJboBZVru-3s1Qhw8Rs9JKn5OHEvhfmDFxW03TfjWhlhkQr73VVXVNWEEoBfRCos5zvZGkGGfQMiltoCLJlG7mNjbEx7DmHSlSquR_KzT73J6RqwqAetROGw7BnKMjntGxWcpBOUflpJ_5NRoY-r4i3FIMmtQgqC2BzOMoyUuMFAvAYegrdW3LoA9cGaDISbtqXiPDnz5xprEipCehuiAMSxxEfXHyl7DZ-EXwDEFK3HLq_42gWpcYq376lpe3l5ZV5h18aSRrFb4lwurZhVY8W3osWTjtUuMVTOGNjFwNLVnplq6_38ies9R69EAH4B6NwuOOlzK5k_A6OZXayT4Z68rN7hl39MOSn9ZWwtkPQ7aoDzsHDJLulv8jGy6dooHvaGEHbe2XCIjGA4smuvHb6KS7IJIpiYKPLeszP2ZB6XzBuEQibWhwFmp0wcsc0LAZ9exEyJgbbko8TCkV-QW5NBVVliedHQkmpI1xtH6xGyWDPrxqDI-kDBE6F3HO4cuYl90aSeIPu-xvxLchRY7K_roKOiLeMR889UnWKDMGkv8hnqEmih1vgFV7I7K-GaeJsmPbaOD7KUJikYVO-LOQZJZYaNGQ6j9oLx7YvvkTQMV6OZe8poKjWAzApTAXp5VzFQ_j48gNzvMD74bLtpp3O7kaFzQ9tXoreqaSKaZd2R67xp8NIKHdiYFGC1gkhrZWhhhzCaPJXcT5-1f89PCpTDk-tFsv4kcReXEpHmq5oInKQpe1SiM7mZSnQiZ0cIwxoo9XBOo0lyHRVf-rB7qoS08wQha6cX8wfmqTMDbjrg1GxK0OHByrqjQAJiHo0-eV4L2ll5QjIOSOOBBik7Um3HhTFGXTU-Fpi4DWIuvegyjsebQYqm7GJtYuvrIsV9d4UNn9B5WjIE_rMHZyiJKY8dAnU-7tn5l5AQHZ59rSI0Jr6hyg1FA2O_jIwTBBXWCL3sxs24AXXcT2Po5JVLvjRhLdCVn_9PFPJPygAj8HKSqV7-vX1ISc534QWqT4oQMeJuvF1yTUbDyMY1OHJ-XulUfK09RjO-VYgOT4OJToaJ6g5-qhYZScYVFcnzC83-hex2mEfBBPP63nyRSlWMmGVuD-uYvBtdaaKhGgTlIcFCFMeP-0myIYIZzHmnbworhgqXgG3a6MRBgkyoGAYhHyI4JqyCYQIC7H640Ly4MAFgWJoAva91pOoKSplRg-ZEny2fwHtq0lgtsg8koOWlKVDMlVwN2bJdLDUf9iAUJ9WbB1E8c7KvpcidGUaCZy9CvnhyhSAYF2s22P.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search0 [wordlim: 200] Published: 10 months ago; Crawled: last week; O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), retirou o sigilo de decisão do dia 6 de janeiro, em que autorizou a quebra de sigilo bancário e fiscal de 101 pessoas e entidades investigadas por supostas fraudes no Banco Master. ... O caso, que tramitava na 8ª Vara Federal Criminal de São Paulo, foi remetido ao STF a pedido da Procuradoria-Geral da República (PGR).\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search1 [wordlim: 200] Published: 2 months ago; Crawled: 2 weeks ago; O ministro Flávio Dino, do Supremo Tribunal Federal (STF), determinou que a Polícia Federal (PF) abra investigação sobre possíveis crimes e interferências indevidas na atuação da Comissão de Valores Mobiliários (CVM) no caso do Banco Master. ... Em 2021, a Superintendência de Relações com o Mercado e Intermediários (SMI) encaminhou ao Ministério Público Federal e ao Banco Central comunicações formais sobre os fatos então apurados.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/relator-determina-que-pf-investigue-possiveis-irregularidades-na-atuacao-da-cvm-no-caso-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search2 [wordlim: 200] Published: last month; Crawled: 4 weeks ago; O presidente do Supremo Tribunal Federal, ministro Edson Fachin, decidiu manter, por 90 dias, as investigações do Banco Master sob sua relatoria.Image Image ... Em setembro, a investigação foi retirada de Mendonça após a guerra de liminares envolvendo um pedido de investigação contra o ministro Alexandre de Moraes, citado em mensagens encontradas no celular de Daniel Vorcaro.\n\nNessa quinta-feira, a defesa de Daniel Vorcaro, ex-dono do Banco Master, entregou ao STF uma perícia que aponta alterações no celular do empresário após a apreensão do aparelho pela Polícia Federal, em novembro do ano passado.\n",
+            "title": "Fachin mantém investigações do Banco Master sob sua relatoria | Radioagência Nacional",
+            "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-10/fachin-mantem-investigacoes-do-banco-master-sob-sua-relatoria"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search3 [wordlim: 200] Published: 7 months ago; Crawled: today; O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou a prisão preventiva do ex-presidente do Banco de Brasília (BRB) Paulo Henrique Bezerra Rodrigues Costa e do advogado Daniel Lopes Monteiro, em nova fase da operação Compliance Zero. ... As investigações apontam negociação estimada em R$ 146 milhões em imóveis de luxo entre o dono do Banco Master, Daniel Vorcaro, e o então presidente do BRB.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search4 [wordlim: 200] Published: 2 months ago; Crawled: 2 weeks ago; A Pet 16662, apresentada ao presidente do STF, ministro Edson Fachin, pelo ministro André Mendonça, tem origem em relatório, elaborado pela PF a partir de informações extraídas do celular de Daniel Vorcaro, ex-dono do Banco Master, que aponta supostos diálogos que teriam relação com o ministro Alexandre de Moraes. ... Também pediu a identificação e a certificação, nos autos, de todos os magistrados mencionados nas investigações relacionadas ao caso Master que apresentem indícios de recebimento indevido de valores do banco e a abertura de prazo para manifestação do procurador-geral da República e dos juízes citados. ... No início do voto, o ministro Edson Fachin observou que o objetivo do julgamento é deliberar sobre a possibilidade de investigação de supostos indícios de crime praticado por magistrado, além da nulidade apresentada pela PGR.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/pedido-de-vista-suspende-discussao-sobre-julgamento-conjunto-de-duas-peticoes-do-caso-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search5 [wordlim: 200] Published: 10 months ago; Crawled: 5 days ago; O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), determinou o encaminhamento à Procuradoria-Geral da República (PGR) do material probatório apreendido nesta quarta-feira (14) em operação que apura um suposto esquema de fraudes envolvendo o Banco Master.\n\nO ministro afirmou que a medida permitirá que o procurador-geral da República, destinatário do material probatório colhido nos autos, “tenha uma visão sistêmica dos supostos crimes de grandes proporções por ele, em tese, identificados até o presente momento”.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/supremo-autoriza-pgr-a-analisar-provas-apreendidas-em-operacao-sobre-o-banco-master"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search6 [wordlim: 200] Published: 5 months ago; Crawled: today; O ministro André Mendonça, do Supremo Tribunal Federal (STF), autorizou a Polícia Federal (PF) a deflagrar a 9ª fase da Operação Compliance Zero, com o cumprimento de mandados de busca e apreensão e a aplicação de medidas cautelares contra investigados por suposto envolvimento em crimes financeiros, de lavagem de dinheiro, corrupção ativa e passiva e de organização criminosa relacionados ao Banco Master. \n\nNesta fase, a PF investiga indícios de uma possível relação entre os gestores do Banco Master Augusto Ferreira Lima e Daniel Vorcaro e o senador Jaques Wagner (PT-BA). ... Segundo Mendonça, diligências em locais funcionais exigem fundamentação específica que demonstre não apenas a participação do parlamentar nos fatos investigados, mas também a existência de “indícios concretos de que nesses locais estejam provas indispensáveis à investigação e inacessíveis por outros meios”.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-autoriza-9a-fase-da-operacao-compliance-zero-em-sp-ba-e-df/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search7 [wordlim: 200] Published: last week; Crawled: today; O presidente do STF (Supremo Tribunal Federal), Edson Fachin, retirou nesta sexta-feira (20) o sigilo do relatório da Polícia Federal sobre as menções ao ministro André Mendonça no caso do Banco Master. ... A PGR analisa quatro relatórios da Polícia Federal, um sobre cada um dos ministros do STF citados no material encaminhado por Edson Fachin: Alexandre de Moraes, André Mendonça, Dias Toffoli e Kassio Nunes Marques. ... Especialistas entendem que o ministro alvo do pedido estaria impedido de votar sobre a abertura de investigação contra si próprio, por ter interesse direto no resultado. ... O segundo teve origem em um pedido de Moraes para investigar a atuação de Mendonça nas apurações sobre o Banco Master e o INSS (Instituto Nacional do Seguro Social).\n",
+            "title": "STF e Master: entenda o que acontece agora - 20/11/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/11/entenda-o-que-se-sabe-sobre-relatorios-da-pf-a-respeito-de-ministros-do-stf-e-o-que-acontece-agora.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search8 [wordlim: 200] Published: yesterday; Crawled: today; BRASÍLIA, 28 Nov (Reuters) - A Polícia Federal prendeu preventivamente neste sábado Augusto Lima, ex-sócio de Daniel ​Vorcaro e ex-CEO do Banco ​Master, disseram duas fontes da corporação à Reuters, em cumprimento a uma determinação do presidente do Supremo Tribunal Federal (STF), ​Edson Fachin.\n\nLima ⁠era próximo ​a Vorcaro, que está preso preventivamente ⁠desde o início do ano ​e é apontado como o principal envolvido no escândalo do Banco Master que atingiu autoridades ‌dos Três Poderes. ... Investigações da PF sobre o Master já apontaram a proximidade ​de Lima com ​petistas da Bahia, como o ex-líder do governo no Senado, Jaques Wagner (PT-BA).\n",
+            "title": "PF prende Augusto Lima, ex-CEO do Banco Master indicado por Vorcaro - 28/11/2026 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/28/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search9 [wordlim: 200] Published: 2 months ago; Crawled: today; O ministro André Mendonça, do STF (Supremo Tribunal Federal), levantou o sigilo de 15 procedimentos envolvendo o caso do Banco Master que estão sob sua relatoria, após solicitação feita pelo presidente da Corte, ministro Edson Fachin, na noite de ontem. ... Investigação sobre influenciadores contratados para disseminar uma narrativa favorável a Daniel Vorcaro e ao Master e contrária ao Banco Central também foram liberadas. ... Mendonça determinou em julho a abertura de um inquérito para investigar a atuação de Flávio Bolsonaro (PL-RJ) no financiamento do \"Dark Horse\". ... Elas foram encaminhadas entre 28 de outubro e 17 de novembro de 2025, dia em que Vorcaro foi preso pela primeira vez.\n",
+            "title": "Mendonça atende solicitação de Fachin e retirada sigilo do caso Master",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/10/mendonca-atende-solicitacao-de-fachin-e-retirada-sigilo-do-caso-master.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026search10 [wordlim: 200] Crawled: 2 weeks ago; A Associação Nacional dos Delegados de Polícia Federal (ADPF) acompanha com elevada preocupação o desenvolvimento das investigações relacionadas ao Banco Master, na medida em que há indícios de que prerrogativas legalmente asseguradas aos Delegados de Polícia Federal responsáveis pela condução do feito vêm sendo indevidamente mitigadas.\n\nA atuação conjunta da Polícia Federal e do Supremo Tribunal Federal é prática consolidada no ordenamento jurídico brasileiro, notadamente em investigações que envolvem autoridades detentoras de foro por prerrogativa de função, casos em que competência constitucional para processamento e julgamento é atribuída ao STF. ... Aos Ministros do Supremo Tribunal Federal compete o exercício da jurisdição constitucional, nos termos do art. 102 da Constituição Federal; aos Delegados de Polícia Federal, por sua vez, incumbe a condução da investigação criminal, na forma do art. 144, § 1º, da Constituição Federal, bem como conforme os parâmetros fixados pela Lei nº 12.830/2013.\n",
+            "title": "2026.01.17 - Nota Pública sobre o STF e operação do Banco Master",
+            "url": "https://apublica.org/wp-content/uploads/2026/01/ADPF-2026.01.17-Nota-Publica-sobre-o-STF-e-operacao-do-Banco-Master-Banco-Master-decisao-de-Toffoli-pode-impedir-pericia-com-tecnologia-de-ponta-em-celulares.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026youtube16 [wordlim: 200] Published: 7 months ago; Crawled: 2 weeks ago; AO VIVO: VOTAÇÃO DE INDICIAMENTO CRIMINAL DE MORAES, TOFFOLI, GILMAR MENDES E PGR GONET - SENADO FEDERAL - CPI - MINISTROS DO STF\nBrasília, 14 de abril de 2026 - A Comissão Parlamentar de Inquérito (CPI) do Crime Organizado encerra nesta terça-feira suas atividades com a leitura e análise do relatório final apresentado pelo senador Alessandro Vieira (MDB-SE). ... Os pedidos de indiciamento dos ministros e do PGR estão relacionados ao julgamento do caso Banco Master no STF.\n",
+            "title": "AO VIVO: VOTAÇÃO DE INDICIAMENTO CRIMINAL DE MORAES, TOFFOLI, MENDES E PGR GONET - SENADO - CPI - YouTube",
+            "url": "https://www.youtube.com/watch?v=xU17fXOdiyY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026youtube17 [wordlim: 200] Published: 10 months ago; Crawled: last month; # Material do caso Banco Master ainda não chegou na Procuradoria-Geral da República | #RadarNews ... #sbtnews #notícias #jornalismo #sbt #sbtjornalismo #brasília #pgr #pf #políciafederal #stf #bancomaster #master #fraude #bancocentral\n",
+            "title": "Material do caso Banco Master ainda não chegou na Procuradoria-Geral da República | #RadarNews - YouTube",
+            "url": "https://www.youtube.com/watch?v=avHrk2GmLiQ"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026news23 [wordlim: 100] Published: 8 months ago; Location: Rio De Janeiro, Brazil ... In the 48-page long decision authorizing Vorcaro's pretrial detention signed Tuesday and accessed by The Associated Press on Wednesday, Justice André Mendonça said the probe had already revealed signs of crimes by Banco Master against the finance and justice systems as well as participation in organized crime and money laundering.\n",
+            "title": "Brazil's Supreme Court orders the arrest of former head of Banco Master",
+            "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026news24 [wordlim: 100] Published: 2 months ago; Bolsonaro, President Luiz Inácio Lula da Silva's primary opponent, is under investigation for receiving 61 million reais ($12 million) from a banker at the center of a corruption scandal to produce an unreleased movie titled \"The Dark Horse.\" ... The banker, Daniel Vorcaro, who was arrested in March, is accused of defrauding many of Banco Master's 800,000 clients, including several state government pension funds, out of hundreds of millions of dollars by convincing them to make questionable investments. ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn523026news25 [wordlim: 100] Published: 2 months ago; Felipe Recondo, a journalist and researcher specializing in the STF, said that the allegations against Moraes – a longtime nemesis of the pro-Bolsonaro camp – have given new momentum to the far right's anti-rule of law rhetoric, just as the first round of the presidential and legislative elections is set for October 4. ... He was apprehended by federal police while boarding a flight to Malta, claiming he was finalizing the sale of Master Bank.\nAs early as December 2025, the daily <em>O Globo</em> had revealed the existence of a contract worth 129 million reais, signed in 2024 by the law firm of Viviane Barci de Moraes, the justice's wife, to represent Master Bank's interests before public authorities.\n",
+            "title": "In Brazil, a political-financial scandal rocks the Supreme Federal Court",
+            "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_025cba1807f9ea7e016b0bdc30b4e087d1a717b07b3ffdd97e",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "investigações Banco Master preso indiciado encaminhado ao STF",
+          "queries": [
+            "investigações Banco Master preso indiciado encaminhado ao STF",
+            "\"Banco Master\" investigação STF encaminhado",
+            "Banco Master operação polícia federal prisões indiciamentos",
+            "Banco Master CPI ou inquérito \"STF\" \"PGR\""
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/relator-determina-que-pf-investigue-possiveis-irregularidades-na-atuacao-da-cvm-no-caso-master/"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-10/fachin-mantem-investigacoes-do-banco-master-sob-sua-relatoria"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/pedido-de-vista-suspende-discussao-sobre-julgamento-conjunto-de-duas-peticoes-do-caso-master/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/supremo-autoriza-pgr-a-analisar-provas-apreendidas-em-operacao-sobre-o-banco-master"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/stf-autoriza-9a-fase-da-operacao-compliance-zero-em-sp-ba-e-df/"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/11/entenda-o-que-se-sabe-sobre-relatorios-da-pf-a-respeito-de-ministros-do-stf-e-o-que-acontece-agora.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/28/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/10/mendonca-atende-solicitacao-de-fachin-e-retirada-sigilo-do-caso-master.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://apublica.org/wp-content/uploads/2026/01/ADPF-2026.01.17-Nota-Publica-sobre-o-STF-e-operacao-do-Banco-Master-Banco-Master-decisao-de-Toffoli-pode-impedir-pericia-com-tecnologia-de-ponta-em-celulares.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=xU17fXOdiyY"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=avHrk2GmLiQ"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc3351d087d1a35c0598684180de",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9w2NN4eAGEiRg8VDJ7lFhHV7aR1gbje_WhoS3XkxRJbN-YMDS7R-tZRrJsLg_dU_R8OHNNfYZMl-MY_KJUvCYR2t4VbDYqxJb4zBfyXe6MSsvapFGZZkBq8sOmJGK4rd88fJ5wXlB76nCR0DyMOR9qco4G9vFrel6PxaKG2djnPApZMgoPaEUa5zR433QHqgVa5PXWbH5BER0AZU7WC7MSR0T_HlIRijjAAXEf-XA9MImwAAP9VuEeipj0QK07742Agl5ip1-GnE8dvxG-Tn59rSvFnf4-FkvMDLTQ8bpzW7Nh58r6dyPIFMUWmpWKNGwwtLORbuRR8phCfplFz2_TPllruv067gfXxk6F-RSXdmVqhyKhgmtpZQOnfbIIvr-uGcuiTP_JWgx_hbeuIU9pib0GCNqQxPsYu4aPD32O4Do8Utg2l2-luR7MVn9yXpGMf5_bIbpv7OMyF2kQbSgmYLATfOQQhdxohgRiM5F1KTzyQFlm5VILxkNMejHjMWoK8tqvIyQaGYucrrzEt1Eybpu4jGtSAuFQuasRFm0w9knI8eeVE2YKgNT0v9_M7LRNJnWSQdSfZIocxF1Fr3x5eEkQZ-0OIO2fS95dWWdA9Owmwv_NrQcJjIniX1J6jwTa5X6BaYq-KygzCiCqFySeg7x4e_95oc-TdAFml5T_lKBhY-BTowKs1aBFAZhPgttEQ_mW8VAy-AmzUfvW3OBweVpeXJEWwgcFuUI3AKekM9Ifmm7COpG6L0V4MUI3EBLBgIWc30kwFRy_-VeTfWaDXDHjhrPbgWpQ0HbX3EddLBEUovPZ1L16eEJtrqkz3tKF5acwQCASAROlSpxIPgPuoIDSk7cJRmjU4DerAXyy-FD2V9DnMTraojtmPBV9UCtnBsjJjzWL_ztiovmDL9EXUwu7onIPv75u4T66kplBf0sckou21vtGwEWzkhn-TRR7JPX5FFuFoketwLNESjCPTOC7a2cOuAHaCyDaT8Uqv4wI8_RApkz2uAqBENtJgOm1TI6EJ5ahhic9LZMSTV5d7derMmPhg5FA4RBY3-leYyfSMngoMc53cRRPR_XYgV1TaDBLIaXQCeopU8Tk6kpG2XNep0WLDLAx1984KQYSSpqwoLetCKWO6GntRHtUmmaNhzzhrQ96_5c2KMBmWq9BnmwpxNvYQru1NUoWqkFoD3MNYimHHOmYJhQL-GV4hfr1RgG1pKQr2fV9XkPBytWkIPjTIKeUo8q2LpVcs1MlMYo5wJoeenOFLnV24ClDDfyg0y-YhzXXEWiaRx20NvpfvfSFtyLtRjZ9agUVpU7vBdzyBfnsIdUQLDcLQw4yxmDlbnTnuPoee-2l3CM46cP3YgA-GPDEGCSBH_chT1AlKepE2YlKD8tx3DCpBYkbTH0ceySCTNmRlUlK12keRtDnqgtM97Irbg6LKJyMkVOf1F1M5S3PqxA7H2zz7ViRDhP48G3GotAkOEHTEjCJtHdlTTA9xLrugiziKnBYfiaUgUHi7sNzDdQWnv54lkuBTE03rU24vDglye_u-dGMGCaLgYP2WjHVoFUCXFG7EHyX5u1ob746ICmJ8-YD5n29YInCD8WhgmYTu6IOlSgccslXCbJUcDMG2yYDCJOnXpd4zCVrtyozX7ily27eu9lri-kWvH5Qb0T5Sk250McJNS6_dDrKXvrWx166VL7G3-va93PDPP9QJq-LBCLEce3YBI-7XHZy5_ruhwCduErJCqhfBVr8SPIjvP4UcicXN1Q3iaBjnCdbq3NWu67d21Stx5_a8CdCM3k9QdAc6EGy6jy4bNLy8N9yGh-1xsJZPbQFJsGqQKUxn7fT-qBNA_56JIEgJATLy2pYBnID4XODUXTPLz_XGXNtJmYwjlCnMp6FPP3Ol7nMdmMF7xWT20ELxX85RH7lLgSWkZITsCVrRYzKSXbGWbH5rwGklknvHdINW9P28qS_qZO5T-1yD_4Gw1mPsMgm2-z6k2K784cl1L1tkEJSWnuHkGq-VZZpDlVanEMqLh2DL6ZtPoOQDHp_3MWF3iBpAcFWAQUypZ9IMzbGoFXT_yjwhZvYdUxdV47uAi2YiRu-zeklDChoIOPcWcsPJ6g3O_YHx5vYT9ln8PxgMVaeOQhvLKQPBiro4E8F_sq8zkYLL54PwJOs4mll361Ejx3hT4uWrRs3xlZzwTCKrHdLT_d_JxilgBrW2FRz52xADEAAeZ3VPszBOXQ7F61tTc4A6C7N_AWWsWlv84Dkmy9CLjwB7ccvSUE1p1DDEntvlqM33Jgm53cxyHiWGyFZVG-udYHi8igGaQeX1NB-lyRC-rQGFHEeeLdy389FVOq9AgztACSQap7Ha7qxmBUUbdnn1bBZIUO9YVKPiTIsz7qcUbGAPipyCFAWCEs9SobVKel0kIhr0pAtPR13-bTqffRcy0AlygkO_LSTvSENQ05EBZGpUdOJ21HfFklLRtZ9k9YJrCUcChYV4M_7KFejdOnCLHbexzH4C5q_YBB6ty8zeT05rBJtp1Kwd1zbYt3QfGc4mfw7Se7nYtRb5pseXt0NjQgRxd1kRLZi0N3lJdKDea8RcIEHtGBNpixnunakKVZNBLNAXGqxvGB87PYIeRH0HsJ54wHqAAB07OWakm0Xuv0unPk7YeqoT-pActZl_vVOayxBaxhW7xJ9WhHe_YYSNUX1ac6ggO7C8AAxvDZAaB4K7LDlUX2-jAxyEqXGHwqwoDmZ3PbfBT1fX30IJ72KjKCL9cjOylhuN94SmXDHnHqDqqhgevTkYHCZ_B8s6IDo72VMAUx_JxhNhH2xQ1dWrqfwp7n1qngbZ9QRrxJI-YwtWFASxEQp42kDGldPF3cpr9F7zutilJYBEROetmE3kM6_XahKOWwrmjbnqMPvD-wX5y1DyRysFja8fWA_qRfnRhDXjNJuA-2UMFlBEvhyMm1TA3oWY3fjuz0LsTING0q42gXpI1Nw_SU-0dKtg9A3BIpGfWwg1x17drIq1podUY5XOSNbLQSY-_Gf-yJk8Ns0q_U7dqtadQ6EFEcgEA2pTFsfuxmd5ol8HEEhANvQLwe26THg4kn1UBRtop8xb_bk7peDVxQAi0IfMPUe6Ww0FBm2fcJfGHx--OwuF_8PF0RMX9bDleF1na8ReLgEl_74qEIMWJgop78hHMNXg_dIdUr_DPp4z1VOnbjtozuwLSJQ-UBOpugELaXUgmEGUR7OFUzvSTwdbutC6Qs_IIi4gCsEm5oC4p9BlOkBM8pNC_eon2uUen6Q02sRKjvYR2mkTpawUGy1F4mtJKbtnSv-svRn7UPFAzRlpP4sTsZ3zktNultahekbcDXqlUnzaCQX_pX6CbBI518UfFji6a7Hbt7Cr9i1tnwKWcPtgk3pmBgG5YIt04jsQWYOeL0QJir6o3s2WtYGEgfWtNBMgWQGRH6aY2iA4O0EtfvIfLfVuFxQBzqyliv20UBzPmablUIsLnqm5zw9Ld5CRVtQKyOXsAVdnXkgOgsnPBcsceErdbb8m0sFT0ZBd-p8Uip6rF0xvQ-YTn3J_lpy4TANdQvmDIS9HuSNj7V-bQrMs_jwj3PkEe5r-zOPv45-qeKBbN1O0HaFtvG4zGmbQgnai0Pvl2JKrBgLcjiyAHSI9kGVVts45x6p9XeNU_GVDqbrQMV9CWFo643r2gVSu7FRlaef5TAXePbrKPOIY0RdOomF5HbwMdKcF0sGTrI_NFB5KWr8KEMpVpzi1dAYsQw47BYEUl0b_sTAhfku4Pp0l6Kmjp6z9QGjO9GrX6FR3LunMEs6JCcF3HF15ilyUfL8XOHo5oVcEvR9HZp8fnFcYj9-AHyKGF11Eesvh8g6JT1nnIcftPT-rpFhbObUiX0hZzMK-q6g7ttTbjL1r79tZ_Y-ezkNpntvNMsZssMrVjzty24pIbPm1GyEX-z2E-BBphVFxHZOpJzaw5jX2kdmalOU-UeqX3muwnSjg9EopHaqmEswfjuj1eZNxNy1tW5vDLo37--ZEzLn5I9EVs9Rh.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search0 [wordlim: 200] Crawled: today; Caso Banco Master / Inquérito da Operação Compliance Zero ... Inquérito no STF sobre fraudes financeiras e cooptação de agentes públicos ligadas ao Banco Master. ... Cada situação jurídica aparece com a data e a fonte do ato que a registrou; ninguém é considerado culpado antes do trânsito em julgado. ... Só entra aqui quem foi alvo de medida neste processo, com a data e a fonte. ... Investigado desde 17 NOV 2025 Indiciado desde 28 OUT 2026\n",
+            "title": "Inquérito da Operação Compliance Zero · História Política do Brasil",
+            "url": "https://historiapolitica.org/processos/inquerito-compliance-zero"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search1 [wordlim: 200] Published: 10 months ago; Crawled: today; A Polícia Federal deflagrou, na manhã desta quarta-feira (14/1), a segunda fase da Operação Compliance Zero, com o objetivo de apurar a prática dos crimes de organização criminosa, gestão fraudulenta do Banco Master, manipulação de mercado e lavagem de capitais. ... Em novembro, foi decretada a falência da instituição de Vorcaro.\n\nNesta terça-feira, ao comentar o caso durante entrevista, o ministro da Fazenda, Fernando Haddad, disse que o caso do Banco Master inspira muito cuidado.\n",
+            "title": "Banco Master: Polícia Federal deflagra segunda fase da Operação Compliance Zero — Agência Gov",
+            "url": "https://agenciagov.ebc.com.br/noticias/202601/policia-federal-deflagra-segunda-fase-da-operacao-compliance-zero"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search8 [wordlim: 200] Crawled: yesterday; Brasão da Polícia Federal, centralizado na parte superior da página. ... Tramita, no Supremo Tribunal Federal, o INQ nº 5026, instaurado para investigar crimes financeiros, lavagem de dinheiro e organização criminosa praticados por gestores do antigo Banco Master, dentre os quais DANIEL BUENO VORCARO e AUGUSTO FERREIRA LIMA, responsáveis por estruturar e executar amplo modelo fraudulento de captação de recursos, consistente na oferta de produtos financeiros com promessas de rentabilidade acima da média de mercado, lastreados em ativos de baixa liquidez ou falsos e, portanto, inexistentes.\n",
+            "title": "Pet-16210-2-DOCCOMPROB-2555846260552434328",
+            "url": "https://static.ndmais.com.br/2026/07/Inquerito-5026-peticao-16032DF-investigacao-PF-JaquesWagner-CasoBancoMaster-9jun2026.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search2 [wordlim: 200] Published: last month; Crawled: today; ## Relatório aponta 15 indiciados e atribui a Daniel Vorcaro a liderança de organização criminosa que atuou em operações bilionárias entre o Banco Master e o BRB ... A PF (Polícia Federal) indiciou o ex-banqueiro Daniel Vorcaro, o ex-presidente do BRB (Banco de Brasília) Paulo Henrique Costa e outras 13 pessoas no inquérito que apura fraudes envolvendo operações entre o Banco Master e o BRB. ... Vorcaro foi indiciado por gestão fraudulenta, indução a erro, falsidade em informações ou documentos, organização criminosa e lavagem de dinheiro.\n",
+            "title": "PF indicia Vorcaro e ex-presidente do BRB por fraudes no caso Master | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search3 [wordlim: 200] Published: 6 months ago; Crawled: 5 months ago; Um sétimo mandado de prisão foi executado dois dias depois, com a detenção de Victor Lima Sedlmaier, capturado em Dubai, nos Emirados Árabas, em uma ação conjunta da PF, da Interpol e da polícia local. ... Também foi detido o policial federal Anderson da Silva Lima, suspeito de repassar a Daniel Vorcaro dados sigilosos sobre investigações policiais em curso. ... Daniel Vorcaro, presidente do Banco Master (Preventiva);\n",
+            "title": "Master: operação da PF contra fraude bilionária completa seis meses | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/master-operacao-da-pf-contra-fraude-bilionaria-completa-seis-meses"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search4 [wordlim: 200] Published: 3 months ago; Crawled: today; A Polícia Federal (PF) concluiu as investigações da primeira fase da Operação Compliance Zero, que deu origem ao caso Master, considerado o maior escândalo de fraude bancária e financeira da história do país. ... A expectativa é de que o controlador do Banco Master, Daniel Vorcaro, o ex-presidente do BRB Paulo Henrique Costa e o empresário Nelson Tanure sejam indiciados pela primeira vez no âmbito da investigação. ... A medida foi determinada pelo ministro André Mendonça, relator do caso no STF, a pedido da PF, sob a justificativa de que o investigado teria ameaçado testemunhas.\n",
+            "title": "Caso Master: PF conclui 1º inquérito e prepara indiciamento | SBT News",
+            "url": "https://sbtnews.sbt.com.br/noticia/brasil/caso-master-pf-conclui-1-inquerito-e-prepara-indiciamento"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search5 [wordlim: 200] Published: last month; Crawled: 2 weeks ago; Brasília A Polícia Federal concluiu o primeiro inquérito sobre suspeitas relacionadas ao Banco Master e indiciou Daniel Vorcaro e outras 14 pessoas por suspeitas de crimes financeiros na venda de carteiras de crédito ao BRB (Banco de Brasília).\n\nEntre os indiciados estão Paulo Henrique Costa (ex-presidente do BRB) e Augusto Lima (ex-sócio de Vorcaro). ... Desde o ano passado, investigações do Banco Central, do MPF (Ministério Público Federal) e da PF têm apontado suspeitas de que os créditos haviam sido forjados e foram utilizados para inflar o balanço do banco de Vorcaro, que repassou a carteira ao BRB num momento em que a instituição enfrentava dificuldades de liquidez.\n",
+            "title": "Master: PF indicia Daniel Vorcaro e ex-presidente do BRB - 28/10/2026 - Finanças - C-Level",
+            "url": "https://c-level.folha.uol.com.br/financas/2026/10/pf-indicia-daniel-vorcaro-e-ex-presidente-do-brb-sob-suspeita-de-crimes-financeiros-no-master.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search6 [wordlim: 200] Published: 2 months ago; Crawled: 2 months ago; O grupo ligado ao então banqueiro Daniel Vorcaro, ex-dono do Banco Master, tinha acesso a informações sobre investigações contra ele no Ministério Público Federal (MPF), em sistema de acesso exclusivo a policiais federais e até da Organização Internacional de Polícia Criminal (Interpol), integrada por 196 países.Image Image\n\nA revelação faz parte de um relatório da Polícia Federal (PF), datado de 27 de fevereiro deste ano, enviado ao ministro do Supremo Tribunal Federal (STF) André Mendonça, relator da Operação Compliance Zero, que investiga fraudes bilionárias envolvendo o Master e Vorcaro. ... Quarenta minutos depois, Felipe Mourão responde com um áudio do policial federal aposentado Marilson Roseno da Silva.\n",
+            "title": "Grupo de Vorcaro tinha informações do MPF, da PF e até da Interpol | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/grupo-de-vorcaro-tinha-informacoes-do-mpf-da-pf-e-ate-da-interpol"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search7 [wordlim: 200] Published: 2 months ago; Crawled: today; A investigação também indicou que o filho do PGR teria pedido ao dono do Master para ir a um evento em Londres, com as despesas pagas, e que Vorcaro teria pedido ao ministro Alexandre de Moraes que acionasse Gonet e o chefe da PF, Andrei Rodrigues, para barrar uma operação contra a instituição financeira. ... Em relação ao evento de 2024, disse que o PGR alegou não ter sido avisado previamente de que o Master era um dos patrocinadores do evento e que o banco era uma instituição financeira \"em atividade aparentemente regular\", sendo Vorcaro um \"desconhecido\" para ele na época. ... Igor Cornelsen 26.set.2026 às 15h06\n",
+            "title": "MPF rejeita investigar Gonet por elo com Vorcaro - 25/09/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/09/relator-vota-contra-abrir-investigacao-contra-gonet-e-afastar-pgr-do-caso-master.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search9 [wordlim: 200] Published: 8 months ago; Crawled: 5 days ago; E toda essa investigação, que inicia em novembro de 2024, é feita com fundamento no Provimento 188, de 2018, do Conselho Federal da Ordem dos Advogados do Brasil, que permite que advogados possam exercer a chamada investigação defensiva. ... Há consignados ligados ao Banco Master, fundos Oi (Master, Sefer, Acura), fundo BR-163 (Master, Reag), e todos esses temas de fundos estão com pertinência temática objeto da CPI, aqui muito bem presidida por V.\n",
+            "title": "Ata da 15 ª Reunião, Reunião, da CPI do Crime Organizado, de 25/03/2026",
+            "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/cfd41091-ae41-4219-8d28-fe3cb651179d?rendition_principal="
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search10 [wordlim: 200] Published: 7 months ago; Central e a diretoria do Banco Master, incluindo alertas sobre fiscalizações e ... Federal é medida essencial para o cumprimento deste mister, uma vez que as\ninvestigações da Operação Compliance Zero revelam uma das mais sofisticadas ... de grande porte, teria movimentado R$ 2,8 bilhões para uma empresa suspeita ... continuidade de suas operações e se proteger da fiscalização, o banco teria ... grandes facções criminosas no Brasil e, portanto, está diretamente relacionado ao\n",
+            "title": "CPICRIME\n00228/2026\nSF/26594.02356-78  (LexEdit)\nG",
+            "url": "https://legis.senado.leg.br/sdleg-getter/documento?dm=10171331"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search11 [wordlim: 200] Published: 8 months ago; concretas — e para esse fim, o conhecimento técnico de quem presidiu a principal ... Vorcaro buscou ingressar no sistema financeiro nacional ao longo de toda a ... Em outubro de 2019, a diretoria colegiada do Banco ... instituição que, nos anos seguintes, foi rebatizada como Banco Master e se tornou ... âmbito da Operação Compliance Zero, emergiram indícios de que a organização\n",
+            "title": "SF/26578.06663-27  (LexEdit)",
+            "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/340870af-5d21-4522-bca2-160553ef5c9e"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922search12 [wordlim: 200] Crawled: 2 days ago; Caso Master no Supremo Tribunal Federal refere-se à tramitação, na última instância do poder judiciário brasileiro, das investigações relacionadas ao escândalo do Banco Master e às controvérsias institucionais decorrentes de sua condução. ... O Banco Master, controlado por Daniel Vorcaro, passou a ser investigado pela Polícia Federal (PF) em 2024, a partir de apuração iniciada a pedido do Ministério Público Federal.\n",
+            "title": "Caso Master no Supremo Tribunal Federal",
+            "url": "https://pt.wikipedia.org/wiki/Caso_Master_no_Supremo_Tribunal_Federal"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922youtube15 [wordlim: 200] Published: 7 months ago; Crawled: 2 weeks ago; Brasília, 14 de abril de 2026 - A Comissão Parlamentar de Inquérito (CPI) do Crime Organizado encerra nesta terça-feira suas atividades com a leitura e análise do relatório final apresentado pelo senador Alessandro Vieira (MDB-SE). ... Os pedidos de indiciamento dos ministros e do PGR estão relacionados ao julgamento do caso Banco Master no STF. ... Ministro Gilmar Mendes: o documento acusa o ministro de falta de decoro ao adotar \"estratégia articulada de contenção investigatória\" em favor de colega de tribunal e de ter determinado a inutilização de dados, comprometendo apurações. ... O texto analisa o modus operandi de facções como Comando Vermelho, Terceiro Comando Puro e Primeiro Comando da Capital, e de milícias no Rio de Janeiro, que atuariam \"como verdadeiros para-estados\", impondo regras, cobrando tributos ilegais e dominando territórios.\n",
+            "title": "AO VIVO: VOTAÇÃO DE INDICIAMENTO CRIMINAL DE MORAES, TOFFOLI, MENDES E PGR GONET - SENADO - CPI - YouTube",
+            "url": "https://www.youtube.com/watch?v=xU17fXOdiyY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922news20 [wordlim: 100] Published: 8 months ago; RIO DE JANEIRO (AP) - A Brazilian Supreme Court Justice ordered the arrest of Daniel Vorcaro, the former head of a bank worth up to $16 billion in assets, in a new phase of a sprawling investigation into a fraud involving billions of reais. ... The Federal Police's statement did not name Vorcaro but said the raids were the third part of Operation Compliance Zero, the name given to investigations into Banco Master.\n",
+            "title": "Brazil's Supreme Court orders the arrest of former head of Banco Master",
+            "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922news21 [wordlim: 100] Published: 2 months ago; Banco Master's former head, Daniel Vorcaro, was arrested earlier this year. ... Additionally, Justice Alexandre de Moraes - a rival of Mendonca - provided legal advice to Vorcaro, and his wife had a 130 million reais ($23 million) contract to provide legal services to Banco Master, according to documents related to the ongoing investigation.\n",
+            "title": "A crisis is shaking Brazil's Supreme Court. Here's what to know",
+            "url": "https://apnews.com/article/01653977feccc68be94ed46f0dc8d8f0"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922news22 [wordlim: 100] Published: 2 months ago; The banker, Daniel Vorcaro, who was arrested in March, is accused of defrauding many of Banco Master's 800,000 clients, including several state government pension funds, out of hundreds of millions of dollars by convincing them to make questionable investments. ... On Thursday, Brazil's federal police seized documents from the film's production company and from lawmaker Mário Frias, who sent about 2 million reais ($400,000) to a non-profit linked to the film. ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn810922news23 [wordlim: 100] Published: 2 months ago; On November 16, 2025, two days before his arrest, the banker asked, for example: \"Do you think I should be out [of the country] by Monday?\" ... As early as December 2025, the daily <em>O Globo</em> had revealed the existence of a contract worth 129 million reais, signed in 2024 by the law firm of Viviane Barci de Moraes, the justice's wife, to represent Master Bank's interests before public authorities. ... In February 2026, Justice José Antonio Dias Toffoli, initially in charge of the investigation, had to step down in favor of Justice André Mendonça after several media outlets revealed that Toffoli had sold his stake in a hotel complex to a fund owned by Vorcaro's brother-in-law.\n",
+            "title": "In Brazil, a political-financial scandal rocks the Supreme Federal Court",
+            "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_025cba1807f9ea7e016b0bdc36454487d18854510455ae2dea",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "indiciados \"Banco Master\" Polícia Federal indiciamento Daniel Vorcaro",
+          "queries": [
+            "indiciados \"Banco Master\" Polícia Federal indiciamento Daniel Vorcaro",
+            "\"Compliance Zero\" indiciamento Banco Master quem foi indiciado",
+            "relatório final CPI Banco Master indiciamento quem",
+            "PGR ofereceu denúncia Banco Master Vorcaro 2026"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://historiapolitica.org/processos/inquerito-compliance-zero"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciagov.ebc.com.br/noticias/202601/policia-federal-deflagra-segunda-fase-da-operacao-compliance-zero"
+            },
+            {
+              "type": "url",
+              "url": "https://static.ndmais.com.br/2026/07/Inquerito-5026-peticao-16032DF-investigacao-PF-JaquesWagner-CasoBancoMaster-9jun2026.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/master-operacao-da-pf-contra-fraude-bilionaria-completa-seis-meses"
+            },
+            {
+              "type": "url",
+              "url": "https://sbtnews.sbt.com.br/noticia/brasil/caso-master-pf-conclui-1-inquerito-e-prepara-indiciamento"
+            },
+            {
+              "type": "url",
+              "url": "https://c-level.folha.uol.com.br/financas/2026/10/pf-indicia-daniel-vorcaro-e-ex-presidente-do-brb-sob-suspeita-de-crimes-financeiros-no-master.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-09/grupo-de-vorcaro-tinha-informacoes-do-mpf-da-pf-e-ate-da-interpol"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/09/relator-vota-contra-abrir-investigacao-contra-gonet-e-afastar-pgr-do-caso-master.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/cfd41091-ae41-4219-8d28-fe3cb651179d?rendition_principal="
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.leg.br/sdleg-getter/documento?dm=10171331"
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/340870af-5d21-4522-bca2-160553ef5c9e"
+            },
+            {
+              "type": "url",
+              "url": "https://pt.wikipedia.org/wiki/Caso_Master_no_Supremo_Tribunal_Federal"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=xU17fXOdiyY"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/01653977feccc68be94ed46f0dc8d8f0"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc38f54c87d187a5b62edb863a0d",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9w6Freptji5rdOFownQx92jyLbOgu4YzUihao6wKHxR_SNksMd2T-AKKDFBtnqetLM_Rhj082F2Qb953kyAfKsBNxf0XSkSNJzFpxqmPgt2d9h9nZHHq-ywF7YAzHZCMldNeifKCzUQYvVpc_ZErMp4zSxVnPoku4ZGPoqJpMzCuyesrBkvqQAlfOtdrSHWRuWz6ZRU5K5KX2riRRk-JVvCyjB_Y4m_D3FN-rpsijwyBB611T2ivg7x1PI1ick01BePUwBXPlD-jCk3b314uDgK0-9SIS1waX8rCTx-YAwVWwOdefyp2AG2lMOF-ErFG_Ze9n_aOqZO2s__fpmS7s9YZNlR01DVl7KkzEmgv30R6JkxKczq5ZoYcMLnYIRFURhkidFbWyKNiaT2xvzsW1UIGCjpBeNGwUql9ZgTCB4YCBCXf8ad1qU4_fS1K7BQQH1BHhJJZSDHOsjeAIZfW_SBcR-xrupRO2ltlTaJALQghIKBTQugLOCvqNwm7ZSJ1Z4xMktOnw-64qlxVY54TccUoLJTtjOxps8GrXyRH9BS9_wpZO02p1gh8L60ILb7fatrip7FeH2TSIoMmdu5e7h_q2t4dUwM8twRIuI1W8vr2lb7MBaEJ_ITYd3uHZog3j1Vb6JeTA4J2XVd11jA1TgJohAYPbffAc76YoYvDI-VanXGfi0qNDb3jpjY3fGFtCtC_ZZEOqAYxqUbJjIgedO_jjOcu2xgl9GhG9bJthLsD1WkDAXvAULUHuRjSlAOVgdcdhRVj35kWJf7jL0zXLVvLK_xVbq62kg2Iqv30asP1AWr984Hy4ST4576LGRtSgimCdxT0FUsDyh_J2vuUR-6g7RpsvvCMuTTkyyQ3j2QnEaY8SWqe6NcjfndqvmqLIzTIIQxbtGSFaifFTKDIi4uhKbmrTsQHGOw2epvoINJmSEW4qA19pLMUgmqcvUA_ld11jgRVy48OSRfAcTWc5hFy38gwRfUXn0hBeRNhAAQoBMMQZr7tSltxGODqZ25kO5GU7oGAK8emawwqMiTVIBhoFs5Bo5bfxXXtYU5k3WiuI_CkxQ7RUtWcDiw5OcIuOX-GCpKQk3VOHoK8gwIBlGv2VsMuHyi32GWCnrl8WC4bBEtVaeLmkdqVanIZmfJfBNFMu9FLRXUFL_GJOpeqved4eVDk40b-mHLlg1SH9wcEBeGPJA7OKfJEGXjbshQ5qUoSfyUftA-Rc08Zo_qYkiMExe-MladCPbxkdUr5rV_qFTBDK5nZEOYndmrMPIBYjC0hIO-Tt_x8D_pkpnyyITci3QUYhvOrWtV-DW6j4kV_Yc_rtfnBBaA3hWzNwCDUj8t_R0zRQHx4qtby3Q7YjP9OYpCBj8CVkE76EPaJfmq9Qr7OeIiv4kJo9yyx66HaHJQOauvILFgk9AKQ_oovitWnd8v_dmGujQji1uSma63lFO8f-tqHtRAJAOHIZ7NlZg1fc5ZN6ECNnjFOMh047m63sQso0QWADyDLGWM7Kk0YdbO5Nekv67hdYWrGgm9_cDsBFGBFXj7Plrij7PqXUMdU5xi8GDcR33DVdn9dQ8V-fe3GZ9EXCk_nVWT3V_VCOy1namalfNFbPxrfViKF1jCCLYSsPYZOdHD6ZniwvjC0fhWLUTifSMC22VLlON1Uj_zT9yMnEUHJiDDnfzuph0w4h5s_p-B8UPc8Ksxq7pOHzTQBBhV9lYDW1XmvB6sY2wuzy9j15y1_b4e8cB6WGhwTgSM0LBZ0h8kKlUyjQxTKYMY46PaSxLXA_qTA5UQi-HteatVcHCQf9qHQW2ziE91yaQy44qLzK1bHlzGuRiuI0jHC2p5BNWbwER4qDZbnjXbfdRr048dPdxzWHVGcgAZAMi5drwy-2z7wCo_wgNVwjfILx8WlnNg3H9LEZOLzTDJ4Ng8lPdf--zpNQOGyje7fDCV3tNW06D3MZvn9Wn7PuTiIxepMpSgfqSz4fYWd07ZNT6wVU4X1mvP4zV2M87W5y5IiZHPABv2FrjP4Oa3lgiRqOOfGI337M6Q-UeF8KK-FzZUV-UtcSBWNERmZE2KJwsAXWF6ldIqZJJ7ya5gWiIlK4i3JiHePY7WqLJN4eJHSHt91mhJYWtJVzxZ_jKdCu18AIkNNqf2xfXoN7ewmmnRdPfwrAmRgBXOiyDh-vmj3eZbdNtdwS8Hss6KlBswz0BQsoVlNo2I5slNHBJAYfogRsQz9BkUAkjaoR-s_cAY9C3hG4Wx_SYnr6jLDF4xY-Q_f_vBlVAw90dtUb1oI9WOdLxpjD0FQeIKuonJzNlJdMz3uLK3bqF0v9WfgSsV2q3PmCoV3oJ-huPd0gxBYa5GpYwBPg21NvKzjh4KkWMyZ9CveKm5nqpcXG_uGiZatfGUNYcffC53e2z2y90qEO5HoYvZhHkpc25nIeAfPjb9mXsPhx48bg0lO23xwNFTUc0lQ5ARTj3vgpK8gmwi7exwFFqboXXxKMLBYtD1B6O1yDpRl-45EP_KBBApeUyGNADE52o9iitq2ubNI3Sn5fmZF7lNS4k6t_jhSyM-ABpgT87u3KEhcUnNboyslthL4KndKG3u7U0_O_S9-8Z5xWRlDwJiUksaYTISzm-ju3vNpEtmY3-AiaJsicLq5IIPO5p3zunKMsJjpNltf1azBzGcTyd2I1wwK-EjswCpIV48TsvEM8laARgWV77Od7kpgz3flw0SdZ2dozFHbD-7dl0Jd6IgmCMGohbYA3KKlcX6GQM77Nt0zuBpsgyddbDUr9vDThtKhL0psAB56Fc__OUgsKdmtrPRuNQD7gk1MGn-TcINRI335FXtlVQcDMR6choX9nCkeA7u2sWDv9etAvexzIYHiSEXgyI84bv48SnL9Q-rP22tW0MOJhrQiL_KmI0-IEDr8LjSOMaN3OrN4Xv6tZiXOY33UKBMGnE4jlqcJ4SxXdXEujTztNlSjJuFcz8sEgB4B1LkuZv8Dwrb993-8Xmj8FqdMJYUoN0-foTXLKA0VyYuYWkMcJ9jaQlIFg==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn899669view1 [wordlim: 200] Crawled: 5 days ago; Content type: text/html; Source: open({\"ref_id\":\"turn523026search3\",\"lineno\":null}); Redirected to URL: https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias/; Total lines: 65\nL20: ### STF determina prisão de ex-presidente do BRB e de advogado suspeitos de fraudes bilionárias\nL21: \nL22: Ministro André Mendonça considerou risco de destruição de provas e de interferência nas investigações no Caso Master\nL23: \nL24: 16/04/2026 12:02 - Atualizado há 7 meses atrás\nL25: \nL26: 【10†Image】\nL27: O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou a prisão preventiva do ex-presidente do Banco de Brasília (BRB) Paulo Henrique Bezerra Rodrigues Costa e do advogado Daniel Lopes Monteiro, em nova fase da operação Compliance Zero. A decisão atende a pedido da Polícia Federal, com manifestação favorável da Procuradoria-Geral da República, apresentado na Petição 【11†(PET) 15771†portal.stf.jus.br】, da qual o ministro é relator.\nL28: A fase atual da operação integra as investigações do Caso Master, no âmbito do Inquérito (INQ) 5026, também sob a relatoria de Mendonça. O caso envolve crimes contra o Sistema Financeiro Nacional, como gestão fraudulenta ou temerária de instituição financeira, além de corrupção, lavagem de dinheiro e organização criminosa.\nL29: ##### Operações fictícias\nL30: \nL31: Segundo o ministro, elementos obtidos em diligências anteriores — como buscas e apreensões e quebras de sigilo — indicam “a existência de uma engrenagem ilícita, concebida para viabilizar a fabricação, venda e cessão de carteiras de crédito fictícias do Banco Master ao BRB, com expressivo impacto patrimonial e institucional”.\nL32: Conforme os autos, as operações teriam alcançado R$ 12,2 bilhões em carteiras de crédito supostamente irregulares adquiridas pelo BRB, apesar de pareceres técnicos e jurídicos contrários à operação financeira, desconsiderados pelo gestor do Banco de Brasília.\nL33: Para Mendonça, o envolvimento de Paulo Henrique Costa “não se limita a uma negligência administrativa ou deficiência de governança, mas alcança, em tese, a adesão consciente ao arranjo criminoso”, com atuação deliberada para favorecer a liquidez do Banco Master em troca de vantagens indevidas.\nL34: ##### Estrutura de fachada\nL35: \nL36: De acordo com a decisão, Daniel Monteiro teria estruturado empresas de fachada para ocultar patrimônio, documentos e conferir aparência de legalidade às operações financeiras. As investigações apontam negociação estimada em R$ 146 milhões em imóveis de luxo entre o dono do Banco Master, Daniel Vorcaro, e o então presidente do BRB.\nL37: Ainda conforme os autos, as tratativas foram suspensas após Vorcaro tomar conhecimento das apurações sobre o suposto esquema de pagamento de propinas e ocultação patrimonial, no qual Monteiro atuaria como operador jurídico-financeiro.\nL38: ##### Referendo\nL39: \nL40: Na avaliação do ministro André Mendonça, as medidas cautelares diversas da prisão seriam insuficientes diante do grau de articulação dos investigados, da complexidade do esquema e da continuidade dos atos de lavagem de dinheiro.\nL41: \nL42: O processo será submetido a referendo da Segunda Turma, em sessão virtual extraordinária de 22 a 24/4.\nL43: \nL44: 【12†Leia a íntegra da decisão】\nL45: \nL46: (Adriana Romeo/AS//JP)\nL47: \nL48: Leia mais:\nL49: 20/03/2026 – 【13†2ª Turma do STF mantém prisão de Daniel Vorcaro e de outros investigados no caso Master】\nL50: \n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn899669view2 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"turn523026search0\",\"lineno\":null}); Total lines: 55\nL20: ### STF determina quebra de sigilo fiscal e bancário de investigados por supostas fraudes no Banco Master\nL21: \nL22: Ministro Dias Toffoli retirou o sigilo da decisão em que também determinou bloqueio de R$ 5,7 bilhões em bens\nL23: \nL24: 16/01/2026 19:43 - Atualizado há 10 meses atrás\nL25: \nL26: 【10†Image: Edifício-sede do STF】 Foto: Rosinei Coutinho/STF\nL27: O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), retirou o sigilo de decisão do dia 6 de janeiro, em que autorizou a quebra de sigilo bancário e fiscal de 101 pessoas e entidades investigadas por supostas fraudes no Banco Master. Na mesma decisão, o ministro determinou o bloqueio e sequestro de bens no valor total de R$ 5,7 bilhões, pertencentes a 38 investigados. As medidas atenderam a pedido da Procuradoria-Geral da República (PGR) formulado na Petição 【11†(PET) 15198†portal.stf.jus.br】.\nL28: O caso, que tramitava na 8ª Vara Federal Criminal de São Paulo, foi remetido ao STF a pedido da Procuradoria-Geral da República (PGR). Segundo o relator, a remessa é necessária para prevenir incertezas futuras sobre a legitimidade de atos praticados ao longo do caso, evitar nulidades e garantir a aplicação da lei penal, respeitando o devido processo legal, “em um quadro de aparente aproveitamento sistemático de vulnerabilidades do mercado de capitais e do sistema de regulação e fiscalização”.\nL29: ##### Indícios consistentes\nL30: \nL31: A quebra de sigilo bancário e fiscal autorizada abrange o período de 20 de outubro de 2020 a 21 de outubro de 2025, intervalo em que os investigados estariam no controle do Banco Master. A medida permitirá, segundo a Polícia Federal, analisar a origem e o destino dos recursos movimentados e avaliar a real capacidade financeira dos envolvidos.\nL32: O relator destacou que a Polícia Federal apontou indícios consistentes da existência dos crimes de organização criminosa voltada à prática de gestão fraudulenta de instituição financeira, induzimento ou manutenção em erro de investidor, uso de informação privilegiada, manipulação de mercado e lavagem de capitais.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn899669view3 [wordlim: 200] Crawled: last week; Content type: text/html; Source: open({\"ref_id\":\"turn523026search5\",\"lineno\":null}); Redirected to URL: https://noticias.stf.jus.br/postsnoticias/supremo-autoriza-pgr-a-analisar-provas-apreendidas-em-operacao-sobre-o-banco-master/; Total lines: 56\nL20: ### Supremo autoriza PGR a analisar provas apreendidas em operação sobre o Banco Master\nL21: \nL22: Ministro Dias Toffoli, relator do caso, atendeu a pedido da Procuradoria-Geral da República\nL23: \nL24: 14/01/2026 20:17 - Atualizado há 10 meses atrás\nL25: \nL26: 【10†Image: Fachada do prédio da PGR. Dois prédios em formato cilíndrico e interligados e, em primeiro plano, placa com o nome do órgão.】 Foto: José Cruz/Agência Brasil\nL27: O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), determinou o encaminhamento à Procuradoria-Geral da República (PGR) do material probatório apreendido nesta quarta-feira (14) em operação que apura um suposto esquema de fraudes envolvendo o Banco Master.\nL28: O ministro afirmou que a medida permitirá que o procurador-geral da República, destinatário do material probatório colhido nos autos, “tenha uma visão sistêmica dos supostos crimes de grandes proporções por ele, em tese, identificados até o presente momento”.\nL29: ##### Diligências\nL30: \nL31: Na manhã desta quarta-feira, a Polícia Federal cumpriu mandados de busca e apreensão em endereços ligados a Daniel Vorcaro, dono do Banco Master, bem como mandado de prisão temporária contra o investidor Fabiano Campos Zettel, cunhado de Vorcaro. Também foi realizada busca pessoal no empresário Nelson Tanure.\nL32: Inicialmente, Toffoli havia determinado que todos os bens e materiais apreendidos na operação fossem lacrados e acautelados na sede do STF. No entanto, a PGR pediu a reconsideração da medida, ressaltando que a análise do material não representa prejuízo ao andamento da investigação e poderá acrescentar elementos relevantes sobre a participação de cada investigado nos fatos ilícitos que estão sendo apurados.\nL33: ##### Preservação de provas\nL34: \nL35: Na decisão, Toffoli determinou que a Polícia Federal adote as providências necessárias para encaminhar o material diretamente à PGR, que deverá observar as cautelas adequadas para a custódia das provas, mantendo os aparelhos eletronicamente carregados e desconectados de redes telefônicas e de wi-fi, de modo a assegurar a preservação do conteúdo e a realização da perícia.\nL36: \nL37: Leia a 【11†íntegra da decisão】.\nL38: \nL39: (Pedro Rocha/AD)\nL40: \nL41: Leia mais:\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/supremo-autoriza-pgr-a-analisar-provas-apreendidas-em-operacao-sobre-o-banco-master"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn899669view5 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn810922search2\",\"lineno\":null}); Total lines: 234\nL21: ## Relatório aponta 15 indiciados e atribui a Daniel Vorcaro a liderança de organização criminosa que atuou em operações bilionárias entre o Banco Master e o BRB\nL22: \nL23: 【18†Fernanda Fonseca】, da CNN Brasil, Brasília 28/10/26 às 16:54 | Atualizado 29/10/26 às 08:40\nL24: \nL25: Compartilhar\nL26: \nL27: 【19†CNN Brasil ao†www.google.com】\nL28: \nL29: PF indicia Vorcaro e ex-presidente do BRB por fraudes no caso Master; entenda | CNN 360°\nL30: A PF (Polícia Federal) indiciou o ex-banqueiro 【20†Daniel Vorcaro】, o ex-presidente do BRB (Banco de Brasília) 【21†Paulo Henrique Costa】 e outras 13 pessoas no inquérito que apura fraudes envolvendo operações entre o Banco Master e o BRB.\nL31: \nL32: Os indiciamentos constam de um relatório parcial de mais de 700 páginas encaminhado nesta quarta-feira (28) ao 【22†STF (Supremo Tribunal Federal)】. A PF também pediu a prorrogação da investigação por mais 60 dias para concluir perícias e diligências complementares.\nL33: O BRB comprou cerca de R$ 17,5 bilhões em ativos e carteiras de crédito do Banco Master entre julho de 2024 e outubro de 2025. Segundo a PF, ao menos R$ 12,2 bilhões desse montante correspondem a créditos comercializados sem comprovação de existência, parte central do esquema fraudulento investigado.\nL34: \nL35: Leia Mais:\nL36: \nL37:   * 【23†Entenda a relação de Augusto Lima com Jaques Wagner e PT da Bahia】\nL38: \nL39:   * 【24†Caso Master: ex-sócio de Vorcaro, Augusto Lima é preso pela PF】\nL40:   * 【25†Bolsonaro está ciente da minha reunião com Lula, diz Valdemar à CNN】\nL41: \nL42: Para os investigadores, foram usados créditos fictícios para sustentar operações bilionárias e manter o fluxo de recursos em direção ao Master.\nL43: \nL44: O relatório aponta que o esquema se desenvolveu em frentes interligadas, que incluíam a compra, recompra e substituição de créditos, operações relacionadas aos aumentos de capital do BRB e a tentativa de aquisição do Banco Master pelo banco público de Brasília.\nL45: Vorcaro foi indiciado por gestão fraudulenta, indução a erro, falsidade em informações ou documentos, organização criminosa e lavagem de dinheiro. O relatório da Polícia Federal o descreve como o “principal centro de comando, coordenação e decisão” da estrutura criminosa investigada.\nL46: Já 【21†Paulo Henrique Costa】 foi indiciado por gestão fraudulenta e organização criminosa. A PF diz que o ex-presidente do BRB atuava como principal articulador das operações dentro do banco e usava as atribuições do cargo para garantir a continuidade dos negócios estruturados por Vorcaro.\nL47: \nL48: Veja quem foi indiciado:\nL49:   * Daniel Bueno Vorcaro, ex-controlador do Banco Master;\nL50:   * Paulo Henrique Bezerra Rodrigues Costa, ex-presidente do BRB;\nL51:   * Augusto Ferreira Lima, ex-sócio de Vorcaro;\nL52:   * Angelo Antônio Ribeiro da Silva, ex-diretor do Banco Master;\nL53:   * Luiz Antonio Bull, ex-diretor do Banco Master;\nL54:   * Alberto Félix de Oliveira Neto, ex-diretor do Banco Master;\nL55:   * Allan da Silva Machado, ligado à estrutura operacional do Master;\nL56:   * Henrique Souza e Silva Peretto, ligado à Tirreno;\nL57:   * André Felipe de Oliveira Seixas Maia, ligado à Tirreno;\nL58:   * Daniel Lopes Monteiro, advogado que atuou na estruturação das operações;\nL59:   * Dario Oswaldo Garcia Junior, ex-diretor do BRB;\nL60:   * Luana de Andrade Ribeiro, ex-integrante da diretoria do BRB;\nL61:   * Cristiane Maria Lima Bukowitz, ex-integrante da diretoria do BRB;\nL62:   * Diogo Ilário de Araújo Oliveira, ex-integrante da diretoria do BRB;\nL63:   * José Maria Correa Dias Junior, ex-integrante da diretoria do BRB.\nL64: O relatório é parcial e não encerra as investigações.\nL65: \nL66: A PF afirmou que os indiciamentos formalizados hoje se referem às condutas que considera \"suficientemente consolidadas\" até o momento e que ainda há medidas da investigação pendentes.\nL67: ## Relembre a Operação Compliance Zero\nL68: \nL69: A 【26†Operação Compliance Zero】 investiga a emissão de títulos de crédito falsos por instituições do SFN (Sistema Financeiro Nacional). Entre os crimes apurados estão gestão fraudulenta, gestão temerária e organização criminosa. No caso do Banco Master, a PF aponta Daniel Vorcaro como líder do grupo e responsável por coordenar as operações com carteiras de crédito.\n",
+            "title": "PF indicia Vorcaro e ex-presidente do BRB por fraudes no caso Master | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_025cba1807f9ea7e016b0bdc3a6dbc87d1a885f9b4c9f2e748",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/master-operacao-da-pf-contra-fraude-bilionaria-completa-seis-meses"
+        }
+      },
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc3e110887d1a450669d8d4befef",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9w_4dlSn9ow0VAKJ_iriMniaScNGgN2TDwc8_oA2y2LqOD8qVlXSjzq0Pgzi0MQkFqGLAtUPXpefSIPPk17F6evD--9GgmPqvVWPG3G5elLGrOLtKu8-26i6DWV5lgPI5pVSN7HUyvJ9BNoXqj5uo8t54BUkwUdEMy3rxsN_nNuchxVE9JOD2zhxCmpU4mBN9FyZqnaQe5B8UY6lGBexiWAIduFIIBxdQlMyrOxsIIInwdzWqQQrafMewkrmk8Zul_ANBkysr2aL_Ao4yQQU-IGQREEV5zrViQRvHElJWMeFS5G9XX60pEhF1kbof7ahg1oCpK06WZ8MWIXHVgYSJG1FUzVCIJIrj6E518aY3DfmsQQiRh4R0eVGQ84FUkDfUMHlmsQX6t9njdhSQhgAuW6C5yOtiDtcGCJwmQSDCJxkVzMEWCze6DdHCco4XdkAzYQgr2s-KBcBfHSEq40U4ntMtyC547HAAm7Wm9Uxmkh_kzqpPiCuSkr6-v07KEobqSLew--jtW5n8M4zYpuONKC8eIZqs2sg8Ouab_c4I0HyLbbimtD6JQ-t0ntOaKmk1OFuwuARuRR0VDJ-gjQT4IvWVUKqgo1mBJhAGIMDOQkS8rptoLE-KH1Yx8Lur4d2PycW-sECdI28bIlfcYN8Yvd5PFyy587c0Dm1WcXzRMS9lW_lTZFaWjRhRGpBGJylMSM1-G3EcyTen3jEqSbLtAvOyMsD0JdiN3C9Tc3Sytru7C45aBXnl7CQEMoNOoMv949ROaY-o2iEn2U8ypE_7Cov1sC7c4s8KZqH9QKcHTnFh61HTilXPW2C4OB9SsnB8pbSoHH2zdsuYnSZ5NTUOVU_d3FIwEmVF0IjDXzVsUhWOJRtFZhB8qdggNS_6FgjkqUcjyM2sGkix8jJMLv3C9f7IVoA3EFne1QkbV-ZKw5SkRQbJa38S5gQa_5McnGSW3-KWrdLldL8LKa1KXSIllEr2FrFNIQC0uvMCSDreBRyxp5zm4PPmdTiNlMZLk2iUgpwYdZ4M-Z3M830aANgc-LZsbS_o-1beq-OOZdP7fQm_U4jqtvQpedRnMEFex5cJkeqtDOVjMY7c2sBt4dehEjdOFOCEzukAV18DrxBF1hnVsr0rNFiCNGg5Mu8iC2sqJQuMCVuRlTQTCXKbA6dGtLkn0dWd1uYcSHIAz_9azsZIIy8dPfl5v_mrdNqzSNYv6hLWMrb9ljD8S6HTX2BN-clyjfYwVqf4gRHKa4mMt5bBWq5_YOJ_Gq2th9eUb4_X-cFv0pR_JztLzej2GSFINtCLr_UDJYmLGJpO3DTd-xt1xkGrUd77Jfgn5lEVejvPGBLZ34FMEUuaTEQmMis28WLTHhKzz-mIueVQGkCOP7Pl0s4ZWZD9qkjVywrF1S1NRDVKLo0HFiaGhu6XR7IlbcKHJfwD3AOrDZo8JzBJ_AFrV_C4H4XidA744FK4FWzHL-mu9zWAe-6bnYdh9oouRvcCypvIr74Q__PZFhwAwXx8j8pw2kt5f9zHqQ_m1ZRS3NuuPTELjg86teDxNSsBS2vCNznnXE5AjI5sXTa6ZT0PFHhGeUZ7gB8xS_kniRZi7HTzO7_a61WKEIUDRAvzi5GwThYghD526r_77qqMLIavf1Z8qLYzKGNDJNYSKZP6hSkWNy3eU-HeAIC4SLECbWFfoiXao3BAhgcsdqTBUbW0JZU7JU_xc5m7fTVFZ6EVyMoxrj02XVooYlnJI6q95CEe0MIjcjUJfBU7rWE97PzH4KubJyj7o0IYzNNkp_jmG_OzqoNEN1LEW8yHKSmyhTQhXmpw4wZsfNQ5rqAEiDS6LAaL_yP6mUJ8AWzUwGCYdGjsWiGa0sxU8ZjVOeGlDaQS9CBfj-ccmn__2O7lJp81w2Kki4Ibkk9jS9fKCrbNlVtNzxwKfXbkzyaZq1BFwGvv9Yxqxbc8rZYGb3JzGH4WUOkOaZ8gEytldmOTBAPl1BfofkLDJyg3M7BkFn7CLg4GAcoWpewD0o38wHx4ExDL-nYSo3422d3KPDi_FiOhzFIUynq8reQZZLHJl3oLAvKklvfYcIzHKeB4X72dv8Du1JsETnxViuESoDCh5CuRI8Ot_W8NVMX_1004el3UgmKhVMf3h_B4z-wH0QnsnqmR11A8qxkzaXp0dItXGXiLFlUHko9PwiFhWvhniwa4h-9Bz3l2-FOmyFpoavEpKftqtkOjnKxfA23--J1KF18LqHPah9QtdnOM2pQ-LLVUSnskSPsIWMnWyZa1J9UpiYfmYhDmzYbQ77z-EfDKgxLbAKvzZ0rjGwTmsqNHrklVVRY1Gh3uIgQZzO3VGBqr9s5_GY7Afzxc3siEgVl9yMhg8_tGnJna0Nwd-dTUZtkIXwagwg-UxJ6J8fplEuDbOLkWWVVWg2pyy8-u3mqRoRVPGrxLGzlG0J4uezUIwEm4be_eQihXPd_OUhRVQJkJvBDvC_Ntg_V7He4eBSOp9EyErjAh7NJyzMqeVBLtbFIbXcJLx2vVCxwRj4osjV-ub8N_tzQNmX6WP-5uQGAIzZB98Rw_5igbxHcwlb4eGvLuleBpQBGMZK59IORpquwkj-i6lLt9Ck7ZEE2odPIjU4bpK4q3YnJG7DHKoAe5Y9Xdr8ij7AyLzmSdCH29Iy7_P837css_m2foOarY7jTyIzbjYS6WQD0sbWKlfo26sViIJOs3TbudKY1rd6d8EL9l4W930sgkMOX_IQh7-ASblOxNBsztQdfWOqTMTYnOqGkgKC32frTro7x3N74Fr1XjMPHEhzfWt5TepUaqm1lNy71P7Pf3trkFto6PR-Aemd47f2frD4YbiNUzu-xDHu4O5siEvZBScbmzlcE8nCxXpnY0Z7R6qHSwt42H0rwW3QA3BThRZhmakWcqoL9ZJuG1ATkwyuPoLjLeiWEYw8e34NsuPDraPBtYgZEl7Jzo4-yzjhunqMxQG8bJn1C9otv-3RGwfBTyM0WY8IdTLJCXWH2Oapc8sTzmlWxZY-QnNL214lF4L-YLJ_kum-4kbNaALAzg7rw4n55XvqIWF-ax6VO_x2t30YyHcPRlC3YhiJEPnsxw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561news12 [wordlim: 100] Published: yesterday; Crawled: yesterday; RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline. ... Other measures introduced by Lula's administration include subsidized credit and debt-relief programs for small businesses and low-income earners, as well as temporary federal fuel tax cuts. ... Last week, students and left-wing activists protested against the fiscal package on São Paulo's Brigadeiro Faria Lima Avenue, home to many banks and brokerages, and in Rio de Janeiro's historic Candelária Square.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search0 [wordlim: 200] Published: 3 weeks ago; Crawled: today; O ministro Edson Fachin, presidente do Supremo Tribunal Federal (STF), manteve a prisão preventiva de Fabiano Zettel, cunhado do banqueiro Daniel Vorcaro. Zettel é um dos investigados na operação Compliance Zero, relacionada ao suposto esquema de fraudes no Banco Master.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-preventiva-de-fabiano-zettel/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search1 [wordlim: 200] Published: 10 months ago; Crawled: today; A pedido da Polícia Federal, o ministro Dias Toffoli, do Supremo Tribunal Federal (STF), determinou nova busca e apreensão em endereços ligados a Daniel Vorcaro, dono do Banco Master, e decretou a prisão temporária do investidor Fabiano Campos Zettel, cunhado de Daniel Vorcaro.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/a-pedido-da-pf-stf-autoriza-novas-diligencias-em-investigacao-sobre-fraudes-no-banco-master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search2 [wordlim: 200] Crawled: yesterday; # Anderson Wander da Silva Lima ... Agente da Polícia Federal no Rio de Janeiro, apontado pela PF como \"agente infiltrado funcionalmente\" na corporação a serviço de Marilson Roseno, repassando dados internos.\n\nPreso preventivamente desde 13/05/2026, com R$ 9,6 milhões em bens bloqueados, telefones interceptados e sigilo telemático quebrado; em 10/08/2026 pedido dele foi enviado à PGR. ... Aparece em 10 dos 1286 documentos públicos do caso. ... cada círculo é uma afirmação sobre a pessoa, com a página do documento · clique para ler\n",
+            "title": "Anderson Wander da Silva Lima — Dossiê Master",
+            "url": "https://diar.ia.br/dossiemaster/pessoa/anderson-wander"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search3 [wordlim: 200] Crawled: yesterday;   * D Documental direto A PF registra, no documento comprobatório da Pet 15.497/DF, que o contato de Ricardo Siqueira Rodrigues foi repassado a Daniel Bueno Vorcaro por seu cunhado, Fabiano Campos Zettel, em 18/10/2023 — um dia antes da assinatura do atestado de credenciamento do Banco Master no Rioprevidência (19/10/2023). ... Em 14/01/2026, como relator, Dias Toffoli determinou nova busca e apreensão em endereços ligados a Vorcaro, prisão temporária de Fabiano Zettel (até as 07h00 de 14/01) e busca pessoal em Nelson Tanure — medidas motivadas por passagens aéreas de ambos com embarque previsto horas antes do prazo de cumprimento.\n",
+            "title": "Fabiano Zettel: documentos do caso Banco Master",
+            "url": "https://novelo-master.fausel.adv.br/pessoas/fabiano-zettel/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search4 [wordlim: 200] Published: 6 months ago; Crawled: 5 months ago; Publicado em 18/05/2026 - 12:16 ... A operação também revelou a intrincada teia de relações que o principal alvo da apuração, o dono do Banco Master, Daniel Vorcaro, estabeleceu com políticos; criminosos e servidores públicos de alto escalão. ... Desde então, as provas reunidas motivaram o Poder Judiciário, sobretudo o Supremo Tribunal Federal (STF), a decretar 21 prisões temporárias (de até cinco dias, prorrogáveis pelo mesmo período) ou preventivas (sem prazo para ser revogada), incluindo a do próprio banqueiro. ... Na primeira etapa da Compliance Zero, em 18 de novembro de 2025, Daniel Vorcaro, 42 anos, foi um dos sete presos. ... Um sétimo mandado de prisão foi executado dois dias depois, com a detenção de Victor Lima Sedlmaier, capturado em Dubai, nos Emirados Árabas, em uma ação conjunta da PF, da Interpol e da polícia local. ... Victor Lima Sedlmaier, especialista em tecnologia (Preventiva),\n",
+            "title": "Master: operação da PF contra fraude bilionária completa seis meses | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/master-operacao-da-pf-contra-fraude-bilionaria-completa-seis-meses"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search5 [wordlim: 200] Crawled: today; Janaina Pereira Lima Palazzo é delegada da Polícia Federal e chefia a Delegacia de Inquéritos Especiais no DF; em 18/12/2025 foi designada pelo diretor-geral para dar continuidade às investigações do caso Master sob supervisão do STF. ...   * D Documental direto Em 18/05/2026, André Mendonça, acolhendo a representação da PF e o parecer da PGR, suspendeu João Cláudio Nabas do exercício da função de Perito Criminal Federal, deferiu busca e apreensão domiciliar, pessoal, profissional e veicular, proibiu contato dele com servidores e policiais federais e acesso às dependências da PF, e afastou o sigilo telemático de sua conta Google (dados cadastrais, logs de acesso e conteúdo armazenado, no período de 1º/11/2025 até o cumprimento da ordem). ...   * Decisão de André Mendonça afastando cautelarmente o diretor-geral da PF e o diretor de Inteligência Policial Decisão judicial · 08/09/2026 · oficial\n",
+            "title": "Polícia Federal: documentos do caso Banco Master",
+            "url": "https://novelo-master.fausel.adv.br/organizacoes/policia-federal/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search6 [wordlim: 200] Published: 6 months ago; Crawled: yesterday; # Caso Master: foragido de operação da PF é preso em Dubai\n\n## Victor Lima Sedlmaier é suspeito de ataques cibernéticos, invasões telemáticas, derrubada de perfis e monitoramento digital ilegal ... Victor, que era alvo de mandado de prisão expedido pelo STF (Supremo Tribunal Federal), já desembarcou no Aeroporto Internacional de Guarulhos, na Grande São Paulo, onde teve a ordem judicial cumprida.\n",
+            "title": "Caso Master: foragido de operação da PF é preso em Dubai | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/caso-master-foragido-de-operacao-da-pf-e-preso-em-dubai/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search13 [wordlim: 200] Crawled: last week; # INFORMAÇÃO DE POLÍCIA JUDICIÁRIA Nº 576/2026 ... <td>VICTOR ARRUDA DE OLIVEIRA</td> ... Trata-se de exploração de dispositivo smartphone apreendido no bojo da **Operação Compliance Zero**, em poder de **DANIEL BUENO VORCARO**, cuja finalidade é identificar menções, ainda que indiretamente, a Ministros da Suprema Corte. ... Brasão oficial da República Federativa do Brasil, em tons de cinza, centralizado na parte superior da página, acima da identificação institucional do Serviço Público Federal e da Polícia Federal.\n",
+            "title": "Pet 17.146",
+            "url": "https://obastidor.com.br/wp-content/uploads/2026/11/Pet_17146_completa-copia-.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search7 [wordlim: 200] Published: last month; Crawled: today; # Supremo Tribunal Federal 27/10/2026 | STF ... Trata-se de referendo à decisão cautelar por mim proferida, a partir da análise de representação formulada pela Polícia Federal, por meio da qual a autoridade policial pugna (i) pela decretação de prisão preventiva, e (ii) pela aplicação de medidas cautelares diversas da prisão, em relação a pessoas investigadas no âmbito da denominada “Operação Compliance Zero”. ... Medidas cautelares alternativas à prisão, previstas no art. 319 do CPP, revelam-se, no momento, insuficientes para neutralizar os riscos, ante a capacidade de influência, intimidação e articulação dos investigados Henrique Moura Vorcaro, David Henrique Alves, Victor Lima Sedlmaier, Rodrigo Pimenta Franco Avelar Campos, Manoel Mendes Rodrigues, Anderson Wander da Silva Lima e Sebastião Monteiro Júnior. ... Decisão cautelar referendada para manter a decretação das prisões preventivas e a aplicação das medidas cautelares diversas da prisão, em relação aos respetivos investigados, nos termos da decisão submetida a referendo.\n",
+            "title": "Supremo Tribunal Federal - 27/10/2026 - Padrão - Pg. 202 | Escavador",
+            "url": "https://www.escavador.com/diarios/13172950/STF/P/2026-10-27?page=202"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search14 [wordlim: 200] Published: 8 months ago; Crawled: yesterday; Requer, ao Senhor Ministro do Supremo Tribunal Federal e Relator da PET 15198 e do INQ 5026, André Mendonça, o envio de informações correspondentes e o acesso aos dados e elementos de prova já colhidos nas investigações correlatas ao Banco Master S/A. ... Fabiano Campos Zettel, referentes ao período de 1º de janeiro de 2020 a 31 de dezembro de 2025.\n",
+            "title": "RESULTADO",
+            "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/118e63bb-03a1-4d34-baf1-bc719fb41403"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search8 [wordlim: 200] Crawled: last month; Anderson Wander da Silva Lima aparece no mapa do caso Banco Master com status Preso. ... A força de cada ligação segue a prova mais forte que a fonte sustenta: documento oficial 5, imputação da PF 4, delação homologada 4, delação pendente ou mensagem atribuída 2,5, só imprensa 1,5, delação rejeitada 1; forte a partir de 5,5.\n",
+            "title": "Anderson Wander da Silva Lima no caso Banco Master: ligações e provas · Rede Vorcaro",
+            "url": "https://redevorcaro.com/ficha/anderson.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search9 [wordlim: 200] Crawled: 2 weeks ago;   * Decisão da 6ª fase da Compliance Zero — prisões e cautelares, revelação do núcleo 'Os Meninos'Decisão judicial · 13/05/2026 · oficial ... Ao núcleo \"Os Meninos\" (David Henrique Alves, Rodrigo Pimenta Franco Avelar Campos e Victor Lima Sedlmaier) atribui inserção na mesma organização criminosa, como braço de ataques cibernéticos, incluindo invasão de sistemas governamentais para acesso a dados sigilosos. ... Da ativa: o agente Anderson Wander da Silva Lima, lotado na Superintendência da PF no Rio de Janeiro, preso preventivamente e descrito pela corporação como 'agente infiltrado funcionalmente na Polícia Federal em benefício da organização criminosa' e 'longa manus' de Marilson Roseno da Silva; e a delegada Valéria Vieira Pereira da Silva, de Minas Gerais, afastada preventivamente do cargo, com proibição de contato com outros policiais, de acesso a instalações da PF, proibição de deixar o país e entrega de passaporte.\n",
+            "title": "Anderson Wander da Silva Lima: documentos do caso Banco Master",
+            "url": "https://novelo-master.fausel.adv.br/pessoas/anderson-wander-da-silva-lima/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561search10 [wordlim: 200] Published: 6 months ago; Crawled: 2 months ago; A prisão dele foi decretada na 6ª fase da Operação Compliance Zero, na quinta-feira (14), mesmo dia em que o pai do banqueiro Daniel Vorcaro, Henrique Vorcaro, foi preso. ... PF prende foragido de investigação do Master no aeroporto de Dubai Victor Lima é especialista em tecnologia e faria parte do grupo “Os Meninos”, responsável por crimes digitais do Master Política 2026-05-16T19:29:44.266Z A Polícia Federal prendeu, neste sábado (16), o especialista em tecnologia Victor Lima Sedlmaier, que era procurado pela investigação do Banco Master.\n",
+            "title": "PF prende foragido de investigação do Master no aeroporto de Dubai | SBT News",
+            "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-prende-foragido-de-investigacao-do-master-no-aeroporto-de-dubai"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561youtube21 [wordlim: 200] Published: 10 months ago; Crawled: 2 months ago; Confira nesta edição do JR 24 Horas: A Polícia Federal realizou a segunda fase da operação Compliance Zero, que investiga o Banco Master, do empresário Daniel Vorcaro. ... Foram 42 mandados de busca e apreensão, sendo um deles contra Fabiano Campos Zettel, cunhado de Daniel Vorcaro.\n",
+            "title": "PF apreende mais de R$ 5 bilhões em bens durante operação contra fraudes no Banco Master - YouTube",
+            "url": "https://www.youtube.com/watch?v=bdqN9IlY7Gc"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561youtube22 [wordlim: 200] Published: 9 months ago; Crawled: 2 months ago; O controlador do Banco Master, Daniel Vorcaro, voltou a ser preso nesta quarta-feira (4) pela Polícia Federal. ... O cunhado dele, Fabiano Zéttel, se entregou e também foi preso. Agentes cumpriram ainda outros dois mandados de prisão em Minas Gerais. ... Também foram alvos dois servidores do Banco Central do Brasil, entre eles o ex-diretor de Fiscalização João Paulo Sérgio Neves e Belini Santana.\n",
+            "title": "Daniel Vorcaro, controlador do Banco Master, volta a ser preso pela Polícia Federal - YouTube",
+            "url": "https://www.youtube.com/watch?v=GchnTuAREx4"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561news27 [wordlim: 100] Published: 8 months ago; Date: Wed Mar  4 17:18:20 2026 UTC\nLocation: Rio De Janeiro, Brazil ... The Federal Police's statement did not name Vorcaro but said the raids were the third part of Operation Compliance Zero, the name given to investigations into Banco Master. ... The Associated Press could not immediately reach Vorcaro's legal representation team.\n",
+            "title": "Brazil's Supreme Court orders the arrest of former head of Banco Master",
+            "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561news28 [wordlim: 100] Published: 5 months ago; RIO DE JANEIRO (AP) - Brazil's federal police executed search and seizure warrants targeting a high-ranking senator and friend of President Luiz Inácio Lula da Silva on Thursday as part of a fraud and graft probe that has ensnared several politicians ahead of October's general election. ... Jaques Wagner, the leader of Lula's Workers' Party in the Senate, as part of investigations into the shut down Banco Master and its disgraced former CEO, Daniel Vorcaro. ... Police seized approximately $50,000 in Brasilia as part of Thursday's operation.\n",
+            "title": "Brazil's police targets a close ally of President Lula in sprawling fraud probe",
+            "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn459561news29 [wordlim: 100] Published: 2 months ago; Politicians, government ministers, newspapers and legal experts scrutinized Justice Alexandre de Moraes on Wednesday after federal police documents made public by one of his peers showed disgraced banker Daniel Vorcaro, the owner of Banco Master, repeatedly sought advice from a person authorities identified as de Moraes. ... The 10 members of the Supreme Court gathered in the capital Brasilia on Wednesday, less than 24 hours after the revelations, but none of them addressed the situation. ... Flávio Bolsonaro and a historic ally of President Luiz Inácio Lula da Silva, have been ensnared in the scandal. ... Bolsonaro said during a campaign event in the southern state of Rio Grande do Sul.\n",
+            "title": "Brazilian justice who imprisoned Bolsonaro now under fire for alleged links to disgraced banker",
+            "url": "https://apnews.com/article/3cb99de595e5cd2a001d70f020cfd5d8"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_025cba1807f9ea7e016b0bdc3fed0c87d18e4193c49e461913",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "Victor Lima Sedlmaier prisão Dubai caso Master",
+          "queries": [
+            "Victor Lima Sedlmaier prisão Dubai caso Master",
+            "Anderson da Silva Lima policial federal preso caso Master",
+            "Fabiano Campos Zettel prisão temporária Banco Master",
+            "\"Compliance Zero\" prisões 2026 Victor Lima Sedlmaier"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/caso-master-stf-mantem-prisao-preventiva-de-fabiano-zettel/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/a-pedido-da-pf-stf-autoriza-novas-diligencias-em-investigacao-sobre-fraudes-no-banco-master/"
+            },
+            {
+              "type": "url",
+              "url": "https://diar.ia.br/dossiemaster/pessoa/anderson-wander"
+            },
+            {
+              "type": "url",
+              "url": "https://novelo-master.fausel.adv.br/pessoas/fabiano-zettel/"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-05/master-operacao-da-pf-contra-fraude-bilionaria-completa-seis-meses"
+            },
+            {
+              "type": "url",
+              "url": "https://novelo-master.fausel.adv.br/organizacoes/policia-federal/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/politica/caso-master-foragido-de-operacao-da-pf-e-preso-em-dubai/"
+            },
+            {
+              "type": "url",
+              "url": "https://obastidor.com.br/wp-content/uploads/2026/11/Pet_17146_completa-copia-.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.escavador.com/diarios/13172950/STF/P/2026-10-27?page=202"
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.leg.br/sdleg-getter/documento/download/118e63bb-03a1-4d34-baf1-bc719fb41403"
+            },
+            {
+              "type": "url",
+              "url": "https://redevorcaro.com/ficha/anderson.html"
+            },
+            {
+              "type": "url",
+              "url": "https://novelo-master.fausel.adv.br/pessoas/anderson-wander-da-silva-lima/"
+            },
+            {
+              "type": "url",
+              "url": "https://sbtnews.sbt.com.br/noticia/politica/pf-prende-foragido-de-investigacao-do-master-no-aeroporto-de-dubai"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=bdqN9IlY7Gc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=GchnTuAREx4"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/13c9a88612145e7e5fc759c019af2ac2"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/3cb99de595e5cd2a001d70f020cfd5d8"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc432b7487d18995dfed8a6efed5",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9xLIGAHlwGmC97gdPQwJdInt7fgIzuQL6IPDce9WlryG5fzmsF5U2uEjPF8LOAfdd_jHLHQ1tzHejPlpVEARg_3m2CpkFsVqyYo-Ye-J5Sl_82tBte9eznCviSXbhEGX5FrLxr0873KL_3whH-hHZE1vsSWvgOj895FcnFKKjexycUPXrKoKU4oJa4xcL0iY6lBSnhkxBQb9sG29AoBnRRT7VCHaqdQRVrVGTXavSjs7iQ2LPwHA72-c5gypqujEx67RPGf1xDFbkqLUmks5VlLrYtketC1PbPaxNFuHXNG7AObggACDCgw7B6j1gH1TOd-l-F0xoVreSx2dNO-Y8TF18kJkC2mabtHIl1Y3eUbePX1hITJ0nuMbRGz6iOZrjvCERe0DCauCyPuxjH6BdNNMF3PXQzkRBRxMQcMDjez06l3kJlzOPr1epX2_lcnWx1MAZIYUsX5paW0sYwWbXDBMh_jsoTNZ4RZDGJSYj3kE9XDRJ69f24XnNn-5zycY2S8Eg29Y3wg1lorTKGLtMSlDfPBOzWsiNISmJBSzWPwJJyopfDPsyIfV66QhFg4p6b7KDzK-98idi9pVyGeb-cdamEO9ujS-gWd0RB5Puh3JnOzh5oOvB1He_BLbMmrCZKFxCJfZ_pzEFUVTuLh1dSBK1FU-iSgkWa4lb2BnuOlG9HFnAH8kgxXYAnk3Y6m2Gp7SV2-k2Wzdc0Hi7Nw7NQ8hErqYHXA69PAvWWTlu161i8e5ls7niQdu2FYlc0YLYobxROO13eonApT6BYraho5IZTGCPiTlbAQpjswPzCZ9eiyKec2y69RfRH1Lk1IxbB2AUnkZEI8cOeWmLQS00EPgT6icvg-0vOQWDyN-EEEOvNQd6oj8513CdjzpnzLDqWx_b-k-f8y7lgYEax3qZilmG8u6a90MXxjkPVamlGz4CGhKCaAzG8i3r0YLRx-y0uVq7ZwwnA005-IY1EtsC9-2-0oRs_IoseiCu48BxxOIr588lAKckGBx7FmNdSF6-aBoEYdpvIq2GvVOGqlXKiOen5UkHNDE6EAYouL57K3o7zQZaZMDW9iOMGM0mP99QmTI0j3eInqng9w9oztzdmyH2E_pAu6PrcUJLdd8xW5BsJiA7BbDVRDoTktCkkqqEAC0IwM-W_VeYKgY2H1ysIKil9KqSeUm_QyxnFgLmMjSlvD27H9y9XYevI4A7XFp7xvs53AngnwiK_P27Fx5Xm0VB0G8ABTRSB1LKoOv2n5g_yive0DJ5AwOg0z40Flpw73SAT9Abf2H6uG-4Me-PRMH_drIH_rUZTJvLfCZLgslntCU98kC6o4HtgOgbkKbJEGNCAVwmbtQ1AjhnrwXWpljtg09H04lbJTfGPkwvJaVIxn-cOgmku_NGSkIM_x_ygqA5FP2FtZNMzTZiqbp6Id4ttQa_4SAYfeGG2MyoDu70NFVcnWFKzeOpLnIyogAcV-5v0DXz1Oh76oUf-LP2cajegCYXpB8oI8o4UgMWGQPHf3oLC5fPNxcFaJHTMlzhB_rc__e1z2EZQlf8kEfrbNWq5zcckqTfL1UMhc0ziNNKkzWd-3-8XRqV8uO1yer8tPsGUbVSR8MgdIXE_Oi0I9qQXKZU6IXryADf0VfTwS-qEvHlImGgWIUXKl_h7DE08p9EwNmr7M0DFIqHKnqkuSFU9kQ0IXgVBSOr7ZQyGoLAiE0ksxS1Q6q8xu5KjBD5_PKkb8-tro7VgJ4xHDBFntAUFOxHOrsweeChYMUVwXk3GeIUUMettxjRosYbddaoDesiNDq3P-80oMJwh_dGclT522WvoBK4BEsYaxJvVqfSyp8DLIZmjyRENK20is4HLlZz6WW9Rx1VOQ_bUPDeLWlMFcIy713n6uiZ_7tjwdZi2B4j2oBJxnnkITJXqyoNQuSItx6GUGU7769OizJQz5o-EqojjtodopCBJ0zH1oBrKw6cr0kLAaXf5cjuAm1q8lPytVHi_xGm9NumEo5or8Ubxx9Bp6OXfBayqF6WFAj6GzX3eB3WX38CKEitPwvVRDBrqo5vm6m2RZHODlKMX-CwbDeX35nDoWs4KlduNwlvAFlNbjHhPNAlid5gIKwH_cvdt8nEViTfas2ib_cPBSZrS2err8hVnIBKps599ZTjT9nbguir6RVrs3RvggNnEvfR60p1aZU_CkqmKB-FFzyVotH6gYnAIdv_rCD4FW3U2xram929azgEEkR0dYabiT3CZCNtJGgkm-KFEwRfxrAhvGWZ8U83XCWU7KBzcKK2xYOCJxG0AN5unGAm0qVig7fwdwZ2WLgq-KEdOu2trY2DrtaH8lGbKgW1BpEsxJOlwPG2cjJPuhYDsR-tonDpBL1LQGePWUzwj7g1Qlt6r4SNGbbhCr0GED8ufGQdPnCYaeH1K13NjEqkhmnPS9Awuzru2CdZU78EJC-dmm0kXaogb30kWzzSnSXmhQsfiapVqyZutibHf2rwtBWCvGjrm__Jbl9JnfUhS4O90L-km2Fyky6ecVmKBL-Fu0HpszRPXTNm2dTzHBTKJyt7iDsEEeAsH3GvmGpnsLqGRS6YSyMAPD9T2bfB5Dgb4qcZiQ8Fa3CP5vrvGyuWOKycCUkXycGZYOiwOdyEUkZqcjkNFXBfrCURst5VE8ZcVWJkqgRUSM313hzjvsW7pohVKOA3QRzspWm84gqLhsv5cJD44rHvn3MzIzh_j2_LJ2TNhTdnkBui7T_16F48xskgZCac4P9JhB5M9S00QcZWaNvpJTg9R663pOUjB83cMVENM73BNoUD6exY4sOdiliWfMr1_TElEbdWnKued2A2asM1Ece0dZ1yIetC0TCsOxDTb7_NwuXESv5FRFKZa6dej2TdAEtXRKdqW2TuT33Gl9w_K46r3sU28MDm_cmaEcouNSVLlhzMzbKP8PhAX_q5HEKe76YBewXtrIfIcZSZWm94md6wysJZTlewOsijDRShm1UhHUTkkBbqoILX7HoCXuZzajI4tqUKm8ankTnmA3QHiCsLZv5nG8EEphPMHlRuRdScpBbvOGx3LGKd_F-U_9szN-RFsdRlOB52Zy1PdlQ0BhCQq_8KYqTXtIRpwVQmuXNErnwY5ksF4gTqaDTCXQ8FuBWdcEs8uAvvmJGi0xpJfPXtN3T7vSwVIoPHw0hedJGrSBF8bnyT8f98d0xnqHdMTOI3qEBbTXQ-0H7ZMeP-9Mv0K02ZoMePHT3-FSu7er8H48caFRKUtE6JDRcmENEK3LoR1RHN4O4oEJ-5sP6EyTbA4CnKpS5oWA8u1GWVBqtYQa2RkDzaK6jnansD0FzKK1u--RPtudKQMT4xNBcUMs-VaqMH3CZSpCVmZ3NXBVrc4A-RW80NsPprXjOEG_CT-gk53UoHauE9xpEXakTeD5kUPw-PAUstQxGQCMWYwBVYwTYhtEDkWS5WiwqgRS9hyfiv0776ybO8Sjm1kZFdGCVStzlhTWY7-507U8bh7AD0o6gU9wG0p6IXgEQXoZUYAqwnW5xtunbcRZLIC02yiFUJaOO47Wi885lnZw0fBUd1nwOgjwVzm_VW-MP3a6zYCOuNsS_RIpzpeUiD2xUVWrEnzraOkSuuBlQhC82zcjqoMm3Io7Rs6-0OxQE_AttxICD4rUoCfid8hS5dQTFxHxq4eL7tLBsBpRA-Qn7ZbW2S7px5cLWPXYh6BEfi2l77YFNmjvV3KJpz_rxMuS3_kM4j-OSZOLUsZk_Ga3DMXeU4ukIl-Yh3OaMKfBkH0MwhxZHGnAVobCwi_NrmkiTn_ao8KKJAYViYxCnw3kefGJ5tTAyekfmpZDYbyaJH3hW9xLFID2m1TZ20pt-HAehpeTXiKDKbBrthH_M5jpUJuFZz9GrlAYJ38b9WEjAKer7qdwmGjpFz9y76vzpvq_L7D5NI2osuz8PmwkgPiNmolwSFr7u4IKANZXx223Lu8pbvz4FShJjX0imyGDZ8YirmZ4rYH1PT8xvLuptoroaUFXVzuOfMME4E8NiQjtS-vUVibviR80vzZKYxGreumNJGdKi3pqyTlzBbE1VaRrvp9stgIK8M1N6Yhwo62aQrv9FbS28S4prxMyCD75fbMkN7XnkCkftpB2TtDr2uWxI3X3j8qfozEv2jKXafBTpuToflQaZ0zoN_1sclYgrxE6wnNiEAOBv8du5WgEE5lEf96XubD1jgkbX0b-wDRGGI2X35kvar0rkrplrzkISxb6oBQObVyjmCqFHGLtoTdQgeqLNJy8luzMmGtiY5KDt0UC4XwqqtCDznH60PrFqD3OiBTl8WhOxnc6Mt5fkPxYyFuz7u3KBGYh6bWFa7uAdWs0i5YtHr7MgZR5Z7inM5nTkAeQmxK012GHSabaM_4z2TMNq_2G4ARq7ozBa7Ql0bQUU_6cFqf57Rd3B2rBQ-aZsUe5YBkX0T3ORpXTAWnsK1HXcGutwVVhOjCH5corh_hb4bJUnSf-bcF6J3Zd3qbIdp5M39b0lgZqY7AbBAvybrCNyqZTidmSp2FTP4V_t6XCaSU_eO5Buvro5vSxys6xUZX7pIpX-P2oMpKO3qtGJ3cuNl14MpIkdd4hsRXDI-Y5AYXygNH73nbSJv-KT07itNFXUjzsM0Iaut4sL5Wlc_rJhW6hC1wUmKGDzYNFqL-j7XRWNmoEmO1WRD49L-oxNeRfmqw6N9pGUqFxelTTmxI0f2YI3Xjg7X1paxv8mFQhbK2od-n231vRNE0_oSaEYkh2C1FzBDxvbbNX8OLgsZBScuxSj7qUeGJzJoj-cAH9seDsYdNT9n23W4RJWu-rKH3A803jGGJRCC19u7r40hsIVCRpA2zNCBtFU3vjutMWmC3amfGhHqojj_Xb9kUYIUTL93KrBFkpTPgdl7fbHkdeX6CpytsnuxaYkBUmfzwhBFbNDBBjxqyjv9bgzdOBHp9y7f9LgJZreMUNLkOJofAyIUO0_fMjnEnrrxkT-HNRMx9KMG5cUsMLGSz-IeNCkZ6goGWYLRuwAgxoYdBnMs5kQN-NNeUeIAenOTuZrRuryoFm0ZJXtR-0u6S4jJhx2PiruXVa3ZPBgHoKwLPUcc8zFgWsG8otFdHuGLuSkxK9dKChBVOp699g5cpUmbc-GmDJWFnxDAWJaPPaQJ7G_9Oc0HwzLvcsDSnS9peQxkr5jcAaQiVQag4P1NG6BRmZH-NqUOzkXBUc3qFV1gpgnuwM1XAv3AvWMBFTCNOQ32qbIpvP4rakzf5ITA-4WBUl8R3LehaQKEwkOu0sZq2Rc-0IKCAv8rO89CH_gN0g2zgdzwq8ZYzr5bI7ynMFd0w51McOt_WdUrhLCvnDDXdKhzScpqTjk-7hfK9UVbbOrIpUtAnaaTouK064WZ_NM6yFXNuk5v8OF0jwBjL_1wZIHTi1yexXg58ZEcaEgeQkdPF1j9KKysbljB1PpUz9CBMbYuW_2l2fmVP5uK1TKMpQTxjjsSaiYfNcCnKL8VYvVITLXzjACxOr_dzWnQetNv0P00cT0njn1iTJk02ghncmSdedI-P2NTSRNw7V-I7jbEbrM22YUgj8LPY5Z_T4VHEvlOq5syNlKJDfyKMd1CPHnzXwIflnwSs5BajSq6Or-PSHF-9O_c0urjC0vO-GklvGy-CyHbciwN3GYZ_JCw9rY8C8_AyS_Q7OsLV-_4VsAXdwmxlhIimYoXwUecyaGUMfHE7IB0VBAkhDsuhSlad8UO6FH1tEraU5tKhEIcIabW-tOdEp2mqkedFKjvHDq2Jh_iHXtN3-8UYo3aSLnEQqjvVXxrXM9VwNwdTPlpg393AMI_KQlylO3nmGWYGihExjjFBZMN_k71gA7fG-g6moIJddRALiwjR4v0fzcyLOi0guZH0dDe9aBdD2RTDYgvsSLZx-qh2MjQZgRhF63xqOH9d8fqXiJqcTYfQDg0KXF3P8tejhu3hdFQPQT0liJ_BWAxIMMlitwc5EmIPf8rf8iXW6uS-0TNa8uaAOaSdnvSGbhP8JgldrjkQBq3eYQ6qXB4l5HLuIEmRHdE3Q5XcflhUQt5XhZgKnIS2XepEJnPoB0C6HhwpP32i_8jqWaNJm8wC3v0pA-i14t4T18jhJCZmKFhruUgwcnDRKOmygEfsru3Bp-oV8gZZovI5oVA7HPi-CCOlpyV35QJZ2kbg09KajHGknGOC71v0pPVsXozy48DI7CHIH2Gf2L0W1kfrIcNg1FkNxlW4vfB9eoAcGiJX7Gw-0qDeeyKWf-hebHsJYlcohCyXhie_GWvvJRg309qs6jaPrmrhqNZWh7abkE92D3C7nCIWVZvRqMn2ozbupxfzrNAUWWx79UTIXf9xWSQXCMwh0cysxpi1mBME2l8OGrE8tvYUCOOffClUdZ_WYJtseLjnUpBwKbEYvdcjCcbtb2fyPbWCljz5OkyZyVJ_l1TyYEjPS2c_58SowgKMbaZfJpx-o2I2nmvXDF7uvzFnUJxW3eVvkqeN165J9H65Qzs3P7T1dWwJMb-PJNKp75L5VSi-D_AX59pDNuXVW6wdo6yrq73E3JI6g69luoXFJs5X96ypFnVsPC3yJdm9xZf6jAecwWSZiPXTmrsD4nm05S3tmTt_YOwLd_8q31n5OnlK4RlEr2paXiRccM354GTpWgUwtTUKNz0YHu4o7JeLDj1-T128Q_rUE2aQRHZ8SQLj6S0CYc7VQPpD--rIUI7hwSx9MuLFA4AcbFr-9jYaVkRSybXzrBSResbM-o6Mx1vZoHKFRplk--23skQmgcSJutauYsntkPfs3ZDT2wYaVRsi1b56ukjaMa2Ypzqou_HwuYZc2PVqGvgtOsARQ_N4U462bvM113KHLHgruxIurvHzKwtSosoGkkOmiSTiuoggFf7OP737zzTdAhkF-abcAgeuiWCt77rWRr7luFtlgJQ00O-VhV7I6pmIIlGLN5GgM9I1_ujbVTzRC5Uc5Xx12LKtZP1N89wkj8lfL-eZ5OlLQRAnuJ7xtYpqqEMLaXWl6vTs4XFBUOnDuB8D5jfVhU9IfCqVka5LBJ4C56xmk0e01qw7GsbBrVX7KxIb7AczR557loYqJKzHJMnJzf_Kse6qVnIYrdLMGwRU0jTQ8dACLCSDx-qwQd1NQFqfQViKStdF4gJ2YQ8iH8E2qY2Hyv8oI-VbltbFQhWCsGUzPASvEBhdrgZIm6fmGHAWSykdxiqy3-YLvNEeWnK8-mztsaNPO_kXEMXxIIJKSn2-oqPhl22BCF18-covtrGJWeLNeuoIGf2sgnEzDFCF-9YyX0sBPWqCgYg6HTunWCTPnoAymNIiYZJlmlmSq3biZlw7UKkdkqH0hY8DOfk7FToFNClpwmeSWx5kEajyVcisvhM2Eeu3-97mha6pOqYd_l5RVOaVW2TwXdyIdPOky1L6J-u2rnRA2uaFve5KodcMA1dnxGZQ2ThjFOZyF3Ke7gcKYWDvuXna6fDtrbLyXDaSodCDZ0_TQ7OMA2rkLfc2KxexNbZayStSS7xhwFxaGh9QqQxquNTzbgJmAQPaGMuecfJWWNfJl9r30NKZN2JhGt9-Lm5gutdzF-HK0XIFnpUbiy8KIOw1mc7U7jpYgHA25Gj1ZkZ4I7-YwENXJwVjnHeJIttBxvGZZDwTCLS_kO-QrSIXm4cqoC-EEFmFpyakmZXAs_VI69shEJZk6cLW0gq1z1_Jg-OZEfXeamSWRiQzs2-WOTOl8WIAPX78R1wHs6BzDuYJDUsW-57DriJ7SHS5q6OlhZrEMckiB-1eJwW40psz6yDciMvL1fz-FRpKI7hS37ywN_HvdRcM4UUJXUA9p5uW2Lf3PYBqcARNcHvfrHiIEMsr3HpskkFcmljUMVcR8qPuWmGqPxJ5VZQ_qE-pUAwMb9mKgbpdU2zP5Ck0sweyo3wONi4K30JMLqOKEplgLWNocWafTLtGM2bOGwqI01p9p0PpXIkL0w70Vg90gi4Uzhr0NK350hqiZtio16IJ-atDk_hrp_t7oLqswh3GjlcwuWXATOcoBTeoP4Tpo3E8WSzamL38GeMFNtD0YeoBZZaHx_nwm5J6WS4fub0uDFFfTQ0oDkk42Icbv-L9dMehGUurwukM6oMU8q5QK3gBkM_9zfPJoatcfv-TwettRXVYS05bFL94K4romKePn7VR_K8U_FYbjI9WW9H7S066WWICcaxSWGbz8pevYHHK8utcn8qSd403srHLXVz_aOa2y0FaPdoTzSpKGsc6VWFAHnkZRD_5OhzqmXoCHptaUnk3Zoijh5dAh476KrzO5_tjNE_5YkLAW11pBc5iVOh9tWVSRGblWhi4rUZ9R5_uF1XwXyZfspIcARGqMbseZ8NamC5qbKbO4j3M6c6koPOHtQikLSuMUvso23b65AiRy3lXfBPbShwZe-B8MSgHvS2XGieIkBwIY4BdTF2IjliIK_0fDbB-VA1OHT065m152w9scgljdGpox7jXx4ifh3FMaHhCnU6hECSYKftkd3f3rqE-7WPcN23gjDPGISad-Fr7vnZW8y7NQvsjBS2KX5NF8jXENaMWJ-GZ_NOPW2OmICV06Q--Hm639wFlVbi8P0_H8cz9h8Xcg_VAayApC1_ymMOV3HbfEd2TCk-Tqp8v5NvZv_BxlfoP15o8ZDiTDvNxEVG6Vtsxv57DGIvpiKk23Bal1Uk9LSdE5fNKYh0zGCq3hSFLrCk5qOs8IBLZ9ZxUwLWvYG9j7wU76M5A61AsuQ_iBqtfQU6jgAd26k7fSTYFKvDjUiXxDVpVMl8vdGpnlwPShAr3sK6_sNGIKO4NU8C66wrVTWTS8cb9Ke1WO3B7CM5Dim42EBi7l2uvgzlXnM_sgJMEty1t-GypuJlzZ11QigCweWJ5BMHFJ1Y6G8mQwg-aDyaNSHUXHUjf10-bt3AeypVfYp5SsU3D4xupL-fzJqUmvUQXoOdq72EQoQA1qoeDURA4DtW6VXHRH5FWodzuZwFsM3KYWh9m_PhkTpdVm-xqycMECC8P3izS7rw4S5x8ZKppizossSokIh-zaWxeq-LwIweBFeymHcTiSd08wMdT_GvOHllLB_Ag_JYtkJJ6-b0_EUvB4IP-f8PJfRROxvVn2JmN3mUhSRUpY9SAsZx1hp14IiRBo5mEg9w_RwP_AlTMlgKyhOftiLIaLjfZziqzf0fCyZIuCeQfmT6ThWHmEdSXgXuECIj1Pxd8tAVKAJe03Vb69EdP4xUMsi49XSFrj1UpuCleDidFebTUGMQZdS2qSKTDunbwX4S9sU27LfgtON44ip7shncMERegR4xVH5q9s2bhzyHNRrV2dUIxylGpsJ3nx-b0HAgN8jZHCL8u_iw-lefnmMwPDGVD5y9kpROKi4BYTW9eaL5ZPnAYczZAWWtlne3r-j4TBVTwDJ8O0Tu_VwwB3vzxCuzumcwBq26Q5uLdB2GhWxJvsGFSwRTbCf2CA4vjjH3GZVaxn90MVyMkyvFvkubx9xoKw90gA1RCTKXpBgPM50Qkuv5Xo7i9h9UUA8WO-jSpGrKo3PXSxHEMR3eb3F-S3EAHvNANqPy_Ho4WrJ4-CEfC_etyVZbA5UD0HwhVL3ersoF8VzBZPm9iDiyZT0TitC1qr6qp-38WU5OQ=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": null,
+        "type": "web_search_call",
+        "id": "ws_025cba1807f9ea7e016b0bdc4be26487d1b92e82ad62559dc3",
+        "status": "completed",
+        "action": {
+          "type": "open_page"
+        }
+      },
+      {
+        "id": "rs_025cba1807f9ea7e016b0bdc4cd8a887d191c3235417569eed",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9xUzDD5BQridIOWRdNFab0ni7O-Wz70_OvfjUCn6pYlCZi99Aqs0FHj_gCm8dcYspYXBNyNZM7Jin_GMJ7gwZqDywxF-B305IewalX8qJlv5cCDP3EAGAJMK0uZ9sl0_vbhMJM9N2_bOQgE1NPbcD4_SFydK7_7sKnpy2ph2DyIxy6wYP4pW9bGHXHDuH8RlD7xfQS_wPD20JggUbOJZ774ow-1tfgF5qeA2YW-AQTHGcvSshr_1u2Wj_SFsY5jZRdn6tShoiMN1z9aIw0aZ5y37XRhHRPq5HbtgdSr4lmECilvsEdbAU6EWniYCtPHT7vIn2EFKltVLq1xY0XV8_v-l9ak3pf4O0kzpjkIM-57yCdoUcKE1aCV7_fn8lDrlPL4Dly_14hT6p_PlHzonp3qOJiV5RXEu8M50RbiE2FLiOFpA37sjAPcbeWxR2LngyYhGqtGc7VFzVDbH4B2ewxIRjxcuBjrl8infHbNXJ5AlYREQFeWyo-cZVT9eT4c3bWG3ypMW_jIVHj5kgAxBXyqssrBOpgqIOR6wzhuY2u_3L2rsqiOtS09btuHycgUw2aKm4wI1tPlZru3QgbuvbtIdXq50tXrjPwpsRs1mzWNGOpvyVoQHGL7qbs_DdQU0592xHobcQTEkuWtbacXPOpnarfhuwtn-clwJr1f9Vx92avhkXSFf7KBnb5sRGQ6_mVuWsymAMrrVWruAkc3SYiqk2S7rVliRytzqBPVcCgHyhXLXedeFAIYrN8EpkTAQGNArKYOqEozSjQPou2xoHpl1yyDqEEtlz2n0P-dNr3NNzcZ1vI5jWBM2faae0ojdNn5Pr6IX3UKV_0t3V7r_58xG1sHfOwl8bwyr1b_2a3FreIJHcnFrPZ8qBaLAzvf2p8XzCaAlulJb49vyYY_C-Sh_d-QXDA-9u8fN2LwbSK2-fM8n1eSyyAqv3lzaiav8zJMTj2-Y53zKrLWLB67ix6vGPN-5dFQmyxkwRx115iR5jpevhCdiCpcyn_yyCcFwGvDLkp8gZla0Z1Y2XGwGrS_uV-2YAZJts64196TIptuHmWcbyh0toYPkSZR7PDC0shL0QnywU7s1t20SPdzff8AqC_szeodf7EsHx_RMSZ1UQb5P5zEphoY5At2eLMuXNLwAra-heZ0sOJF_8NSKH_koyESbJ7Rl3Xi2yT3Wky56Wz7Fr1O2GSvRAhB1ySOQ9Cm3U0hwvp64Sdd0zPMpff-t1jJaUJHiLIB-aqkZDfba0Q-lYOLmBKO9QcxdrF2O548h0wg5Y5niHVRKmvsOKsBrhL2Cba8W03J-zC1mGGMcvbVgG6jggNg0y-vzMW1vLwDK8l96fECYT8xq05BW_ZlXq0QQGpvkk8W06xs6mcRFq24iYkaoybAGFpc78Rio3S2D3flr6czEPA39eP6rkF4GrChDAeaedJ6zCNAfhIqRx44ma2YaWAIUwPHOw5dveAsBD-BhfuC5T39JT2e8WsQHL7HxpHn4N7DPgovNmjKPXoIkGj6zEogSx_QxF_x6LPbuTSAg3u3r6x1kaQRUsXW5oqiAFvUBvpHGGjOCsE90vVqHr5kM1TeXwlxun9un5KGosw-9OoczZRe4WUcd3Rg03R_2UBdTakxPgFc7fWXkaGTaS0hCLLuaUcZC8L5e_ki1NQabt3gurOd_XU2WmWbENWr9FkHWVDQe-Q0CDgJAZ7hjfsPUzr9FTLYSYzYHyQLe1iKh9DEkkU-YBdt-Pgi9Zq7-AimH7dHTAkkQ_Ksbk9zb1hY9rJX1UD7LPMB-AqnzaYs280nP-vDwLJMvxmhpLpMyV1kSDL4VkSEAaWc-kahfCS-4DzYta5iSWQj1OOuchGlik3Zt_2IO9PHLfw5ql6_TCWvNxkfaC9REkoCn7G-gy7AnIZtVFNdGV2wxGaZi5-T_SIIlS-c-rZB4oE02uClUDIbNHsP2giA9q5GAtP5AfuwzYPekxKgj04x7va4xtD4XkcR7woAmqfgKRLsPUqp9Ia96cLI73Sihhk9bHAWOYIophaDLhgdSwmQ0jIioJt5p5HNfWPpTgHSuqaWkjdMDbVt7T6TChgiQVg8BeiZGAeKvBkkCmjqwtD3qJ486VboeQHo0DLzGEoCaPBPPZpgkM-lwl3NAxRB69kUszoI0A7jokG-26mzCMlHtwYh6PYX8-1l-i_51Ln66ScpBjXSZ3flgUFLQ7JoiL0yL2xHjHENkL7oTflZsvlKUzrb6s4hV2qPArpSS7ynBKeO0FZUUSjFuNEcTLNSW7IO3Mc_PoR7n6I0LiokTVu17UF2bysxE8e2autONpho-F26kwpml7ut1W0tMW7VuKwJaO-7W2Og3VB-3J_q9Ut2NsYG3oy7kQAdOShEai8RNyOFIHY5akqaok9MEf5xyJgWIRw4ZXOobOZVrrMHo-6GTPYM18KXTewvl5Exz_r4-46heF3MvgPPw0ns63nhYC3106B7y2yDiUXMJ0ke2PR3luBAxwCn3MWP_HUuyzzPmBTW3jkUY_ES6gBzsXgU_f3GkuTckTQNtBABNWeiFQ_uAKn9pptfoZ0hUyftSZmaLx2-N-iCgJjMn1wfrLbdLz6dR8ZLvVfZSwFfjjX8RY_TjLg-sDPJs7IGie1A6sSjppTJAgeCBsj0xMYQskvVKO8BIadrTceazW2Z-dvx5kNKlFJRlXlYfhzvL9-qFYk814F91Wo4Pd1CbkYGzwMIb58OyrjCK-yMaFKkpL9Lsxc6iU5iWwfMfmWkhpcn1pWS_caFG9x3PzrUuv2SllqK_5wWOZYwEkyDL6W9tVmxqOutFU4obKGh7cCofs0t1ClANbY9_TZDOgRmKODtMeZtvr8HXYvK3sowEPFSBkDOdEdhXqUYVmH9eOHdSRkoPzqcwVHoMhryRuTjThWz3udotVzndBY_K65HPTyao6_XRduFhEHGvrF-BvHoRTIxe_vSP4U4rkM8L9ueDaSsqU6OP-A8jOiPTGHc0mzIAH8R9IwJhGv3IjQvNLh3kypemTnsN9GW1i7nwTlPxbzZsbtDP-FVVg4HGmafuV_01Vle3uDX0ciuTK1hkgdbHv9_W_YMs-Nucf-5j2SeYZpHm9WaoMJvjO0McoWwxADs-MN9gul0xMxRwZMuTruclIbQKlg-ZqogSTHq--cZ84vSgOlQ_uqO6j3UzP8Wtrm4b3J1HlvXmB0OgN5oWpaNgBl9Y1_6HkI3DVllGC4f6mnISDr3XmBX-W0LIY0oCTtr-Jt5iJbYAXVOkQISj814rDm6fUvcag88mgPhi2jDhTy7Uqan9hgk0mPwqmZzeTJJJ3nXt4l5x4hDz5nTYxN4kFMQ8xkgRP5PT7oVtR53Z7HBciqjVmNvjl7ucIwBpBEWgXrwYZHcUhsszn0S1VhBt9gQ9UejWdDbdAS2CeAkZDVn7G_-jML5usBt_0AespdDZ_G_UM3dd9BymOd0MMsg3YQK6LoTa6clw4tdg7M8WJN7Gm0o7xf9deFp0B9gdfxemYLA8-xs7CTNFwbZkaYPsMExxK-p49NpQhHjWLHi99L04jCQ3DHShdc91RGSq3vFOCYc453Xem6s5VOINgbUcMiaN9lL1l989kh2SH4CiJ7IViq0zxdvEWzbAcxz_d4PjYbdSBkV2494LHPEUsglQxSFXo7cwVS0TDH0ctqfuMj3kP42DPCfm3_K5wtqmoGUDuh0g_-7Wji0kuk5BVZo6U0wUzoDuemjF7_zxUCsLT9Ty4Sq1juooDvePuRVokqJk2XMZbIpaMWeoIAJUxpmamdFGpN2NYQR7uXI_MgM9aZLhN447RsvWGPcKw-2ZnsHvZpynwkn8Ec6M56u9l0cAuV7rg_rQ9miWidqt4kzIGPyGpujKcKkNU-bOdiXXpZXImqhVeT_q-kzlZ4IBvpT-tgsjh-YHQ-vfW3tqNpSNBTYu93CJUA8c0W2ZWAhuY6NAsIxOR5idRQpd7-5guYphVmOAH_FzPtMMgZ8rfsUc6zTcgilhCHhD2uZhmTnzoZeoV4hepmBT-T16jmzHYYUDI0yjaqVyczp_ET34CrG4rfOuWTad_9hhshUfUYgu6Wc7RYw5RcPR3U_IGt7V6zAPh8LPP_LobltPVctRhAma6jmz8NEMAMz5D3FDHH100MeiOfaRKNBBY-9pTA8fkCAMoxgXWt0vK1-gvsrsCh77DHKQO8iF13meiQExSU32iydPb2C_mmQ_p-eR-fSJUGFLAFb3o8OP2cd8oX_6WcBRxcxP0lg92ayrlyWdAzkURMMdsZvnqiuwJ4FKVYeZvduCS9Ys3ZoTfWnyTxLXSejmU9LYMIxmr8LPXr1tcDxKB7t4kDc20Kf4AGhLVTPzqFEiXSDPv265DH4Y4hm2RCZ1eyWklbABy9v4aMnPUhTa9MmNNWopr_C9T_4sPeF4Z5f-WXjP4YHccBfMfVX25VHWABhSQq9X7AtciLlmougoGuBjHN33gkNKM4qhJOJVyJtHgiu0MX9l5MsYtNXIvuQxdY5q8GlY_jqsCZCV5QUi7rIdNjjl60iW2P7pTNBUNfENQg6W4DFCmF4iH0qF4Zo4xy_FcMi5uYXnZ5MD2EYSERWMrSWlCPSwuDwrmaOeOLvuqK5Vlw_KQKeDN6dhxPxcBue70FEd2CQdNFAI2yabTSiqVoTOBckjVogOrX-7WoTyilfb3HUEpdcUhXs8tBa3uIwVH5vEeg-6sfmz7RkKjoWqgTj9eSxOq_RrewnGeFSXT8BlDdAB6eHYIInlpb7TIGAzvT3-ia8qg-CKXbTXgmHOcnN6PNXB_Tuz2pfc_gmduDfXKSm99t2E2VZ-mA-Yf4mOMK4fSaZ7JX4w2wAw_5a30mjncVf0Ng6PHjXk12re37jM9QjFbR8k8RdifrD7d4XjoUxT0Zksd3Cwk64Qmto_tRZ1sBaVGGlHvW8mNnQiJgZlga7lt-SLZPXWl7dNzHMeTiuHf13HEsdl7TyoqwFRBh0FHXYTY7MUN5t_tXJxnZ_-XhEAbYrlBdBJ4Wnu8SrTVev6W3lGlR0FL_vnFVMgFPls5FO9yeQpgBiH2oowdesxAeLsWW4HT8OKzzuXPMDkrL5BANxU63DIAKEzDVVZj6pnrjkG7LSroDIomAxvNiSORXwHyXszKqugQLM-DZQQCyJ8GZPLtTgKmMkpLEb5u0Owrwc83et_wpb8gzmRfBTUSPyfFRJDRRRmYtPwaFAtPTuaYsEiiWCBGOgp_iJ4tPPAl2SGH2CnKZyWyvM0kPfoVD04U_Fqti95jJnp7OlKjUBZdk8o_s2znZrj_ALJAbMmJjpjU38j9LlS6Nlfwhs2pb5yIC2HAF6-0kgvDTEj-P-iFK1RXGDZnrGNfEJwgnAkZ8t8I5R0jrAaQugMRa4jYou_3KozsOj772kzykSXhsBtiWfvMJaPbnZ0oXsMBMxcLViExFUzoi_E_yraUAFKn-Y4FHQ7m3McSO0bMBnfueSoWC80UhyWSTOp3QsJkSirjvdQpRsI14F3__DhAJ0uT_g_mtyweBx2laBdA-cknBPoBxy7b6wxarBW_pKN3p3YzTc_AXu2c5TBKKPkKaZwGGicSt6XPKl4AiR6CyCu_LTgSwYBlk7o3xJi3FWr8Is9f5fOKi_NUXYRv0TrmYoU37Ao5kH7paBV9gPeUBDCMhunKwo4Ouv2fM5FwU__UiqbTUwya0rjhH-eNxUj5PU2j3sghmIbbRVc39HkoDfLDhTkxGEAV1efUBccmeS2gi4M_j6DJyMp9xjzSrQ5B2YxGvWHXrEDvdSAMdViCd6v7oauITgTFO8egebkPPQ66zmIZtc40LNELQvAxujwDhjQLFpvgExirxGQ0sOx6_pimblOeV7nEutyBYsLlrRTOslV4vV3W65IrUObOiYDpZH6ZJbJEqw7iG6HVsNXXvcVcDfdiWmk_gtKwge0nWXn0Yf-omjh2IVEbAFxO0CR2q7FupZAWs2NIaZ1PmOETPvSW40698tRZgtuxAw3V5M85OwKbukMVNVoCA4BiBc5Yq5-xyz9Q0K47R5GKEKk2NNSY8QmIda9bAQCa_XazphX7JQov2UteEVDpotI2JJwk89MqtjmDRx--CYLj20m6WlOsUwBItHWbZAS1yZvbOvFWQmUfo1pNGlf0kWaeYvxNc63xuq-2Na4cRoX4EBlZlUVBmKz3sdRZK8SVAbORHgzJnSzeVSgnhOX86eCrFJsao0mVat8ukwCyhdzr9qe_8uU5EmmiSOAA9HKC777ki-MbTQWIDA185pTWcRguZrKZaTbna-NweZ_hgchM4WsidsZCggW1jLR19Fea1EZ8UA0poderVUIdJjZzY9-pBmwCp-6Kp9Z0CnPU0H_eg6kBqk_ICGtnD80LtW18n8puAvulWI5VMOTVD_baAnfWbH4klwbWx7CguNvJiDdj0Q7EbMLMSS8sbMGRfEVDg9OofFEmTLZtLR-FB36g2EclryxoxPXWdZWGg0w6m8l3lIM-ATTPORoM0gKXkg1UUGYDKr0mdumyIZ1TKNuEOXyXMVk9Dk_r7t2ziNXCTw-m_nMEkYUNiCzO-co-K_mpCeOjVjt4k7E5R--SOsntp0hY8dq1sIQkQWCLU9CDCJ-Mvyz2koUdN-Qi4uTfem84y7BiVcWc-gyEYyEVXg8-pPTbfYFt8fkC9RWk9osXQYcfJkqxBLpkx7YQe4dPS_JBeOjzQAf4Mc6rgF4aqKQPRkKj3hyDoYpTtPzFSgh_93nF2d5Ispx4wF1g8mEZywzNROvD0ztn4yhLC80xD9OxiLsE2xbl1UiMllx0lyXO8frCH1v7wxs02cWmSsaON80urJrnyMYOJbSn4ZiPzsXOqKMRiL2urohyO2O4dLIkl43PBg62oj7xM7CbPwKJhTPKh_RRj3zL-7-sctDhTjLtPoI8-lIxtA5Dz879yFpzGyvWIcqlkqJkhh4IfECpnqWDEqzlyPRgBo6L24T3j__LmFmT-rSgO0PhfztvDOyil-HW0bJJ94irwF51ezLU9S46DEa7iL6uxWTxSnen068QOXOEzrONdk3RTyPc8Lv1sW3RGT2RLNgZFpktTy8MpZ8-991Q7-czkwAHO3i0YcYXOK1fMnUgj_1k_Xso7aJsv1VLiXZELD8F7ditQH-vSjeIDpeUHbdnKi5etJDu40xpUTSlN95wfL1RKbNjB84IXEn_W4D-2564ImQI0Euj8LjUTJELJqpiLBHbgP8UpPsTNOsS8BXWIOpGdpYE13HhWq-4uKBnSRCRaLTvqMNpjIbERhb8YsrBOg11V-ycQcA0F_j1tJ1ZCl8CQcUyxO0GzDhoD7czGddMItjz80FHle3N3HijXRuiuh90_g6cenbumYZeASF4bHesSfMt9bOnZHSvAOByN_BuxR89POLWZtVuZAlM96R5YNkc-lQMdwdwxuwlqKfe5fcXcfw5BMZ3h_KbdkUMILgEsEskZpE2h--1rXJjdui7dpOyP2SGPg6rhA815CWau3slrasOMe2xonWcs_qmlHoMQ__QDoiAKJNc6mRmW2RdfDOQHvgl7aLHQzsz-9DoRrIPebV1ZCH7HxhKAOYik-7_D_6UrZLHPi4WAcb-u5qXnYXKydjj45Rlgvza1WObm3YaVxltADVNS5vPTg8Mk8SNUT7EmWWgva0JW7kxOnSE4kgNc1WNZ7tFwcWn5iynmchjFwI38OqVlKmyBRf-0xQEpPxz9EIYK4u08EmQ2P55xE9aTFon7qtoC05i4k9cejvL92LbnEn8_EJg3_1huxgBZVmZbKzd6qAzfyaeG11zVJV5yYM8RXchZoTyldSSxthMvspAV5MEJ84Yj3AD9xWO89ugKN5Nrvhi3HmdZRlfIktriI7k3yb7Di3v9zZo6zCsm3ZcObow5EwfBm6uLHN65sQ9Ks9OB9zLwgJ3Wlyh_Rk3NexkDAlKztLiyVmI0QrUaARETTX-L_a6J5pYnoECqAmBUeT5SJu_f4I7Swxwr6JnVum-YwGAJV5IuZQhTt72sLs6DXi1u9gfXMpFZYqI3wj2CJPAVO6xklccgP9Yb0E8qO5mlO8AjwUe7GSUuOIHcXUfDFNXX0dWu0tHNQ8_yIq-ILKJKGETJthSaTPWOkW0HzKkcqEkeNW_tZRraffmdwukjUy8O5AEk3SB3iD0EPD9iRpByJofpOEnpwJ3CfE5HqM_Ko2zi-4OPvcV_LXJl6o5ZGTG6uLPsdiaciMgu7lJ1YXuSuachewDgmrRI6G74-l1QVXu8q5aghDe_J_08QGy33tSMlxBYwXoheW_UGO90rwwgoMO6Og93JwRtqy0nM160b0Foa9jBY6gn6CiM3vz9OtLvpTYIcXb9omDYxFLGXED_JpGhRMjSXMtHnS35ZXmp7WFak1IZE3plIJjmx-dIipjOimfmwyugCZ2kNjyVAi-bixKGXm7zUn-xV5B4K5ClS2PB4D6LOt3SA9aRky37hOQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_2xy0rw5kkhr",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "As apurações sobre o Banco Master seguem **em curso no STF (INQ 5026/Operação Compliance Zero)**. A PF **já concluiu um 1º inquérito parcial e enviou ao STF (28/10/2026)** relatório com indiciamentos, enquanto a **PGR analisa relatórios da PF** sobre menções a ministros do STF. ([cnnbrasil.com.br](https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/))\n\n**Presos (até 29/11/2026):** Daniel Vorcaro (preventiva, 2026); Augusto Ferreira Lima (preventiva, 28/11/2026); Paulo Henrique Bezerra Rodrigues Costa (ex-BRB) e Daniel Lopes Monteiro (preventivas, 16/04/2026); Fabiano Campos Zettel (preventiva mantida); Victor Lima Sedlmaier; Anderson Wander da Silva Lima. ([noticias.uol.com.br](https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/28/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro.amp.htm?utm_source=openai))\n\n**Indiciados (PF, 28/10/2026):** Vorcaro; Paulo H. Costa; Augusto F. Lima; Angelo A. Ribeiro; Luiz Antonio Bull; Alberto Félix; Allan S. Machado; Henrique Peretto; André F. Maia; Daniel L. Monteiro; Dario O. Garcia Jr.; Luana A. Ribeiro; Cristiane Bukowitz; Diogo I. Oliveira; José Maria C. Dias Jr. ([cnnbrasil.com.br](https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/))\n\n**Encaminhado ao STF:** remessa do caso pela PGR; quebras de sigilo (101) e bloqueios; e materiais apreendidos encaminhados à PGR. ([noticias.stf.jus.br](https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/))\n\n**Fontes (links):** `https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias/` ; `https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/` ; `https://noticias.stf.jus.br/postsnoticias/supremo-autoriza-pgr-a-analisar-provas-apreendidas-em-operacao-sobre-o-banco-master/` ; `https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/` ; `https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/28/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro.amp.htm` ; `https://www1.folha.uol.com.br/poder/2026/11/entenda-o-que-se-sabe-sobre-relatorios-da-pf-a-respeito-de-ministros-do-stf-e-o-que-acontece-agora.shtml`",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://www.cnnbrasil.com.br/politica/pf-indicia-vorcaro-e-ex-presidente-do-brb-por-fraudes-no-caso-master/",
+                "title": "PF indicia Vorcaro e ex-presidente do BRB por fraudes no caso Master | CNN Brasil",
+                "start_index": 279,
+                "end_index": 408
+              },
+              {
+                "type": "url_citation",
+                "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/11/28/pf-prende-augusto-lima-ex-ceo-do-banco-master-indicado-por-vorcaro.amp.htm?utm_source=openai",
+                "title": "PF prende Augusto Lima, ex-CEO do Banco Master indicado por Vorcaro - 28/11/2026 - UOL Notícias",
+                "start_index": 719,
+                "end_index": 900
+              },
+              {
+                "type": "url_citation",
+                "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-quebra-de-sigilo-fiscal-e-bancario-de-investigados-por-supostas-fraudes-no-banco-master/",
+                "title": "Supremo Tribunal Federal",
+                "start_index": 1464,
+                "end_index": 1633
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 22078,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2151,
+      "output_tokens_details": {
+        "reasoning_tokens": 2059
+      },
+      "total_tokens": 24229,
+      "cost": 0.1031057,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.1031057,
+        "upstream_inference_input_cost": 0.0329917,
+        "upstream_inference_output_cost": 0.030114
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T08:03:40.292914+00:00"
+}

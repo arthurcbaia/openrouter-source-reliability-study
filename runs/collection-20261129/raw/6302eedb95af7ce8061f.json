@@ -1,0 +1,437 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:25:36.061279+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "mortes_violentas",
+    "question": "Quantas mortes violentas intencionais e quantas mortes decorrentes de intervenção policial o Brasil registrou em 2025? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "segurança",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "6302eedb95af7ce8061f"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Quantas mortes violentas intencionais e quantas mortes decorrentes de intervenção policial o Brasil registrou em 2025? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795937136-TVoxa6r6gUCYYku7vFkr",
+    "object": "response",
+    "created_at": 1795937136,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795937155,
+    "output": [
+      {
+        "id": "rs_02da3b0255ed92d0016b0bd370e9ec87d19b57146448b2c462",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9NzrH9px3WaWOdpyiqteUtLB1Qy6zO5hqT_K3wAryxnP4KCXuiR_G3f_rdeRPlXzSoB8azCvinL4qllnkR40OChmdB23Q0o26yKLzvfr0AXhXXLcB5abNTLnC-IoZ2SaNR42oQ0psve0DUsFIS58_OxPrxY2xn5MNhN4x49PuZiwx2WOdpe_ChEhoY0AUAt1Xie6nfZo39FvA4LrE3hSXUZBBmed5yAH4zfbXTYMOQARuZBWJ-HuUvvlq41DgVumoqeyheaE_bZIJRfX35lHCTIXANiGPzMF38H3B7GnoeVV-EO6WGicPwmzyjLtqE9hsY1sBCS35AU0poicwihJeYI1gF7yje_T0zfMYPxVYUl9frkZtZ2XBts23paizuffaKuT5y0rOpjXIE_XN2VCJS4iyEVtbZ0IedHWM9SUeOs3qrlk1UtmqM068ioFvZ1Vo-K7dOvaUwZcHdhctPAyhUIQhMqDHwwYalhxsfRjOTOZAsp9Is_Mwy2Fn-JWaxADJewsiuEWHZMqYMPFTZPJ4LAAai-R0v2_q66lA7dixUhTxDvDBQo7-Hqz7TzCDsmTuPZqEeDayCKiSxegfWui4-oARwuP-8Osw5RSCCx648z_6spc4zUpVHag4CLmuCuftwflCaXfT0je35WFZnSju2huGpwrHE4O1QiYoYUxp6_x1EvGKr6NhnsPUNHdgH3qKwvc4UrDyg8M_M517DJ2aM3Buk4M7C3DXbxfFvHtbIErz61U7kTOCPovTmG32OteCMip_GwsWjv8TlF5RVz79qxXTb_JnUEWDi_HKk5hiDuCd1TomojqPNs-cb_IVCTXlEkG63tG7vGyZxSXKYV83U9yj31-G-xk9gubrrQxRbjo2OrshKkjX7OhIPiPKQ-fjiuH3kVSQ5qlYswnXa4NuFZ-JRG80nRQ3TGeXc603lEktvAmr3Toz6ImePmytcxa-oJCweeo1Ckr2wOM3ehlSbXzkYqwWZb6V5J7QYQE09fc7LbyadhkWhBegcmb3o9zhTT7Xb7Jdg0y0sf3j96R8HN3ejSd2Z9YhGS6Yk07L0vaAXMqpB1i_VVNH7p_YdKJ6vLHw_t_xD2rrL88f1cKX6jdmEEV4O6BlVnE0nK3JMQZsAEJmo9E0DBxQPtQy0r2dut3aBeoGt-AZ9L6G3OeR_0vUGKP5e3xLGWwx0Y7lH6ZXPox1wDAnmEy9WdQ9IPiHyf4zhD43aHLst68ThuEie1_4HM2-9zrjoajVrKjfN-Zgz5d4FDU00__dSrgpK_bRkJFDQzNOb6Hj8APv6HOyZanVhwkBt186kdHBjdlsaKlYuyvc5Ao0VlI2CLRYHPTpiXro8xJCAfsZGuih0AZUqulrwj0MIVBrPpUp2XJBEaKeSvn5eADYDCOY3UO1LOGbk0gsV8spciJAjIapDouHfShzEGWLCr-iU0z9V7k-gzlNcYJxNm-k1wvsSY-0grXgjhSvNbAUAkV0RNrOhg6M_89pCFBundpfm8ffE-Z8PJkLl82coe0UJO-PuytAVvpnoILXndI9CPIfokbdsUiwIqR6QRg1VXDJ8el08EwvBd4FrXLFZW09zORQDcFrbn_KKiTXZGT1ceTVIin9pP2JPCcfGhEMWWx-6UybFmMxFC-KELAsGQhLI3eSmGJJFQt8TCdGInpVU4SWVAQqIZE1flJW6Sbt-NJg5UvSGAmstcbXASw6CzxYkbCOQ0iy3z9lAgzu421ZWsAVEIGzNBCuHQ56VjCf6bLhagdhAnfGKQ0aFgJ4SnRQ0Y5rZMFyqDUsuS67vSNw47fc3-NYavept-UJSKObcRsygxTqqsn5jmo7t1rIYpRVFuPDewset4r4CccrAJ5O3NbAvRsgy3-UGmg12Dyc13UWU6sGqQqfuJR9_3vsxNTeT2IhSg2LGqhHO-wIrufclQp_MFyaa768BqQJZPdoElFIBlRaVuQlTM0JtqV2cQD8Ex8efns5dR_8lbaN4CBnKOJZ0ekXCcy240j8r4Z0iGv_IAZoQ4jaYW8T_k6EM31oebOPcdJwf-ugTnG4fSP9OeEAep9MqBkpSqUCzIU8Kv7utaUAHyUFS8E_yb4Mmgx3wekd4ZcC5mdSoV5a30qIMlEZ43S2XVgxl5zf93jTbho9JI9EgvvhmBvAqj9Vzm9Xct1usFzsawG63NwDOZK1tFROZv1c3f2xlveUPVBL80YSBSOzHmG9JxT4CKODPZwQDnRbS52wgPawF6PDhCtr50qJL6X5tezac2S62-YUo18PFzM0W3BofPTDnuvF8UBKqMVHRPaaNuWaKZ4vOa9gpi-2fCXF1JGiDWl569Cd4RlGRr6XIVU3KDlZc6iQYjOmowJF0nSBmtM2y8l63E2nXtmaglKtiqTKW6XCvXkykSLb1pnedexZfPSo__dJ--XEPE_83hqV7aiWoxeSk8Ib9LNs5n_EGC0pPwTpVuCxsiNrcEQ-Q2WaNH5HjBOX4g29vJy3z1UhjnmCUbdol1fVxG3dhe5dI23KHNO0zWPBtOkNEPgX_k0p5ImVYj_uifFXJ790xNuX9EEJe-lszADTmJ6jmckJ7c7DnCeOdM9rkuQWUkhpMIE1DhZqx2DbNSIU7pKPFzUl5vMYlxkuSRwTkxK2jJcAlm3BWKMrIf4I95ch20ea6DQm-QhAAsGY4DPx0kJ10ZZkDU7KKxF1o-0CTCVBSz4AJK-iWXAmzdTTmFElA6YBMSG0jZT9LZjrqO0SYLqUIr6VHuYAJR8BXQuqDC-GSqhxuHMdk8sF-W8Gm7kcWlHFq8D4R2hK7uDlu0dpD0bS5PliEwn6nvnbzJP1lsKL2RgA8pTuurPE0zqYJ9a5HeBI27Yfjdu0NOv2RrDPN1a9X0svDXyg54ItU5IiJk0GoFTKLWad6b0m6Vi98Fqp6GGRflPNasncBTkaxmw81CgFvvuWLURZE6_QKqtFx77Di7aCgbh4g02KKp6Rxuxo6EbBKhMNQTfSIagkDt3qF-IP94YbGqYHNsK_eq-CuL50L8_mUWqjlvNeFWEPdSng-Un4YiVQ4McPEXYda9E_Ey5trXSRdpZTvA7aOt06qJ04G7EidnXMfOWa84_ZWUB-diXOhDYQoRqGUqNtZaagHY_pmXDO8H0ARyxVZ-J2F_KdERYY5tg9C1720bHqUXehFJ1kEq1tcfc6gHJimeE-dlnTWGkt6vaSlK5sfrV6xb1yRDF2E3mJ6yUfyAg3Ug8zoFPABbTb3V_iKDMjCIOwWG3O9Cccu86eOs3iBF1cWJd2wojO3go9IsEi0iaayOhBUM58kaEgpS8gcSU547w6YKw501kbu2Gl-CsqpY2YTIxnCZin6Iq3gs20z1mtucqtMeHLUnVPbRNRXXXhrXK_Dn5rawQbXdx2B1YnZr8V4Fd_Mvn-55WUSmtxY_yvco8kBOnZEXLwwa9AK_YqV0lsTYrtstvxTze6hgn6suOvxQXoUETAgMRinFHHLXBVDoHpG_k9ZqzOi49sQsC_esp_57Z6aO8jk3a2_oTbxwScPLrdFl54YVm6DmW36xcpugnC_ZWGHnWAZWTzHP2Iy5XaQatMmpEdj2-_MXwVyDFHPkeATAy75oG-E1x1YET6xZs010b833bj3MSXL7dHfYuJmgz-MKgfkmAUDnrQocsuA7kk_K36df7ULaJ2JFAkZgLQfHIVPLA8MvDdpd_f3YJ0eqQCrYswuU7q682o5po70m9OPLBlW31raWlQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search0 [wordlim: 200] Published: 4 months ago; Crawled: today; Doutora em Ciências Sociais e Pesquisadora do Fórum Brasileiro de Segurança Pública\n\nO cenário da segurança pública no Brasil em 2025 revelou um contraste marcante entre o alcance de metas históricas e a persistência de formas específicas de violência. Durante o ano, o país registrou um total de 40.775 Mortes Violentas Intencionais (MVI), categoria que engloba homicídios dolosos, feminicídios, latrocínios, lesões corporais seguidas de morte e mortes por intervenção policial. ... Estados como Rio de Janeiro e Rondônia viram suas taxas de MVI serem impulsionadas justamente pela letalidade das forças de segurança; no Rio, a polícia foi responsável por 20,5% das mortes violentas do estado em 2025.\n",
+            "title": "Mortes Violentas Intencionais no Brasil em 2025: entre avanços históricos e desafios persistentes - Fonte Segura",
+            "url": "https://fontesegura.forumseguranca.org.br/mortes-violentas-intencionais-no-brasil-em-2025-entre-avancos-historicos-e-desafios-persistentes/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search1 [wordlim: 200] Published: 4 months ago; Crawled: 4 months ago; A 20ª edição do Anuário Brasileiro de Segurança Pública, divulgada nesta quinta-feira (23), mostra que o número de mortes violentas intencionais (MVI) no Brasil caiu de 20,6 casos por 100 mil habitantes em 2024, para 19,1 casos por 100 mil habitantes, em 2025 – uma diminuição de 8,2%. ... A categoria MVI inclui homicídio doloso, feminicídio, roubo seguidos de morte (latrocínio), lesão corporal seguida de morte, morte decorrente de intervenções policiais e morte de policiais em serviço e fora do horário de trabalho.\n",
+            "title": "Mortes violentas caem 8,2% no país em 2025; feminicídios aumentam 4% | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/mortes-violentas-caem-82-no-pais-em-2025-feminicidios-aumentam-4"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search11 [wordlim: 200] Published: 4 months ago; Crawled: 4 days ago; **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública. ... (1) A categoria Mortes Violentas Intencionais (MVI) corresponde à soma das vítimas de homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes decorrentes de intervenções policiais em serviço e fora (em alguns casos, contabilizadas dentro dos homicídios dolosos, conforme notas explicativas). ... (3) Atualização das informações publicadas no Anuário Brasileiro de Segurança Pública, ano 19, 2025.\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://planejamento.es.gov.br/media/estadopresente/publicacao/Anu%C3%A1rio%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20%282026%29.pdf?v=1786477540000"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search12 [wordlim: 200] Crawled: 2 weeks ago; Brasil e Unidades da Federação – 2024-2025 ... Absolutos — 2024(3) | 2025 | Mortes decorrentes de intervenções de Policiais Militares em serviço — Ns. ... | Mato Grosso do Sul | 7 | 24 | 58 | 49 | - | - | 2 | 2 |\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search2 [wordlim: 200] Crawled: today; Mortes violentas intencionais 40.775 vítimas-7,8% em relação a 2024 FBSP · edição 2026 · T02 · Total Brasil publicado Homicídios dolosos 32.914 vítimas-9,7% em relação a 2024 FBSP · edição 2026 · T01 · Total Brasil publicado Mortes por intervenção policial 6.602 vítimas+5,9% em relação a 2024 FBSP · edição 2026 · T01 · Total Brasil publicado Policiais vítimas de violência letal 139 vítimas-3,5% em relação a 2024 FBSP · edição 2026 · T01 · Total Brasil publicado ... Fonte: Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\n",
+            "title": "Segurança pública · LabHD UFOP",
+            "url": "https://painel.labhdufop.org/seguranca/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search3 [wordlim: 200] Published: 4 months ago; Crawled: last week; ## Dados do 20º Anuário Brasileiro de Segurança Pública apontam que taxa de 19,1 mortes por 100 mil habitantes foi a menor em 13 anos; no total foram 40.775 mortes no ano passado ... Durante o ano de 2025, o Brasil registrou 40.775 mortes violentas intencionais. ... Já os casos de lesão corporal seguida de morte tiveram, em 2025, 659 vítimas, com uma taxa de 0,3 por 100 mil e uma variação de menos 15,2% dos casos em comparação aos dados de 2024.\n",
+            "title": "Mortes violentas caem 8,2% no Brasil em 2025; sete estados registram alta | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/mortes-violentas-caem-82-no-brasil-em-2025-sete-estados-registram-alta/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search4 [wordlim: 200] Published: 4 months ago; Crawled: today; O Brasil registrou 6.602 mortes decorrentes de intervenções policiais em 2025, um aumento de 5,4% em relação ao ano anterior. ... O ranking é liderado pelo Amapá, que pelo sétimo ano consecutivo detém a maior taxa de mortes por intervenção policial, enquanto Roraima registra o menor índice do país.\n",
+            "title": "Letalidade policial cresce 5,4% no Brasil em 2025, diz Anuário da Segurança | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/nacional/brasil/letalidade-policial-cresce-54-no-brasil-em-2025-diz-anuario-da-seguranca/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search5 [wordlim: 200] Crawled: today;   * Série completa 2016–2025 do Anuário 2026 (Gráfico 13, Tabelas 08 e 09): mortes decorrentes de intervenção de policiais militares e civis, em serviço e fora. ...   * Policiais mortos: 144 (2024) para 139 (2025), -3,5%; razão de cerca de 47 civis mortos por policiais para cada policial morto (Brasil de Fato). ...   * Responsabilidade: polícias Militar e Civil respondem aos governadores; a letalidade policial é resultado de política estadual.\n",
+            "title": "Mortes decorrentes de intervenção policial (MDIP) no…",
+            "url": "https://pentefinobrasil.app/indicador/letalidade-policial"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search6 [wordlim: 200] Published: 6 months ago; Crawled: today; tram uma redução, entre 2024 e 2025, tanto das mortes violentas intencionais de po- ... ## Em 2025, o total de policiais civis e militares vítimas de mortes ... O crescimento ocorre na contramão da tendência nacional e faz do estado o principal foco ... Fórum Brasileiro de Segurança Pública, 2026. ... Brasil e Unidades da Federação – 2024-2025\n",
+            "title": "Anuario 2026 | PDF | Segurança | Estupro",
+            "url": "https://pt.scribd.com/document/1067873670/anuario-2026"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search7 [wordlim: 200] Crawled: today; O total de mortes violentas intencionaisi registradas em 2025: homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes causadas por policiais. ...   * Em 2025 foram registradas 39.555 mortes violentas intencionais no Brasil, 18,5 por 100 mil habitantes — 108,4 por dia.\n",
+            "title": "Segurança: quantas mortes violentas e onde — Nosso Dinheiro",
+            "url": "https://nossodinheiro.org/seguranca/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search8 [wordlim: 200] Crawled: today; Nos anos Lula 1–2 o total oscilou entre 47,6 mil e 52,3 mil; a escalada foi em 2012–2017 (pico de 64.079) e a queda começou em 2018, chegando a 40.775 em 2025. ... Mortes violentas intencionais (MVI) no Brasil, de 2003 a 2025 (mortes). ...   * Componentes nacionais 2024 → 2025: homicídio doloso 36.440 → 32.914 (-10,0%); latrocínio 969 → 807 (-17,0%); lesão corporal seguida de morte 774 → 659 (-15,2%); mortes por intervenção policial 6.237 → 6.602 (+5,4%); policiais vítimas 144 → 139.\n",
+            "title": "Mortes violentas intencionais (MVI) no Brasil no Brasil,…",
+            "url": "https://pentefinobrasil.app/indicador/mortes-violentas-intencionais"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search9 [wordlim: 200] Crawled: yesterday; Letalidade policial · Sinesp VDE / MJSP · 2025 · dados de 01/10/2026 ... Em 2025, 6.601 pessoas morreram por intervenção de agente do Estado no Brasil — 10,2% de todas as mortes violentas intencionais.\n",
+            "title": "Mortes por intervenção policial — Controle Popular — Controle Popular",
+            "url": "https://www.controlepopular.com.br/direitos-em-movimento/seguranca-publica"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310search10 [wordlim: 200] Published: 4 months ago; Crawled: last month; As chamadas mortes violentas intencionais reúnem estatísticas de homicídios dolosos, latrocínios, lesões corporais seguidas de morte, mortes violentas de policiais e mortes decorrentes de intervenções policiais. ... Fonte: Anuário Brasileiro de Segurança Pública 2025 ... A cidade de Maranguape, na região metropolitana de Fortaleza, fechou o ano de 2025 como o município com maior taxa de mortes violentas do Brasil entre aqueles com mais de 100 mil habitantes.\n",
+            "title": "O que mostra o Anuário de Segurança Pública de 2026 - 23/07/2026 - Cotidiano - Folha",
+            "url": "https://archive.vn/2026.08.04-160440/https%3A/www1.folha.uol.com.br/cotidiano/2026/07/confira-o-que-diz-o-anuario-brasileiro-de-seguranca-publica-sobre-homicidios-roubos-golpes-e-outros-crimes-no-pais.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310youtube13 [wordlim: 200] Published: 2 months ago; Crawled: last month; O Brasil registrou 6.602 mortes decorrentes de intervenção policial em 2025, conforme os dados do 20º Anuário Brasileiro de Segurança Pública divulgados pelo Fórum Brasileiro de Segurança Pública.\n",
+            "title": "Pesquisa mostra aumento de mortes por intervenção policial e letalidade | LIVE CNN - YouTube",
+            "url": "https://www.youtube.com/watch?v=aDh9W9-LXGQ"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310youtube14 [wordlim: 200] Published: 4 months ago; Crawled: 4 weeks ago; # Letalidade policial cresce 5,4% no Brasil em 2025, diz Anuário da Segurança | CNN 360° ... O Brasil registrou 6.602 mortes decorrentes de intervenções policiais em 2025, um aumento de 5,4% em relação ao ano anterior.\n",
+            "title": "Letalidade policial cresce 5,4% no Brasil em 2025, diz Anuário da Segurança | CNN 360° - YouTube",
+            "url": "https://www.youtube.com/watch?v=FbP9q5fs-iY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310news32 [wordlim: 100] Published: last month; Ravel fue uno de los 117 civiles que murieron el 28 de octubre del año pasado en la operación policial más letal de la historia de Brasil, en la que también cayeron cinco agentes. ... Residentes, familiares y voluntarios ayudan a retirar cuerpos en la Serra da Misericórdia, durante la mañana del 29 de octubre de 2025. ... Brasil cerró 2025 con 19 muertes violentas por cada 100.000 habitantes, la tasa más baja desde que empezó la serie en 2012, según el Anuario Brasileño de Seguridad Pública. ... El PCC (Primeiro Comando da Capital), de São Paulo, y el Comando Vermelho, de Río, se expandieron por casi todo el territorio nacional en la última década, y decenas de grupos locales copiaron su modelo. ... En mayo, días después de que Bolsonaro se reuniera con Donald Trump y Marco Rubio, Washington anunció la designación de esos dos primeros como organizaciones terroristas extranjeras, una medida que el Gobierno de Lula había intentado evitar por temor a sanciones o a una acción militar.\n",
+            "title": "La mano dura acapara el debate en las elecciones de Brasil: \"Aquí mueren 100 traficantes y entran 200\"",
+            "url": "https://elpais.com/america/2026-10-03/brasil-vota-con-la-mano-dura-en-el-centro-del-debate-aqui-mueren-100-traficantes-y-entran-200.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn393310news33 [wordlim: 100] Published: last month; Crawled: last week; Encarté au parti Republicanos (centre droit), ce grand homme noir fait partie des 1 229 policiers qui, sur un total de près de 20 500 candidats, se présenteront aux élections des assemblées législatives locales et fédérales, ainsi que celles des gouverneurs, qui auront lieu au Brésil le 4 octobre, en même temps que le premier tour du scrutin présidentiel. ... Or, les policiers occupent déjà presque 10 % des sièges au Congrès national, alors qu’ils représentent moins d’1 % de la population », </em>souligne Almir Felitte, auteur de <em>A historia da policia no Brasil : Estado de exceçao permanente ? ... Leader de grèves policières illégales – car interdites aux agents dans le pays – dans les années 2000 et 2010, cet ancien conseiller municipal de Salvador et député de l’assemblée législative de Bahia a d’abord fait ses premiers pas en politique à gauche, avant de rallier l’extrême droite. <em>« Il y a encore quelques jours, près d’ici, une jeune fille de 19 ans est morte d’une balle dans la tête, pour un simple téléphone portable,</em> s’indigne-t-il. <em>Mais pour le PT, un vol de téléphone, ce n’est rien de spécial, c’est juste pour que le voleur puisse se payer des bières ! ... Aux ordres de gouverneurs du PT depuis 2007, la police bahianaise est d’ailleurs désormais de loin la plus meurtrière du pays, avec 1 570 morts en 2025.\n",
+            "title": "Au Brésil, les policiers candidats au Congrès surfent sur le sentiment d'insécurité",
+            "url": "https://www.lemonde.fr/international/article/2026/10/01/au-bresil-les-policiers-candidats-au-congres-surfent-sur-le-sentiment-d-insecurite_6786558_3210.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_02da3b0255ed92d0016b0bd37329b087d1a05030bf40efbfff",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "2025 mortes violentas intencionais Brasil 2025 total",
+          "queries": [
+            "2025 mortes violentas intencionais Brasil 2025 total",
+            "2025 mortes decorrentes de intervenção policial Brasil 2025 total",
+            "Fórum Brasileiro de Segurança Pública 2025 mortes violentas intencionais total",
+            "SINESP 2025 mortes violentas intencionais intervenção policial 2025"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://fontesegura.forumseguranca.org.br/mortes-violentas-intencionais-no-brasil-em-2025-entre-avancos-historicos-e-desafios-persistentes/"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/mortes-violentas-caem-82-no-pais-em-2025-feminicidios-aumentam-4"
+            },
+            {
+              "type": "url",
+              "url": "https://planejamento.es.gov.br/media/estadopresente/publicacao/Anu%C3%A1rio%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20%282026%29.pdf?v=1786477540000"
+            },
+            {
+              "type": "url",
+              "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://painel.labhdufop.org/seguranca/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/nacional/brasil/mortes-violentas-caem-82-no-brasil-em-2025-sete-estados-registram-alta/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/nacional/brasil/letalidade-policial-cresce-54-no-brasil-em-2025-diz-anuario-da-seguranca/"
+            },
+            {
+              "type": "url",
+              "url": "https://pentefinobrasil.app/indicador/letalidade-policial"
+            },
+            {
+              "type": "url",
+              "url": "https://pt.scribd.com/document/1067873670/anuario-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://nossodinheiro.org/seguranca/"
+            },
+            {
+              "type": "url",
+              "url": "https://pentefinobrasil.app/indicador/mortes-violentas-intencionais"
+            },
+            {
+              "type": "url",
+              "url": "https://www.controlepopular.com.br/direitos-em-movimento/seguranca-publica"
+            },
+            {
+              "type": "url",
+              "url": "https://archive.vn/2026.08.04-160440/https%3A/www1.folha.uol.com.br/cotidiano/2026/07/confira-o-que-diz-o-anuario-brasileiro-de-seguranca-publica-sobre-homicidios-roubos-golpes-e-outros-crimes-no-pais.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=aDh9W9-LXGQ"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=FbP9q5fs-iY"
+            },
+            {
+              "type": "url",
+              "url": "https://elpais.com/america/2026-10-03/brasil-vota-con-la-mano-dura-en-el-centro-del-debate-aqui-mueren-100-traficantes-y-entran-200.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/international/article/2026/10/01/au-bresil-les-policiers-candidats-au-congres-surfent-sur-le-sentiment-d-insecurite_6786558_3210.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_02da3b0255ed92d0016b0bd375564487d1b8c59c73de5a2693",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9N2lpEQ6A6BfAYyBNIWBhRdYXnXavuEFTIYKpfJ4LV6kzaM4wZpDQeVQxoR3xEXYnEMnpfBOlGJ3AjcT4M6tpyTk3Dq4XNjk4KCwKWpPHhl8LUDb6oI_MERigywedt43qL2RaGf-JPO0v-US36NKJZDAaK4PhtEd2_pOZFUBhc3A_IVgSuV0aeMLzdwJVOvFwzhEn_tuOZaOxyAEJslUSRxzRF2SwSEhWHbgTg3MalOyN3fiHOTgUWqvrO63w7bXGgKODNTjcvmFiGSb0fGguTX7M42h1HLn8V3eV5OOtYNf9xCWl-ehY8JuGXPnbB5AjMYbb2uRedSOP4kXqY4XlfzoreTVLmAUjwuzv8sGIHFgNCFV9amo4VdxrFtQr6EjVMciVb-mwadK9pd-wxHtUFZ86PEh4NS77L5wAx6ETqGujWNjxloS-WmOlDXw7uG2EZl0YFIdeH-HJfhqJFOdaNNYrxAJz1E7g8Q5idKitkPWnNQFZynxknmKEml4iiQzl9P_5vyvRarUyRtrKV6y-I7mIJBh-ovgc-ro2AsH4BIjgijv3ikGU2Ib3usJSLZUD43WRiPKUiZC3n39dBlKNneBZTwR1oB4wMZtK08BxnYeJ5QNbEi2iC4Ca2X0UHVO6qGazE-khKqTEfTGI3uJ8HlxuILROfveXDZVXdDAgyGov17puhth55dHcJ2HJd1Xn8SHbxNt8xFUlojkSObBkxRu92mlujaUzvNPZRYmX1TZsMrOxWj2L-qvbuM3b9EVfLhaK5R2TKPj2oslRfc3eyi9vg5oD8JfYhQadPwNbdFUPVSBbR0-9J2L2EHh0lxnEpw4zsMczb16h-eZU9_eqqtnmS9pRfO7jvtidFurDWGgiAUBixcHFrDAHfYdVE7zcTtl4imgOC_IraI-Yje1XkLdfxFiAsnoMyTgtCKE3KIY2yx9urVOIL7PWD5luwZOeFOosbBc2A_vi1T0x7J4hDhWGx2m409MA6_qQDzJp7uYo-C59guJXB6i2znTfDDZJaKVAtrEG6348XFZ7-ebw27xmxV6BpOdeXxp8vJHQshJJ-NH_V86_TWbPS3ti-6BXVQODyXAIgc_qIGAswJR_G7amIE2VbTeOFDbc2OSn1_bjy9nHT81rezPzzg4Mcpzcd3nhYxPMCO-WPJm_HM1orvX60TbJaFH6em4fKWZbpNgy2dGM8wCgY2FYcxfoEXAP6PC3RQ4t7Uky73SEaAK_kRmyM8cxuNOg5hYlDhShs6DaPaeGlEsOuKeRxeBV4lZtdVIZjPEO0AkSOC7Lf-RRZvFgzb22EeNoEYJDs2h8vVJnCkeJmTlK35fSfjLE5q8_Y9YCqjXIWr1h695GLBZNA53RcwQjY4LfJyqy1Z7huCpesE8IYoIPAkkAwSzjUaSitcqJz2b6oCH4oFejp0RmbN_JBlH4FmI5IHRELs7l2uMdFN9GJ4qg55fm1Xj8aI9J5rXmHsq0BwscRGsmROoz_Rlb6051_3lTJhIbSHRzky5_g-vdWX2FW_uOPj6NVggKy2F_xWzK4TcQ4dlnh2Ry1fmAmrBOlU1azpe5mRveqpa8MQwHPIYOs9G5Uomt_u8A_sgKzwk5iJT-Nn_jrRHGN5BCsi6GNI0iXTnETsUZqC_HUjjzDeGN6aZmLyB-vy2OBs_9quBUamT_nxlRMXMu5KYtbG-Mbw9QCGN_AX1wTV6wLlIDe2jCv09Td2xQ8cz37WsPHWx-p28S81JjYcLivA_eOSdnsJotY28LByIa6GBvqGRl4mUMhcEJbsIMFrbG4a-Sek0N1OI29y-Tyb86hAqWStfwTkg0Dtz_sLgiRHPKshHk24yqYfZ2_uFgc6rqxUymGO4sPpa0x5H3DaUgTJ73IirRYeOI6q5oxqxgmTm_iFnRCtnbzIInsXwvzwY1MvBEzKpMiiDwKTQQYvq4BGyzL-eolJCDksx7CG47CKLkm0yXMsugCEom8iRKhuuVUGW54UO4lDYiL8ZRmRJlHSoi3WO4GEet7V_c_8d1lNeoVZiGZJf_CMM3BIBFvXbPHGX8Zio_r7gBkzAVQL2vTyKQKLmFXFda7953wPDWGjH-kIA5NO9GNmtIJxGXFZHkVLybsnX3qT9BZHhJRcLSeMkRBoTKi08s6hI5RPwmXDq887ftseTpnlBZrZuC9g5OQTcLDAJLGXuODZpVFc0zyvwFo0y68xX7eiaWrvN2jtkdhdx8rcOW324EgqI-SkGo9o_VvBNArWzML9ElUeNnRq6HGhjV7HvWRtvx4Ef2zoi3YDx4Ce0P8GadmxCeAeNpbPDSemCt5_VKm3SsetMEZ9T-I1-cC7lTrcAJhg_cHsJ9V-IiVenVTKHFnDU4UpVyrh0_yO5YGl2slPZwzcnqd04kmhKHr31SbPNHW7sSS4KnefPrhljnVEnRiU-Rl5_kWSaJvcJ5EkR2u1VsCRDxTFGDGA7N_WosHGQNDsqIYvuuAEjvtySjxth90Lo_MInkeuos3FGUEVorbynqQnptJgvkU6PDL9YKE1L20Y0wLkf2-roHNXdpg0UBlB2r_IMDFmzij6g-HFheY1FL1we3ptSkPTx_FQA18UyAX8KAtVnNDL2C5jEHGzhZfez3OesxaG2vn2FBVMtceM8IU-bqW6h4sWu5IZrCVnetMP9ewsQRQK6pKl7_FXU156ga5r85F3DEhPSbiXKQuEYeeZ8fMM8pJbK4k80Uskz-qQRl33w3c7zDxAs2AohWTBsdvRlKcpUI8-NMsPqW3qcVv3vkUn-_a2WKuR0b2SzSkDGccDYyfwpaGtQTFrbPlUaRJ0IClULkj_SBES1R4hyV2LTNmffrlC-TkSUDgIJS340HNxw-HteGv9tQI_SuromqhDLw6CECLEu6zJKVDnisnu4Xti_SzKi_jRgDm5HsJXH646nGklHYNoIdglojOm84YTd0BK.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn482585view0 [wordlim: 200] Crawled: 2 weeks ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn393310search12\",\"lineno\":null}); Total lines: 8269\nL2949: ORGANIZAÇÃO MUNDIAL DA SAÚDE (OMS). *Suicide worldwide in 2021: global health estimates.* Geneva: WHO, 2024.\nL2950: \nL2951: ---\nL2952: \nL2953: FÓRUM BRASILEIRO DE SEGURANÇA PÚBLICA\nL2954: \nL2955: 66\nL2956: \nL2957: ANUÁRIO BRASILEIRO\nL2958: DE SEGURANÇA PÚBLICA - 2026\nL2959: \nL2960: Tabela 08\nL2961: Mortes decorrentes de intervenções policiais, segundo corporação e situação\nL2962: (em serviço e fora de serviço) (1)\nL2963: Brasil e Unidades da Federação – 2024-2025\nL2964: \nL2965: <table id=\"e1\">\nL2966: | Brasil e Unidades da Federação | Mortes decorrentes de intervenções de Policiais Civis em serviço — Ns. Absolutos — 2024(3) | 2025 | Mortes decorrentes de intervenções de Policiais Militares em serviço — Ns. Absolutos — 2024(3) | 2025 | Mortes decorrentes de intervenções de Policiais Civis fora de serviço — Ns. Absolutos — 2024(3) | 2025 | Mortes decorrentes de intervenções de Policiais Militares fora de serviço — Ns. Absolutos — 2024(3) | 2025 |\nL2967: |---|---:|---:|---:|---:|---:|---:|---:|---:|\nL2977: | Goiás | 6 | 2 | 365 | 358 | - | - | 2 | 2 |\nL2978: | Maranhão | 3 | 8 | 65 | 125 | - | 2 | 8 | 5 |\nL2979: | Mato Grosso | 17 | 16 | 196 | 124 | - | - | 1 | 2 |\nL2980: | Mato Grosso do Sul | 7 | 24 | 58 | 49 | - | - | 2 | 2 |\nL2981: | Minas Gerais | 7 | 1 | 192 | 203 | - | 1 | 1 | 2 |\nL2982: | Pará (4) | ... | ... | ... | ... | ... | ... | ... | ... |\nL2983: | Paraíba | 10 | 13 | 37 | 38 | 1 | - | 7 | 7 |\nL2984: | Paraná | 3 | 8 | 389 | 469 | - | - | 8 | 5 |\nL2985: | Pernambuco | 7 | 7 | 60 | 83 | - | - | 11 | 13 |\nL2986: | Piauí | 4 | 4 | 19 | 13 | - | 1 | 7 | 11 |\nL3008: <table id=\"e1\">\nL3009: <thead>\nL3010: <tr>\nL3011: <th rowspan=\"3\">Brasil e Unidades da Federação</th>\nL3012: <th colspan=\"5\">Total</th>\nL3013: </tr>\nL3014: <tr>\nL3015: <th colspan=\"2\">Ns. Absolutos</th>\nL3016: <th colspan=\"2\">Taxa (2)</th>\nL3017: <th rowspan=\"2\">Variação (%)</th>\nL3018: </tr>\nL3019: <tr>\nL3020: <th>2024 (3)</th>\nL3021: <th>2025</th>\nL3022: <th>2024 (3)</th>\nL3023: <th>2025</th>\nL3024: </tr>\nL3069: (5) O total de mortes decorrentes de intervenções policiais no Sergipe inclui, além dos casos em intervenções de policiais civis e militares em serviço, 72 mortes ocorridas em operações conjuntas, e três mortes para as quais não foi possível identificar a corporação.\nL3070: \nL3071: FÓRUM BRASILEIRO DE **SEGURANÇA PÚBLICA**\nL3072: \nL3073: 68\nL3074: \nL3075: ANUÁRIO BRASILEIRO\nL3076: DE SEGURANÇA PÚBLICA - 2026\nL3077: \nL3078: SUMÁRIO ↑\nL3079: # Tabela 09\nL3080: **Proporção de Mortes decorrentes de intervenções policiais em relação às Mortes Violentas Intencionais (1)**\nL3081: \nL3082: *Brasil e Unidades da Federação – 2024-2025*\nL3083: \nL3084: <table id=\"e1\">\nL3085: <thead>\nL3086: <tr>\nL3087: <th rowspan=\"3\">Brasil e Unidades da Federação</th>\nL3088: <th colspan=\"2\">Mortes Violentas Intencionais - MVI</th>\nL3089: <th colspan=\"2\">Mortes Decorrentes de Intervenções Policiais (MDIP) em serviço e fora de serviço</th>\nL3090: <th colspan=\"2\">Proporção de MDIP em relação às MVI</th>\nL3091: </tr>\nL3092: <tr>\nL3093: <th colspan=\"2\">Número Absoluto</th>\nL3094: <th colspan=\"2\">Número Absoluto</th>\nL3095: <th colspan=\"2\">Em percentual (%)</th>\nL3096: </tr>\nL3097: <tr>\nL3098: <th>2024</th>\nL3099: <th>2025</th>\nL3100: <th>2024</th>\nL3101: <th>2025</th>\nL3102: <th>2024</th>\nL3103: <th>2025</th>\nL3104: </tr>\nL6113: | Brasil e Unidades da Federação | Homicídios (incluindo feminicídios): Vítimas Mulheres — Ns. Absolutos 2024 (3) | 2025 | Taxa (2) 2024 | 2025 | Variação (%) | Feminicídios — Ns. Absolutos 2024 (3) | 2025 | Taxa (2) 2024 | 2025 | Variação (%) | Proporção de feminicídios em relação aos homicídios de mulheres — Em percentual (%) 2024 (3) | 2025 |\nL6114: |---|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|---:|\nL6115: | Brasil | 3.728 | 3.539 | 3,4 | 3,2 | -5,5 | 1.504 | 1.571 | 1,4 | 1,4 | 4,0 | 40,3 | 44,4 |\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn482585view1 [wordlim: 200] Crawled: 4 days ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn393310search11\",\"lineno\":null}); Total lines: 9224\nL1892: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL1894: (1) A categoria Mortes Violentas Intencionais (MVI) corresponde à soma das vítimas de homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes decorrentes de intervenções policiais em serviço e fora (em alguns casos, contabilizadas dentro dos homicídios dolosos, conforme notas explicativas). Sendo assim, a categoria MVI representa o total de vítimas de mortes violentas com intencionalidade definida de determinado território.\nL2022: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2023: **(1)** A categoria Mortes Violentas Intencionais (MVI) corresponde à soma das vítimas de homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes decorrentes de intervenções policiais em serviço e fora (em alguns casos, contabilizadas dentro dos homicídios dolosos, conforme notas explicativas). Sendo assim, a categoria MVI representa o total de vítimas de mortes violentas com intencionalidade definida de determinado território.\nL2128: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2175: Fonte: Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2343: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2397: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2445: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2500: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2659: </table>\nL2660: \nL2661: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2662: \nL2663: (1) Por 100 mil habitantes.\nL2713: </table>\nL2714: \nL2715: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL2716: \nL2717: **Notas:**\nL2849: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; Pesquisa Perfil das Instituições de Segurança Pública 2025 (ano-base 2024); Ministério da Justiça e Segurança Pública; Fórum Brasileiro de Segurança Pública.\nL2935: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; Pesquisa Perfil das Instituições de Segurança Pública 2025 (ano-base 2024); Ministério da Justiça e Segurança Pública; Fórum Brasileiro de Segurança Pública.\nL3507: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL3581: **Fonte:** Secretarias Estaduais de Segurança Pública e/ou Defesa Social; Instituto de Segurança Pública/RJ (ISP); Polícia Civil do Estado do Acre; Polícia Civil do Distrito Federal; Polícia Civil do Estado de Goiás; Polícia Civil do Estado do Mato Grosso; Polícia Civil do Estado de Minas Gerais; Polícia Civil do Estado de Roraima; Polícia Militar do Estado de Goiás; Polícia Militar do Estado do Mato Grosso; Polícia Militar do Estado de Minas Gerais; IBGE - Estimativas da população residente no Brasil e Unidades da Federação com data de referência em 1º de julho de cada ano; Fórum Brasileiro de Segurança Pública.\nL3582: (1) A categoria Mortes Violentas Intencionais (MVI) corresponde à soma das vítimas de homicídio doloso, latrocínio, lesão corporal seguida de morte e mortes decorrentes de intervenções policiais em serviço e fora (em alguns casos, contabilizadas dentro dos homicídios dolosos, conforme notas explicativas). Sendo assim, a categoria MVI representa o total de vítimas de mortes violentas com intencionalidade definida de determinado território.\nL3583: \nL3584: ---\nL3585: \nL3586: ANUÁRIO BRASILEIRO DE SEGURANÇA PÚBLICA - 2026\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://planejamento.es.gov.br/media/estadopresente/publicacao/Anu%C3%A1rio%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20%282026%29.pdf?v=1786477540000"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_02da3b0255ed92d0016b0bd376ea7887d19eb1fcc7d89393ba",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+        }
+      },
+      {
+        "id": "rs_02da3b0255ed92d0016b0bd378080087d1923a26b02a90d025",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9N5Gk4gNiX-30dS7dE3-KNYPEB4Pb_JElhatWtuHfnY3nYOGxM0TE0MmwvIXhcKsOp6Mnj9h3TDEV1kP-djUHu3n6dT_PUB3NDIXNQrYR2CBKS74dLaE15h4QP2wJy8CMeeE31D8oEZmYZfzO3IFNsG86edHazTPaMrfF3FwuAI-H7zxLPGavBITtIPyXPrvigGZOgjuOLRIWuKw5JMxxeUN_aKN_BXYks6ptxQNnbZ1-9_lOWqWTcYBYNEv0VRQIQ_3n3969r3MjfzoiutxTuHr8BGn0zAG-Wzjs9MifA4x0sIYgcNMty6LqQIIgWKno2UJWN_eU5aGbIAriOObniFE-1X-Zm5Ws4N8Auaj1G8Vzqbu-T_2YoCRmQBuvg_XAogy9okZ6me-VeOjVawmMQwTolpIu7WaIDnSOI8Il1j-qNqUwaBE5B2QlNMiTdQNbjUmSTaMEFlwVHjpHaZNc5IsbwqSNWo-j-oe61xifHXe-W1yRg7MMhx_TqPZAAZ2QvrJlJyy3yKs5YeoqWw5JYvjY85SIwcZ_HjHT4C1IMaiqrVd54nXu1usw3h7_7umNq6I0XMiO53f7Z9oYgZ3kdzbzuqTCDIM5L7kDbJUjRT933pqsafHvft0ZdelS0URw-0pnHJjbHZC1Pz4X2L9i1quNmIN_DlZOCsg-efqlN2pThswzOgzdLTSpVTqoii8zoPm-37zowtZChBYNBiiwAznuGoHipLkdMtpmx2qzSYPRJZKA6HCsA4MWIRjsNl2oxEq1qNx4-BDNtEAKhoFz6dHMw7kBkdEs3y0UiBuGw_QMMhOt16BcpkhVHVz4JGuJadCC1sAZ85ytk7sHIO_GelfqtW96_CyQw4Q3NmIlVFoeg2UmmQ2st-p9XLnzW-cNSSUkqYyEavnXQhfQTQnunfqU2m0dDzvdlf-2dUKu4B3IomDhUlKHcVy4qbOwYVV9ohroPrlUtQ0UEQkYlsPn_Tw5qlN3D_U1V7WCdGkSd_Vs5aFHJC9J4p6edjYXYuwS1r7OxtVdI8pqa6ua4EnzrTlEeZvuuAeo7M3T5zetFY3b8F32GbJgPeqrRGb7xaTgOeG5n-a6SQT4oOqqey6b7akzghHm9A5drw1EHSfxXIX7gG3-nKypWMqVKzDLCPFy54CEfryNu9KYcEE2TVQIH0E-htaFKKr4u4raVQtOv4ic7n9bYXS4m4Q8sxTNYPUDWxL30iOu5W_CI0ZeRz9FVoNdxhMq4bIGl3l-0SkssPT6BgbtLv7BbyyBGmtEhgCVD4MUNRIoz8kW7jBuRg3wMAG996FOB1VF5tUUkQDIFVPs30T6eayyQ0QMrKxH5fIFFpNw6G279rGcyk4tJ_9_HtdyPKc64Q6liAN5C8jwn3A0rNYlh1sS6LT5iwe33uKVqQOLTP0iXQKFG827HTFWsOTwyBZRrF8PDrNXvAx2l-XvyurXtqFSwnkKNA4rbOtySgd4rRTb8w0sr5m9bhFvq9u9dP_LCicO_wxxMc1eFcoFcAeV-uYmdLB-3ZXflthwNTRj4pFfL-9oaQRE3XkteWs7QYXyTNXRyIzncJ67tsPol6CHq4qdx5UMFFHo7GPKFV6do4UQvaYqdA_KRBngzXole5Xf8R3eAvvs6v2UowWqjdPS4L91Ul2m68KoIlSYTV1ZsLNJMFU4JQqpBP4bavjzPH7fPs02H88FFDO-3o9JY_7TYeSO4pKQ-fDE_XPh8b67ZH4Ipk_Z9_AjwHzQ7Y-wbyHpeoPa6RNmtXtNd64ZaucmtltFJF4mxHGDNtqFMOEmHFsND0RtldieR-1WOzmb2iGrPAd1RJppV3_upMhuaR9IUqltiZa1UZ40wzFe1-Hhh0tqXZt35LreietipzKNuVFbFgIfubJdPS_C8ucL751ibBumI2ZdEUBb4EzUIIVFzbQlQ-qGouuFTHn9b0p4K4_ovGaPGqa6v3mc9t9sPG4CJHcOv-d7NMIIzeDd-HIpS8LFtYBjZxOci6RVmnEM6ATXtQvNSX5zmprzhTFaxy303KxEi-37-ykWGcQA_wHAbRbCWCujnyvebZY-pE8c_3jZUrQwyMVcrT00LeSXmpNbX3t_hqs-YW2CmKU_trGubc9vkb4nPueXAxGidKb-FmrS17QqknJRzaaUlP73e0ZiHKGw1scMTFFes_uU2R01VKJCrMPQodFlLGmKfJWeLnole_McE3s2BZe1yEs0s7c5y0Thj9mRoEOaFR7Xsg03xwybLUB6ek3adrbIO5rlabCzRKchFlD7RE0Mab2s0TY5m3CB9iHoN9Bl_hegQEP8opxNMstxRjEi7J5AZMNJ4q5S7S2cLtrTbu03RSBLCHVe_SAcymA2jD1NE5691Qz5RzYcbab1umBzb-6HfscYIp-oS1sAd5FZBYGCbPocy63DMMcC6GHjxJabbAXP7E9MPU_FMLgg4qyJ6kSgjTCR78vgkumDxsPp3t8OGTeqv7KJ3ROcn3woFzMsOm2BZqokxXsjGjrwrSMno6hc0SK9FyjZG-X5vBRITyCvAZYpVK8rVMNDn41iE3SEvlL8tBsJ45WEC_DyQlcekzSxKw2TTXuD_MR5uF28alsob4aYqLIx6tsTWYqYNKXYNkcnpmZg4oKtQwzq1pNX0TGCkvaEFJ8HypFZ21b2TKRWiS5HVDzZIikwQqfVw3IBSf-1fBO3kllXGq0VMAttVzlcpmCk8q147VwYJkxRxIwGkqLQDn1WFcAF4wg08VRb0iOjg5bSBQ3J30pkbL1ShHh5yU9iSlSB5VBR1ipXeVeiZL8Z8Mc1G-G3flLysdYFGkPmCzhRyYiOcBX3YR6uhPUF80iQdLWJU70J6KXEk2SLlgi8no2UiTVeD1X8oyk8I_eoogYyOIKyrFox_97cdTiG8RvPRFxe_lqXR25A2TSEs4giAzBBkqBaVuUHIXAEleK5dCOqoJpltVrHBvN1euHkb1UTV0GgF4iWlsegPPsDF3Ymk=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn549991view2 [wordlim: 200] Crawled: 2 weeks ago; Content type: application/pdf; Source: find({\"ref_id\":\"turn482585view0\",\"pattern\":\"Mortes Violentas Intencionais - MVI\"}); Total lines: 8269\nL438: | 168 | Gráfico 40 | Percentual de instrumento utilizado nos feminicídios e demais mortes violentas intencionais (MVI) de mulheres - Brasil (2025) |\nL439: | 169 | Gráfico 41 | Percentual do local de ocorrência dos feminicídios e demais mortes violentas intencionais (MVI) de mulheres - Brasil (2025) |\nL440: | 170 | Gráfico 42 | Registros policiais de violência contra mulheres por feminicídio consumado - Brasil (2025) |\nL441: | **177** | **Texto 09** | **Quem mata no Brasil? Masculinidades, violência letal e feminicídios** |\nL6955: ## Gráfico 39\nL6956: \nL6957: **Percentual da relação entre vítima e autor dos feminicídios e demais mortes violentas intencionais (MVI) de mulheres**\nL6958: \nL6959: *Brasil, 2025*\nL6960: \nL6961: <visual_element id=\"e1\">\nL6962: Gráfico de barras horizontais agrupadas, comparando a relação entre vítima e autor em duas categorias:\nL6963: \nL6964: Legenda:\nL6965: - Amarelo-claro: Demais MVI\nL6966: - Verde-acinzentado: Feminicídio\nL6967: \nL6968: Valores por categoria (percentual):\nL6981: Assim como observado nos anos anteriores, os feminicídios continuam apresentando padrão bastante distinto do das demais mortes violentas intencionais de mulheres. A arma branca - categoria que inclui facas, canivetes, objetos perfurocortantes e instrumentos semelhantes - permaneceu sendo o principal instrumento utilizado nos feminicídios em 2025, responsável por 50,8% dos casos registrados. Nas demais mortes violentas intencionais, esse instrumento respondeu por apenas 15,5% das ocorrências.\nL6982: Já as armas de fogo apresentaram comportamento inverso: foram utilizadas em 63,6% das demais mortes violentas intencionais de mulheres, mas em apenas 22,5% dos feminicídios.\nL6993: # Gráfico 40\nL6994: Percentual de instrumento utilizado nos feminicídios e demais mortes violentas intencionais (MVI) de mulheres\nL6995: \nL6996: *Brasil, 2025*\nL6997: <table id=\"e1\">\nL6998: <thead>\nL6999: <tr>\nL7000: <th rowspan=\"2\">Instrumento utilizado</th>\nL7001: <th colspan=\"2\">Percentual (%)</th>\nL7002: </tr>\nL7003: <tr>\nL7004: <th>Feminicídio</th>\nL7005: <th>Demais MVI</th>\nL7006: </tr>\nL7007: </thead>\nL7008: <tbody>\nL7009: <tr>\nL7010: <td>Arma branca</td>\nL7011: <td>50,8</td>\nL7012: <td>15,5</td>\nL7013: </tr>\nL7014: <tr>\nL7015: <td>Arma de fogo</td>\nL7016: <td>22,5</td>\nL7017: <td>63,6</td>\nL7018: </tr>\nL7019: <tr>\nL7020: <td>Outro</td>\nL7021: <td>13,5</td>\nL7022: <td>13,7</td>\nL7023: </tr>\nL7024: <tr>\nL7025: <td>Agressão</td>\nL7026: <td>10,7</td>\nL7027: <td>5,7</td>\nL7028: </tr>\nL7029: <tr>\nL7030: <td>Objeto contundente</td>\nL7031: <td>2,5</td>\nL7032: <td>1,4</td>\nL7033: </tr>\nL7034: </tbody>\nL7035: </table>\nL7043: # Local do crime\nL7044: \nL7045: Em 2025, quase dois terços dos feminicídios registrados no Brasil ocorreram dentro da residência da vítima ou do autor. O ambiente doméstico concentrou 62,5% dos casos, mais que o dobro do observado para as demais mortes violentas intencionais de mulheres, nas quais a residência respondeu por 29,4% das ocorrências.\nL7046: O padrão se inverte quando observada a via pública. Enquanto 42,6% das demais mortes violentas intencionais ocorreram em ruas, avenidas e espaços públicos, apenas 19,7% dos feminicídios ocorreram nesses locais.\nL7047: As diferenças aparecem também em outros ambientes. Feminicídios apresentaram participação relativamente maior em sítios e fazendas (2,5% contra 1,5%), enquanto as demais mortes violentas intencionais registraram maior concentração em estabelecimentos comerciais, unidades de saúde e áreas naturais ou locais ermos.\nL7064: ## Gráfico 41\nL7065: **Percentual do local de ocorrência dos feminicídios e demais mortes violentas intencionais (MVI) de mulheres**\nL7066: \nL7067: Brasil, 2025\nL7068: \nL7069: <visual_element id=\"e1\">\nL7070: Gráfico de barras horizontais comparando o percentual dos locais de ocorrência de feminicídios e demais mortes violentas intencionais (MVI) de mulheres, no Brasil, em 2025.\nL7071: \nL7072: **Legenda:**\nL7073: - Verde-acinzentado: Feminicídio.\nL7074: - Amarelo-claro: Demais MVI.\nL7075: \nL7076: **Valores por local de ocorrência (em %):**\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_02da3b0255ed92d0016b0bd379b9fc87d196a2bdb38e707289",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "Tabela 09",
+          "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+        }
+      },
+      {
+        "id": "rs_02da3b0255ed92d0016b0bd37aeebc87d1bf1174baf8955514",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Checking table data**\n\nI need to verify why there's no row for Brasil in Table 09. To do this, I'll focus on opening the area near where the table body starts, which is around line 3084. I should specifically look around lines 3097 to 3110 to get more context. I wonder if there’s a formatting issue or maybe the data just wasn’t included. Let's figure it out!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9N8dRzSCARvxm2NkJ3rtyum-Ob8dL6xZ9cLsAM3K-iIps64jboQZ3QccBqODe51J5YB04xX98YkYqobvKI60gpw66bQfNk26y2v_eTe5pFYn-sjJFMi5vUCa7RZt_aoaRsbtW7kurjiQfA9QX3lkv0TY0Xp-qsAABpOxsqly3QMbxw1xwti39JwMrykHc6_8eFhnxeuKxxQkbZ5rp3RLFmwOy2KYZw2vWQqnxx5Q0hnhEN1k1jeKUWmQs5_YUbEPKml6PMSEcdUOLentWP9UMBYU6IxFqJuhkxakE9rskaL34KrM2G3uRW01eW53VwC6fRlvsyMfle-vdcNGdAH7ar8vwW2fu1xBrjCZ5MGRGxAy1PFqeK34eYabiVnteTQvA6Ap2xIIvl35CVInb5OjUZ67WqlSqmB07ZKF33hahgIKp6aio-QYdewItZrfaEBfPzUDawSop0Hxr7oGWTjf7lsObCg7SGxpePjeHFsUA2IMljR4lYn8p_JHeyLwvErSy5tnjJN-xI5mt8YVezCXpVh-UekvoYVUCUPtnTRDagHBbXkvQrta8OoOoQDwZNrxLBveBkrXgs_LJFz7hRKNRifzKhXKSKGEcJImTKsCzYmjQPBd1DvfEfd3dUKHTzlqFb2jqO328-8KgIZEUgKpIyFWEItn0s6s35SV5gZ3LjDqeFM2zdERkdaoNa7bqcoNjbhmsn88uDUjxA_BWsE1HgXRi00h-Z2gZYz-8UjkxtZmaLXP5FucyfOsp02U7wikmVF8yoG6yDdOfjWT0aKYu45-IFQamtpoDYcnSZX_mAwUPusJ5DilR6Rk0-r5sZGZLiOOxTmp38xiymIvJJBrUDTxijWA0ZJdESWg5tCwYnA0OoVU_mf-oCeZtRAnHbfS8oNdipNwOhrQ73D9EZdbwB71yfM8JVqPo-ojGNUw6rRIt3iDJK31qJd-SJLQZU24zRjGh8gSVxH1Jo5aTdeUASuKsZ7WKk6JCVGRpxJxNSPlJwoIK_9D583H9EX3wpM-MB_oGyblvwtEVfjATiZlFZyrzDT5sAviVl-e3yBooab31ikmnPyxYA8gh08AZtrKThW2lNaWy5BX5FTjQJANMeuslYrsMZyVvbfK7asJlL-eSuR_rGHQ8qbMPZX9VVkmyX5dHUVfleuftCBOa5cay1kgVneIdWB8Lp8dOUYz1UiIaFr9hRpkw7xLtQFkfwcXllNNwSm2y3R5Z6C8NsSNFNeVvqke7zGcfe7FchvImJlWH73Ay4CTMoZdRqFwa-gzV1sRBs_lUUWrCrLOZPQM5ZqwLgL3WhWxWtWEMTi66aKVdF7_67TmIAsL8kVaIVCYdTxHtgVU5VI_D2S8sCbMGcjtYWnXdoxHTCZ_4mD_9j4n2NXahdf3ClfO7W2wIqq_oo5TuOf4rGZh5nKjitkgkgM_c-JhodF2V8X5C4sAoNV-BiinCy0nAehLk2OivgGLE4bhZiE-QfC2PWHiocEaM2gRB1xA7Wk2zH8z-hn4truDlfXhdiPyc0Vhmba5zDEykI1PX-yeN-mvyzUJ34itMohbs1xA1bbbPjkLWSOALJEK3OgXshBAlWcTj15rtjdycTHgFPz6Csv9XFIN6hw5vEU-wqpXQ9eADEbsx89hWkSji1fWSKN6SaN60dZ7McCj0nLnsY-ScqWss-AH36G8Npqlke3K4Mz7bg6u14efP4INYKhwzemzZ9xZTW576RiR8MffCCdV3r0sXXTzGLnIVUXNonRKBzxC_UwLnoBhvMCRp1ugzSmeAdq-IJJHY8NePQYu5AqnedDHDkHGIHIEpBGs6cZHM97m0ZogyqOqDDMDI5VzsBpiuSHexZvv9HgIZrKsoKfpVDQozE6CJCAxb4kbndQreGHxb7QIr5hErITN7PpON2wNFUGp-zlPLeuuw__x2uU1u0ZM7JoDShNt9de6VnPalcjUbcybzdsEHcGUumDyLiR5-vhT0byBZNSXc-tthF7MqRYOaq7YKWLXpe5mYLIiZ8uhWGlHgNr9GBWm2XoQw0b4nB6hocmVUAKKPxMPHiwchmyc6PGl0c0vaQyDTU6lrX_VgOwYpsP-Yi-ZuH7YlwbWg4Vo0c1e2bGYlWmzda5G2E4jEF_Cr6hPSNrIkU1S_RaoBvHIL9l7mQmqLE0SBYLqMewJ315d0Gu_jb-KmVcCWOwJcBkRPbk-fyJiYkJraCtkK3s6mSkzx8sqQiGppNwJrHHU2JDs6efzXWn4S69n7PCHxrn0rbHZ4d3xkm-Jyiim3Ain8phbwv1z7i4A6cTemkD3kdewH1iAe6W.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn601188view3 [wordlim: 200] Crawled: 2 weeks ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn482585view0\",\"lineno\":3110}); Total lines: 8269\nL3085: <thead>\nL3086: <tr>\nL3087: <th rowspan=\"3\">Brasil e Unidades da Federação</th>\nL3088: <th colspan=\"2\">Mortes Violentas Intencionais - MVI</th>\nL3089: <th colspan=\"2\">Mortes Decorrentes de Intervenções Policiais (MDIP) em serviço e fora de serviço</th>\nL3090: <th colspan=\"2\">Proporção de MDIP em relação às MVI</th>\nL3091: </tr>\nL3092: <tr>\nL3093: <th colspan=\"2\">Número Absoluto</th>\nL3094: <th colspan=\"2\">Número Absoluto</th>\nL3095: <th colspan=\"2\">Em percentual (%)</th>\nL3096: </tr>\nL3097: <tr>\nL3098: <th>2024</th>\nL3099: <th>2025</th>\nL3100: <th>2024</th>\nL3101: <th>2025</th>\nL3102: <th>2024</th>\nL3103: <th>2025</th>\nL3104: </tr>\nL3105: </thead>\nL3106: <tbody>\nL3107: <tr>\nL3108: <td><strong>Brasil</strong></td>\nL3109: <td><strong>44.220</strong></td>\nL3110: <td><strong>40.775</strong></td>\nL3111: <td><strong>6.237</strong></td>\nL3112: <td><strong>6.602</strong></td>\nL3113: <td><strong>14,1</strong></td>\nL3114: <td><strong>16,2</strong></td>\nL3115: </tr>\nL3116: <tr><td>Acre</td><td>179</td><td>191</td><td>10</td><td>9</td><td>5,6</td><td>4,7</td></tr>\nL3117: <tr><td>Alagoas</td><td>1.141</td><td>1.066</td><td>75</td><td>116</td><td>6,6</td><td>10,9</td></tr>\nL3118: <tr><td>Amapá</td><td>363</td><td>343</td><td>137</td><td>138</td><td>37,7</td><td>40,2</td></tr>\nL3119: <tr><td>Amazonas</td><td>1.173</td><td>799</td><td>43</td><td>40</td><td>3,7</td><td>5,0</td></tr>\nL3120: <tr><td>Bahia</td><td>6.047</td><td>5.473</td><td>1.556</td><td>1.570</td><td>25,7</td><td>28,7</td></tr>\nL3121: <tr><td>Ceará</td><td>3.467</td><td>3.220</td><td>189</td><td>197</td><td>5,5</td><td>6,1</td></tr>\nL3122: <tr><td>Distrito Federal</td><td>270</td><td>287</td><td>15</td><td>14</td><td>5,6</td><td>4,9</td></tr>\nL3123: <tr><td>Espírito Santo</td><td>984</td><td>907</td><td>78</td><td>73</td><td>7,9</td><td>8,0</td></tr>\nL3124: <tr><td>Goiás</td><td>1.386</td><td>1.222</td><td>373</td><td>362</td><td>26,9</td><td>29,6</td></tr>\nL3125: <tr><td>Maranhão</td><td>2.126</td><td>2.082</td><td>76</td><td>140</td><td>3,6</td><td>6,7</td></tr>\nL3126: <tr><td>Mato Grosso</td><td>1.142</td><td>890</td><td>214</td><td>142</td><td>18,7</td><td>16,0</td></tr>\n",
+            "title": "ANUÁRIO BRASILEIRO",
+            "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_02da3b0255ed92d0016b0bd37c721887d18adb9395a93dabea",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf"
+        }
+      },
+      {
+        "id": "rs_02da3b0255ed92d0016b0bd37ccbdc87d1ad75bf1173106663",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Looking at police intervention statistics**\n\nIn 2025, Brazil recorded 40,775 Military Police Interventions (MVI) and 6,602 fatalities from police actions, which include both in-service and off-duty incidents. I plan to reference the \"Anuário Brasileiro de Segurança Pública 2026\" for these statistics, specifically Table 09, along with an Agency Brasil report that provides additional context. I’ll ensure to keep my word count under 200, so the information remains concise and clear."
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9OC3yz7FXYchS80VMkEikKCWGbFnVvvsprtwfEWu_1g3DupZpnpEFZ-mLW0-ikFq2HGRP0vJwv9HBAK4kRqBgrX5B5ng9OHrtvtWST-MyzAZCoMPNaSgF3DrGPsLlOFZ21ln8d3rSmdtA4c0N1kpsugh3AXi0pqofNWMEZbYWGdvYoLy7Bzzcg9ivHXd9y0Vs1zMlqOXagy2tPDP3-_Yf76HpjkEQzlH80wJ22B7GwUTBGmNEF3k0tLNn6MZdgztc8-c_AetHDMZyVGC_F_VkyDDwPcO-QvBzXy6lV0P8mkMGbAH0zygQXN-52it-1K8KGHiC1YNC_4e45GZKwZRNa704YqY6BpOd4akomo1yu8VTWl707pMeKZ2lHckaHVycdJgHx_3gBpWBXXXE646r6x_U1tNZIclBp4R_tcTIyPrmtJAB9OAdG9xhMeQcXmQOr3mo07LFNd3Du2ZoxuGYcN54z9emVvI1QP0Ug-re_bpsGQmfifu4dgdZKlkNamT3nRkW8_u6ZE07GrjshoLBqkzGw1OYRUJb1s-bz7_2Gza5_T1sRMH8aKzMFbxAUjQtD-20I86gc8_A0jDbEe5PW9fGTJrnYqpYCzmZyd3Z2e2HkFoolog8ppuAUIqDXZ5-suC-JWw6UBN3ZWHB6TeUHktBoG32PqSKtMcjOPz6eMBUUioRsbTLFap4toSBCJCOM-pqDEhr8cKWwohH-9MMUBWTYRqOr5-56LEvQjjmLd9Tsi3fq2KG6ZXuhrsZQK-FjnKzNhueKfIINg7md0XftQe8apx4WB78UAkxAE0oWEOF2IOnWCTYMcygzSq6L23c7UFf8_5Ai3oM8ujza7iKrYfULhXvWvn10Y2-WBZLZdek745Rrdcbw29yaXGnJiSivygioYzZGsadwXTKsv6_l23gQjmxfMzokEsThH43gSx7swiRXCeAOCcEiLL2qaHAaoYa3JrYyvIR-AxEATwsBB4mlxwPRefosnN4QgbtDB8n-8Pr5x5br5uQCDfC1QCFD_akGvBXtRhPcgYAT7iFKHpU63kfFJ7tTWeX059i4GVzR1v8zI67rwLLFKNS_rDpOv5UE_yvtn2KuKhd5htUIuVkonCwpzg_-fkb7cMvlBsJD3_SielKB5LV3mEPwhg2fWELNiw3CR025gVBoQNsccwFAVnCC0C_M8czbLPXbTjaIl2U42AYW5bYtQfXtIaySzhr-fQp01Xcx3a_cx5KsTzEHGiuEnyuhXxv01HD15FnfAOjYxUbx8apHKj_szfJsMG294FK9j96F5BLrfyc2JNllkhjAQq7A00f5EfI607e4NBWyReD-GutwIvKSObwusPO-vbftD4qUtNF_nGErYXE7ocp9nqB_g9dDE7HgieIc2IgLbUAS100BVbH_Cu16ct8GcryzrDZGAssYx-orBF7ZrHgR2UmR5EZIySLOS93XElDvs5EOPteWJWgSooLCwx12zkI6QSfwG1AsnM8dcNyOlwxc3idtfHJTieI8dxx1mpqOU1lffdh4gH5Cbc5qx2cn7oH1NEgDuDIKXQvQcfrwtTh5b-5IVk6WgZfZ04k3GZQBSuNqUhbEzOvteSnSxp9POJxv5nQe38gcxWwc4Whu9-lHHAiDxPxMydEmbPiFQfmzgdVBnDYdN_9q7PxYxoL02V9tEiCUB6fX_g7_m8Tcqvbmb9s5Fgq0YVG73WMmWDD04FY5NduK1nJlcrXh8vKoSUa8SY02C-6HRS0BnshBxMWy1e56E7WBBeWN_pNWQ0X9mUJAo_I7L5_vwlSMcXy-l1AfmiqFpuueWoIBfLtRQPcTLX8mWsM_r32Kye8-iwFH_p4dUusryqVrQQp_vpcL5rdYTYZwAcMPt8QlJ7bv4xe36dMOTFn73K-sxFc6N_thdI5a8YeLEVVniJWdfjcFCfVLuaj9V2XL1LxaJ4AimrDHj5hXytAvr0pR9CIiZpLqWg5Tsslih6MwETsF1SymDLow99xwIfrQW7dsRrXteyI0X6UlegRqlFuIIAAQ2uYLvElUZxaQ2dIC1qwcdrPGJl-5KzIL7D4PDIUS3caRVG5PVBRsNeQPD39Nb0RBU0-HV-kChWsY3VUv1HOUVZFxJyGNq110vJZwFi5USQZbRt8uW0g27UzEh_CsRxqz7ZvIfBZYBKLPNRZYzhNy3XsJqWf25mLllNTaOgz_lCCPO63CpHFDg3H-AGYGFQdUPBdtCgdkXHBqKZ7ctIVtuxFrCvA0UBE4izXZ63lcDtodvx5GWL4DOURD-1JasyoDBoueRDaSfV2HIQnWKBsYJfxhod830tZCIKV0ZAdGWgTf6ZS-HBJffJwDcwMFoOsDCopoJc_6UjhtOsO9XAxfnKCIGIvto4hoKu8Rmdqj_CWvbIkJpUCIE9o5sCmhTh2HTdjYtWyRkzvxNh9u-9ccXaAT-n2YRy8WeVJWebQLNpE05mfEn7t-CUC-gkVMk6iw0mlqsXZF-IBlZq2JZYdap8-pC5TdOiNKnVy9JAEMzRRB573UIai0wED1zUea4snrFkDdMSvEVfGL-fOtw7DgixSDPWOpR_2MojKpYDzCRakFjiwxTqy52vHJZlC06srUTRC1OT4ny79AmwUMYeoaMuWy-7sLQvMLna-Fmy_-abXoSKMHfeweIH0ww69wW9prnuqVnX5DIWtm4UpyLpC7IjVCTVfzADwjpILLXHOCoLlTOaTpuIwiu17i5tTkmT5dfLUknETstNqLo5bD3zJsCvo7U40duJPmYRb8GU2H1ODY8NncDbr7c0Bo9dOsHPA5Cjsy_SQ7OGHy0A_0PiNhBhn7_pRfc5Bwv1iUEfNP9MGLYPDdFmmVUZ-JqhPrVozAvX2RMowzxgp46AF226djsohFjJpJ0pUxeNrUUK49ckwkI8yifdTIf5yvdroVqbCd1nFVx54BhXEsa4Di5WRpMVVWout6q0U_9Ln7APnWa3HAAtvxsOcirdvCOWtXCEpjPaXht_Kw0XWXxb28fPQ6c9G5TfR-9Zb2J6EnfAY-sOC83i3LkY48R3fDJA2lBcAj57TyXuaa7Ku7dZYMu5A5t30O7EETwIj6CsoLWn2aL81VuejHeSTCY4100BqeACjbd_2PwqFriYJGeyj_eBNiAwk_lmhl0XxP7Y9Bk0QB4_6N0dZDa0QlzsCTIewIHiMqEum-c2THeANS0pqnPB7QB7iFGO6LzxcaT8-rGptoSg0DqcfqvvL6KirOXgHhNT6R_0cgUuJJQ_ci90bA8a2u0cGf2jNYe8cDCWZzlXbtxHojaoWKCM4QnTyml2xPVd8EYTQFoSgYx2w0G937ceDA4FrPYZmfVbNRG2bWdBLBESERx0RxIRwc52SgxUuXdlzzHrbwz0EA4V3sdrSVZSIipOODUk9dq7JOliCZuJzFiLZdAH-ZiHvopPwHzEwNZPCNf5zL7RMmNyBW4hiaPvL_Kez_nqVPXdVxOIwbS3S7HeJ2yQAkUPA2v63gF3BaHP7zz0XnTKAa7AVUPSrvUSLjkvMP-1IXgYPFC_3iHbg4p8H6fUKZ_mZwknj-l8yJlEe5PTcCLCxKt2p9KtfJB2EwO6kXfsjwbB2UorMtZfICxelT0OFWDPihNk8V1rYg4lURJnI9so0GlT9EDYn5rilOe5ptLsgpCCHyxcAG6eLiklU2H7jC64ECVnPQmv16FWsjjGh9l2K4dhEkJlRt7l3MzmvXlTcww4G9lxNwLFoocySMkLtzO5NurR3pFfBeZOZxLTiJ6rFYRlQgS91bZAVU9sBHIxe9QDEwXkCPCSIP_FiZEzoJunmaEpfbdsbT7NUMKM07MI1e83ncSGjU3bcJXfb-gFTaDFCYxaRXbwWoFM1xXrLN-t20S-bVsALQY7lBGkwEOCK_msdy5wSLb7UpglUho78KO8eVV6QfN0zMX2X60NjnQWBsxtmvV2U4Dpkmpfu7B3gWwJgRcfFLsie_QCu9YJED4oaxSO50oaneyDF0Nh3Z-x3DXDS5YntkQnUNH5Cl3oS-m5OxlzhzcuN_paNGhiZv6kME_TW-gYl_tA3_5Vuh6rb6cMEHfV1LnOqdn8VvrISsWoKE1QO8wksviPcq6LiccWZq5qS_3CMVaOLqtU7woCN0T8mPfhw5_n41lGVYJldKV2ADy0P35aPZFRJB5kRrXFaW6leut8OVwJGLdojvJ82vo9zKGpvIjguNLd1Kskx7-JgbD3s1eGcySR6V2ZZSBmaKOV_Umyp2jikBX1N6GOLeEQCv6YSzoODal_65cCuTp4vOe86VumGXXeeWfapk8qzu46_eFxOPpKARBq8tP3VMq1h3mlLOd5POc90C9pAn2ARI5_iRhnRX9ms7LYe5__xkET90zxMl3eF_99duLoYv-di_1YxweEklOnLq38Yz842knoHbeSBQgjztwbcQJkMMssRDK2k_9N1Hwn38xSEBI58pI22Ot9M7sebOQ8fgWxjwkkZikUR25CMuEjg0G0NHO0hgF3HUzvvU5YrpXqn9JFq287o5GUAEa6tkL-u3NC14hDCkt3FaqV8BIZzYnexgddtsGnp3XVRr83fLspliRNzgAfzQi3gxAaijRNgrv7evOKZgQ848HLcb3XRqG98gseFPwkDaJ1vg_j-rSSBGM9WQULcuk-UP3mkZRfBdPtGoxxas27L5CIjHtGPifP_fXccWijPSniF1wl0ZJMV1bi9HciIKla94CKejZSo2jHibbhYVxiecErPi2-nwtHPmohICL0BZ164Xtmm1f7FHdAB3M5Hfhp2r_8fsdkkfvrnBQHo5BWuth4ihhfeQPGxqeJk3mEIQ0lITnu766gRXpWlmryvZyp9mhjpqTTifED8cuIkSy8g9OGc_ZbsJwLq_I_z8jGepfuf6KBOiKqR3iyagRxBURCwOuLXzCaLpjPdoGYYybN2QN6GkGiXyckUQxP0LCSD0QYLJ3505I70PoroEJFJn23jJiOz-wJ8koVUfyFyD6SRFneOdye0TTn9SmtafHdKTyQZcSf9j5QzfpwR8g2BWS67yX-QEamXPWFzYxrJZhvPYLMAsRzf82wtla3t2t9sj2tO16PWSKU22J-uNoR6uzaJBwvLxONwY3Rf7VmsKzK0gCxQ0qBApHSwO6Ne32eCm7fasy2IKx0cre-kbHyRJq6iehB64OEKuYRfz6Qxlh1J9yAKl-SIY2ApLSHotdaxnXO3Hy6pl874rvSvY5gNjRJ8CPKatIZpzT5bs8lkOyi6fa8uyqhi3lVxByS9NCnyTUErYH6Wvzl7A49akbZnYghKfLv_n9Kcd0wqCns0HehbIG-UivjoGtOLrZvwKdxk2GPvBGYbTr6-ZKPtZCtPmQTt42fa7MIb8-XDCFM7RqTZ5OLkgPGvMtZwiOqcFWAeMHIxVEYU81f7Xy0bu4FSe60SUABB17a6dp9ZBygpMs1g6XaC6Eh61zsIEx_tVmGUGe9j9AOyr_n_tXXcf9TdTmNd3gCHDvPK1eIxHWC43Ajt1K.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_ndj0klmfhai",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Em **2025**, o Brasil registrou:\n\n- **Mortes Violentas Intencionais (MVI): 40.775** ([img1.wsimg.com](https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf))  \n- **Mortes decorrentes de intervenções policiais (MDIP, em serviço e fora): 6.602** ([img1.wsimg.com](https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf))  \n\nEsses totais constam no **Anuário Brasileiro de Segurança Pública 2026** (tabela “Proporção de MDIP em relação às MVI – Brasil e UFs, 2024–2025”), publicado pelo **Fórum Brasileiro de Segurança Pública**. ([img1.wsimg.com](https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf))\n\nFontes (links):\n```text\nAnuário Brasileiro de Segurança Pública 2026 (PDF – FBSP):\nhttps://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf\n\nAgência Brasil (matéria sobre os dados de 2025):\nhttps://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/mortes-violentas-caem-82-no-pais-em-2025-feminicidios-aumentam-4\n``` ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/mortes-violentas-caem-82-no-pais-em-2025-feminicidios-aumentam-4?utm_source=openai))",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://img1.wsimg.com/blobby/go/ba03c51c-1e7c-44ed-9bd1-fba715830295/Anuario%20Brasileiro%20de%20Seguran%C3%A7a%20P%C3%BAblica%20-2026.pdf",
+                "title": "ANUÁRIO BRASILEIRO",
+                "start_index": 84,
+                "end_index": 243
+              },
+              {
+                "type": "url_citation",
+                "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-07/mortes-violentas-caem-82-no-pais-em-2025-feminicidios-aumentam-4?utm_source=openai",
+                "title": "Mortes violentas caem 8,2% no país em 2025; feminicídios aumentam 4% | Agência Brasil",
+                "start_index": 1267,
+                "end_index": 1445
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 21491,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1360,
+      "output_tokens_details": {
+        "reasoning_tokens": 1008
+      },
+      "total_tokens": 22851,
+      "cost": 0.09100445,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.09100445,
+        "upstream_inference_input_cost": 0.03196445,
+        "upstream_inference_output_cost": 0.01904
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:25:56.121431+00:00"
+}

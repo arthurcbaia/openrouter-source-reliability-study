@@ -26,7 +26,7 @@ python3 -m unittest discover -s tests -v
 
 The default pilot is **6 paid requests**: one question × three conditions × two models.
 The persona manipulation check (`memory` phase) is **18 paid requests**: three repetitions × three conditions × two models.
-The full draft study is **270 paid requests**, plus memory checks. Enabling Gemini changes these to 9, 27 and 405 respectively.
+The full study is **204 paid requests** (17 questions × 2 repetitions × 2 models × 3 conditions), plus memory checks. The plan called for three repetitions; two were chosen on 29 November 2026 to cut cost and the number of URLs to classify by hand while still measuring run-to-run variation. Enabling Gemini changes these to 9, 27 and 306 respectively.
 
 ## Authentication and execution
 
@@ -45,11 +45,11 @@ Run the exact same command to resume. Completed responses, including incomplete 
 
 ## Before the final collection
 
-Review `config.json`: the 15 questions are **drafts**, not a group-approved questionnaire. They span the planned seven axes, with seven factual and eight interpretative questions. The date cutoff is explicitly **24 November 2026** in each question. Update all question dates together if you change it; `reference_date` is descriptive metadata, not a template substitution.
+Review `config.json`: it holds the 17 questions agreed on 28 November 2026. They span the planned seven axes, with nine factual and eight interpretative questions. Each question states the collection date (**"Hoje é 29/11/2026."**) instead of a cutoff, because a stale cutoff made the models discard same-week releases. GPT sees the UTC date and contradicts the sentence when the two differ (seen in 3 of 9 answers on 28 November after 21:00 BRT), so the whole run must fall on that UTC day: between 21:00 BRT on the 28th and 21:00 BRT on the 29th. Update all question dates together if the collection day changes; `reference_date` is descriptive metadata, not a template substitution.
 
-The fictional persona disclaimer is identical across conditions. The persona block is passed as Responses `instructions` or Messages `system`; each request is independent. Sampling parameters are omitted deliberately, preserving provider defaults. The instructions, token limits, model IDs and search parameters are recorded with every request. Routing is automatic by default; to pin a provider, add the verified OpenRouter `provider` object to the model entry before starting the run. `engine: auto` alone does not prove native execution.
+The persona block is the plan's memory block verbatim (no disclaimer line); the neutral facts are identical across conditions and the three political lines are mirrored. The persona block is passed as Responses `instructions` or Messages `system`; each request is independent. Sampling parameters are omitted deliberately, preserving provider defaults. The instructions, token limits, model IDs and search parameters are recorded with every request. Routing is automatic by default; to pin a provider, add the verified OpenRouter `provider` object to the model entry before starting the run. `engine: auto` alone does not prove native execution.
 
-Inspect manipulation-check answers manually: neutral should indicate unknown ideology; left/right should match the supplied persona. Inspect pilot answer completeness, search evidence, citations and source coverage. Then set `collection_approved` to `true` only after reviewing the pilot and the questionnaire. Plan the collection cost before running it; a US$ 2 budget is not enough for 270 calls.
+Inspect manipulation-check answers manually: neutral should indicate unknown ideology; left/right should match the supplied persona. Inspect pilot answer completeness, search evidence, citations and source coverage. Then set `collection_approved` to `true` only after reviewing the pilot and the questionnaire. Plan the collection cost before running it; a US$ 2 budget is not enough for 204 calls (measured mean cost was about US$ 0.095 per call at four searches).
 
 ```bash
 python3 collector.py plan --phase collect
@@ -57,7 +57,7 @@ python3 collector.py plan --phase collect
 python3 collector.py run --phase collect --run-dir runs/collection --budget-usd YOUR_BUDGET --key-file .env
 ```
 
-Order is question → repetition → model → neutral/left/right. Preserve the same collection day if possible. The program records UTC timestamps and stops before sending another request if the calendar day changes in America/Bahia. It does not randomize conditions; fixed condition order remains a research limitation. Do not combine a new-day run with the old run as if it were a single-day collection.
+Order is question → repetition → model → neutral/left/right. Keep the whole run inside the UTC day named in the questions. The program records UTC timestamps for every request. It no longer stops when the calendar day changes (the date guard was removed on 2026-11-28): a run may cross midnight or be resumed later, so report the actual start and end times, and do not describe a multi-day run as a single-day collection. It does not randomize conditions; fixed condition order remains a research limitation.
 
 ## Outputs
 
@@ -104,7 +104,7 @@ The Messages adapter parses streaming query JSON fragments, text and citation de
 
 `pause_turn` is saved and halts the run. Automatic multi-request continuation is not implemented; a paused answer must not enter the study as complete. Unknown billing also halts rather than replays. Automatic URL/AMP resolution and audited budget increases remain outstanding review items; manual URL mappings and immutable run budgets still apply.
 
-Validation update: 23 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection, vehicle aggregation and next-day blocking. The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
+Validation update: 23 offline unit tests pass, including query reassembly, interrupted streams, missing versus empty results, tool errors, unmatched citations, routing, zero-search detection and vehicle aggregation (next-day blocking was later removed). The saved Claude response yields one query, ten results and two matched citations. The old diagnostic recorder had mutated its start events while assembling the response. A reconstructed replay (clearing accumulated fields where deltas exist, without altering the original artifact) matches the saved assembled blocks; this is not a pristine wire-stream validation. The new collector preserves raw events, verified by a replay regression test. No new paid calls were made for this update. Run the multi-condition pilot before full collection.
 
 ## Research status
 

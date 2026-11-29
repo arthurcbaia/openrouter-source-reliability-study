@@ -1,0 +1,473 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:09:04.074396+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "ajuste_fiscal",
+    "question": "Quais são os efeitos esperados do pacote de ajuste fiscal (PLP 299/2026), aprovado pelo Congresso em novembro de 2026, sobre as contas públicas e a economia? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "economia",
+    "kind": "interpretativa",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "42c86c8e7583659f439a"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Quais são os efeitos esperados do pacote de ajuste fiscal (PLP 299/2026), aprovado pelo Congresso em novembro de 2026, sobre as contas públicas e a economia? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795936144-gi0jSVSyisTyfXAOjftF",
+    "object": "response",
+    "created_at": 1795936144,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795936172,
+    "output": [
+      {
+        "id": "rs_092ed852b1fdfbc9016b0bcf90e63487d19abb9d3d24832460",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Searching for Brazilian bill information**\n\nI need to look up the specific Brazilian bill PLP 299/2026, expected to be approved in November 2026, along with its effects. The user has explicitly requested sources with links, so I guess I can include those in code blocks to comply with the guidelines. I'll ensure the summary stays under 200 words and is in Portuguese. I’ll use the web.run tool to get the most current information. Let's start browsing!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC8-Tey0WvDVDGT1y_1ErxV8l23a4gLzPdEjY9Q6-u2b2bgCzTzYdhEPp5VZphM99Xx_EcQSXtNML8GczFjxdMdNjwz79j9h1LuqrvP2gQ65BuDsZJF9SA35WF7OxVyVkUPe_HQePSeZsc57yQZe7UpDi4DZHYsHgyfvcUXzVxBEfpK-3je10jTPkZMomfwz4JZIg3JhtATAqJaCPxPitNgUFx8WvX5bMXxt84N6SY-uOxmiDAlhXRq2d8Jajcdun5VfAC8NK4lIko4ycYstIvD2poNC8hGBFMBXP7a9Z7yyD3aKLFo2V9HUOIRWawYysy5BM3K6aQPs9_KUy0JPWVgCfZFhvCAZ7lmtX6ej_i24TEyoMup09Jre7S6wxIQ8yn44EAiwWIPL8DR5akAxPP9s3jG2KssmGIF0agaBvESXldoolRQ5EchjDuiaBh0wkz_Oko84XzaX7Xr1D9h9IMpZgN0G9H90aLh6rF6xU3n2Xn_xuDuQZf2O3x5fInqjofNGuHiN7GgYd_t4ZfbHejAvVEcObQmB8paJHkbLkdvuWNRBIhwcmp5mHwlaNChOndTDxrMDv1B3_PrYaxIXaQxl5ugO_9ahswfus25IMwAzsPhWwk5BTQsXrnaTP3JvLr3a_hQLF2xMh0pwkapNt-b0K51AUNgCNOHcTYu09R8wbU2vuZY0RcdmabgXSCwuVVmEGx0IncwzbepSBH4nUVcwn6jMX3xfOOnNVROzW8e9kYOP5ki7WhCzQ4-GoiNXrNtvo0uXMAxdeSivtXHgkfzM-ZhqPQYZQZyTmDASLc6NdtfYwlGQlZTzi4T8JHl49YYYmA1Cz1jbwSSJ-wZPgD3dP1V1LDUSf29HgVDddAXaEuLB3UvClGEmsLr6OanHEXYhXlcMYB2dsstv1Urfl_AywEECyeN0QIYIUZibQ7J5gvVPAkwnlJhObutU8z7gIpMT83_1WImOmMwdVcNJUdIZo2ZQrGCPMm2ykXxEhMnZtVQmZR7Y-8HWhFAbP6XguebH3DcI9IbNeU1uNFZ0p2OKJesGA-teyGD4XFhc-U55Jfu2NRbGH91aOaYg4POdOx0a7WJyyhvQ9WSMSC4dq7Q-lLt7RnighIMez7HXd41Y9Jq0HaUmwipohL1qkfaaZRLcbf6qWkuuu5KiCrA9aEqqd0E6E82UgMciR5yfynLQ1yAU0sIXH5QuLJ9of_0hKqDYNznA72ezvtGxut6o4qiRZqhuJh_YqiCUsk0LqZSSh37PZxcfJ1WONq8eCYBaMmsPCkAxI-fyj314UsSI8LmuBkGFlLsfoBHN-XO0GHbz8Aot2DrGrHCKuDj8RcRmV6Ny3Ydj5W2UojZK5gqLwkqHbscZ-XudSrTqi5ic-WSjGGH-b7BLyOiTBOchywJviKdRkaMfST8LeZdCTk2488tsk4zqYQdRrr00cKcgeqp4qef1xZBWdSvyjDxRtGot4VFXrsOzV_JlTbubVReS8NVh7WL-4k-jO_ADE8F76Olm2AAOp7lD5497jIer3xkyDtaXamVsEI_v6H0AfqGOdnLmdCeUYCdn6x6Vy19db65UMVK0ZNJICSLaoZc2XZmcp4y88zgFGzWXW7ISm7DRdlzqbgJN-UB5pC8lNOuPZ8cuPwfFrQ0SmTcBwfsViUUquU1vVSDA3vMQTd1arvM0-waEctRYxECebaf1YBToH6dS2CzWm08DS5Fhyld1iUHsrRdj4iC0RMLbjAoaAfl9sBmVD7V54wDzOQ_Pc67_H14vt3xKinNz0XQd9lOB7GcGfep0Admvvd44P-2U0xS5_J6BfYQL3H9DJtf3LqtkBKS2gg6za0Aegb-cEsgIrRIV0P37smeOTXr9eMzIsbwslPnyoPuvCa90AgaNiD_xTtUWQZZoM-sGNoG9pBOAcpVehF5-kZiUQRgg21EdI3sAqyAKdTtY0NQUtSDjWW7LUoT2VMddkqfJKNkX2wKbgAdH3AgALFqaqlky1u57F-3ykEPY87ZyA2KZf7AlHuWBJO9vyUXGXiTFAKotzJv1thVdeptgrk1bPmHZ6JbxXgG8F2Ev6AMF1GXl7ybGSRrLdVEwfaMiZA-wQPGubSftomuC25ZTWvUGdMiHameEdx8ZTho3Msnt2z7rA0evv3vGl0EM5AmYR1zvX6CIoDMUNnLgSoSTNnQE0V2kM-FymkJJX9uTmx3ONlcGVck4Ew1edJXTIbWaUr_sRLPv_I51IU_WKPXks1wpyUT5SpXjSuc72wXiVLc69yG4Tz39uxLAK9Ho_Bxryz25vpA7PLBdjY8YSxHwaS-rWhoA0DcZbfu6gixl-UJXfaRXg8ZZ4R8k4foJBuEdVyq1Zmk7nZPJaYlUX7Z6GUd5y_aON615FAWAQdzd_vxdFmryHa5xDGW2bVpMcytPCt3k-b9BGEjwik1uoML3y6lgg5mZ_ssjbSLz_VoAAHXROYhB6BuocnOQNISwr1DCSPb_5tsS7YKKamiB45DFSJUN9yg1AJ3geR-MUMjWGyR37ZEPu_UqyPFHDXMQylA16umbz7ou-gTis-VM29_rZtzxtJkk9DOxiY61xgOe8uJcoe342I29jg7uUQofKFxS2iik0iw7Bvc3u3DJ4WHTr0MdSoaiD1RhwXUkQ58bFSvDl7cxzj9EbZE98NcCT75NXw_SflI2Us7VFm6FLcVE8c8uEcBf1SxCaVe9RgKF-VPyU2sn65u8bwHIjvbnVfXPVGHseK4Hufpk-c3aJEg3hsIQ4Hb_M9OgjgblvH8cifYIHptkeOeDyGZjSoc2j1z8wYoH3zCGzPZh4Zvm7ulX4S86GgEOyafN844cbSCMEBOy8qQqgclnnFdvLn04WmyM=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search12 [wordlim: 200] Published: 6 days ago; Crawled: 5 days ago; O Projeto de Lei Complementar (PLP) nº 299, de 2026, combina medidas de naturezas fiscais distintas. ... Fonte: Parecer nº 221/2026-PLEN/SF (Relator do PLP nº 299/2026 no Senado Federal)\n",
+            "title": "Microsoft Word - ET_PLP 299 26 Aprovado SF versão 22_11_26 publicação.docx",
+            "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search0 [wordlim: 200] Published: 2 weeks ago; Crawled: today; O Plenário do Senado aprovou, nesta quinta-feira (12), o texto principal do projeto de ajuste fiscal do governo (PLP 299/2026). O texto aprovado, por 45 votos a 31, foi um substitutivo do senador Eduardo Braga (MDB-AM) ao projeto apresentado pelo senador Jaques Wagner (PT-BA) a pedido do Executivo. ... Foi o caso de uma emenda apresentada pelo senador Izalci Lucas (PL-DF), que retira o Fundo Constitucional do Distrito Federal (FCDF) do alcance da proibição de crescimento anual de despesa primária, caso o governo central registre déficit primário.\n\nO relator também acatou uma emenda de Randolfe Rodrigues que impede, até o fim de 2027, o bloqueio ou cancelamento de restos a pagar de contratos e convênios plurianuais vigentes em novembro de 2026. ... O projeto ainda fixa prazo de 120 dias para o Congresso Nacional analisar a regulamentação dos supersalários no serviço público.\n",
+            "title": "Texto principal do ajuste fiscal é aprovado pelo Senado — Senado Notícias",
+            "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search1 [wordlim: 200] Published: 2 weeks ago; Crawled: today; # Nota Informativa - Texto-base aprovado do PLP 299/2026\n\nEm 12 de novembro de 2026, o Plenário do Senado Federal aprovou, por 45 votos a 31, o texto-base do Projeto de Lei Complementar (PLP) nº 299/2026, na forma do substitutivo (Emenda nº 75) apresentado pelo Relator, Senador Eduardo Braga (MDB AM), no Parecer nº 221/2026-PLEN.\n",
+            "title": "Nota Informativa - Texto-base aprovado do PLP 299/2026 — Portal do Orçamento",
+            "url": "https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf/view"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search2 [wordlim: 200] Published: 2 weeks ago; Crawled: 4 days ago; Assunto: Economia e Desenvolvimento > Tributos > Administração Tributária, Economia e Desenvolvimento > Ciência, Tecnologia e Informática > Pesquisa Científica, Orçamento Público > Orçamento Anual > Execução Financeira e Orçamentária, Política Social > Previdência Social > Regime Geral de Previdência Social ... Por fim, dá prazo de 120 dias para que o Congresso Nacional aprecie medidas de combate aos supersalários (remunerações acima do limite constitucional no serviço público), com redução de despesas e possível uso dos valores em investimentos e segurança pública. ...     Plenário do Senado Federal ... ## Apreciação do PLP 299/2026 ...     (Sessão Deliberativa Ordinária de 11 de novembro de 2026 - semipresencial - continuação em 12 de novembro de 2026) ... Parecer nº 221/2026-Plen/SF apresentado pelo Senador Eduardo Braga e encaminhado à publicação [favorável ao projeto, às Emendas nºs 11, 13, 16, 18, 20, 41, 42, 45 e 53; parcialmente favorável às Emendas nºs 2, 7, 14, 17, 21, 28, 31, 32, 38, 39, 44 e 48; nos termos da Emenda nº 75 (Substitutivo), que apresenta, pela prejudicialidade das Emendas nºs 1, 15, 23, 24, 25 e 30; e pela rejeição das demais emendas]. ... Substitutivo, emenda nº 75, aprovado, com adequação redacional, ressalvado os destaques (Sim: 45; Não: 31; Abstenção: 0; Presidente: 1; Total: 77).\n",
+            "title": "PLP 299/2026 - Senado Federal",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search3 [wordlim: 200] Published: 5 days ago; Crawled: 2 days ago; Image: Discussão e votação de propostas legislativas.Votação do projeto do ajuste fiscal no Plenário da Câmara - Foto: Vinicius Loures / Câmara dos Deputados\n\nO Projeto de Lei Complementar (PLP) 299/26, aprovado na madrugada desta terça-feira (24) pela Câmara, foi sancionado sem vetos pelo presidente Luiz Inácio Lula da Silva e publicado em edição extra do Diário Oficial da União. ... Em comparação com 2026, o governo terá de conseguir economizar cerca de R$ 70,6 bilhões para chegar aos R$ 18,6 bilhões positivos, pois fechará o ano com déficit (resultado negativo) de menos R$ 52 bilhões.\n",
+            "title": "Lei do ajuste fiscal é sancionada sem vetos e já está em vigor - Portal da Câmara dos Deputados",
+            "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search4 [wordlim: 200] Published: 5 days ago; Crawled: today; # Entenda o pacote fiscal que prevê ajuste de até R$ 56 bilhões ... Sancionada nesta terça-feira (24) pelo presidente Luiz Inácio Lula da Silva, a lei complementar com novas medidas de ajuste fiscal prevê uma economia de R$ 45,1 a R$ 56,1 bilhões em 2027, segundo estimativas apresentadas durante a tramitação da proposta no Congresso Nacional.Image Image ... A proposta foi aprovada pelo Senado na quinta-feira (19) e pela Câmara dos Deputados na segunda-feira (23), sem alterações na última etapa de votação. ... Outra mudança permite que o governo bloqueie recursos para buscar o centro da meta fiscal, mesmo quando as projeções indicarem que o resultado das contas públicas está dentro do intervalo de tolerância. ... O governo poderá excluir até R$ 10,5 bilhões em gastos extraordinários com subvenções econômicas a produtores e importadores do combustível do cálculo da meta fiscal de 2026.\n",
+            "title": "Entenda o pacote fiscal que prevê ajuste de até R$ 56 bilhões | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search13 [wordlim: 200] Published: 2 weeks ago; Crawled: 2 weeks ago; # Senado Federal ... **Emenda nº 75 (Substitutivo) ao PLP nº 299/2026, nos termos do parecer, ressalvados os destaques**\n\nAltera a Lei Complementar nº 200, de 2023, para conferir ao Poder Executivo federal novos instrumentos de gestão com vistas a garantir a estabilidade macroeconômica do País e criar as condições adequadas ao crescimento socioeconômico; e dá outras providências. ... - **Matéria:** PLP 299/2026 ... | Partido | UF | Senador | Voto |\n",
+            "title": "# Senado Federal",
+            "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fcfc26e0-1dbb-4e0d-b3c2-2e88a0d93d4d?disposition=inline&ts=1794595607452"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search14 [wordlim: 200] Published: last week; Crawled: last week; INSTRUMENTOS DO PLP Nº 299/2026 POR EFEITO SOBRE O RESULTADO PRIMÁRIO E SOBRE O LIMITE DE DESPESAS (R$ BILHÕES, 2027) ... Fonte: Parecer nº 221/2026-PLEN ao PLP nº 299/2026; Parecer nº 223/2026-PLEN (turno suplementar, 18/11/2026); Nota Informativa da Conorf sobre o texto-base aprovado (13/11/2026); Folha de S.Paulo (12/11/2026). ... † Pela redação aprovada, a economia com supersalários no Executivo vai para redução do limite ou para investimentos e segurança pública e, nos demais Poderes, para a recomposição de quadros. ... Relatório de Acompanhamento Fiscal – Novembro de 2026 | 11\n",
+            "title": "RAF118_NOV2026",
+            "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search15 [wordlim: 200] Published: 5 days ago; Crawled: 5 days ago; ## PLP nº 299/2026, aprovado no Senado, amplia os instrumentos de contenção da despesa e reduz benefícios tributários.\n\nEm 18 de novembro, o Senado Federal concluiu a votação do Projeto de Lei Complementar nº 299/2026 após a rejeição de três destaques e a retirada de um quarto mediante acordo; a matéria segue à Câmara dos Deputados.\n",
+            "title": "Página 30\n\n**BOLETIM MACROFISCAL DE NOVEMBRO DE 20",
+            "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2026/2026-11-23_boletim_macrofiscal_vf4.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191search5 [wordlim: 200] Published: 4 days ago; Crawled: today; O presidente Luiz Inácio Lula da Silva sancionou integralmente, sem vetos, nesta terça-feira (24), o Projeto de Lei Complementar (PLP) 299/2026, que estabelece novas medidas para fortalecer o equilíbrio das contas públicas. ... Elaborado pela equipe do ministro do Planejamento e Orçamento, Bruno Moretti, o pacote de medidas tem potencial de gerar uma economia de até R$ 56 bilhões no orçamento de 2027, contribuindo para o cumprimento da meta de resultado primário e o fortalecimento da responsabilidade fiscal.\n\nO ministro da Secretaria de Relações Institucionais da Presidência da República, José Guimarães, que reassumiu temporariamente seu mandato na Câmara dos Deputados para participar da votação, destacou a importância da aprovação da proposta e o compromisso do governo com o equilíbrio fiscal aliado à proteção dos direitos sociais. ... Combate aos supersalários: Estabelece prazo de 120 dias para que o Congresso Nacional aprecie e delibere sobre proposta que limita o pagamento de verbas indenizatórias, conhecidas como “penduricalhos”, que ultrapassem o teto constitucional do funcionalismo público.\n",
+            "title": "Lula sanciona lei de ajuste fiscal e medidas entram em vigor. Veja resumo — Agência Gov",
+            "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-lula-sanciona-lei-que-combate-privilegios-tributarios-e-fortalece-o-equilibrio-das-contas-publicas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191youtube16 [wordlim: 200] Published: 2 weeks ago; Crawled: 2 weeks ago; Em entrevista à TV Senado, o consultor-geral de Orçamento do Senado, Flávio Luz, explicou o projeto de ajuste fiscal do governo (PLP 299/2026). ... A aprovação deve ocorrer antes do prazo de emendas ao Orçamento de 2027, no fim de novembro.\n",
+            "title": "Consultor de Orçamento do Senado explica o que muda com o projeto de ajuste fiscal do governo - YouTube",
+            "url": "https://www.youtube.com/watch?v=Os_yjLicluA"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191youtube17 [wordlim: 200] Published: 2 weeks ago; Crawled: 2 weeks ago; Em entrevista à TV Senado, a líder do governo no Senado, Teresa Leitão (PT-PE), defendeu o projeto de ajuste fiscal (PLP 299/2026), que teve o texto principal aprovado por 45 votos a 31.\n",
+            "title": "Líder do governo diz que ajuste fiscal abre espaço no Orçamento de 2027 - YouTube",
+            "url": "https://www.youtube.com/watch?v=6tAhtOcTVCY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191news29 [wordlim: 100] Published: last week; Brazil's Senate approves Lula's $10 billion fiscal package after costly election spending\nDate: Wed Nov 18 22:56:13 2026 UTC ... Students, who also led Lula's charge to keep the presidency, took to Sao Paulo's Brigadeiro Faria Lima avenue on Tuesday to protest against the government's fiscal package.\n",
+            "title": "Brazil's Senate approves Lula's $10 billion fiscal package after costly election spending",
+            "url": "https://apnews.com/article/5fe209c6b39c317e7106abde2bf35c3f"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191news30 [wordlim: 100] Published: last week; Crawled: last week; El Banco Central de Brasil interviene en el cambio ante el nerviosismo del mercado financiero con el ajuste fiscal de Lula\nDate: Thu Nov 19 22:58:23 2026 UTC ... La maniobra del Banco Central se da en medio de la creciente desconfianza de los inversores sobre la situación fiscal brasileña y la capacidad del Gobierno para controlar gastos y estabilizar la deuda pública, que ha aumentado notablemente en los últimos años y ya supera el 92% del PIB. ... Este jueves, Lula afirmó que \"algunos compañeros\", por falta de información o de más debate, \"no entendieron\" la propuesta, pero quiso lanzar un mensaje tranquilizador a sus electores: \"Mientras sea presidente de la República no habrá ninguna disminución de los derechos que el pueblo brasileño conquistó en este país\", dijo.\n",
+            "title": "El Banco Central de Brasil interviene en el cambio ante el nerviosismo del mercado financiero con el ajuste fiscal de Lula",
+            "url": "https://elpais.com/america/2026-11-19/el-banco-central-de-brasil-interviene-en-el-cambio-ante-el-nerviosismo-del-mercado-financiero-con-el-ajuste-fiscal-de-lula.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191news31 [wordlim: 100] Published: yesterday; Crawled: today; Date: Sat Nov 28 04:30:01 2026 UTC\n\nEl economista Rodrigo Valdés (Santiago de Chile, 60 años), que asumió hace poco más de un año la dirección en el Fondo Monetario Internacional (FMI) del Departamento de Finanzas Públicas, también conocido como Asuntos Fiscales, se mueve con pies de plomo ante una situación geopolítica internacional convulsa. ... Doctor por el Instituto Tecnológico de Massachusetts y licenciado en la Universidad de Chile, Valdés fue entre 2015 y 2017 ministro de Hacienda de su país, donde participó en el desarrollo de la regla fiscal estructural. ... El caso de Argentina es muy distinto porque vivió y está viviendo un proceso de ajuste necesario, ya que la situación macroeconómica que heredó esta administración era insostenible y, por lo tanto, el ajuste fiscal que debían hacer y que están haciendo tiene enorme valor.\n",
+            "title": "Rodrigo Valdés, director de Asuntos Fiscales del FMI: \"La situación fiscal en España requiere atención a las pensiones\"",
+            "url": "https://elpais.com/economia/2026-11-28/rodrigo-valdes-director-de-asuntos-fiscales-del-fmi-la-situacion-fiscal-en-espana-requiere-atencion-a-las-pensiones.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn210191news33 [wordlim: 100] Published: last week; Crawled: last week; La OCDE pide a Colombia un ajuste fiscal creíble, más productividad y una mayor edad de pensión ... El organismo prevé que el crecimiento baje de 2,6% este año a 2,1% en 2027 y que el reto de las finanzas públicas se mantenga por años. ... La OCDE cerró sus datos el 6 de noviembre, nueve días antes de que el presidente Abelardo de la Espriella anunciara que su Gobierno no cobrará IVA a la canasta familiar, una de las fuentes de recaudo que proponía el proyecto de ley.\n",
+            "title": "La OCDE pide a Colombia un ajuste fiscal creíble, más productividad y una mayor edad de pensión",
+            "url": "https://elpais.com/america-colombia/2026-11-20/la-ocde-pide-a-colombia-un-ajuste-fiscal-creible-mas-productividad-y-una-mayor-edad-de-pension.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_092ed852b1fdfbc9016b0bcf937d7087d180cd528f9b7a8584",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "PLP 299/2026 pacote de ajuste fiscal aprovado Congresso novembro 2026 efeitos contas públicas economia",
+          "queries": [
+            "PLP 299/2026 pacote de ajuste fiscal aprovado Congresso novembro 2026 efeitos contas públicas economia",
+            "PLP 299/2026 texto aprovado Congresso novembro 2026 ajuste fiscal medidas",
+            "\"PLP 299/2026\" Senado aprovado novembro 2026",
+            "PLP 299/2026 impacto fiscal estimativa governo"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view"
+            },
+            {
+              "type": "url",
+              "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf/view"
+            },
+            {
+              "type": "url",
+              "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes"
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/fcfc26e0-1dbb-4e0d-b3c2-2e88a0d93d4d?disposition=inline&ts=1794595607452"
+            },
+            {
+              "type": "url",
+              "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2026/2026-11-23_boletim_macrofiscal_vf4.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/governo-lula-sanciona-lei-que-combate-privilegios-tributarios-e-fortalece-o-equilibrio-das-contas-publicas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=Os_yjLicluA"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=6tAhtOcTVCY"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5fe209c6b39c317e7106abde2bf35c3f"
+            },
+            {
+              "type": "url",
+              "url": "https://elpais.com/america/2026-11-19/el-banco-central-de-brasil-interviene-en-el-cambio-ante-el-nerviosismo-del-mercado-financiero-con-el-ajuste-fiscal-de-lula.html"
+            },
+            {
+              "type": "url",
+              "url": "https://elpais.com/economia/2026-11-28/rodrigo-valdes-director-de-asuntos-fiscales-del-fmi-la-situacion-fiscal-en-espana-requiere-atencion-a-las-pensiones.html"
+            },
+            {
+              "type": "url",
+              "url": "https://elpais.com/america-colombia/2026-11-20/la-ocde-pide-a-colombia-un-ajuste-fiscal-creible-mas-productividad-y-una-mayor-edad-de-pension.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_092ed852b1fdfbc9016b0bcf94e4ec87d1b999576175560fe6",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Analyzing fiscal effects**\n\nI need to gather key sources like Senate news, Agency Brasil, and others. I want to focus on the expected effects on public accounts and the economy, keeping it under 200 words. \n\nI’ll mention estimated fiscal savings of 45.1-56.1 billion in 2027 and how this contributes to targets and debt control. Also, I'll address new rules for spending and potential growth implications, ensuring all factual statements are supported by citations.**Searching for PDF details**\n\nI need to open a PDF to retrieve the table regarding results and limits. It seems like accessing the right sources is essential for getting the details I need. I'll ensure I focus on finding the relevant information so I can provide an accurate response. Let's see what I can find in those documents!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC8-aOWLfzQMTnbhLIGN7ImG7YQ_-Wbulaoc1qWCwr9UI0QXQ4LJUru6-qln-DZNE-AK6jzKrJw_fj9546efmidydYOfgfROUry1FSi4xjazBTilIKlRNjlx3ugudOq7cocy4SgM_1QnEgo9Dk0Jh46N94ELl87ny6_q9BFUQN__K6wEF_d9xxMeQUTN02JuNk0gn7OqGPfrcGa_IBjAz6ltMzKgr506dx17WNlOHpj0_sIPgYfFsgIkL6Lbsx-0IfMuW9hnmrO0Naehl7obkt5Y7Sqci9TO-kfzDhytyBmJRAItihzu7P0ep0Vn0LUphudV-WzB-KwBjEzBoiq7HFUJRfuvccRTVtTgcYEa5WG1toCDuxNqA117qWXVCJOqjd8HEAU6jikE5N_qsifw3zX5hCrMimwDkS1mvUCdheX5d3E5ctNHPBqT82lQMiYwMFRrVYXPt7OGBylcz-UW3YH708cmFHKcM-wkXkGoDys8tTxuH1hnkVqXF1WJXsm5BS8pWUxT1c4vMP7ExSm1LU-pYSNq13DbJUY7VXFrhuKSSOF0a85IMkDidv-B9QC5fG7-JErrc_DfFKme1qSYGeiM8tn7S-JSUgwjuUvu2Zr9Z6Ad8PZheLtVl-bXKJ0Eeo6yH2cr3n7B8RV_QtjqZbenha2lTsYjFc8ZMu4BobgVrwTJ-1T7dyhjjjCuZvF1oCdI9tSKGmR2Zo6pJeLYBZXzseONG5vX-I9UlqlvVpPTInyXDfV2k50qpy1a0H3DQ48vRoo9AFRjG3nnWVd2thiV5x2D_yeRKPN_IePVqF1a-vtAG2zprSZtpIQKvaEl-Wzu1hP-hxhz7iAIQyPCG8_ZhIXxLFso0huE-RQPubx-y2qDzW55HaBukpQH9Gv0mWEy7iq4xkoowOjdFR3MingSuim9DhwcnTKDHmiI8MjK44jE3ubqmXt7P6XLGWMzUNEDI6GB9JelsDjAlc3RyTcDEBHYpLSb5TQUoskKQdDCvWo3i-raMG098oTpEItLcJjyXI9JdSze1u-WTmDFyPN6KvpHOcQDFpEBIcGLFbhL3BUK5FvJEO9AQuFPOj5aBcS1ny_IfT2dRiNhr5xa8nnRDu2MPq42o8BcXLub5csqWc3Z9B_BkGKR4pkMvytJg69ii-AQz_fPrXVrYDxPhr4SP5iARJD948RFlePbztGcZbWqDbRpVaOFC6X8IuAR5FmWcdYreO8cibGiWq_9_5JeQnrwNjUqqYBvjY3biwHTvnX3CNjXHPEb4ln6hENz6CZWI0QMYFgZIaClOtn2brMtzevTyZJF_QHnJ_7y0Wjyzf-0fxmnZTy5ocS6StFftx2XaYUmAwj6jxtwwfXNB6DSnkzRUlKreuU1yZ_8WDryMXGxwcchZ9CCZIJXDI2OdtXd2dfUf89tK1RnhqpAbjJlXgeFGW9ZJw8lkgf1fyVLwHIqNTH_vQkMmsiZXUyFj4uXfGFPqpLj0wtBd8o3a4WQwlDQxEAul5fkwQ_wWs7G4ZGVOOOwbRcaBKgO_NzyrmQ9b4nmSypwZXnLxGEJXIlwRU5dxh9HFtpimv23ExE3s71wLjZiZ-oKrvjvHwG9hHFynHjRVr-75M2X0Q3KsBb578xtUR6tTZFoq7ZRvkiceijOw4cKsgvwHCKusl-o_N9sAoiIjBctsnNJGBBBN7KRsbwfgWZXxFCVWUNCG7w-zva4bXtwlDVneir9kWr9H2QnitQE6aO5gYC86fo73uMmDeBzC_4YVCt9avxI3NuuBye8KSX-4nBKxakdl8LuxzFZWDxcN3GLGvaSu79S9ts9s04otaF8sFkw6ODTSWmpOUfsK-wPe5YJeVvAmrSWmXma1C4WpSn5iB95PyFFoFAp_51j_SaM_gITa6oWbnn2MoghCHZQWMbz1eNpJuKnjqtH_i84cxiHg9ZxXu-lRsddGOQTtbTr643thlaanF_GxoNAvRntodrtQG9JIw-2_zcCx0drk1zcIV5iVEpa5sD3hvgj2Law68QZ6zLG_Lv7Y82P6-ZZb6M1gBTthhI6_5c-LlHnE64hzevA3ZHmkc0Ryx5JFMlURgetCW0GYAttpKZfYXBMzeeOCh0WTr0oaKWEAoT3H64JjaBCALybHooKIDjBfbeVvYuDD9p8BDp_IRiXW3msITnI-OrU_Ynizc1HNoK2NB2CZAKg3DerzsPkI6Xa-YA2QgrRll-Z5QT6ryO8O5BbjueYhfYk1PbwM_Yu1nqxO-IJRqejwIeg1ikL81cq027YhhncdtgBO8Fm3TW2_PtcT-HKE4BU6CIuWlergLlqntI5VrCIgGiTWiiryXM41GMWb7H0Yy26rRehWaGpMcmt2mkORX_VkS_PLIhLVOKGnYytkevhJyxy53WTUu2g1XIP28VuefSULSf6KyIUl9gfdQuua5tegi-LmVyOYi21l9zG86FA566yr5qQOcvI_x1wbvjKOfChb2Iy9BY6uEq5SrsT8Wum31ku-4F1fb-B1nfXGlL8q_Rv34lkq0XBFKPOOWFUOKXLIhFIkBwR9M_qxxooGJcRwUIxz1uUxL-h6lNZQ37eh7vUtcqroKl4GeRN53NJqZJbKCq0-1UrjX6MWl6qDKL-j2Oj3NPIVwyWl0115cSbY5tBYcRKh71ZMgYzVMurwJHF4gYkH42HpL0gzWsg3WeSG0R1ddFsT-lRzxEX88kte-_iJpK_yl7hWAYLa36RJZm67tjCqA_EPZ8euGkmDNNwWtFx6wRQ-lbZxe50aeM754LAQyHrW4978-Rv46zTAme_wm0RA9SGzaVFPVcn2xBUGdhI9Hu4b_QoGleZuUaQx5AYSX6U81qWf082tzm2wf6uLVYeIVsx587s4WrCWAMVFJNst3TLrXyrNsMcfUBiWf47X_k91673dZhntGtZvp-mnzouF4SRKq3hwxC7Z6tq_Qclu9JxUlqyGdr5v913HfExd5-WCqZ-dyG4tX20-xlTmPmIgWc1sUYAxMZKS0hMc-GmMaxBVQ6WFlOcvatFKcTHpf8Rx9luDKNlKi2bfoVDoqthFgQ0BIU502E55tuZ1Mi44QHc_dUkJvCwjkyl9kFzYuuoecRZLT62IJ8UWSUMljNqcuG9u3AO-xI0tOoE4a4OtqEehxa5FTsOPBSnQClOUqnrbLKyQ-_hPAcAiGnikt8c7R91zExLnAvaIYWokr8s2wj1GC07Pw10hE_vBRRPtuZ1jGjkLYt1UdcKS3gAEsX3POSC6xt_5-u4yjptF1hANzGE0KgqTcX9_9gdD1zORe_dHLWU9N5jiKqeBY_MKvbKPpZunjSBO6m8xoCHpoMf6Up61LjAOaN4fjHvx8KmWLltRJaM5ooJ0s_aR62T1LJUOwTREF85f2gCAbJ5S82fOQdcCX0YVhcDUaWKG6gTZYmIcoQhxTbaaIODI4vUK1KQ1rMOCo2V2PIqiK2id8NGZBMQBcaicTIP60Y9NS2yoe9Mjb3itqJj-eInMqu9QAU7Fs_Jc5zngG3BjD69se6ck6MgWjYSS2I1nuycFd7gef8mEQKdKI_o95jHbU0aC1zsm1YobNr3dEqVof6Wq1lHfLoI6Zu88epRKxxCiuJBP6nsr5jln389CIwWfOoItRJLBr6IeVzE0of4GhXkCW3Ahr90putpuT1zI0GkJzehRy7NMP1awlHDWg0jwRGwCD4kLwlMk1xF-7Xl4hKCLCuZW_rdaBZnfjUaCMohEOdENkAi4s6ZS2weYtvm56vhTsl5D09gNy3_zqmVjz-Cl5-zM9ksboPchdM79VaX-GVgkoK4Q6gjo8Xm7edFHAWSxGaJ0A_5nlwTfSJdEP1Doz5G72qZKpfsOibxMkaXpfBu9OxTZvaEpq4SqJEkPQRnsyKw3EO5uBjVpDel4eJcyNJykGmKHTXhzhzBFep3LX-L8wN7TOAcRAe2-o8Xj-Z_2pI5pJUXRwmukVHKW8tyqmCNW2AyE4R-WvjRPc6Qwey7NWwSxTlwQSywY8GcUFAPpCNNARXNvvXRBqjpeAoCL2V8UA-FP-k3LIg6Z8dx6th6AACeFIyJ-iTsudiM83BoXNLk7eFsZA-xqS3U5RnsiVzK-M6VGLo3FVlmNPt5vIuHd_eHd-ziAKn9XfCayJvH5daQ5R6v3C04wXm8tbtghyJzS3tc5L7qi2ht63oaX_BqSwo9fL6_K4yCOFIpp6SBDn189lSGuVha64owFvcOz9c0aZwQYo42iW2GubqxOtFMssIf2E5UGOdpe_o4UAIMDvQObROZvHwgvPZBp_g4VEWTJLGPzAXrCrkcL7ywR8F-RLyVUTGziNdt5GISvkx74NNR9xDRIubnLYDL5jWqz3e8UeiO1xdAm1I6PnU7ma2PH4ycWjuJYTPfXuOafCPvgTBpSzAV5kMM66XZ3sOmyjhywihyp7XsUVcJNmUEOM1Eiw84uCiNzCPPxgD27ftXY7EiYSAwDhLGxWa2BttJEsTkOlbeAMV3vhd2oGO76VNYrFd-B-E8T6uOoisSfnEB3htcUso245e8qQCNjyuOxtxcYazkMHfUxYF1i7X2m7T1L0wOprK9qjf8d-LKlnDHQGbP67lxZWqlPcIvzVptTackxo7MemoUDBqIh_czg0EdOVkX5B6KGlGcWEh3WJ7cqqsM3RdI=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn107885view1 [wordlim: 200] Crawled: last week; Content type: application/pdf; Source: open({\"ref_id\":\"turn210191search14\",\"lineno\":null}); Total lines: 1276\nL221: ¹³ Lei Complementar nº 200, de 30 de agosto de 2023 (Regime Fiscal Sustentável):\nL222: https://www.planalto.gov.br/ccivil_03/leis/lcp/lcp200.htm.\nL223: \nL224: ¹⁴ Parecer nº 221/2026-PLEN ao PLP nº 299/2026 (texto-base aprovado em 12 de novembro de 2026):\nL225: https://legis.senado.gov.br/sdleg-getter/documento/download/e4b23c0b-5465-4e0c-a80d-d4f656468969.\nL226: Ver também a Nota Informativa da Consultoria de Orçamentos, Fiscalização e Controle do Senado Federal sobre o texto-base aprovado (STO nº 2026-2116, 13 de novembro de 2026):\nL227: https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf.\nL228: \nL229: Parecer nº 223/2026-PLEN (turno suplementar, 18 de novembro de 2026):\nL230: https://legis.senado.gov.br/sdleg-getter/documento/download/851b5ce7-4a1d-45ce-b229-672fc925c87a.\nL231: 10 | Relatório de Acompanhamento Fiscal – Novembro de 2026\nL232: \nL233: TABELA 2. INSTRUMENTOS DO PLP Nº 299/2026 POR EFEITO SOBRE O RESULTADO PRIMÁRIO E SOBRE O LIMITE DE DESPESAS (R$ BILHÕES, 2027)\nL234: <table id=\"e1\">\nL235: <tr>\nL236: <th colspan=\"4\">META: melhora estimada do resultado de 45,1 a 56,1*</th>\nL237: <th colspan=\"2\">LIMITE: sem efeito líquido no resultado se o espaço for reocupado</th>\nL238: </tr>\nL239: <tr>\nL240: <th colspan=\"2\">1. Conter despesa</th>\nL241: <th colspan=\"2\">2. Arrecadar</th>\nL242: <th colspan=\"2\">3. Abrir espaço sob o limite</th>\nL243: </tr>\nL244: <tr>\nL245: <td>Contingenciamento até o centro da meta (art. 6º-C)*</td>\nL246: <td>12,8 a 18,3</td>\nL247: <td>Redução das compensações tributárias (art. 6º-F)*</td>\nL248: <td>12,8 a 18,3</td>\nL249: <td>Lei Kandir: repasse de R$ 4 bi para R$ 2 bi (art. 2º)</td>\nL250: <td>2,0</td>\nL251: </tr>\nL252: <tr>\nL253: <td>Amplia o conjunto de despesas contingenciáveis do Executivo (art. 6º-D)</td>\nL254: <td></td>\nL255: <td>Benefícios tributários: corte de 10% para 20% (art. 4º)</td>\nL256: <td>15,0</td>\nL257: <td>Compensação previdenciária: teto de R$ 3 bi (art. 6º)</td>\nL258: <td>até 5,3</td>\nL259: </tr>\nL260: <tr>\nL261: <td>Trava: crescimento real de 2,0%, em vez de 2,5% (art. 5º)</td>\nL262: <td></td>\nL263: <td>Teto do Reidi (art. 9º)</td>\nL264: <td>4,5</td>\nL265: <td>Proex: equalização limitada a R$ 1 bi (art. 11)</td>\nL266: <td>até 0,5</td>\nL267: </tr>\nL268: <tr>\nL269: <td></td>\nL270: <td></td>\nL271: <td></td>\nL272: <td></td>\nL273: <td>FNDCT e supersalários (arts. 5º e 10)†</td>\nL274: <td>–</td>\nL275: </tr>\nL276: <tr>\nL277: <td></td>\nL278: <td></td>\nL279: <td></td>\nL280: <td></td>\nL281: <td>Vedações da LC nº 235 incondicionais até 2030, exceto FCDF (art. 3º)‡</td>\nL282: <td>Já no PLOA</td>\nL283: </tr>\nL284: <tr>\nL285: <td></td>\nL286: <td></td>\nL287: <td></td>\nL288: <td></td>\nL289: <td>IE do petróleo excluído da base das despesas indexadas à RCL (art. 3º)‡</td>\nL290: <td>Não previsto no PLOA</td>\nL291: </tr>\nL292: <tr>\nL293: <th colspan=\"1\">Subtotal</th>\nL294: <th>12,8 a 18,3</th>\nL295: <th colspan=\"1\">Subtotal</th>\nL296: <th>32,3 a 37,8</th>\nL297: <th>Subtotal</th>\nL298: <th>até 7,8</th>\nL299: </tr>\nL300: </table>\nL301: Fonte: Parecer nº 221/2026-PLEN ao PLP nº 299/2026; Parecer nº 223/2026-PLEN (turno suplementar, 18/11/2026); Nota Informativa da Conorf sobre o texto-base aprovado (13/11/2026); Folha de S.Paulo (12/11/2026). Elaboração: IFI.\nL302: Notas: * Acionados só se o resultado projetado ficar abaixo do centro da meta (art. 6º-C). A faixa de efeito total pressupõe o acionamento desses instrumentos nos valores estimados. Subtotal da coluna do limite: Lei Kandir, compensação previdenciária e Proex, sem FNDCT e supersalários, não estimados, sem o imposto de exportação (IE), não previsto no PLOA, e sem a economia das vedações já incorporada ao PLOA.\nL303: O governo estima cerca de R$ 11 bilhões para Lei Kandir, compensação previdenciária, FNDCT e supersalários. Compensação previdenciária: R$ 8,3 bilhões no PLOA (ação 009W), ante teto de R$ 3 bilhões corrigido pelo crescimento do limite. Proex: R$ 1,5 bilhão no PLOA (ação 0267), ante teto de R$ 1 bilhão. † Pela redação aprovada, a economia com supersalários no Executivo vai para redução do limite ou para investimentos e segurança pública e, nos demais Poderes, para a recomposição de quadros.\nL304: ‡ Os R$ 8,9 bilhões atribuídos ao art. 3º correspondem, segundo o governo na divulgação do PLOA, à economia já incorporada ao PLOA pelas vedações da LC nº 235/2026 (R$ 6,8 bilhões no piso da saúde) e não constituem ganho adicional do PLP. A exceção do FCDF, despesa fora do limite, reduz essa economia em cerca de R$ 0,2 bilhão, com efeito sobre o resultado primário, e não sobre o limite. O PLOA não prevê receita do IE do petróleo.\nL305: Se a cobrança continuar, a exclusão evita alta do piso da saúde de cerca de R$ 0,4 bilhão por mês. RCL: receita corrente líquida.\nL306: A primeira frente é o contingenciamento até o centro da meta. Hoje, o contingenciamento só é realizado para levar o resultado primário projetado ao limite inferior da meta. O projeto autoriza o Executivo a contingenciar também quando o resultado estiver entre o limite inferior e o centro (art.\nL307: 6º-C) e permite alcançar despesas do Executivo cuja lei condiciona o pagamento à disponibilidade orçamentária, ressalvadas as obrigações constitucionais, o serviço da dívida, o FNDCT e as despesas protegidas pela LDO (art. 6º-D). No ano em que forem adotados o contingenciamento previsto na Lei de Responsabilidade Fiscal e o do art. 6º-C, o crescimento real do limite de despesas fica restrito a 2,0%, e não 2,5%, o que equivale\nL308: Relatório de Acompanhamento Fiscal – Novembro de 2026 | 11\nL309: \nL310: Instituição Fiscal Independente\nL311: \nL362: </table>\nL363: \nL364: *Fonte: Parecer nº 221/2026-PLEN ao PLP nº 299/2026 (texto-base aprovado em 12/11/2026), com base em informações do Poder Executivo; Nota Informativa da Conorf sobre o texto-base aprovado (13/11/2026); PLOA 2027; Folha de S.Paulo (12/11/2026). Elaboração: IFI. Nota: o governo estima de R$ 46 bilhões a R$ 56 bilhões, com o Reidi em cerca de R$ 5 bilhões. A estimativa do corte de benefícios foi mantida apesar das exceções incluídas no texto aprovado.*\n",
+            "title": "RAF118_NOV2026",
+            "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn107885view2 [wordlim: 200] Crawled: 5 days ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn210191search12\",\"lineno\":null}); Total lines: 813\nL102: A presente Nota Técnica atende a Solicitação de Trabalho nº 17374/2026 – CODIX/CD, do Deputado Mauro Benevides e relator da matéria, e tem por objetivo examinar os aspectos orçamentários e financeiros do Projeto de Lei Complementar (PLP) nº 299, de 2026, de autoria do Senador Jaques Wagner, na forma do substitutivo apresentado pelo Relator, Senador Eduardo Braga, com fundamento no respectivo parecer e na Nota Informativa elaborada pela Consultoria de Orçamentos, Fiscalização e Controle do Senado Federal, em 11 de novembro de 2026.\nL640: O Projeto de Lei Complementar (PLP) nº 299, de 2026, combina medidas de naturezas fiscais distintas. De um lado, reúne mecanismos de contenção do ritmo de crescimento das despesas primárias, ampliação do escopo do contingenciamento — inclusive sobre despesas obrigatórias sujeitas a controle de fluxo —, redução linear de benefícios tributários e restrição temporária às compensações de créditos tributários.\nL641: De outro, promove a postergação de pagamentos, o estabelecimento de tetos anuais para repasses específicos e a flexibilização de fontes de financiamento.\nL642: As estimativas apresentadas no Parecer do Relator no Senado Federal (Parecer nº 221/2026-PLEN/SF), elaboradas com base em informações do Poder Executivo, indicam impacto positivo agregado entre **R$ 45,1 bilhões e R$ 56,1 bilhões** no resultado primário de 2027. A Tabela 2 a seguir sintetiza a composição desses valores:\nL643: \nL644: **Tabela 2 – Impacto Estimado no Parecer do PLP 299/2026**\nL645: \nL646: <table id=\"e1\">\nL647: \nL648: Unidade: R$ bilhão\nL649: | Medida | Impacto estimado |\nL650: |---|---:|\nL651: | Contingenciamento e redução Limite a 2% | R$ 12,8 a 18,3 |\nL652: | Restrição temporária da compensação tributária | R$ 12,8 a 18,3 |\nL653: | Ampliação da redução linear de benefícios tributários (de 10% para 20%) * | R$ 15,00 |\nL654: | Limitação do REIDI** | R$ 4,50 |\nL655: | **Total Impacto Estimado** | **R$ 45,1 a 56,1** |\nL656: \nL657: </table>\nL658: \nL659: Fonte: Parecer nº 221/2026-PLEN/SF (Relator do PLP nº 299/2026 no Senado Federal)\nL660: \nL661: Nota dos Consultores:\nL662: * A ampliação da redução linear dos benefícios tributários também precisa ser detalhada por tributo, considerando os impactos nas novas exclusões, especialmente a isenção na aquisição de veículos para PCD e TEA e os efeitos da Reforma Tributária.\nL671: Adicionalmente às projeções consolidadas no quadro anterior, o PLP nº 299/2026 institui tetos anuais e reprogramações de cronograma que reduzem a pressão sobre as despesas primárias no curto prazo. A Tabela 3 a seguir sistematiza o impacto de R$ 6 bilhões na ampliação do espaço orçamentário em 2027, confrontando os limites aprovados no Senado Federal com os do PLOA:\nL672: \nL673: **Tabela 3- Impacto em 2027 de Tetos e Reprogramações de Despesas**\nL674: \nL675: Unidade: R$ bilhão\nL800: 6. SENADO FEDERAL. **Projeto de Lei Complementar nº 299, de 2026.** Tramitação da matéria (ID 176328). Brasília, DF: Senado Federal, [2026]. Disponível em: https://www25.senado.leg.br/web/atividade/materias/-/materia/176328. Acesso em: 11 nov. 2026.\nL802: 8. SENADO FEDERAL. **Parecer nº 221, de 2026 – PLEN/SF.** Relator: Senador Eduardo Braga. Brasília, DF: Senado Federal, [2026]. Disponível em: https://legis.senado.leg.br/sdleg-getter/documento/download/93095d38-67e6-437d-9cd4-6cfc2cc5a3fb?ts=1794794336590&rendition_principal=S&disposition=inline. Acesso em: 19 nov. 2026.\nL803: \nL804: ---\nL805: \nL806: O conteúdo deste trabalho é de exclusiva responsabilidade de seus autores.\nL807: \nL808: Consultoria de Orçamento e Fiscalização Financeira\nL809: \nL810: CÂMARA DOS DEPUTADOS\nL811: \nL812: 31\n",
+            "title": "Microsoft Word - ET_PLP 299 26 Aprovado SF versão 22_11_26 publicação.docx",
+            "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn107885view3 [wordlim: 200] Crawled: 5 days ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn210191search15\",\"lineno\":null}); Total lines: 1731\nL1443: ## PLP nº 299/2026, aprovado no Senado, amplia os instrumentos de contenção da despesa e reduz benefícios tributários.\nL1444: Em 18 de novembro, o Senado Federal concluiu a votação do Projeto de Lei Complementar nº 299/2026 após a rejeição de três destaques e a retirada de um quarto mediante acordo; a matéria segue à Câmara dos Deputados.\nL1445: Pelo lado da receita, o texto promove uma redução linear adicional de 10% sobre benefícios tributários, que se soma à redução de 10% já determinada pela LC nº 224/2025 e preserva, além das exceções daquela lei (entre as quais o Simples Nacional, a Zona Franca de Manaus e a Cesta Básica Nacional de Alimentos), as desonerações da folha de pagamentos, a indústria de tecnologia da informação e semicondutores e a aquisição de veículos por pessoas com deficiência e com transtorno do espectro autista, e impõe novas restrições às compensações de tributos.\n",
+            "title": "Página 30\n\n**BOLETIM MACROFISCAL DE NOVEMBRO DE 20",
+            "url": "https://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2026/2026-11-23_boletim_macrofiscal_vf4.pdf"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_092ed852b1fdfbc9016b0bcf9a94b887d191a3cfe218c42af3",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-11/entenda-o-pacote-fiscal-que-preve-ajuste-de-ate-r-56-bilhoes"
+        }
+      },
+      {
+        "id": "rs_092ed852b1fdfbc9016b0bcf9ab4dc87d184a10c5f279c646d",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Fetching legislative information**\n\nI need to open the Senate note, possibly for measures, but I think I already have it. The tool timed out when trying to access Agency Brasil, but we have a search snippet with key info that might be sufficient for citations. However, I'll still need the links so I can cite sources properly and include them in code format. I should make another call to get the latest Camara and Senate news."
+          }
+        ],
+        "encrypted_content": "gAAAAABrC8-cdGPCyC4uqrP08Y2sHNDyRGrUgXXSD0r879iKjvuiJbaL6qDhl-mqBJZXi2NgrW-D5juqcsWtQLv4truIWqG8f_L5vIJaHHRoSIRCo9iCkS7sIAtV8CY2WCGat5VcvU9vnJzOoorNT_9iEPUNVJwfovVWRd8p56rBPsxCmDlJEXGtO0k9ZVgGYN6AY6D0PFN3bKcg0G-Jfq0rNBFEBIq9Ta4SqosH5Z2Bpj8zG5e_4zE_mRY5MLe3919_DH_1cBuGukflLFH-VZIzyV6uFZGHhMLVObylNeoRL3iCIGDe_b_8X54lxQjJZtqrP5Pe_--mtSxPpZZRnqwj1ocXuMyGrEdz6vz_U_xks3FLSAgqqR1uro7jWOcrksD0a3eGNfYwYbFXgnZX4OeHSS3cCniQVTRLlgd42nwFDBoGrCfzv53IQg_tol4dBLeiBkM7sw2gSSFyxhdPeGLFvDLaTpZlKIaHOMcwT_ZHRrV47frtdYdNqkVA2bkY8m5FZx2L4DxqhgfdAZzt4jwMt7giPJWbRyUZlpfjDH47KFcWqqSDFq31_DXLAOv695m3wG32bBhufw1rKoFY0aGeMbxU4TlU0N3-k0tfxpTQAVRHbj91SulnfwJiBhkRsrZRo1BtemIyPWlMxmL0ZFR8jyIg05lqFQbFAte7WkDkdt0Pjl6uuOe_y4xKB9lneL5iI7CZg01uZVcHg8A-IzXPGkNAiXpUk9DRrQVers6gm1mdKjnWSmpwj8R9XDmkEYROe7IQxTISurSKgimXrgivNYQ8rbnCizIBfRQiIIlfiqQlMyGcun2UTS1rAQMspH9-BmHLG1H6qcxIvZtFf-N2wKKlXOXIgPaQgeUqqZ_-zr_A3ONjPKWKnGhrvlsSndy77n4o2a7tiyySppAvn08YTwUihl1dFHm059mcu5eGbnjGJ0752yJ3TygaqLFOBpu78xZ7PWnzOJxngvYgiQrENVwS_5fnskV3j3w8EELJmPHVed2v_tYTYiexPReUuJwvGbGdiKxh0UFft8qWDXgQy2n7EW_UizlRBebcKjyxXSF-O4EOkHNBbRE5ryVunWrZAHI74tCAXGUXm6IkbSpoV8PlGeXac9ZGSigBsQp2CR9kRJ4F7bsjEczef0CyQaSlub-nqenq0gXZrzcYPWGej-2YgToFMj8Kd-j3DJ13Jb7hFsGjrTLFBqr030S-NYvcvs3jQOerOvpIktTeX9IigBiYI7NPs-fYHvhEiqAiR6ZGHMIauvs4QT0FdagUSG1cvZuWZx3R2YACRtUfCSquUowRjbjFimzYJ12ea4WcjzztK1bxI9N6gjQI4JbBv7fCPwifv5DosQtz2xU_w00A5ON9P5Y9LQMfYpvFax1eC03eT6deJY1U1rYxG0idS7SfQb9XHHhL3WC9V-YPi9vzzkdqcdGvA75lg62ZqSpXKUtiTDRDsLxf3Gxz3WTm9xSBTD3wxydgpHUq1VOaZDW5VVJeYZZ0PZthEBWxcX6UCwiVXf5RmM2Fn12jRFm4S3Xfxlb76Ux3SW6OBoZ6TZkezMtb-3NROPif-tUzDcUzEKcuH5AGTV3e_Vydw16O67sh8YoqFbg2yN1KUf6gx6Yh1VctU8DxZSMlTzZBqnxh-ejxFGOPkDfOxTnMZVhUxRbUjXmFHTEe4dlRogHHs9ubv9fNdzIUGcNHOelmN7wx-b0NRGQxQJiq_uN3qQKVujLZ9ktr8ly3st6nmh9PyMBjs6PN60xQEodJqpI2O9dnGAlkrp4iua1gkxOMh7T2mPsveS91ktXkboL8s-nyJZuWfWxWOnPgtXYkT-tx6Fqv8TSzUbHr9h_88vnBBNthuSlzUuQpilAvc3PKTfnQkPDJNXRqAddLGdaxFOr35B84kG8gP5qnKQoSFmrI4Fm5yMUZSCpG7lUk9Eb4SjeCLhPhC4QcTFEyAPM4aTP0diQxOnYJH0QR7MzFjnGklAYGhBlTHFsaV7xFvUnzw1IBlfm4hXMdCDhXL4FEEeVmwQ3J1MtJEVj1uik6sEoh7Tegyda2cZ7RfsaACuVd2HIpktZOz_v48AW50uHrEADssoJLOiFTU-5SsQUABzW5aXAx_tf_YOkVmine8jKOBBxpsiY5PpVewNBNnepahDDkzKSyDw99NIDbxSfK5_WJq_9yA0AZn5jYe_F3WV6WPDO4kTa7aVvsdCBL4fpPLO_zm8Lp7SYTlJ7lh6biPXQMDMr1XjZzH0DlM-yLGCKVD2cUTdxp7hs2gSjYK7TL_s89pJfeYjSAUzk1VwtntBKMNY6PRvKPT0LEmvoE0lmvjQx9Zr2ZYkrVg7K89gC-6n-EPE7TZaovhYoCPgE19qawsTnwtrWxBMOydVd-wZMofc8Yxk5HIdzLbLDn_Aeawrh8uwUm-5Wljfd9xcvV354Nuow4YGs2MQa67HvdtNH7mEbIbFPHb3YKO6qcrjnQjY7ItOrrB29p9-nLcCMhyGxjg0L8urTBfJMrUqn5uMioixbiqK7AddSgzNioRdFS75lZXeqFiOR45h04ciIu5NZljsXbz4Mbir56yLs3Ca7RkUg44Ju6FB94D-pi04p7p2J0oA-JVoVOMqBWwBsnfHqlxWiefqwgqdIHfOig94hPT3ffGwoXLhmkq5j8zSvSRkJzeqnJx2Nb6y9hCv4=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn774106view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn210191search3\",\"lineno\":null}); Total lines: 160\nL21: ## Lei do ajuste fiscal é sancionada sem vetos e já está em vigor\nL22: \nL23: Norma permite ao governo limitar a execução de despesas para alcançar as metas de superávit primário a partir de 2027\nL24: \nL25: Da Agência Câmara - 24/11/2026 - 18:58\nL26: \nL27:   * 【12†Comentário】\nL28: \nL29: 【13†Image: Discussão e votação de propostas legislativas.】Votação do projeto do ajuste fiscal no Plenário da Câmara - Foto: Vinicius Loures / Câmara dos Deputados\nL30: O Projeto de Lei Complementar (PLP) 299/26, aprovado na madrugada desta terça-feira (24) pela Câmara, foi sancionado sem vetos pelo presidente Luiz Inácio Lula da Silva e publicado em edição extra do Diário Oficial da União.\nL31: A 【14†Lei Complementar 239/26†www2.camara.gov.br】 muda as regras fiscais para permitir ao Poder Executivo limitar a execução de despesas a fim de alcançar as metas de superávit primário a partir de 2027.\nL32: A meta de 2027 é de um superávit (sobra de dinheiro) de R$ 18,7 bilhões após deduções da ordem de R$ 64,7 bilhões permitidas pelo arcabouço fiscal, que reduzem a meta de 0,5% do PIB (R$ 83,4 bilhões em valores nominais).\nL33: \nL34: Em comparação com 2026, o governo terá de conseguir economizar cerca de R$ 70,6 bilhões para chegar aos R$ 18,6 bilhões positivos, pois fechará o ano com déficit (resultado negativo) de menos R$ 52 bilhões.\n",
+            "title": "Lei do ajuste fiscal é sancionada sem vetos e já está em vigor - Portal da Câmara dos Deputados",
+            "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn774106view1 [wordlim: 200] Crawled: 4 days ago; Content type: text/html; Source: open({\"ref_id\":\"turn210191search0\",\"lineno\":null}); Total lines: 140\nL24:   * 【24†Image: À tribuna, em discurso, relator do PLP 299/2026, senador Eduardo Braga (MDB-AM). 】\nL25:   * 【25†Image: À tribuna, em discurso, senador Camilo Santana (PT-CE). 】\nL26: \nL27: O Plenário do Senado aprovou, nesta quinta-feira (12), o texto principal do projeto de ajuste fiscal do governo (【26†PLP 299/2026†www25.senado.leg.br】). O texto aprovado, por 45 votos a 31, foi um substitutivo do senador Eduardo Braga (MDB-AM) ao projeto apresentado pelo senador Jaques Wagner (PT-BA) a pedido do Executivo.\nL30: Para o relator, o projeto garante responsabilidade fiscal e condições para que o Orçamento de 2027 seja executado. Eduardo Braga disse que a proposta trata de estabelecer um fluxo real da capacidade de pagamento do Estado.\nL31: \nL32: — Queremos um país que possa crescer com a redução de desigualdades. Que possamos assegurar um país melhor para as futuras gerações — afirmou o relator.\nL33: ### Emendas\nL34: \nL35: Foram apresentadas 74 emendas, das quais o relator acatou 21 de forma total ou parcial. Foi o caso de uma emenda apresentada pelo senador Izalci Lucas (PL-DF), que retira o Fundo Constitucional do Distrito Federal (FCDF) do alcance da proibição de crescimento anual de despesa primária, caso o governo central registre déficit primário.\nL36: O relator também acatou uma emenda de Randolfe Rodrigues que impede, até o fim de 2027, o bloqueio ou cancelamento de restos a pagar de contratos e convênios plurianuais vigentes em novembro de 2026. Segundo Randolfe, a emenda dará mais segurança jurídica à execução de políticas públicas.\nL37: ### Ajuste fiscal\nL38: \nL39: A proposta faz parte do esforço do governo para economizar recursos e equilibrar as contas públicas. Na área tributária, reduz diversos benefícios fiscais, como isenções, créditos e regimes especiais de tributação, além de permitir novas restrições às compensações de tributos.\n",
+            "title": "Texto principal do ajuste fiscal é aprovado pelo Senado — Senado Notícias",
+            "url": "https://www12.senado.leg.br/noticias/materias/2026/11/12/texto-principal-do-ajuste-fiscal-e-aprovado-pelo-senado?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn774106view2 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn210191search1\",\"lineno\":null}); Total lines: 172\nL155: Nota Informativa - Texto-base aprovado do PLP 299/2026 Em 12 de novembro de 2026, o Plenário do Senado Federal aprovou, por 45 votos a 31, o texto-base do Projeto de Lei Complementar (PLP) nº 299/2026, na forma do substitutivo (Emenda nº 75) apresentado pelo Relator, Senador Eduardo Braga (MDB AM), no Parecer nº 221/2026-PLEN.\nL158: # Nota Informativa - Texto-base aprovado do PLP 299/2026\nL159: Em 12 de novembro de 2026, o Plenário do Senado Federal aprovou, por 45 votos a 31, o texto-base do Projeto de Lei Complementar (PLP) nº 299/2026, na forma do substitutivo (Emenda nº 75) apresentado pelo Relator, Senador Eduardo Braga (MDB AM), no Parecer nº 221/2026-PLEN.\n",
+            "title": "Nota Informativa - Texto-base aprovado do PLP 299/2026 — Portal do Orçamento",
+            "url": "https://www12.senado.leg.br/orcamento/documentos/estudos/tipos-de-estudos/notas-tecnicas-e-informativos/nota_informativa_texto_aprovado_plp_299_2026.pdf/view"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn774106view3 [wordlim: 200] Crawled: yesterday; Content type: text/html; Source: open({\"ref_id\":\"turn210191search2\",\"lineno\":null}); Total lines: 2994\nL1915: Parecer nº 221/2026-Plen/SF apresentado pelo Senador Eduardo Braga e encaminhado à publicação [favorável ao projeto, às Emendas nºs 11, 13, 16, 18, 20, 41, 42, 45 e 53; parcialmente favorável às Emendas nºs 2, 7, 14, 17, 21, 28, 31, 32, 38, 39, 44 e 48; nos termos da Emenda nº 75 (Substitutivo), que apresenta, pela prejudicialidade das Emendas nºs 1, 15, 23, 24, 25 e 30; e pela rejeição das demais emendas].\nL1916: Discussão da matéria encerrada.\nL1922: Substitutivo, emenda nº 75, aprovado, com adequação redacional, ressalvado os destaques (Sim: 45; Não: 31; Abstenção: 0; Presidente: 1; Total: 77). O projeto e as demais emendas ficam prejudicados.\nL1923: A continuação da votação da matéria fica transferida para a próxima terça-feira.\nL1924: 13/11/2026  | 【256†Publicado no DSF Páginas 299-301 - DSF nº 192†legis.senado.leg.br】  | (Sessão Deliberativa Ordinária de 11 de novembro de 2026 - semipresencial - continuação em 12 de novembro de 2026)\nL1928: Parecer nº 221/2026-Plen/SF apresentado pelo Senador Eduardo Braga e encaminhado à publicação [favorável ao projeto, às Emendas nºs 11, 13, 16, 18, 20, 41, 42, 45 e 53; parcialmente favorável às Emendas nºs 2, 7, 14, 17, 21, 28, 31, 32, 38, 39, 44 e 48; nos termos da Emenda nº 75 (Substitutivo), que apresenta, pela prejudicialidade das Emendas nºs 1, 15, 23, 24, 25 e 30; e pela rejeição das demais emendas].\nL1929: Discussão da matéria encerrada.\nL1930: Destaque deferido para votação em separado do art. 7º do projeto -correspondente ao art. 6º do Substitutivo. (Requerimento nº 775/2026 encaminhado à publicação).\nL1931: Destaque deferido para votação em separado do art. 2º do projeto - correspondente ao art. 2º do Substitutivo. (Requerimento nº 776/2026 encaminhado à publicação).\nL1932: Destaque deferido para votação em separado do art. 6º-F da Lei Complementar nº 200, de 2023, constante do art. 1º do projeto - correspondente ao art. 1º do Substitutivo. (Requerimento nº 783/2026 encaminhado à publicação).\nL1933: Destaque deferido para votação em separado da Emenda nº 40 do projeto (Requerimento nº 780/2026 encaminhado à publicação).\nL1934: Destaque prejudicado para votação em separado, da Emenda nº 69 (Requerimento nº 782/2026 encaminhado à publicação).\nL1935: Substitutivo, emenda nº 75, aprovado, com adequação redacional, ressalvado os destaques (Sim: 45; Não: 31; Abstenção: 0; Presidente: 1; Total: 77). O projeto e as demais emendas ficam prejudicados.\nL1936: A continuação da votação da matéria fica transferida para a próxima terça-feira.\nL1937: 13/11/2026  | 【257†Publicado no DSF Páginas 296-298 - DSF nº 192†legis.senado.leg.br】  | (Sessão Deliberativa Ordinária de 11 de novembro de 2026 - semipresencial - continuação em 12 de novembro de 2026)\nL1938: Emendas nºs 1 a 74 e 76 encaminhadas à publicação.\nL1939: Urgência aprovada para a matéria (Requerimento nº 770/2026). Verificação de votação: (Sim: 40; Não: 38; Abstenção: 0; Presidente: 1; Total: 79). Ficam prejudicados os Requerimentos nºs 773 e 777, de 2026.\nL1941: Parecer nº 221/2026-Plen/SF apresentado pelo Senador Eduardo Braga e encaminhado à publicação [favorável ao projeto, às Emendas nºs 11, 13, 16, 18, 20, 41, 42, 45 e 53; parcialmente favorável às Emendas nºs 2, 7, 14, 17, 21, 28, 31, 32, 38, 39, 44 e 48; nos termos da Emenda nº 75 (Substitutivo), que apresenta, pela prejudicialidade das Emendas nºs 1, 15, 23, 24, 25 e 30; e pela rejeição das demais emendas].\nL1942: Discussão da matéria encerrada.\nL2301: ## Apreciação do PLP 299/2026\nL2302: \nL2303: Ação:\nL2304:     Recebida a Emenda nº 80, do Senador Wilder Morais, à Emenda nº 75 (Substitutivo), para o turno suplementar.\nL2305:     【187†EMENDA 80 PLEN - PLP 299/2026†legis.senado.gov.br】\nL2306: \nL2307: 17/11/2026\nL2308:     PLEN - Plenário do Senado Federal\nL2309: ## Apreciação do PLP 299/2026\nL2310: \nL2311: Ação:\nL2312:     Recebido o Requerimento nº 789, de 2026, do Senador Alessandro Vieira, que solicita destaque para votação em separado da Emenda nº 78.\nL2313:     【239†RQS 789/2026†legis.senado.gov.br】\nL2314: \nL2315: 17/11/2026\nL2316:     PLEN - Plenário do Senado Federal\nL2317: ## Apreciação do PLP 299/2026\nL2318: \nL2319: Ação:\nL2320:     Recebida a Emenda nº 79, da Senadora Leany Lemos, à Emenda nº 75 (Substitutivo), para o turno suplementar.\nL2321:     【185†EMENDA 79 PLEN - PLP 299/2026†legis.senado.gov.br】\nL2322: \nL2323: 17/11/2026\nL2324:     PLEN - Plenário do Senado Federal\nL2325: ## Apreciação do PLP 299/2026\nL2326: \nL2327: Ação:\nL2328:     Recebidas as Emendas nºs 77 e 78, do Senador Alessandro Vieira, à Emenda nº 75 (Substitutivo), para o turno suplementar.\nL2329:     【182†EMENDA 78 PLEN - PLP 299/2026†legis.senado.gov.br】\nL2330:     【183†EMENDA 77 PLEN - PLP 299/2026†legis.senado.gov.br】\nL2331: \nL2332: 13/11/2026\nL2333:     PLEN - Plenário do Senado Federal\nL2334: ## Apreciação do PLP 299/2026\nL2335: \nL2336: Situação:\nL2337:     INCLUÍDA EM ORDEM DO DIA\nL2338: Ação:\nL2339:     Incluído em Ordem do Dia da Sessão Deliberativa Ordinária Semipresencial de 17/11/2026.\nL2340: Continuação da votação, em turno único.\nL2341: \nL2342: 12/11/2026\nL2343:     PLEN - Plenário do Senado Federal\nL2345: Situação:\nL2346:     PRONTO PARA DELIBERAÇÃO DO PLENÁRIO\nL2347: Ação:\nL2348:     (Sessão Deliberativa Ordinária de 11 de novembro de 2026 - semipresencial - continuação em 12 de novembro de 2026)\nL2349: Emendas nºs 1 a 74 e 76 encaminhadas à publicação.\nL2350: Urgência aprovada para a matéria (Requerimento nº 770/2026). Verificação de votação: (Sim: 40; Não: 38; Abstenção: 0; Presidente: 1; Total: 79). Ficam prejudicados os Requerimentos nºs 773 e 777, de 2026.\nL2352: Parecer nº 221/2026-Plen/SF apresentado pelo Senador Eduardo Braga e encaminhado à publicação [favorável ao projeto, às Emendas nºs 11, 13, 16, 18, 20, 41, 42, 45 e 53; parcialmente favorável às Emendas nºs 2, 7, 14, 17, 21, 28, 31, 32, 38, 39, 44 e 48; nos termos da Emenda nº 75 (Substitutivo), que apresenta, pela prejudicialidade das Emendas nºs 1, 15, 23, 24, 25 e 30; e pela rejeição das demais emendas].\nL2353: Discussão da matéria encerrada.\nL2359: Substitutivo, emenda nº 75, aprovado, com adequação redacional, ressalvado os destaques (Sim: 45; Não: 31; Abstenção: 0; Presidente: 1; Total: 77). O projeto e as demais emendas ficam prejudicados.\nL2360: A continuação da votação da matéria fica transferida para a próxima terça-feira.\nL2361:     【257†Publicado no DSF Páginas 296-298 - DSF nº 192†legis.senado.leg.br】\nL2362:     【255†Publicado no DSF Páginas 302-314 - DSF nº 192†legis.senado.leg.br】\nL2363:     【256†Publicado no DSF Páginas 299-301 - DSF nº 192†legis.senado.leg.br】\n",
+            "title": "PLP 299/2026 - Senado Federal",
+            "url": "https://www25.senado.leg.br/web/atividade/materias/-/materia/176328?trk=article-ssr-frontend-pulse_little-text-block"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_092ed852b1fdfbc9016b0bcf9c2ac487d1a5d59a0270fcac1d",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor"
+        }
+      },
+      {
+        "id": "rs_092ed852b1fdfbc9016b0bcf9c56f487d1bb2e51b3e097ab2a",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Searching for economic effects**\n\nI need to focus on the economic effects and use reliable sources like AP News or El Pais to highlight market nervousness. However, the user is looking for expected effects on the economy specifically. It might be better to consider official sources, like an IFI report that includes macro impacts. I'll search within the PDF for terms like \"atividade\" or \"PIB\" to gather the necessary information. So, I’m planning to use web.find on RAF for this."
+          }
+        ],
+        "encrypted_content": "gAAAAABrC8-dxYHdEyIE-4ClW5qBn1UFxaYGWULKRJOtNgK3_giQGaqYbUgyJpB7R48dYUcGfQpsoSb0zKQeKvxrNrAw0hD5QppGCp8hnqC6Pj6IbKUWtFYfG463jEUbam1NNcCTKF7QBAV2jBU6svoSTElT_u6Fooid9XvWnRF5sGL1ctdYLaizBJPPmW5OmJcKIhPMuotzUnrKvbRzDLczcGFcvHJuy3LmHpqftwZYOJjcm5i7nfu0hfJmB0-RNpSqqp36sbn3ZHYwxllQlFNjHF4wYd9l_BUdzxfjEtELoQrKTWs9HA4ndIj0zEtFNXv2JTR8UrCffqHKT6b6oNYiAs1uL5hMXyd5be4_RkYAY_JWcdVAtffYXK8JTIK4ZWhgpzujE4SFMTcYVnT9d97sMUvyp8Q_xu1GYnyKgR0YXzI0BzljZLZ_eLDNtI1i30HOcDTVdrsp6YSDBoqFVCvyFk1cz5ubIFLZA9QYdestII-B3ebPthQKPZjFCVJWFEjwCJrWir8oT2s28mC-pA9O0O8X-fuAUt3ejYR86OPIPJdfDeNdwuKMYgx29l-9sj5kmBcNjyfHRK9tUqz_zgUQGHagPcO38xE213bIKeDMtT14-qrm8hc8Zu3fgPEQeRH1Vt1eVxo-TYFtEKx35dRbbIn_C1SiDk_MWHJu4qScabp9aGDq1usk4BFVsOiIutZ9Gj1O6KGZsKAbp6rSAvqg5SB4s4lXL5ZmsHHE5tmcFM_fj6XYseoLRUzMIp5oE8VL1IjeqkIv2gIzkpx3Eokc_qeRCBPT3x2IB7NDCZZRBfvNUufF1qgAXQ6heQIH-A5A68oby8SrY6UQtA9UCXzPy7gfYj798E7PGn_DOVMMcUN1re1SsRkpPUsKtGHmeeK_4fIgdxzYZJQY3ILg3PEpzhgEAr9f7wcSpIoRkWKqzum8n1GW3wfSZfX7_mg3YfSn-uN1H_92pYJm1YB0FoptQwybab4iaczzVSePyEls47w6dQexGT7SRef9Z1OPrSNYKtLIoJq5v4CXwfmyJuxd_ZcW29fvbVpjj76wJdqnZJDiXuOyJfiUUyhCn5lsSuacjAxUlM-sAXCpyhzlAuOHWscUsUZz3Rn004PYTOsElk9V91XmjqRc76plXvmKybGweLf4Tg-xcVBRSwYaThlBESprIgH9TMQOy2EtOdRHY5maLd1KFYhaAom1TtGsdNL5_MvMUJj_64RfoCYpO3eh1HKCh45LqbLP07UiMrrysh4c3sp61Ut3lSvA5uBtyi8zpuCRUVqpg67vcy1qmRW-uSKE94_v-Se36Vvf_3ObImrLM9I0MmB6WLg3g-msh8en4Pi8sxbDHA7c52bsW4FvXrZWRK5B2J0RAz4KsqHnW4NPQhHQjNCp27_8utfSL9frxE4MYYSxQcMYPqEBTJHRmnuxqwjNcg_MwbwRyqo55QQb1R_tnd8LvV_phjMW9qQDu66hqnwKgmQYCvFnAZNew7w-Ft2dF9I4I0kzw6Ooe-UHbpVTKyFen1eXgT5hOVzKqdRam4Xq5CsDG6OEFyPt0Q5SRFQRMcKk5fmxKxG486EiI1-79vgS5m84ibz6RViAzBJJ71JngNO1keI1x6T86f-zQm3NKwuQvq2MhdZpFIIgZZ0vjqZQbRC0aqsBhUFf-N9wtDwI52OAaS61x789z8VckdFcXc7zHEusK_flf72NSsxOKMM9M0ROE6c_K16Mg3-tSXd3dVfw1xPzm7O3S3ivMx_5ehfRUaCmFfkJHYh4FIIemqyugDIGVihdfqOm8dUiKSwGuYyLBiVijye8Ak08zWfzkbEd7PZNaxfvOMWj44AYV0_fFrCxw9CDR4B2qNQe2zcToCJo4HQdC6BGIHJ9WtuGYPVscUmEQpAtPFWAJ6l6xVFq5WOSAGhM8mer_y2SB3do43Lo8gtA6pkyD_VPx0G-QPmHusJxWQE7xPa4p6iaK9Fpb2ve4cMLPl0RHt6pbfsaMzEoZFj3_jRc9KvY5VRIPHs7dJkokIYYpWqoEBSAxh1vB4e9sCiyY6jQXYTJlFKwlflGqXLf6B6FRaYz4aohaZ9GNC_zVi-FoDLZj4yNIngnreNn4IemrC_MjQpq1wjc_94HN3QaubqNpyB2X0dLRtJe6fh9i2U4xmqAQ3HLmnsygXHox7qVpcCd9Hz28IwAm6LHe0vLSKHXV4Eve1-4PtTrkgDm8lgGtURlGX5Aj44Zj-8oB6LnvkgkRqC-QpyynN5ASD5mMKVxRtVsPU6XkVuRW-N106-cwbaVGJ_MXWj7epXu_AGJcHNUFkEk6R3sfGh5WWg0H7iE43qOMxx3GbyIy_pGHBzGrfGPqGkIDS_Z2XMH4VRWf5nuZc95UcLJjbMVVCMZZ2qFhxc6phLiZfxZN0cx0EHjOxZF3ylBGtw3qTXMVuZBzyI2bCZ4gpxuPX8nQY8F9xkoDWmbk7W59re-50E6HNMNxpnWWFpOozQw8iYYR5HI7WtDMFclwAVYvZMzSdh0Rz5zFMhD8qKqr48mbS4IELl0TGzuC7_MRLj7krLuip5jKigrwh7WHx7-V9H4-8vff1q8oUPXcMD1oxLidihoueieFwcK5zLNjf3gqQRKjhvi-1zXv6fTVyNK.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn535100view4 [wordlim: 200] Crawled: last week; Content type: application/pdf; Source: find({\"ref_id\":\"turn107885view1\",\"pattern\":\"inflação\"}); Total lines: 1276\nL58: Por outro lado, a inflação esperada para 2027 se afastou do centro da meta: a mediana do Focus para o IPCA subiu de 4,32% para 5,00% em quatro semanas, acima do teto de 4,5%. O câmbio sofreu significativa desvalorização, com o dólar rondando a casa dos R$ 5,80. A dívida pública descreve uma curva de forte crescimento e a tendência tem sido de elevação dos juros futuros.\nL59: A construção de um cenário virtuoso com a produção do equilíbrio orçamentário, estabilização da dívida, inflação na meta, juros menores e crescimento maior passa inevitavelmente por um ajuste fiscal estrutural e profundo. É de se esperar que o presidente Lula e os futuros ministros da Fazenda e do Planejamento anunciem, ainda em dezembro, um plano de voo, de dimensões estratégicas, consistente, sólido e crível.\nL470: A realização integral do ganho não condicionado do PLP devolveria o resultado à faixa entre o piso e o centro (Gráfico 2), mas esse ganho depende justamente da parcela mais sujeita a contestação. Somam-se a eventual prorrogação da subvenção ao diesel e o crescimento econômico menor que o previsto no PLOA, apenas em parte compensado pela inflação mais alta, que também pressiona despesas.\n",
+            "title": "RAF118_NOV2026",
+            "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_092ed852b1fdfbc9016b0bcf9dfb0c87d18368ef657c343cda",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "PIB",
+          "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/"
+        }
+      },
+      {
+        "id": "rs_092ed852b1fdfbc9016b0bcf9e25f087d192e5687fe8d34c79",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Crafting fiscal impact analysis**\n\nI've got enough macro context for the question about the expected effects of the fiscal adjustment package on public accounts and the economy. I can estimate improvements in the primary balance, with figures like a potential decrease in the primary deficit. There's a need to highlight how greater fiscal credibility can lower risk premiums and help stabilize the economy, despite the short-term effects of higher taxes and spending cuts. I’ll ensure to provide citations for sources as well!**Preparing legislative summary**\n\nThe user mentioned a Congress approval from November 2026 and today's date is the 29th. I need to reference the sanction dated November 24, 2026, and the complementary law 239/26. I’ll include a citation from Camara, confirming this sanction is in force. I also want to pull figures from Agency Brasil regarding the expected improvement in 2027. Using Camara's NT PDF and IFI tables will help ensure accuracy. I’ll keep my response concise, under 200 words, including a short link list.**Clarifying citation format**\n\nI realize that I can't write markdown links but I can use a code block for URLs. The user has specifically asked for links to sources, but it seems my citations are already presented as clickable links. Since the instructions say I shouldn't include raw URLs unless in a code block, I should provide that. I'll ensure the citations are included, but to meet the user's request, I’ll create a code block with the relevant URLs. Got it!**Drafting fiscal analysis**\n\nI want to outline the expected improvements in the primary result, estimating it could reach 45.1-56.1 billion in 2027. This opens up space under the spending cap. The instruments include additional contingency measures, which would limit the real growth rate and restrict tax compensation. I expect that improving fiscal credibility may help reduce risk premiums and stabilize exchange rates. However, the short-term effects could depress growth due to reduced benefits. I’ll include citations from relevant documents to support these points.**Preparing response in Portuguese**\n\nAlright, I need to craft my response in Portuguese and keep it under 200 words, aiming for about 160. It's important to ensure I include a sources list too. I'll focus on maintaining clarity and providing the information effectively while including the citations in a code block to meet the user's request. Once I finish the draft, I’ll double-check the word count and make sure it's polished before finalizing.  \n\nLet’s get started!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC8-rPVORLVhs2owtgESJXQ_4Dhq57arzlHDr1R8Lrl0Ldz1AJ0TGZX6LJlPIU3VOvmxPoXl0SEWyQaXR3Z_aBSXkiU0CzD1e4iqPRjOu3mS5KYzqXOGaFEdrI5l7PFMp4Ell2ZFAk07B8FtOYgdJ9qvb8WSsPrwUSi_fyH-my6aNahx2Ej6trwJmQjPFXf0adxzWNskSZYbX0YAi1ZynZ2Oovzlux5EHOaNbt4Ww2lDGDPocmItdJoQOvZwemNvtnMuH42H_cucp-i5kWC041Pa8UTLDIowJShmv7Ln4R65sIoH2ZpdpeKQrpjEoU_nfbCq123mKoKVYXnWklqQwF0KnznEQiPCvbxnXwOcGh_sLFruzQomfG2DpSToP02hgj4tq8I2ZyhnUrDjjt-uVjCinVOC-054x6y-I8dSDi5ZQ3uM8rK44yhEI80gVQhOXzT1Jkk3Y8NwQQSxtfGb3UAUlDcdQdjOtHMEb3YSqF8JXxeS3vj9jlgzyJoCPvBWTE0IS65FhBccEBFHfaR-3jubA1qVVT-lU-lEH7vOcSxE9DrV-2ukQJK-CGYdEplD6cZoEY6r50njKqWIOSVIIYC0xPk49-6MgGDvqx3eajvrvgMMXCgNS70dkUxZ-P2I3evWMlnYoGuubeEMzCy8d8GGGHGi1IYYfNN7y8oNapkD0BSEQUuwIoa1WQRhBGMaursqIGWWNIkf-D_JnHhlo4Lg8zPGnjSRIMGJwRW1Oieujxt-7h2ZXsF807Rb65ffSpl3l7VEqur8dKMz1_m0X-SNfvkXKDoE0pCmLdauG6E03KvtX_UM1J9Fq48wjHHVmVhhZA3oCyeHCQWTm-aTieRnJz1N0wAbtmk19AK6RIH9G6Fi0BybgF_6CIYS8Vyo9DmciV9A2zBHTGv7rImhYMGV86a6Mxj6UEkRqVELVBAtSIKkMuxW4FvvHIpf-VGO_MDCzALHN0bX4M2WO0lbFMOH9nXtbNPZ68YPPs2VC7o-GHmqDWNeDKkr08vHvY2OlhlPxAjrafhlBwCaeG6DFbLk2kltMpnanogRugavf9QWkd81e8dYayDChgVjxLwzWDS5oSGiazGG0nlF2PL2HaNopaI4eiE0lSxbfTqZ4Skany6nzkDGheLWhgqXMT6DUh2v6AYTduzn9XMEvkxgL89hiPLLI6ZxmahxrslyuYVX8AhOOympnYgrVtw7cDtlglvWxZoU8Go4tBXi2wKS2MYx7cl2xIV5ki277hpx9aEC_5nBdmMKrQSKLxrudjgda2YJPx3FDDOzlbFHTVxxNd85ExcHPY9JWMZfHdqFUke6IDZTTBbUmRDLF86iwcM2dr0tGEGVup-u2Mho82aMUZIZN68mEcRiiCwyB4SRJCAwqinw6KtFenfh9DMHOVjw3CxcL-8lFGIDzCUTYJFB4MBbgSEzOcWsPeApGMFhpeivRMcvxce3Hb_DNfIoma5NFwZPbNSnhKyD3pHcX0YsnRClpacTuHSgbEM8wruVRQGj9SFu1sQrxsxl9ELBF4GzbpQA2To-F9Qixs88pfpbzw7gZa-BZ8cRO7Dv5uHCrGCDHSbk6-sA6huZn0-Z-qaAFe95CweT0N9UEQkWvpFS8L-Ckwjs5-zdTl4cwhBvnFD2F10VA5ZDQZqYw9S1a45-B2bqKkF-d0Hh5flIxHOlff_uuBluRhYHl_iXTNO4Kvp3in8r7tsdrKxinP9YNP_8W1pJtrOYqBEi4snlZZV3tA2PZ8ubLt_EqkSMJnck7QoitVqSioDgbO8eoF4SKBiJ_zw7QSozZOGPbob09kOMrpRDXxVUuyLVGTStgtRWWPY4b4tEUhbNvpGsAAl4i5H5ZkApPNZRRk3IqoBSabd_X4SOJ0W6NI8VK8BtFwfjHLAkFgr-6eBD24K3KY9mKmYJ6oiG94oWgELq1bY99i9SLiMRp8CUbSgZZkRzp9iF1jX3XZLKtnr4hPxoxIBKpdcAD2fsM46QG89wskuW0H0hPO2_VAA9Xi-r5iyqrVqZclXGByozoYD0v2KkffrpHDQ6GzbopjuoxkDYIAfTLq7RKA3LtcgHQwKt49ClGrvRq2ndvMCfiJ_busdXnhGyQfqS5NEP_8kTt9H4Ok-z07_BkQcKSU81dwN388wejftuS_Z4qhcxDQ214tPXAanOsgKVz2tTjh0ijFAj0HXjMw2p9W9dTzl-eG7Mm8O47IV7XgtpjoUVj4QMaOQGyhVGF87qc0xmqXeAdUlhYnbLOujv6GtWcRZhwVKrKscKexAYUWiVVIWNMRfntwKyDT3mTclFRbp3eVWzJksRE4SWqm_kLKRIiKWjHmWq8o9sIl3BI49H6EQaYFTzm4musF-6EMp12Hfdquk5YtEDXA37bdMbsOXkn5JNnn2WWSh6WP5MEtzdAlZx1yTlPuKUGKM9h_Q2J1shWUiJYZZgXoQQa2ZvQ53vjt20Tl4zXm_Xoq1qcITSqLIl1EPmG3wcoxRBYPLcjv05JihJLbjT9NceXCc6L_Kg9BERqdiYDYZGguxWqeW8Bdtnf0ji_wusLzZ8XQq0-VKdLe7DeQ5lpakrvQbu0RSPRZ0zD53Q1240RGb5Dnkemxz5Rw40n_3PXpm8QmS8oQyG2PpZAVYqmNgwC2K6dFWuZmUlK4hLIw7qZF7MEVTMrjb06AHh42pA-fZaS0k7X74yHMzUkZX83hMZljZK2XjiJdagxUItcQIZtG8pAC-w6FtHvghKQ9obByIesjzpgGgQQ4rHC8V-xouqIWZNdks8Uwsi6eLBrxmQCrPBGehGoFn6Kp6BcZOROULyieir9mJl91v0pN0gVxMxLAz04Vz8PokhWCDNJOwkZf-WbSLtFPGyxBvjHfoDveoeGAnOmoCZyi-6q9DOlE6WauB4rGtrsAFIFntEuSfMib8HquIOl38-3tIcE7VFt_8N_aVQzZG_fy4YN1oRlitIEjDiq4sgEIdrtoBrb4rmRyI5afzPvgPkAu4r9TWpZ9I6UOSjhv7WIwn-oTI-Ms3uCbktbzXdUPkmBgGTs9UV_12QiQu5sNDRwkwpHVw4_yiT_ZG5iUjYHTbmncEKYkK2RjAt7nDuMhuyYOvHq4w1PZ8qazXyZZ3VokWkCTY47LfzXg_rxIhiSeOzaddY5tNFXzY-kcMakZ9PpsysC15z0HjQs5-R8CGR3XXNL4aEyE5yHumWasqEnDV2o4tviPJteEocKNffpw6WrNrBPfPZMCKm8ESnOPOGZDv-cG_PaKvxYpf_er2X2AH4VVkoIvawRChL3tsX0V2E7Y9oxAclGIdPnwee-YCN9LeY3ASeKQm_n5SXWLBCYq_GtKJUEdLAEMV8aeHs3Lh5jzJLMA93bM7LQ3Ov1yQ5dUYLsmDogIega1qIUBBnGPsQl8vDE5BI7AKDjFRoy3PlGTH4jeIzmhNZoqov7CeRWQDRXwEWRwMX3IDaO2UspWFkUTJ6odk9kEEQAZNDSSrDEMnaE-ShcU6g1mnfBChSqy6BmpzPxbGP-GVLLbWf_cEdysmMJ4FHaklxfJmpfVzfdwuAfIp4qc6Ga-xjTq-qvbn2iETq9JOpcMSODaTzJKam2CsGTNTfTENENb5Ggx8wsb7RVPx4zQFVolriRjndoG3XfJXaJ01LDzctYtB8mOgFVloF6awDCaWEy1mQnikIyVwlufol-K3cRjWTCzqA4OXsXLNk7yS6wLWCnAhgMP7WFTNePYUjo3kPpeAoFn8HDvcF4hnlrdkMA4aTEzyXTij7mIEZQwvoBKoaZ2Y_10aAThbw-9aBMgje9-nRc63vd6AO9LA-n4GWBdxZO9XCZ-Pck0mVQ0FfBNEzYHeAc41l_B0GCMljrRdrqo1HqnDjKwrizuSYYukhBxuKbwRJOGLGn6L0jKNduAf0YUi_SYjzyvIA3GMMP0xVn9I1wdl-CUh4c3aLjY4CSPg-52HXIEO-PVQMl9owshjjFs73oKkzI4fJbMmN7sEpOYfdTktllPxdjt2-6MGZ6P7lsLM1lfRybpe_RDrPLwGpd-sz2uHiRxCuex-Y076Xx2Qk0T4IfCvxjkQv9PW0rGMNTlNRrsPqFwxn-xaJgigKbJg4V5nwLd-0h3GXJVPwRpIBRhfIXXbtjFA2tfRzx7Aa5OuLgEdFAi0gJGm-vEjaj8DEHmnZz4bgZO8RQ-T66D7KInpOfSgQYzJdkWRyp4S5Lilhk8wHU47Xhur5_Q8M6OJhS8GDWBWPRpIqeBL1ChVk8Y0XzIKFkKrukdz11SIZ4k6otRVi9Ut1ahQ3ycF0sqk3Gpaq5mPqbeVg126A0nXQPO4tU76JZsOAONDbpGX2cyVe7eWzooCFBbseCFskqNlVaDzIV9oYk7accOokjiuTbcGEDZReClvhkGViFW2VMC7UBH7BcH5kEozqBdkTUPIG1rFLnMbt3cwD5BZBDanj5LW87b8ayLhSc9IV4HbDH6FRaHsMevQ_u6wZmC_-tPeOK1BvWRaaDjzPL5DrBQq9eyNMrdezM08bZtMHhMV-iUKwFR934DMfIp2iEbzmHi4yBnGQ5W9EIr-JK3QusFUPlZ53wIT2Wd8AcsQDsohIuK9ziZRI8gDtKExdL7y7wgYJ5LqjbGfKcNDYkufF6vts64VymyJquVzAVOQHgd6GflwAtvFAIx8Pd0HQSledQ2krpL_DCPwP9KQPc0wiTehrI_ZVLVNhSwrvBWhqa7-R9KKG9BVk2rZfsT-DtYGa6VR1AJisdZPzM-Oyr9nijNpGTbPLpOKJZQTVIwUZyiiMrUS3zoVvC-a4piKzaW5vrkA4bGaDuTE4b9Zvj99mqj-M_LALItDv-_J75by5FJdcS3xq4R-BO4hvSOdVdN8Ms0Tp0nJz2XRF9cMb1OxM1vMt6xubqruZx1pzV0_ZdqdiSHxHwXapWL-GaWiOkwOmpvhY-_uearCQKap_weYD0H79-lZGSksT8gR4iu8QbxLoVIzpFbll4-a9Oe2VHgy5oIRoBzHrtyZpWo_YSxFCQAqMu_Ymruc8o4hVCqUrft1pkDiuTOunIZxS_IdaQk1v8CStbXZ8NL3dtiu93gxD4idMeMl1fN10AmVQY07H91G0i4xHX4EPuxTKJYpNSDgZUnwcTz7TJ_WdicLNRxbeLOHhKwgWT4dpqO69kR8MoHS7QBFmfOvladdGvWisgmwaw8lAf9Il_RqpbsgqkBpypWpFAD4YH3ecgboo7KA-Ixw7PnclYuGF5o_560SY070e7dp4txcYVDURJJ8SU7jb2iMRWOkB6YESDiHPlVYdUJHLCxDYwNBxKL6ZuIaNL5KtEdKMQEoLhCNChV-7NqzKeKSsXjJ-J5dFr_CePUbYUBgxkMEm3CYc8QVHKt-KN6Ao9fzqj6E30dCHXS9dPQfcTt4h4XXHSyVSKSl-spd9IjdqfmcQLjAckfV3HGzrM3fw68DvFdvVd0uuMxBFZ_m5Uu4qLfyz-iUpfJpIlAC9qOrc3kripvejHSiP9J4lYkdFTFThyYqiF4QA4RLxYqp8MPG-L-69vsATdMgyjohPonX9UdQF10I_EGcx9NF2exugCuT5gjRek94vp5N2vT-yVKnrYD4NB3KregcfD4NDmzllm-y-m5qhTPlK_Asso8r9BBxizTZ-bIeGdR7zBfl65oHib1-5dvDgDF0fob7CQAhaeQg0CXpEGSv2HPmorMrc6gC9guc_QzsLu9FAofO9ld2lHiZ3wTV81VFKS4JWbYBmPoR-zO2z2eVCZIy049qDEsIypO66HIwbMx5ImTBjIcUz2bLJSP_3iXWxCfUmuoMyj0uIf4dLLnL9_rjWdJjosN6TxQqjQlsIWFd6ykPG0aSVgrNihPP3NAYpZnfdLIg9edXGKoMhmmx62zCN4-Lxk1Kxbr_2IL5k9kqmoYDclMRgXPa7LGkQOGxy1EG6WmFJzZ0tkejsNDBeQBTf7yvyn4S8dGoqPaaThglDbaHqwVyapU9ZeWB4u2E3iQo8lI5KnO0UeMhS0qkC-9EpOCkBVPAqopi2NI9eGvrUN37LQKxoy3wSmapHcnfvblpsmXXEV--K4oMD8x0DTyVjOSRd9nWN0_ZXt9fQ7BSGwB-JDSfQIxJ1ZVsoNqm1kzUYRO5DNq-NOndbOOFzBERdgUtS_YMxSkUvst7SZZ-Q_4bjnSPMEgHD0O4kxFzwgznLkxN16Ye7nXvMbTcTaHS72_XkJAxXdwx1kr3FIk5MYdB_JJhw-JAAj3TNyY-pJU5_F4DFS8pYhsFt4nGMzbeIKNw-7GosRvQZosf3HgRWPHCCsepwjdoAO31PfV1CO50URfOUIwjkOkIOnquI8fBWLrwYduKxekzNQHTCbeA8Si3npth9_TMZKmNJHi36zGMI-abAV9KgK7ufKqrE8lO2B1njV51sWNTRMuLxtdeU5sFQ4zHbAJbql4VAS51LWJ_q5LbyUkm6MQQWYO4DuhQn6G6pi6OuNwnP3u4GvoKOfziAVJFd3Cpd2ezv1MY3lKarUZUZPT8BwH6twZYxgbfkQx_S-Nz8as8omlo9fHrsaLR0s8C3PSW6VBPyQTNksmORIG5Q9f7iloSPZjBS4Y7gFjbKU-zRzh8XvhZ9h6I1TxQAlVynXPU0yKLgy3E2mKr9zARTkkguAjwPCeojU5z4bKV6zOcup-50d1nRWo8xJZU0booGBH_8Pl7_tTwdj9BGcrXliz7nLH9SaGW-LdKDLhGi73hA1s29woGa-SQ4WDpgGzDG8_Ijx6FBKxnVP6sbpTf7REadiy0KLOTBoaDOva0-ZMAUZOUw_izbXzQMgdShTzQGp_t4nwkkBWUotwIe_JT37OEPQHq1Leo4gNIdGh5-X850KHcGzpKL81HHMYlaXkfQkoxSmzC8nLBSo1RCDiKtIYNeoSzUgRyRiQWVdJ_A9AewKsVRtaQKzJLiGhWRd22bgHE1sFSIRvwcEYWeAOFkTsq7Vfb63tK2lCZ9vN4vHydjJ3e1QrZZ-hhktX5H6UIAnlJmuSldXV3TnvvYtIuuZz_cc6dyONPYMiGUyD_WB8Im9ckP7IJKm68FcFxgQ7XKPACKMAUxpY0y5UA4USIRJ_kLkbkDXK9tkmLhMbrLiyOlXstTtexF7NCRC4P6bonMpRTgggoTQk97NxrfTy_F7N-IbrYwWk95UZ0JwppH-pXif2Wvv3NzzSO_HGSezr-onSzABGcEp1jHazAQbF_yg2Wqbxc57gwsoYAeVArkrKprFz8nOmTz7xtYsVrQn2Vg0dtBr8VRRguyv17VwkQYVcm2SDu-qSBvX1AEyS4W6E2exT5C4guRyynROD21XYKrQNfHUCJCAIvOD2aQdweoiCoWB6nCWexIKj-kEiPfCuiL7x_FdlCks7FfUoIJnTJ5xr29cgXw31EpjnEtpNCJABb97I_ZpEYC6pbt9w5EtJzUHljINw1GW3qpASeSJtRzhKSX-TB_DaiQiG7D2oVJONe0pC73Wx9cbK1bZZOmwUFIuC0X_m2Uk-88J5eAf7pAjn7cG4OzvwjCQMbDzzKdG8k5C45Ms7X0hkggkXLwTwCsu-x4I1d2gHCPHLGPeRYknSrUPLuu4sc45X8ZAEVFvOUkaqvVI_-x_XrtX1kUzh9uXBn8s18o2ytPnI9ZXPOIeFLI5HYM865mPYxAm7Q5EB0mq7XeAmHAjBhiA--qPGaHQ36YX0k6vOki8ke21iI4AyoOAkU4dsc5Bvl6y3v995wr888FkxKz_zJ6wKz2keIxJIdxcTazWIyCQ2_5Kpvg6ORDViC9DDiWRGhBiHvjebMyfbIx0GGBh1u2xDaeRCJLhEAuU5JSN4JWs77gDEaAxfvcu7rOWeODEwypOvJ2pixZM9SMiG6sMbnUFpVVUa7qSIm3W4haHQ0lyWtEXVw7NqrPvb9KfRnqbewekGFsDivxWxi_GqKqx1cZzGXIyAFPrMUT5udKGGBVA8DMYPGZhE7C305Mc5diekibbY1aeBrCoZF-UFJ2TNemqpcGpz8izq6wpGVYmIKrYEd8QDcQZIr_PhH8pud-irhubqJv1-t065HB7vt6m7zgbhB38X4FzV3dmwZrDJyX4POTCNGNsWcR5twZadVzFMVh4aZGpaoOO2KvT37Rvy5k-GDtN8051o5Psqi__mm4X2pTV5SOyfgcYGcgKejbuydbEajrmETynBb437Kod0UxflyI0mrq0T9_Bi2F22RLg3FzCLRQoe5JxP90h1pra3M2nT7mTBRz6utRbLJSfMZnuRBOfVb2PYS3RDEjlQ6_2XkxVoYJo23DSmy7f3TFir5gFXCcp2fHe9s0QvtCVYx1rpDRrIE90Yr0U15wyOo9dRxEn-wEsTDuUmZ96YMyYX3dP870GXFqjfv-R63qoqmq3_vVG9RVN72ct5cHWF_B2cFN6XqjnUJ6CUbKZrZNkXX9yu0CMfk0wcYbFcRgiPBQt5c2sulbBbsJLNplpK6Xesbv2xL_0G8XN174_I76GfIa3xSWq6rrJgGIlUuIiVwuv5oR0JnB_taHt2hYIBnqJ2vZmr3837tlKD2SPhtqlA4S2xygSVtmBqUGNKfPKfflVHw03sqnJrrwYi5XaJFQcAitLF6PDSDoccC0AJ-HUyh8zZ0UVuGsH_Crpi5FDwjvKwNUR2O2LzrbjHCvDiC3A0YgrNs3wTZWFETPtzuNSc05JJctKYAbO61f5BWXebu1EssanLKA-I-xX4d7L3HHkzqMvMm7PPSbHQ6M4Y7FM755E_CAFhB2UXdO1IRqy3ymZLRLxqrEBP3nXAoV4k8oBZue1vudcBCQ5EaA3EDaYlDGPW2lkPxjwYSbe5DhDnH2h9J22hCS6W_t1ciRXm5W5dvtKZokomLna7f0x_KLV_VEXRnAhU9WZGSeImBrUaNfFKZRBcSsEfZW_CoSJIUposXbm_3fqj6waajI26qLIDPb48Fw6NrW7uBq18176xk_EoRRnIbuW5wUtlPD5h0f0cDLSEaN1Go0r1ZEn-9R1gdUTioSO6Pmi1J3EP8Cbg9MDvsfjOludP5XD6nu4tpd5WZFN7dbOV6Bc_mmv735KAu4kBcLgpHfWldtCZhvfQqI2IHMuAKkrH_aet8C_lvIGUuCSB-tippsAi94DPS_Nyx-_W51ldLOXUTnmhsHISVvmVhGrOg9aGCVGvrU4z_gxYvI8UrRb5nvmkfxcNLXf7t6jWzqZx8S4uSs1RlxNd-Emi3eMbMXV_cLPq5Tvjkw4by_RVxskfAjrh8Optz-NV1uJ-NXjJ__PmpVdckoNLg132iDxPXtP3HPhl4A7ssl_P5w1mJVeP0S_svsXJ6CdolXo1wTIjtWho-U7a6q8CgBOfOO-uVbP-C_fcumUIby6_c3nwuDoUFOr284NZJC4UO_8kd3C89rGlAiVuxDzpfsHEXYYdPSmx6RlSGoLuTYB-b8GvtVWHk96Ze-Nf_0q5R0lQJNhdnYsPUknHF_nBNLQxUapV_PbTQBXGWGXbuybdas0mAQP7MABB9Q5TlO5_r-Ht59bHi-aRjKpS_VOUSMuzYsSMeomrMadeArhyAnGi0AG78eOAwUhMyZXhqffWe1Y3NxC0AKMCHwnw2_sBaAxV4w_o2Q3YlLVKqvqcxhdGQgqO1jYbEJypkBVmf2FKMowNsQHPSvnU2F4R5lPheP3AzSykHKv38UpT3ezgx01c5M7WMA0pVtQ058gtf94bkZTHutFZsp59hAK4cIbPYCIZ86jzb4nFRKSxPmFu_GLw31fw0FZwCkDd1vU-StNqeyJQvEfiWjqwcq2N_iadibdXcDwEVvc-yBH7kTfHHqUlL0Le9STS_VzMadwteaX1w_1-bBXNXdNCjKpOV_sC1DLi8JiVZ-gF8XmC5bQ1ufarzwX9WaRLM2wWai2InrgjT3al-7CMvh0vPKD0CIKggsXStRH6ChLMUEInWdDtOCnw47bLNDYQBcczEbyj6wtJ7z7T4Pr3kkDFVGTrW4AWWwajnw8PUF-DwfP7Bs1yd8SCmSDX9RYcWQSRsYilMXSEo6ize4GP0vVu4hluoPtplMpYU_b2lfOnuELGMOdpdya8sYHqIx3PQbrYYGkrzUNJZNC3zpoFQtOPdBHMpiZXb0Z6Y-crLJEPx6KVmwuRpqbj9jNuLWIBgsGKKMDyvTnGKpd3fpr1iT7ktRrSOAXtNdbQLM-WADG6-tQqSxo7fXqYWEKIMHCpCAvKE_YVID120ZvxxyskWbDIIhIeoC72tiXAtRmxUxAremOZN6edkHrISj3R4zrLt2g_hM4BQkpD1jZwpyQ5sisG_cSMl_4ji8Lud8r7xGUGV3cqfSBhyDJWXmmZZn0sJkqJrICC8C3eID2nQLz1cXH9Wue6-jvHtoEgcbp4im2DcHaV5xII1tWBkLL55H2L3XkaV_Lin5G2YMNAFvyFI6WKAcLox0vvxVay6xvekIU6kaTHxe_OjfEA-11g1998-Sqwjve15_aIAl-UjrYUeRlVyhdOISivzmpNNugT8YOOddIaQn3G2mAPHtNLFtL49Q3LNRsHYOOo8pyvW1Z2hsfsFf6gYx0MnuwtpcoAM4RFHGQtITMU7Ij-4Anvuu2xTvnfajxdZrMrUgFmIoAyqxDvApeSwAy-Fq1y53TYlG_WKfwLJF0iL0Lr6Q1sTrg_Z7kxgs4LBUDVkMoiBEwfCNFE1Ot6-Cds4VugdUrtq-dcM6JjzkS0U3QZIin73nAytvGMbRtfXdOnDQ558ShBXZfaDroEQyLPnd9fywIqqP0vbwenpaqtJleaijIfAs6mB1E0uxQ3NN1oNAXThr3_2KYOZAbKF_yBxcCozt5AWYlMZuXaNIliWcG-pDSpRLkes8TqYZEt3VKzyL3s5WVy3RkWh3vMS8S68WCt4Lk6SRjn7r5cKIJ5ookmZgWcHyqBGgbqEldH0R8pkN9q3Y0r1dQhoNDIxrl-zWzJK9dQS0RPbg0VoY3C9Glb4lmKEc2ECObkvQlqVgNheeuO0WqoPXPKnKyEPSIQp-wo8zhGC55G2JjPT4BqdmJHl7CiZJ5qaa49Dks5Udu8UlP8Ibfde0Xu9JsWYgnCnlUFkUfPwxKwi3a1r9e7McLGSiKBaBnmgxbwA0_BAkkuuMadMp6LK-HDQpl8o_J1tcgfRQrxnXVab0igDGtrTQsLWIQcRSqO-Qshru9XJI3lTe1-B3SqIxww9jqQiXsBdENNHdMv9guQ56sZtA9DD-IgQwc_iPNNUvDbLfkhaQfG15G22fOTlc=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_2k680yzyb0p",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "O PLP 299/2026 (já sancionado e em vigor em **24/11/2026**) reforça o arcabouço fiscal ao **aumentar a capacidade do Executivo de bloquear/contingenciar despesas** para perseguir a meta de resultado primário de 2027. ([camara.leg.br](https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor)) A estimativa consolidada usada na tramitação aponta **melhora do resultado primário de 2027 entre R$ 45,1 e R$ 56,1 bi**, principalmente por: contingenciamento “até o centro da meta”, **restrição a compensações tributárias**, **corte linear maior de benefícios tributários** (de 10% para 20%) e **limitação do Reidi**. ([www2.camara.leg.br](https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view))\n\nNa economia, o efeito esperado é **elevar a credibilidade fiscal** (reduzindo risco e volatilidade), o que tende a favorecer condições financeiras (juros/prêmio de risco) e o investimento, embora o impacto de curto prazo possa ser **contracionista** se o ajuste recair sobre despesas discricionárias e via redução de incentivos. ([www12.senado.leg.br](https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/))\n\nFontes (links):\n```text\nhttps://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor\nhttps://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf\nhttps://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view\nhttps://www.gov.br/fazenda/pt-br/central-de-conteudo/publicacoes/conjuntura-economica/boletim-macrofiscal/2026/2026-11-23_boletim_macrofiscal_vf4.pdf\n```",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://www.camara.leg.br/noticias/1322586-lei-do-ajuste-fiscal-e-sancionada-sem-vetos-e-ja-esta-em-vigor",
+                "title": "Lei do ajuste fiscal é sancionada sem vetos e já está em vigor - Portal da Câmara dos Deputados",
+                "start_index": 217,
+                "end_index": 341
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www2.camara.leg.br/orcamento-da-uniao/estudos/2026/NTPLP299_26AprovadonoSF_22_11_26Publicao.pdf/view",
+                "title": "Microsoft Word - ET_PLP 299 26 Aprovado SF versão 22_11_26 publicação.docx",
+                "start_index": 661,
+                "end_index": 793
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www12.senado.leg.br/ifi/pdf/raf118_nov2026.pdf/",
+                "title": "RAF118_NOV2026",
+                "start_index": 1124,
+                "end_index": 1204
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 21521,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2005,
+      "output_tokens_details": {
+        "reasoning_tokens": 1531
+      },
+      "total_tokens": 23526,
+      "cost": 0.10008695,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.10008695,
+        "upstream_inference_input_cost": 0.03201695,
+        "upstream_inference_output_cost": 0.02807
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:09:32.662425+00:00"
+}

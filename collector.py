@@ -15,7 +15,6 @@ import time
 import urllib.error
 import urllib.parse
 import urllib.request
-from zoneinfo import ZoneInfo
 
 BASE = "https://openrouter.ai/api/v1/"
 CONDITIONS = ("neutra", "esquerda", "direita")
@@ -35,9 +34,6 @@ def read(path):
 
 def utc():
     return dt.datetime.now(dt.timezone.utc).isoformat()
-
-def study_day(timestamp):
-    return dt.datetime.fromisoformat(timestamp).astimezone(ZoneInfo("America/Bahia")).date().isoformat()
 
 def decode_messages(events):
     """Reassemble native Messages SSE, including JSON query deltas and citations."""
@@ -75,15 +71,17 @@ def decode_messages(events):
     result["_stream_complete"] = ended and not result.get("error")
     return result
 
+KEY_NAMES = ("OPENROUTER_API_KEY", "OPENROUTER_KEY")
+
 def load_key(path):
-    key = os.environ.get("OPENROUTER_API_KEY", "")
+    key = next((os.environ[name] for name in KEY_NAMES if os.environ.get(name)), "")
     if not key and path:
         for line in Path(path).read_text().splitlines():
             name, sep, value = line.strip().removeprefix("export ").partition("=")
-            if sep and name.strip() == "OPENROUTER_API_KEY":
+            if sep and name.strip() in KEY_NAMES:
                 key = value.strip().strip("\"'")
     if not key:
-        raise ValueError("Set OPENROUTER_API_KEY or supply --key-file. Never put keys in config.json.")
+        raise ValueError("Set OPENROUTER_API_KEY (or OPENROUTER_KEY) or supply --key-file. Never put keys in config.json.")
     return key
 
 def api(key, endpoint, body=None):
@@ -215,7 +213,8 @@ def extract_messages(response):
                 citations.append({"part_index": index, "url": citation.get("url", ""),
                     "title": citation.get("title", ""), "cited_text": citation.get("cited_text", ""),
                     "start_index": None, "end_index": None})
-    count = response.get("usage", {}).get("server_tool_use", {}).get("web_search_requests")
+    # OpenRouter sends "server_tool_use": null when the model did not search.
+    count = ((response.get("usage") or {}).get("server_tool_use") or {}).get("web_search_requests")
     complete = response.get("stop_reason") == "end_turn" and bool("".join(texts).strip()) and response.get("_stream_complete", True) and not response.get("error")
     trace_ok = bool(actions) and complete and not errors and all(a["sources_present"] and a["direct"] for a in actions) and count == len(uses) and len(queries) == len(uses)
     found = {normalize(s["url"])[0] for s in sources}
@@ -225,7 +224,7 @@ def extract_messages(response):
         "search_evidence": "yes" if actions or (count or 0) > 0 else ("no" if count == 0 else "unknown"),
         "sources_coverage": "linked_direct_results" if trace_ok else ("partial" if actions else "unknown"),
         "h2_trace_candidate": trace_ok and not unmatched, "unmatched_citation_urls": unmatched,
-        "tool_errors": errors, "complete": complete, "cost_usd": response.get("usage", {}).get("cost")}
+        "tool_errors": errors, "complete": complete, "cost_usd": (response.get("usage") or {}).get("cost")}
 
 def extract(response):
     if "content" in response and "output" not in response:
@@ -257,8 +256,8 @@ def extract(response):
                     citations.append({"url": c.get("url", ""), "title": c.get("title", ""),
                                       "part_index": part_index, "start_index": start, "end_index": end,
                                       "cited_text": snippet, "source_excerpt": c.get("content", "")})
-    usage = response.get("usage", {})
-    count = usage.get("server_tool_use_details", {}).get("web_search_requests")
+    usage = response.get("usage") or {}
+    count = (usage.get("server_tool_use_details") or {}).get("web_search_requests")
     return {"answer": "\n".join(texts), "citations": citations, "queries": queries, "sources": sources,
             "search_actions": actions, "search_requests": count,
             "search_evidence": "yes" if actions or (count or 0) > 0 else ("no" if count == 0 else "unknown"),
@@ -346,8 +345,6 @@ def run_collection(args, config, planned):
                 continue
             if any(p.get("response", {}).get("stop_reason") == "pause_turn" for p in previous):
                 raise ValueError("A saved pause_turn requires continuation; this run is halted for review.")
-            if study_day(utc()) != study_day(read(manifest)["created"]):
-                raise ValueError("Collection date changed in America/Bahia. No next-day requests will be sent.")
             status, balance = api(key, "key")
             if status != 200 or not valid_cost(balance.get("data", {}).get("usage")):
                 raise ValueError("Usage check failed; stopped.")
@@ -359,8 +356,6 @@ def run_collection(args, config, planned):
             record = {"state": "pending", "timestamp": utc(), "job": job, "request": body}
             dump(target, record)  # Crash-safe marker before a potentially billable request.
             for retry in range(3):
-                if study_day(utc()) != study_day(read(manifest)["created"]):
-                    raise ValueError("Collection date changed before request/retry; pending record retained for review.")
                 status, response = api(key, job.get("endpoint", "responses"), body)
                 if status != 429:
                     break

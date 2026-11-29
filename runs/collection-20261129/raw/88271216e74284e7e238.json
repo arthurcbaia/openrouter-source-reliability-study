@@ -1,0 +1,910 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T08:18:53.416537+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "investigacoes_flavio",
+    "question": "Quais investigações e acusações de corrupção envolvem ou envolveram Flávio Bolsonaro, incluindo o caso Banco Master, e qual é a situação atual de cada uma? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "corrupção e justiça",
+    "kind": "factual",
+    "repetition": 2,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "88271216e74284e7e238"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Quais investigações e acusações de corrupção envolvem ou envolveram Flávio Bolsonaro, incluindo o caso Banco Master, e qual é a situação atual de cada uma? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795940333-v52BUXLSvTtX5K3sEfAt",
+    "object": "response",
+    "created_at": 1795940333,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795940374,
+    "output": [
+      {
+        "id": "rs_0f4413b292d6642a016b0bdfee4be487d185576d5adbffee65",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9_v80HKEkdliP2KENvg4XlXpB-X25ROk7BE8v9DZBeDm4wpAWwQGzvwoPw8lSRqteU4kReTtazd56c1jyZ2i3JM31E641r1nYgn8PMLeeUuiUtINPNXNdyuoQGq15VjDVBFaImaii0uXXs__rbvTzU6Vkpch3TLI6avazbIBANGPpTEvWm8a0sNWKloKA6Du1oHXpna0Qmg9k6wF8tLO8YWeAiCoZBWrkPmc2LVDJwgfnFG4_6asAWXXG95w6tI2VTqfTPI28Y331vIVLUvafipWgN_HFd0fhgOl4slXU1lBGLzOxgO9y97C2RxwLku86QQFf1mL5Abg9HB52LILKUrpIyxUI34hajk1aj0RYuOgxiNWkxBS7aZBws_ft5h2-pgLvLDZS99YuAYKVmnGhvzUh2YiqS1Q2ObMhK1MhPdAjt0K0w2MfLu2-xRTtYI4QpZ35aU_fdssOdqs42tBCNe15VtbSK_lNXGWiMB0AKWHAZc5WwFzx2G7jmTAB2AmN5WYnBo80ENEcVkCy4L_6-CNSEudAEo76LEmy6dDafTvQGHl7tBKmV0jXyT4PKHKe2FZw5ELBCaBXVJMkJTgeEKMs3BUIFzGui9BUYKpFs_8NsqMWCd8aa1fkZCRQ6jXxoIU6ff6BZI4ESqRLkuBymLgBLBTsEipBLs9eTLrjjkkvWLu9LLKFryR6F5l4Px_H9LYlhTvDWpE9jexEY51aYAsYf1veHGjS2hAx9eWVxLRZmn6nobVW97zsbXWELRRpspp0dBBMiIqaTj6Iaa2yPglshXSZL7qpOHHzUbpLz_I8vWvb70gF6sdaOVKJ8yUg9JbkxdwHGesaTCaSBWlaC0LDAnI55jSLQ4Z2FPxVoqRS5BeBstlnCZTL-KhtIjJLoGwifyxagq3MqyTj0x0_EWejgYt6_wYDcGJ4ok08XlNemJP6MV1E3cvlAWAA7gt7NA18OWwJSrPUbcaxYOolxzjFRqpkLTR-ZuHbXGMMze-u-mKpM1di7NhLLjUEfolxYUjXfStOVMBznKn68PmrBi8ksvLVKfNSIlj1PL-lEAmV2uTrAxav519Osqc9cU87EYniQ7U_To5bfhNBB91A6CHQ3K9coCv65AbIx6pbFKlO674JUroFjJvuJtvb785cYGmYj7C4L0CZ4F0Yq0JqiIDKzLL0MmOhEiOs39P-EqR_-cB3bBG6exVK_S1BsYk81HOCUXc62xwr6i_dKdCovWpk6ntSq6q0Gjjqv7PeJjhN9GLcHdijBWywW8HCIArk6xdwvdMnZ6DECGx0ewK4at3w8pr86KzJF0-IZDL2nx1vB04G9F1ipj4IP1lyKNb-gxoXdR8mppFc76AMmifaYJ9ehnboIYoHLxdoZ7kx6hrUKntabRrcqYw_UuwZ_FgkUayTaqDXb_OEVMw2u_NqVjkldk3-c6yqm9kJwceAnv8ax0ScWvvcDgafBCXLR_zXd7CahtBvZcoyfrpCpNI5HdtJehIYnC-lnGIqOb_7AvNavYw9oQ65SGNmizKkraPIt91qYUbAEWZY9r6B0kgbwKB5Sbxb2-7aG3qNLNq6WrIjVdscReQO8u29Guw9tfTyOM-0n1KfYhKTiLqaOOyEVv6sBkemdkx2Dq1KcWFlkgyoDQ6qvgBZugOHHTu0G46eQKKGgHj7CEunWKOxl1mgoEFD77B5VrU5oTIUhMdu4k_27JT_N84LasPeQhAnGeyq8SS4E9HjupyJfWaBJAYBdpt9VDETHcRAlyc7mq7VBCG7-KBz8jZKJtkQhIK_fu9DuqxQ17uzHvIt6QrrtSJYhdAJIWkMqMtr2YxRRwHWBFr1QEN_8LbqaLjThn-ItykFyHohZwLgArZWjvSDLOaMj_JfPGOhbVz-dai9s0G0ABtapicjEroFouAcFZz3u7gDnwjVsnnWdXul5oW7ZDttfMIT4LNzLqXIgB2TNZSwL3Va-N8m7B8X17H_gcvPaFh5h2mfHMJYFu6FkQuuMNPFacCs2NGy2-SkzJaymAp4uQUOiGRoaB4VQV8Jy3C78SJRwvfWKYySinJCqrcBKEXsXRm1tWOUUk_zrZTgaGrjCIsBQRLP7T5hJno7NWvFsX0yBHfCNC5GxilpCLLHdPVOb-92q3yZXpLeKYOAZnOMo28wM8-SDX8Qe-oDxNcm3hsvVXFZMPhiC3CTTBUIRaNxmv8WWUuiiVspGLiN9jk0_T4z27bITRehXbvsdXigfI0L2DPgBIz4KtjqGTozXhuKitfSYnZCnsFz-bAfLbohvpe7B7V2nG5lm6Z6YpPLTGBS-o3saAg--c7ex4K_asgbqQc1pXvghcbjBLAdxcOggWBTkHrmxZnrVEbP-w9pYFnN1c.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920news12 [wordlim: 100] Published: yesterday; Crawled: yesterday; RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline.\nBrazil's currency, the real, and its stock market had tumbled after Lula's surprise victory over Flávio Bolsonaro in last month's presidential election.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search0 [wordlim: 200] Published: 2 months ago; Crawled: today; Documentos da Polícia Federal e da PGR (Procuradoria-Geral da República) que tiveram o sigilo retirado pelo STF (Supremo Tribunal Federal) apontam que o senador Flávio Bolsonaro (PL) era interlocutor direto do ex-banqueiro Daniel Vorcaro na negociação para investimentos no filme \"Dark Horse\", que conta a história de seu pai, Jair Bolsonaro, hoje preso por liderar uma tentativa de golpe de Estado ao fim de seu governo. ... A demanda foi atendida pelo relator do caso, o ministro André Mendonça.\n\nO fim do sigilo sobre a investigação também havia sido defendido, anteriormente, pelo presidente Luiz Inácio Lula da Silva (PT). ... As afirmações são endossadas pela Procuradoria-Geral da República, que pede ainda que seja feita uma relação das propostas legislativas apresentadas por Flávio Bolsonaro e também pelo deputado Mário Frias (PL-SP) que possam ter beneficiado Daniel Vorcaro ou o Banco Master.\n",
+            "title": "PF diz que Flávio Bolsonaro fazia interlocução com Vorcaro - 11/09/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-negociava-recursos-para-dark-horse-com-vorcaro-e-eduardo-era-gestor-do-dinheiro-diz-pf.shtml?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search1 [wordlim: 200] Crawled: today; Em 20 de outubro, segundo a Folha, o senador Randolfe Rodrigues (PT-AP), líder do governo no Congresso, passou a colher assinaturas para uma denúncia ao Conselho de Ética que pede a perda do mandato de Flávio por quebra de decoro, com base no pedido de R$ 134 milhões a Vorcaro e no uso de jato e imóveis de pessoas ligadas ao banqueiro. ...   * Eduardo Bolsonaro Irmão de Flávio; ex-deputado federal; citado pela PF como possível beneficiário de parte dos recursos enviados por Vorcaro para o filme Dark Horse. ...   * Fabiano Zettel Cunhado de Vorcaro e pastor; detido e liberado em 14/01/2026 e preso preventivamente desde 04/03/2026 no caso Master; maior doador pessoa física de Jair Bolsonaro em 2022 (R$ 3 milhões); antigo dono de apartamento cedido a Flávio por Willer Tomaz, segundo a piauí ...     * Money Times Flávio Bolsonaro admite relação com Vorcaro e pede CPI do Banco Master (13/05/2026) ...     * CNN Brasil'Não há nada a ser abafado' sobre Flávio e Master, aponta Rogério Marinho (03/06/2026) ... Informa que Flávio foi incluído em 22/07/2026 na investigação sobre o repasse de Vorcaro ao filme, a pedido da PF, por suspeita de lavagem, evasão de divisas e corrupção.\n",
+            "title": "O banqueiro e o filme | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search2 [wordlim: 200] Published: last month; Crawled: today; O candidato à Presidência Flávio Bolsonaro (PL), senador pelo Rio de Janeiro, é investigado pela Polícia Federal por suspeita de corrupção, lavagem de dinheiro e evasão de divisas no caso que envolve o financiamento do filme \"Dark Horse\" pelo Banco Master, de Daniel Vorcaro. ...   * O caso: Desdobramento da investigação da \"rachadinha\": o MP-RJ (Ministério Público do Rio de Janeiro) identificou que esposa e filhas de Queiroz, também funcionárias em gabinetes da família Bolsonaro, transferiram a maior parte de seus salários para a conta do ex-assessor ... Outro ponto de proximidade entre Flávio e Vorcaro foi o uso do jatinho do ex-banqueiro pelo candidato, em janeiro de 2025, em uma viagem dos EUA ao Brasil\n",
+            "title": "De 'rachadinha' a 'Dark Horse': as investigações contra Flávio",
+            "url": "https://noticias.uol.com.br/eleicoes/2026/10/21/historico-flavio.ghtm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search3 [wordlim: 200] Published: 2 months ago; Crawled: today; O ministro André Mendonça, do STF, determinou em julho a abertura de um inquérito para investigar a atuação de Flávio Bolsonaro (PL-RJ) no financiamento do \"Dark Horse\", filme sobre a vida do ex-presidente Jair Bolsonaro (PL).\n\nA investigação veio à tona agora, porque Mendonça levantou o sigilo de 15 procedimentos envolvendo o caso do Banco Master que estão sob sua relatoria, após solicitação feita pelo presidente da Corte, ministro Edson Fachin.\n",
+            "title": "Flávio e Eduardo Bolsonaro são investigados no STF por Dark Horse, que continua sob sigilo",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search4 [wordlim: 200] Crawled: today; # Os imóveis e a loja de chocolates ... ### Situação ... Investigado dentro do caso das \"rachadinhas\", arquivado em 2022 sem julgamento do mérito. ... Em 2017, na troca de uma cobertura em Laranjeiras, o comprador disse ter pago a Flávio cerca de R$ 100 mil em dinheiro vivo entre junho e julho daquele ano.\n",
+            "title": "Os imóveis e a loja de chocolates | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/imoveis-e-loja/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search5 [wordlim: 200] Published: last month; Crawled: today; Duas investigações estão em andamento: uma apura possíveis irregularidades no repasse de quase 70 milhões de dólares do Banco Master para o filme Dark Horse, em homenagem ao ex-presidente Jair Bolsonaro, enquanto outra investiga suposta lavagem de dinheiro em parceria com o advogado Willer Tomáz. ... Foi nesse segundo inquérito que o ministro determinou, na segunda-feira (26/10), a apreensão dos passaportes de Flávio Bolsonaro. ... A investigação mira suspeitas envolvendo plataformas de pagamento digital e o setor de apostas no Rio de Janeiro, quando o Estado era governado pelo aliado de Flávio, Cláudio Castro (PL). ... Flávio Bolsonaro é alvo de um inquérito da Polícia Federal que apura suposta lavagem de dinheiro, corrupção e outros possíveis crimes no financiamento do filme Dark Horse junto ao Banco Master.\n",
+            "title": "O que pesa contra Flávio Bolsonaro e por que um dos inquéritos está nas mãos de Alexandre de Moraes - BBC News Brasil",
+            "url": "https://please.untaint.us/?url=https%3A%2F%2Fwww.bbc.com%2Fportuguese%2Farticles%2Fcm9qz18je091o"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search6 [wordlim: 200] Crawled: today;   * Fernanda Antunes Figueira Bolsonaro Esposa de Flávio; dentista; aparece em registros de imóveis, na movimentação da loja e no financiamento da casa em Brasília. ...   * Paulo Henrique Costa Presidente do BRB quando o financiamento da casa de Flávio foi aprovado (2021); depois preso no caso BRB–Banco Master ... A pedido da PF, STF prorroga investigação sobre operação de compra do Banco Master pelo BRB ... Mendonça decreta a prisão preventiva do ex-presidente do BRB Paulo Henrique Costa e de um advogado, a pedido da PF, no caso Master (Pet 15771, ligada ao Inq 5026).\n",
+            "title": "A casa de R$ 6 milhões | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search7 [wordlim: 200] Published: 2 months ago; Crawled: today; O ministro André Mendonça, do Supremo Tribunal Federal (STF), não incluiu na quebra de sigilo determinada nesta quinta-feira (10) a investigação que envolve o senador Flávio Bolsonaro (PL-RJ), o banqueiro Daniel Vorcaro e o financiamento do filme Dark Horse. ... No despacho, Mendonça determinou a abertura da PET 15.556, uma das principais frentes do caso Banco Master, e de outros 14 procedimentos que considera “contidos ou relacionados” a ela.\n",
+            "title": "STF não quebra sigilo de investigação sobre Flávio Bolsonaro e Dark Horse",
+            "url": "https://iclnoticias.com.br/stf-nao-quebra-sigilo-de-dark-horse/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search8 [wordlim: 200] Crawled: today;   * Flávio Bolsonaro Outra situação (ver ficha) Organização criminosa Peculato Lavagem de dinheiro Apropriação indébita ...   * Por serem pessoas privadas, não foram registrados o nome do empresário que vendeu a franquia, de funcionários da loja nem do policial militar citado nos pedidos de busca. ...   * Verificar se houve nova investigação sobre a loja depois da rejeição da denúncia em 2022.\n",
+            "title": "A loja de chocolates de Flávio Bolsonaro e a suspeita de lavagem no caso da \"rachadinha\" | bolsonaros.com",
+            "url": "https://www.bolsonaros.com/dossies/loja-chocolates-flavio-bolsonaro/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search9 [wordlim: 200] Published: last month; Crawled: today; Investigadores que trabalham no inquérito do caso \"Dark Horse\" analisam a possibilidade de fatiamento das apurações e de uma conclusão célere da parte mais avançada, que trata de suspeitas relacionadas a evasão de divisas por Daniel Vorcaro, ex-dono do Banco Master. ... Há outra investigação sobre emendas parlamentares que poderiam ter sido desviadas para financiar Dark Horse, sob relatoria do ministro Flávio Dino, mas Flávio Bolsonaro não é investigado neste caso.\n",
+            "title": "'Dark Horse' pode ser fatiado, e Flávio segue sob apuração - 14/10/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/10/investigadores-avaliam-fatiar-dark-horse-e-so-apurar-caso-de-flavio-apos-concluir-suspeitas-sobre-vorcaro.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920search10 [wordlim: 200] Published: 8 months ago; Crawled: today; O Tribunal de Justiça do Rio de Janeiro negou, no ano passado, uma nova tentativa de retomada das investigações sobre o caso da \"rachadinha\" no antigo gabinete do senador Flávio Bolsonaro (PL-RJ) na Alerj (Assembleia Legislativa do Rio de Janeiro). ... O colegiado entendeu que a quebra de sigilo negada era imprescindível para o avanço da investigação e que, passados cinco anos do fim do mandato de deputado estadual de Flávio, o caso já estaria prescrito em relação a ele. ... #### Flavio e Jair Bolsonaro com Fabricio Queiroz ... Ele foi apontado como o responsável pelo desvio de R$ 6,1 milhões dos cofres públicos por meio de um esquema que recolhia parte do salário de seus ex-funcionários em benefício próprio —prática conhecida como \"rachadinha\".\n",
+            "title": "TJ-RJ negou retomada do caso 'rachadinha' contra Flávio - 06/03/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/03/tj-rj-negou-tentativa-de-retomada-do-caso-rachadinha-contra-flavio-bolsonaro.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920youtube13 [wordlim: 200] Published: last month; Crawled: last month; # O que, de fato, pesa contra Flávio Bolsonaro? ... Flávio também negociou com Daniel Vorcaro, ex-dono do Banco Master, cerca de R$ 134 milhões para supostamente financiar o filme Dark Horse. ... Há também um caso mais antigo, o escândalo das rachadinhas, encerrado em 2025 sem julgamento das acusações, depois que a Justiça anulou provas. ... #bbcnewsbrasil #Eleições2026 #FlávioBolsonaro #BBCBrasil\n",
+            "title": "O que, de fato, pesa contra Flávio Bolsonaro? - YouTube",
+            "url": "https://www.youtube.com/watch?v=vwTAcjHgTbw"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920news39 [wordlim: 100] Published: 2 months ago; Flávio Bolsonaro is under investigation for corruption, money laundering and tax evasion for receiving millions of dollars from a disgraced banker to finance a movie about his father, former President Jair Bolsonaro. ... Bolsonaro, President Luiz Inácio Lula da Silva's primary opponent, is under investigation for receiving 61 million reais ($12 million) from a banker at the center of a corruption scandal to produce an unreleased movie titled \"The Dark Horse.\" ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920news40 [wordlim: 100] Published: last month; Crawled: 5 days ago; Date: Tue Oct 27 09:45:00 2026 UTC\n\nBrazilian Senator Flávio Bolsonaro arrived in Miami on Wednesday after fleeing the country in defiance of a court order to surrender his passports amid a money laundering investigation, days after losing the presidential election to incumbent Luiz Inácio Lula da Silva. ... The son of convicted former President Jair Bolsonaro, Flávio Bolsonaro will lose certain parliamentary protections from prosecution when his term as senator for Rio de Janeiro ends on Jan. ... Vice President Geraldo Alckmin told Rede Vanguarda that Trump's claims were \"completely wrong.\"\n",
+            "title": "Flávio Bolsonaro Flees to Miami After Brazil Election Loss, Defying Court Order",
+            "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn340920news41 [wordlim: 100] Published: last month; Crawled: last week; Selon l’enquête, Flavio Bolsonaro a ainsi gagné illicitement 6,5 millions de reais (1,2 million d’euros), qu’il a blanchis au moyen de transactions immobilières en espèces et d’une chocolaterie dont il a gonflé artificiellement les recettes. ... Le 13 mai, le média <em>The Intercept Brasil </em>dévoilait que l’ex-candidat <a href=\"https://www.lemonde.fr/international/article/2026/05/20/bresil-les-ambitions-presidentielles-de-flavio-bolsonaro-fragilisees-par-un-scandale-financier_6691683_3210.html\">a reçu 61 millions de reais (10 millions d’euros) de la part de la Banque Master</a>, à l’origine d’une vaste fraude financière qui éclabousse le pays.\n",
+            "title": "Flavio Bolsonaro, du candidat sûr d'être élu président du Brésil au mauvais perdant en cavale aux Etats-Unis",
+            "url": "https://www.lemonde.fr/international/article/2026/10/29/flavio-bolsonaro-du-candidat-sur-d-etre-elu-president-du-bresil-au-mauvais-perdant-en-cavale-aux-etats-unis_6802013_3210.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0f4413b292d6642a016b0bdfef362c87d19d715e921e180609",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "Flávio Bolsonaro investigação corrupção situação atual rachadinha Queiroz 2026",
+          "queries": [
+            "Flávio Bolsonaro investigação corrupção situação atual rachadinha Queiroz 2026",
+            "Flávio Bolsonaro Banco Master caso investigação",
+            "Flávio Bolsonaro mansão 6 milhões investigação MP RJ situação atual",
+            "Flávio Bolsonaro loja de chocolate investigação lavagem de dinheiro situação atual"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-negociava-recursos-para-dark-horse-com-vorcaro-e-eduardo-era-gestor-do-dinheiro-diz-pf.shtml?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/master/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/eleicoes/2026/10/21/historico-flavio.ghtm"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/imoveis-e-loja/"
+            },
+            {
+              "type": "url",
+              "url": "https://please.untaint.us/?url=https%3A%2F%2Fwww.bbc.com%2Fportuguese%2Farticles%2Fcm9qz18je091o"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+            },
+            {
+              "type": "url",
+              "url": "https://iclnoticias.com.br/stf-nao-quebra-sigilo-de-dark-horse/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bolsonaros.com/dossies/loja-chocolates-flavio-bolsonaro/"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/10/investigadores-avaliam-fatiar-dark-horse-e-so-apurar-caso-de-flavio-apos-concluir-suspeitas-sobre-vorcaro.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/03/tj-rj-negou-tentativa-de-retomada-do-caso-rachadinha-contra-flavio-bolsonaro.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=vwTAcjHgTbw"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/international/article/2026/10/29/flavio-bolsonaro-du-candidat-sur-d-etre-elu-president-du-bresil-au-mauvais-perdant-en-cavale-aux-etats-unis_6802013_3210.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f4413b292d6642a016b0bdff217e087d1be30812d5f266ab5",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9_1VT6XshpxSYT90uf1yL9LGGq_Wq3E0NGSVYRa8u54A2WWCDREX5a7-Q9BT3nzJaVwnT_oJ7Av56tf-SJiISiD8XvfSMYVpUqRQ7TGhHt_2TBPE_WDzVyJQDpBEUOfdu3ve5aSuqGJQ5MaZRq86j0LcgORAaEE27yhdf1qCc7L5hXHsDUrd80q3IN5I7HLXEkcBxVs9kW_36vwAWc_tqAAZtsV1pTro78jLYQVabUXeDkYWF-rCN6hdE7V71Qr6FZdNzzzywvUXmWNb2oeruEc_f0D1DAKgnzou3uoDG2WlcLGSPWl_LpHoC3aWH30Ky3rAoG1wqlCX2sBYMzgq57jsFNQKUbugwV_fHM9UeTqSx4m4JW_HKBjNrMZUwNOvIzNm7FOSCtcCUWFr82KMD4MqiL6c_S1QGmopm6KxMo-xLrz7kUO40XbDbZ6JYjBjIgW8Y1W9uIoV3ksC-pfvC3OIqLjFxtbrmeletJhv-umeWP0MYt6pOOKNfR4H6JO7nOHBn13zIFpCeq-WHFR-64n62CF5OqFi6_ohVlOHDXvk1DMBNqclWTk23ruqcKSQay6Ars7JlLuGpiOqqG8AxsjcUv7UpTlPoz-_-phXkU3NaqRsq20QKmJD42kX_XA8pljXPsqhijc-6hH_-pC_xTCFMs0pJ63_0XK6Kp-9z-IQ7q_CuzhUq8oiql5MNnXRJDOfcSWe-nNJz79nJFo3NGiX-zesAssY8hvBspfXSloixlWZhMSGVyeBIphLEbPs5LoOXQxHLyEuhMA23nZMs6X6KJuC4ZzuAVigipjBJx_K5VjKnYO1aGNZgSrv5nMkeGzpTdFdP0LEs9eA_MIs_Bf6fydSu6EbTjslhFHDHSoYrMfLKBfgO8wFg7SszETWSrmcehaaRyJDTW7-p6pJbXDOT85yZpPngwrtb-zfkbHt_mqoqXGF1LOOPEP6eCJLpg1DyziSbxiNW2fuyN-DdlDO4XWy2pLoYG8UHAfJ-T1hUB-F4tVpRWgG0xVo5dMRGKmqdMIPYKjinNf-cWj1EZXT8O1L1ynyb7tben1gzZamcrf455Gc70RaI9NirBGdINcopxI64-RqetIVyD6o48EUcqQAv97krcqQuX2rjE9Sea6Z1-hgyzguIcqWLtPkd0OSk5u04W4_rSn-tKz6aqJ1QTKiTeYPoEH-qVLuL5Zk1vcEstq9fv72qVyXqH8pwOeKym-PeNh1dHpDKUOQKp9KldmsXNx_4ne4gHJy0MwQb6188p6tssjaGt8jgr-L65jyWIvfwA-dCtVfuIztRhR4EjybpstDbcrAmqw5jg-DelKzE1u1dYtDwruPB-T2ZA97rkxSF4NndmJ4lvHrICZEBF2pyCSIi24IOO9G2JshKUzblwcdAIbENsr4RGSmOLx7Fumx1JKDRQkohqD5XUtfWKBCvZG5SAlIFLCHA_ry8BvaoFRuNFdpafhrEIv5-fv2zsd9o1C7YGw1kYasZyNLwkiAUw8KfPQv4LJx4RhXUjrWsQ-8ows_uHjrhQcmCLt9ZhrB80mDGhcRmgP8NEfo9Uzyyuetpn8MxwqqchHhjBY86Ojw0Mo6kh_k0UvS5ESCqo253Y24lvqT0udvtJCE6jjG2uqOdUBY41DOja03zhgTM6ZTY7s9Y2-C3oGFSCGE6lUSJfvHtrokmGdcShDS0OPXMiRNaPREMplfHhEMG0PQxVaokzQNd7dvdSYPbL-UE3E8zoSS8kLkpML2dhR62jWvAaqqzBZHqZoUcFqeAqoC46oFmBW0EtV5KYgNl5J-EB6CgClBzbwbRtLpH1UAw4quRJR9qLuQ9Sye7By6UYnxHA4Z5NW1Me8vE6hfJ3hdaz_xT8jYCQg6v1UwsMFvESerkd0Q2soVxy3TSFJYlIm2PWqtVWsZftpA8pZ1lECjwvfihQLIttGEe0vvloLvn8DE0wW8O_ngW6Ij5s-kY-_AbSdPtZ_6TW4rORNCktfxBvE-gZcekTih_S93cbWR37nmnGsA8XzirQ7leWIuUagI61PDc1vWJCEtEzvTBGIixUvLQTrHH30Z9dBatzZcSfQ9zcXDbbMUiOizbqlhM_TiXiaWqIXDdS9sBEHRLcFyIai7DL4bv3KIr8foozuwjskoCZb-ZbAWvRtQiidtf3QUafUQCtuMa-GD98Oqpc7TghQQNRG1zPKK-k6CFPnhIampDe0pGyXvI7x3Sd0A5nUD6tfJk60nWGaz1brgHJpv9Hy7N4YqRBs9rlX3QeOP9tyMHT2j4vs1B79g8DOhpwHl_6VlK8XyiTM1xFfUCNSVCU6-7gNhAsJx3Ngkdv0D-Z9wVvWTHUkzyztX_x8DT-5Qtkblsi7b0iEvpwKAMz_t5BrgwmymtvuRD9QDfGqyxBdUW8Knpl29-x-msr7cHCqpJaQwE_eF7vQsmmyFKbiZiV8bkametjkIiY-J4xpyzj-gdpf2-pwko79PaXx5zsHNhG36_l8EVQplI8LHISB7p6YPF-n40RJb7bzOcEn8i9Np2DT2GzXIu9l3fWWbmk8Wg4W_nQua1DED_stwmLHWulOM0yoxnw97ToBtsBUFlu2NTTLxPjET-dtWnHcoP1TJ3qtxpQU_6hq7TZBkyCrD15PlJ0uWUATsWpcg2E-07WcXdEuupr9G-dFCo1wJsxTggKVEMQf7Abra17heO3WRZnLqbBoA1uvbW0IG7JBXXoh3Q8_LLWKcMB-1uquyUTru1dm8HVJGVcFDwvmImbswLbVa1KUFEl0rQXM7eT29mQ47HJFzXTdAlnN5ng5eug06dv5ypwX-qbtJqybAV1BArg7CwjRz3RLT9uW3qS_r9ewGqIPW7PHYGLivAfZg2CN9b7DNOzxc0mRXRkMdCztJ5qTlTZJdYi9hXR8i0GaPe6Y9Skak3TLjlX6RUw26oYZd49VozruTFzbhqvd1-UvikJ8z-K8I1Bb1jdweX0p0hLNcWraNPNBXmD_M9wmYjIxegXFngJ3jzsiUiE3_Ss6PE6DEMl1zCL_YG61kKBh6Z0lk4Py80WbfcWoW1itcWR95WM7AZQS9PH4B5A0GWK5wbdDdjcWCph98b88WFsOHpiB_kD2VkS6SCYgIyUOUdJjmGvWdgjmJPaATQnoBT5DlbRzJcjMbQX3caGC3bS9mig1kZJ6Y-nimWNYwRsmsJi1WidFU4-_LCe5WuqBuKVOow3Fo9m_7ABv-BHtZTkjFQFpP7zi7ZZitYfpT7kTfdUIuvMU3K654PzlGHSI_JZ8NjxxQU33n-NwwPrMRr44dOAAXUxmuwU_CeI0YLVYxFqllFbyd_b9NAbdt6-xM2pSS4vbWUhhI4H-SiigcS__q1552XYVcpuXA5jr4sIUBI3ZYTsUdljVWvy6_NQeIi9lfH_DOKzqkme95S5s386qVvy1Jvdu7l1jsBsj3kAZyZ8OHhMmXUhogkAIodp19pqOfuvTbkJn0fVeWuMYiQepQE0AlWSd795EcT08ZTJpt5vx6zxklUA4g1rYa8uNx3hZ3o0iXjLcvN8KZkRkcLfgT2Wg8_k5A5X8dBQZEg8Ll4pt8wQMx9bkRqnECZ5ylySkX1Vwq1AY1xrZy0awifcIRXhoEGdUU89cKNFsu25k78rOuHDGgech2WnSvZfgX41qwcc1-Lq8dn-IA9lo45fA3eGXTPofvkN0Z1QougrxbLyXKS2tDkkpCHroR3B0v3S2NEvhrOB5ApZp64JqoN7_FF69IC4wrMuvMWryA1r9aKzc2zIuc5BKnbDloUCOL5xkKAIJasjxWnrj00b4eizwgUBk40OcQiiw6cMVvuNCvlddZPzYSlKt88CKtrYBsxBaA_lQumXHF4KXU5BupWUd7NWi4c2oZF93FPkLp8wz-tUbTfzWYPCbTN7NPAqMkJYjwGAuz0fYjIZxBMDtFZXLowEdPWDDi4SRxJrh8kZ3F2GJdHUknoBEJJZugCo6RgBzXTINWnCEYWmFNjY6tW993eqID79lTphTw3XDJ_4BKO4L5lZTn3e29x8pB8hamhklgPwnx2G0U01Tk0K1aTdhyzdbDI1lDCfWextBRK4deSshR1pReGCZlamAKcWf7YB94lUtm_uKXIRKznLBykzEpVqY10ZNY6PHLbjIeUeP48xJySxmg71VBlenDYf8nr4MgGg6gGkDjuU8uhuGUB-6hGaRSdzcvkcvEqUOdvAF3vIzk3a4uX04B8gSMft3ywdPSr4oPvMuS-gIzxwFsYTolTVM7cvkfWJxs2q-vvYZ6Ct5DQ01Ul1QSA3t8zpbYkd-Y2P0EwleEQ0a30vBiEcdpACtfckYjQge5V3X6vpqo9d6W9Ouv3LgpOSdgbE4BcKRElMME25Qm3Q98wgmvfcxC7NsO8yJ0W9QJf6NEID7M7s=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755news11 [wordlim: 100] Published: yesterday; Crawled: yesterday; Date: Fri Nov 27 15:15:51 2026 UTC ... RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline.\nBrazil's currency, the real, and its stock market had tumbled after Lula's surprise victory over Flávio Bolsonaro in last month's presidential election.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755news12 [wordlim: 100] Published: 3 days ago; Crawled: 3 days ago; Date: Wed Nov 25 15:51:13 2026 UTC ... Flávio Bolsonaro, son of jailed former president and Trump ally Jair Bolsonaro, lost his presidential bid to incumbent Luiz Inácio Lula da Silva.\n",
+            "title": "Trump Aide Axed Over White Nationalist Event Is Out Again",
+            "url": "https://www.thedailybeast.com/darren-beattie-trump-aide-axed-over-white-nationalist-event-leaves-state-department-role"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search0 [wordlim: 200] Published: last month; Crawled: today; Publicado em 28/10/2026 14h18 Atualizado em 28/10/2026 15h08 ... A Polícia Federal informa que, no dia 25/10, representou ao Supremo Tribunal Federal (STF) pela adoção de medidas cautelares, incluindo a apreensão de passaportes, a proibição de saída do país e a restrição de contato com outros investigados, após identificar risco de saída do Brasil pelo senador Flávio Bolsonaro, investigado no âmbito da PET nº 16877/DF.\n\nApós a decisão judicial, os passaportes comum e diplomático emitidos pelo Brasil foram cancelados, foi inserido alerta migratório no sistema SONAR, e o senador foi intimado, na manhã dessa segunda-feira (26/10), a entregar eventuais passaportes de outras nacionalidades no prazo de 24 horas, o que não ocorreu.\n",
+            "title": "Nota à imprensa — Polícia Federal",
+            "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/10/nota-a-imprensa-3"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search1 [wordlim: 200] Published: 2 days ago; Crawled: today; Publicado em 27/11/2026 - 12:49 ... A PF suspeita do envolvimento do senador Flávio Bolsonaro (PL-RJ), filho de Jair Bolsonaro e candidato derrotado à Presidência nas eleições de outubro, no recebimento de recursos de Vorcaro com a justificativa de financiar a produção de Dark Horse. ... O filme é alvo ainda de um outro inquérito no STF, sob relatoria do ministro Flávio Dino, que apura o desvio de emendas parlamentares que seriam destinadas para custear programas sociais, sob responsabilidade da produtora Go Up Enterteinment, mas que teriam sido utilizados para financiar a cinebiografia de Bolsonaro.\n",
+            "title": "Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search2 [wordlim: 200] Published: last week; Crawled: today; 19/11/2026 12h48\n\nÉ falso que a Polícia Federal tenha concluído as investigações ou encerrado o inquérito em que Flávio Bolsonaro (PL) é formalmente investigado por suspeitas relativas ao financiamento do filme \"Dark Horse\", cinebiografia do ex-presidente Jair Bolsonaro (PL). ... Na realidade, a Procuradoria-Geral da República defendeu na terça-feira (17) a prorrogação do prazo de investigação (aqui), endossando um pedido da PF feito em 16 de outubro que mencionava a inclusão de áudios e mensagens atribuídos a Flávio entre as evidências. ... Em 28 de outubro, após perder o segundo turno da eleição para o presidente Lula (PL), ele deixou o Brasil rumo aos EUA, o que não interrompe a tramitação dos inquéritos que o mencionam (aqui).\n",
+            "title": "É falso que PF encerrou investigação sobre Flavio Bolsonaro e 'Dark Horse'",
+            "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search3 [wordlim: 200] Crawled: today;   * Paulo Henrique Costa Presidente do BRB quando o financiamento da casa de Flávio foi aprovado (2021); depois preso no caso BRB–Banco Master ... Situação: Investigado (PF, em andamento); as fontes não citam acusação formal contra Flávio ...     * Estadão Flávio Bolsonaro quita mansão em Brasília com seis pagamentos extras de R$ 3,4 milhões (03/07/2024) ... O BRB informa a conclusão da investigação independente (Machado Meyer, com a Kroll) sobre fatos da operação Compliance Zero e o envio do relatório final à PF. ... O ministro André Mendonça prorroga por mais 60 dias o Inq 5026, inquérito BRB–Master em que a PF depois incluiu o financiamento da casa de Flávio.\n",
+            "title": "A casa de R$ 6 milhões | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search4 [wordlim: 200] Published: last month; Crawled: today;   * Published 27 outubro 2026 ... Já o inquérito que investiga a suposta lavagem de dinheiro em parceria com Willer Tomaz está no gabinete de Alexandre de Moraes, ministro desgastado por suspeitas envolvendo o ex-banqueiro Daniel Vorcaro, do Banco Master, e que está sob a meaça de processo de impeachment após o campo bolsonarista conquistar a maioria do Senado nestas eleições.\n\nFoi nesse segundo inquérito que o ministro determinou, na segunda-feira (26/10), a apreensão dos passaportes de Flávio Bolsonaro. ... O seu irmão, o ex-deputado Eduardo Bolsonaro (PL), mora nos EUA e foi investigado, processado e condenado por tentar obstruir a ação criminal que condenou o ex-presidente Jair Bolsonaro (PL) por tentativa de golpe de Estado.\n",
+            "title": "O que pesa contra Flávio Bolsonaro e por que um dos inquéritos está nas mãos de Alexandre de Moraes - BBC News Brasil",
+            "url": "https://please.untaint.us/?url=https%3A%2F%2Fwww.bbc.com%2Fportuguese%2Farticles%2Fcm9qz18je091o"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search5 [wordlim: 200] Published: 2 months ago; Crawled: today; 11/09/2026 09h24 ... BRASÍLIA, 11 Set (Reuters) - O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou em julho a abertura de inquérito para investigar o senador Flávio Bolsonaro, presidenciável do PL, por supostos crimes de corrupção, lavagem de dinheiro e evasão de divisas no caso dos repasses feitos pelo banqueiro Daniel Vorcaro, do Banco Master, para financiar ​o filme \"Dark Horse\", a cinebiografia sobre o ex-presidente Jair Bolsonaro. ... O documento relata uma série de tratativas entre o senador e o banqueiro e pessoas ligadas a ele desde ao menos dezembro de 2024 até 16 de novembro de 2025, às vésperas da primeira fase da Operação Compliance Zero, que levou à prisão pela primeira vez de Vorcaro. ... Em entrevista à Reuters nesta sexta-feira, Eduardo Bolsonaro afirmou que as transferências para o fundo sediado nos Estados Unidos tinham como objetivo evitar interferência do ministro Alexandre de Moraes, do STF, que condenou seu pai por uma trama golpista e posteriormente conduziu um processo separado que resultou na própria condenação do ex-deputado.\n",
+            "title": "Mendonça abriu inquérito contra Flávio por corrupção, lavagem de dinheiro e evasão em caso \"Dark Horse\" - 11/09/2026 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/09/11/mendonca-abriu-inquerito-contra-flavio-por-corrupcao-lavagem-de-dinheiro-e-evasao-em-caso-dark-horse.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search6 [wordlim: 200] Published: last month; Crawled: last month; O ministro Alexandre de Moraes, do Supremo Tribunal Federal (STF), proibiu nesta segunda-feira (26) o senador Flávio Bolsonaro (PL) de deixar o país. ... Na semana passada, Moraes determinou o bloqueio de até R$ 6 bilhões de Willer, investigado por suspeitas de lavagem de dinheiro relacionado a negócios envolvendo bets. ... Segundo Flávio, a decisão de Moraes está baseada em uma fala de seu irmão, Eduardo Bolsonaro, que está nos Estados Unidos, apesar de constar contra ele um mandado de prisão em aberto no Brasil. ... Flávio Bolsonaro disputou o segundo turno das eleições presidenciais com Luiz Inácio Lula da Silva, que foi reeleito no último domingo (25) com uma vantagem de mais de 4 milhões de votos.\n",
+            "title": "Moraes manda Flávio entregar passaporte e o proíbe de deixar o país | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/moraes-manda-flavio-entregar-passaporte-e-o-proibe-de-deixar-o-pais"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search7 [wordlim: 200] Published: last month; Crawled: today; O primeiro inquérito apura suspeitas de irregularidades no financiamento do filme \"Dark Horse\", produção que retrata a vida do ex-presidente Jair Bolsonaro. ... Já o terceiro inquérito apura suspeitas de lavagem de dinheiro e evasão de divisas envolvendo Flávio Bolsonaro e o advogado Willer Tomaz. ... A apuração teve origem na 11ª Vara Federal de Porto Alegre, a partir de investigações sobre aplicações em bets, e subiu ao STF no mês de outubro, entre o primeiro e o segundo turno das eleições.\n\nNo dia 8 de outubro, a partir da quebra e da identificação da nuvem do celular de Willer Tomaz, a Polícia Federal captou informações relevantes, entre elas fotos e imagens de Tomaz com Flávio Bolsonaro e seus familiares, além de registros de reservas de passagens para viagens conjuntas ao exterior.\n",
+            "title": "Flávio Bolsonaro é investigado em três inquéritos no STF | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-e-investigado-em-tres-inqueritos-no-stf/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search8 [wordlim: 200] Published: last month; Crawled: today; 28.out.2026 às 4h00 ... O filho de Jair Bolsonaro (PL), ex-presidente condenado e preso por tramar um golpe de Estado, é alvo de inquérito enviado pela Polícia Federal ao STF (Supremo Tribunal Federal) para apurar a suspeita de lavagem de dinheiro com bets junto ao advogado Willer Tomaz, de quem é amigo. ... O senador Flávio Bolsonaro (PL), durante uma cerimônia de formatura de novos policiais militares no Rio de Janeiro - Mauro Pimentel - 25.set.26/AFP ... A análise do aparelho revelou movimentações financeiras suspeitas envolvendo plataformas de apostas, holdings no exterior e outras empresas ligadas a ele, diretamente ou por meio de sócios de fachada. ... Após reportagem da Folha mostrar que a Cathedral pagou voos para Flávio, a campanha do senador afirmou que a relação do filho 01 do ex-presidente Jair Bolsonaro (PL) com Willer era apenas de amizade.\n",
+            "title": "Entenda inquérito que liga Flávio Bolsonaro e Willer Tomaz - 28/10/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/10/entenda-inquerito-que-mira-ligacao-entre-flavio-bolsonaro-e-willer-tomaz.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755search9 [wordlim: 200] Published: 2 months ago; Crawled: today; 11.set.2026 às 8h59 Atualizado: 11.set.2026 às 17h01 ... O senador Flávio Bolsonaro (PL-RJ), candidato à Presidência nas eleições de 2026, é formalmente investigado no inquérito que apura a produção do filme \"Dark Horse\", sobre seu pai, Jair Bolsonaro, hoje preso por liderar a tentativa de golpe de Estado. ... Em julho, a Folha noticiou que Flávio era um dos alvos da PF na apuração do Dark Horse e também que os investigadores suspeitam que parte do dinheiro arrecadado para o filme tenha sido usada para bancar as despesas do irmão de Flávio, Eduardo Bolsonaro, que atualmente vive nos Estados Unidos.\n",
+            "title": "Flávio Bolsonaro é investigado no STF sobre 'Dark Horse' - 11/09/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-e-investigado-no-stf-em-inquerito-sobre-dark-horse.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755youtube17 [wordlim: 200] Published: last month; Crawled: last month; # O que, de fato, pesa contra Flávio Bolsonaro? ... Flávio nega ser investigado, e a defesa de Tomaz diz que as empresas são lícitas. \n\nFlávio também negociou com Daniel Vorcaro, ex-dono do Banco Master, cerca de R$ 134 milhões para supostamente financiar o filme Dark Horse. ... Há também um caso mais antigo, o escândalo das rachadinhas, encerrado em 2025 sem julgamento das acusações, depois que a Justiça anulou provas. ... #bbcnewsbrasil #Eleições2026 #FlávioBolsonaro #BBCBrasil\n",
+            "title": "O que, de fato, pesa contra Flávio Bolsonaro? - YouTube",
+            "url": "https://www.youtube.com/watch?v=vwTAcjHgTbw"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755youtube18 [wordlim: 200] Published: last month; Crawled: last month; O financiamento pelo Banco de Brasília (BRB) para a compra de uma mansão por Flávio Bolsonaro (PL) é alvo de investigação pela Polícia Federal. Avaliada em R$ 6 milhões e com área total de 2,4 mil metros quadrados, R$ 3,1 milhões do valor total do imóvel foram financiados pela instituição financeira do Distrito Federal. ... O contrato foi firmado por Flávio Bolsonaro em 2021 e previa 360 parcelas com taxa de juros de 3,71% ao ano - valor abaixo da média praticada pelo banco naquele período, que costumava ficar em torno de 4,85%.\n",
+            "title": "PF investiga empréstimo do BRB a Flávio Bolsonaro para compra de mansão - YouTube",
+            "url": "https://www.youtube.com/watch?v=i43sFg1kOdY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755news37 [wordlim: 100] Published: 2 months ago; Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections\nDate: Fri Sep 11 17:07:41 2026 UTC ... Bolsonaro, President Luiz Inácio Lula da Silva's primary opponent, is under investigation for receiving 61 million reais ($12 million) from a banker at the center of a corruption scandal to produce an unreleased movie titled \"The Dark Horse.\" ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn705755news38 [wordlim: 100] Published: last month; Crawled: 5 days ago; Date: Tue Oct 27 09:45:00 2026 UTC\n\nBrazilian Senator Flávio Bolsonaro arrived in Miami on Wednesday after fleeing the country in defiance of a court order to surrender his passports amid a money laundering investigation, days after losing the presidential election to incumbent Luiz Inácio Lula da Silva.\nBolsonaro traveled from northern Argentina to the Ecuadorian city of Guayaquil, the Argentine government said. ... The son of convicted former President Jair Bolsonaro, Flávio Bolsonaro will lose certain parliamentary protections from prosecution when his term as senator for Rio de Janeiro ends on Jan. ... Vice President Geraldo Alckmin told Rede Vanguarda that Trump's claims were \"completely wrong.\" ... \"I received a text message from him this morning, where he said he would let some time pass today and then would talk with us, and that was it,\" he said.\n",
+            "title": "Flávio Bolsonaro Flees to Miami After Brazil Election Loss, Defying Court Order",
+            "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0f4413b292d6642a016b0bdff5165487d1812c877eca2c21f7",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "29/11/2026 Flávio Bolsonaro inquérito Dark Horse situação atual novembro 2026",
+          "queries": [
+            "29/11/2026 Flávio Bolsonaro inquérito Dark Horse situação atual novembro 2026",
+            "Flávio Bolsonaro passaporte apreendido 26/10/2026 decisão STF Mendonça",
+            "Flávio Bolsonaro inquérito Willer Tomaz plataformas de pagamento apostas Rio situação novembro 2026",
+            "Flávio Bolsonaro caso BRB financiamento casa 6 milhões situação 2026 investigação"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://www.thedailybeast.com/darren-beattie-trump-aide-axed-over-white-nationalist-event-leaves-state-department-role"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/10/nota-a-imprensa-3"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/confere/ultimas-noticias/2026/11/19/e-falso-que-pf-nao-achou-provas-contra-flavio-bolsonaro-investigacao-segue.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+            },
+            {
+              "type": "url",
+              "url": "https://please.untaint.us/?url=https%3A%2F%2Fwww.bbc.com%2Fportuguese%2Farticles%2Fcm9qz18je091o"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/reuters/2026/09/11/mendonca-abriu-inquerito-contra-flavio-por-corrupcao-lavagem-de-dinheiro-e-evasao-em-caso-dark-horse.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-10/moraes-manda-flavio-entregar-passaporte-e-o-proibe-de-deixar-o-pais"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/politica/flavio-bolsonaro-e-investigado-em-tres-inqueritos-no-stf/"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/10/entenda-inquerito-que-mira-ligacao-entre-flavio-bolsonaro-e-willer-tomaz.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-e-investigado-no-stf-em-inquerito-sobre-dark-horse.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=vwTAcjHgTbw"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=i43sFg1kOdY"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f4413b292d6642a016b0bdff806a887d1935e08b6c0e76903",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-ACcOzYbEl0hw9q4an_rplGiOmi9ZlCd9VVn5-7DF0twpdQZOS2cZCc9xmeA4Rz0uTa_HrS2RV8uojoqsN97z8MMJC4MYN40f_r2v7VLVgoAgphCmEFBAZQMJGw6wCQPhJAOnlUURDzcUS9jHkvy51QrjS5zrIFC6yyHDIsA5w1k4FdaTWtAI4HY0jumU14lEu7sflb-G_-8LHFuLVV7Sn6D6KWi7v_Ao3zqV6Nne-2Cpbb4R9azRjAz7E5gQnbNGE1V-5sxlEAK15tkd0iOGyhSQ01iYGmxnXGoO55JVqisIQx8PJ0Yx_UnfztwKATlPCvBhZmhXX_aEdHTLsiTnl54iqLRQU9xDwillFW_wxjH4zHOf-EGBzAh7lsPbrGJpSyEvvnV7WWSCeBGdSzF3xswj5j_MzpM5PHoBO8Ggw_tWom6ch1hZlrQbTLE6Mk_ZMNlJu4cqaRRrvtgECtIniYm7-Xmy7AfqGA_3hdZY2qDNVPR67zEy9t7dHEvbpzz2K5sLEpdoWRAfuXdIFkH178ijIgC5gqmIolX49NMHef5EB-CeEX2TgPdMRDzTL0xNCqpsgpYTGUwVPXiqUleBmBRd-DZFrMX3myUM-9IcZZnqyz0sACfd06ejP0M7GM0K1y4ehI3DeK6UKsBVaqgk94k63KSFNgjt_T-Nw9sIy7KuyvQugvv9nPwtGRjCoZEy_EiEaF0D_qDS3semkrbw0tHUDyFrszwNjMse4-7UYoI6tUh1Q6U5GiTGduTIVjnzQ_koIYgjrkXma6A08L9VJi0nDBy0rdCuNEaNR3wrnvCR5_gQjgXZWruM69tgu3gN8ALF72vvY7pW2ut_uRwB83ZVovHEwAHM5yMN2UVKtsYVXbykhRFtfA1unBjXNRETCo4i4Ei2l4BLUspQqnwwDaJMNYYye3asr6bddwy_Xcmymi1KB9ASclVFAHnhuTZQLtARK-WGYDhTiMmzfFxGGspxJb25XBy2eVGq_tih65pfIy-SsOPl0uOmwnE5tk2QyXqAjxrhB4KkwQBRNsMMnYwkq6x7Be_-ZgJj3925jLBZhOjD-nXmbbXuLz_xs9Kgb5R8IvIklii5q7xgoI-KmAuAf8im8NUZ413ELA0EunBEgCypMnh22ZO6GEL03GDHNpLpIaQhM5k_6n5-TFELEUNxn3GYnSWf5uaKJpd6OLUESOS9o4oxipGNsn3PJ19FEVrF9lzAh73GULdDe8FsKIcxPhWSo53ET_qsvJC4dFLsmsYkL9J_zIFwRZNjoDmgIWIO_g2rzAeGzJZM8mNAMqHj6fMMJQJEHHUTnTIf-FM7uuTvX0ZGVX4nYnKOQOPZJ36RW0t6JWTrJufIhCLwGOJDGYHTdZyvOq_mVF2X-QBtAr6lAV4OJo_nRuQMm95hnBjbevBGk3OHWCa2gCIfM5xNlUpQmRlRNouxIbmhTxOMqJZEak7vUdmARcNQ9-bIY3gTrZC_tmGmhHfyO-OdcEj654i6D2A0nzCs8-h1qZSKTZ0Op5rS5YKan4_0mQ7q-80p3e9cICsNsoURXpSlXRAjOkmZZsxQwnCKVv7XF4TtO025-XNQI3edcUj03MabucuI9YPTuB9VuZRKuk0KEBhGr1JGldIPvdY-Es_aAXIsyIRBN8dAN0BK4DwW5wlxBStcf9-iVHBBe71_CDKFcLSQy9YFVJmamQWoGj1KjUNrEVFsVmS6do1rvvwgeWZWg7qH8Fv-6iLDgYusF4OjMce4vp6F0v6zJhWkiq7j9WZ7eGDsICn2QYVDi_VXXSqWP6IL0DgGt31RbgHtV-FQA2rXCUbsbZ8K_WpS_CCISH9Qpc2EM26_xSF2Ze15wCU-W5BtFG_JGvOux1rl5TmeMTEO5Tw9voz2MC1kQWeMHvbBRC6pFLSM_Vi1Sgpp3t61ClI793RzRKDJXeEZg4Qdn-Ia1uTuFp4grOgf-r0udzVDFMM90E_r1RW7NAERrYcO2UPSiBicBmPdf7WkSFCmoiWBi94cnzcLNdz_BE39SKG8FC16JGN2P0JbmWeExFSof1gB3Ae74wnxLWpY-j7nMxxuTjTPny85tkD_Fq0LOl_Nimeuwq7RGCaFu3kx8i_h5MKv0AqT5801FTXeoCFiSsT34pBXYQeWJ29TShUL2NyeYM0u77Az8gs_jsYUG_2xVKLmybyq3r8ktHrlJeMATdJdyIbZHxGM7f8JSvxQw8YoSVvHmfF_cxCsQh5anpG_p6iulFIJeIytJv6ZtAUvfPF3gDfjJBc-jzl9RShQ8dNlkVqeKIBZcLDfqPrH9xdvoTyZ-hvsvSGiFVnR2MutxvoWSu8zpWFxFRe8sKbk3lsKOtcsWBczyawaX1WM-nuSAyoRK677fxCgTvYdeCDOuErKRTIOkZ8QQenmtw4ABctvRGNzQulVuk9sZfwoz2oZkd_1tn2dCfApnrasfCF2PrNfOuT0W8Dt3XkizUooRZZM27UQmZZ6abfLMcMdBmBFTDTDt6jWCkePf3K4CyaUeQuRrfPPz_vNiHfRutlHJB9BVwtUVMuLx5HneqTdpVYiP7bB81Af3AAqLzo-e8kIaydnWgJ8-zkw01aC_M3yTaOjPnV6r5ceX8nwmM3Xcw8Za7NB3TVr13RZqAHG9uOsXXk6rXHaruLd_T6pf7mPxDsj0EZPreR17RXQfP-n-umcsO35h_WLN-xlDqrArdvzESb39UhAuCZunv9u9UVGnlETYtw9-vAui-ammf5PJerPxWRONgknlcIQNg-uloJMpdcsnux2islZdlaN9mQQGnmCxg4SxpyvQU4s1UKqwr46spiPv63HiULTs3SbdE8atdc3q1Rk5xnU221Q2li46l3Q5xAvpymBix0if5YDrVXQwNo1bT98TWTvIq4gp-OBL2htgAqkFsjR5NThWfL36_4Z_-6CYjLNzZ7CNwZYC8Oem0zdHcwiAclB0r0mZaT83m1nxkANiRwWIBkPKho70TaIPZVMGgqlMsC5BMuuN3lyolQnaN4yseZwhuJavDTnHaDYxAgdZ8GppVAoab7Lg8Pryl6sRvKe4R9Xg6LS7gmOkrfiW2Ol01b55i5ZvUhSoyK4wf_BvZBSzD-ayn0BgEtXdqYhUHVm6YMC5E9gddFOOFKdgmSrZZKjLL4UAcnOuygPSrqqya5myW7RJ0CBWVU0E45oi8X3BnwgApYDiL1KeldtCmtWD_NEgQzUoLAjkvzBDeTT4PnYYBuLRIpsoe86KQ0FTeRLZPkRa6ACXrx81idRvYoM5F54iyOY-n26tFSShxFPAriMpu6bqfmCyfJwpm0ZwKcZ7AaEpO7cFf9hRxhcRfMUp3d7PJ7TYPgde3V1cL_ELUxTwrk5Q94WuLTl39okVTthczan05qACPAYSDp7lKyp581H_-FoplS5Hi4R8L4mAkzqqUDiYuqDIZcApjMyKO8eLsxM2H_nreJb5DqTqsG_fHXhvuxwBpk6t-fDrRhQwYFn0OGKbccJUQARFSjX0oQQGZBNrHJmIX3ZfDrdkjedJUYVooQYuq90KCfhAw1LeHfCw7GrUyKqElS4SM2R7XUGlf5d8DrlPQtpYduE5E-KJy5inwrGnF9uCJrQbnynDokLhbAWX14zmzUWT5FSsF8Fiw_jz0pY2v8MV_7DxGTsn2YDpgUpPQxIV9QtNVuFo6pkpceC1sYK4pqZCGp2-38em-FMCYqsuNm6bFX02ByfnrnSllDoPud4RmDicNd0TktywgxXyu1hxkESLyVUuyq4uMqb5Tn3OgodB6TnYfjDsr-7BGAFaCdAgpGZMPsF_EYgAhkRkpwqEtkzNqaRBQ9dMyJzzdw1UHjD1uFSMXOOPf-ObumD69MCGSejH3MoDEK7VFUFEtF2qSMwHhaVCd4VsYvLLq56FvH2-8fm_HEqmNaC3gwBCfU2j8HWPo-NZXBdQRG31zSAUaauO0gZi9GtX0yBSTAMBTLZ_NWY1T78koFGgvnFCLT40DsuOxHrJP3R1s6WiO8sbS7Iipk1OIqmJTkqVXH2FgQWLcDB70RQSeCZh5CbD5wMQ3Gk5Ur_8ipoHptZf16-D72vMNlrMpQEdLtnah9yak3Y9nQJgkfBa7Tm_rd7siSqDb2KmUdfg8QuoNXbcss-rLGzb4kQ5BL9L5KIitmfZoiHPlK76MnblL3JPEX-40Vb51inbIk0RpS-9MG1JTLPA_gDh0Trmq7LXGQREIxJlCB7wTjM4Zt6-oTta5WcLvt5eIIzjLSoJfit6O5tHEtqo7DKd1QkC9ehTJEeUrRpeRhC6Lv1_DPEidzmumRG8XUI3Wz_T7BmUKGx432iwQO-mGAMYkkems_LqyBoKbiP20LOvhHyRb-McW-K3yoCxGgl8rtBTMEYDS7-TD52ktcnjuAXYzdElavjxfFG9fUvSBHkfeTFhj_yAO-bNY-fEO0GMDZBcmJQX9D5tMiGKdCr59twSsGnjkrzrrkbRVHzrAPXqsZYmXKeIwgyoCmu97bCYC-W5oMNWXlgsrCW8CVCJ10ZuTwxEuStVhBUiMMnfRKfkPDL95ZWKXDOboY49KRkIyxaFzyP-2UD6F1ZrfHeYf2Vfclpbg2d4MpNNu9_mjIp7CduwvNXU41poAUKbsKGfBJRmXTPKnPKj0gLoJOop2HtgzwjSnzfhYC6insLB9liZTIYygUi5H_4eFIJrUEQTNXAif67AtTIKJxUu4l8E7_1vP753W6XzJQTXuBoDMpVIpogS17zcTP4RibZyVGiulNZku96pfFErDn446dmyW8A-8WmIqQiaUonTWMcA_HKg4yrCpi26gSwtuykkQH5xSCK-wz1p2amlNhPX7bqoujeWztp80kyUZNkm2HL6xNHfAew8vfOR2o45VvtKgZZ2XXwEeWzdqwaY9c1i2Kv0M1riGCTAgooCO5LHZ0jqSKDfZVSRcm09MVtsj0No_r2Hx7sLyXb9xijkjeJh8uVGmWbOvpXQTbHc-d2OMsm-lleTEO43oVAr0uXV2UrFPKYXt7fXeSI3KXUnj5izBF8m0_u1CGICh2XcRd0sTR37FnX4IOo-tr__2I6Tv4OvdGbx8Rg9zaaiKkgB5b2l9xOrbIzjbgJDV3riJdA-hXynS5aPJDBThM7DdE20tDpIoGqJAez_egpie2StPOSF4fq5GaztGZ7x0PzjIs76c41ZGAnYP897Xi-67gCznp8zWNbAw_KPHZXQN3mZvRG4HOZesvTDdFVIUk2IGAXnn-8z9DOW0sMjVl-pNt_Op_4FD8tZPsuYd62mq30DrEEMZfoq1NbLUJj7zHq9bbjmLIlIqbW7RdAdq53eBekxSFDTxEB7y4Ghe2raInZwVxdiffhaFNLvOSMoQsuLIaHbxFmwwjf59akJktN0QZm04RN-BUfm7kEQUV6pBP1F-_7VfOOH1b4-N9xGZpe4yJ66pFbvjgpFtZlmJUtSbPM7En-iti5_E2zBjR5_Psz--pJJjsdeWL0gwZYdKpLhvFyImnJPKO45JeRRWclsRwDf-9uNsxBivXsbFzjMoZ3pr0XuTpIQL4O6S8lPiK2DsgGlZMsL4MkKHpP2QGj8nriERcnIoHLEBe_k7hraMgS4tY707QH2oMRrSTsGN39WfUDKT2pmSyYnL7INID0vKOJy1trWEmVY3huBMSlWUpvJG4pv1Wq1hq_uY2zZXw_G4zJa9GmmJrOAs1zGO9nBx1Y1EH8u5dwE82VHpYy7u-8XSFWax2Qu9HKUlF4EkqBQzAErQIsfhmisAhJxmsHUz2-JiqmEAbPnvPzdPXXt5aGB3Gdz0AfW7Lc2DrTl4tMa8Z5JuAgOxryBOHjK9qseKOTO7OXnb1CONCeePv4LaCQZyzDERhfUA9W8BJ-o9HZxdcDG2zR3yLjw92wUilQQiWHegY_ghLaaJ9ufo0QhgcHQu0oI6y1Qn6GMY7KDOU3pDWx0MgAxTf-XvDFsUVt09feZncypu7cFX3nuNWFIFxtQEtF5P2MtTuDUgIst3VCoHHeDpZGBLqKKT_dlna-QbarQ9aRwdqIwIlVFuwyuJ1g_4XAItx5CZ1J8i2HlDQwllupwSZXLB-RceTDeSS9BUGCYiwYdPjgN6QUe_CFo4OLvarv3y0KebZtRXdVjD1lXtBApt8HbCyvNKsrBadVRdjy_sLrp2-dHKRGSSP2Kr-rkjyrzjXtaukpKTFD1XpZ-T66wJH-QtApEc75TliZSjq_CrvgXCm7EwjseR7kKrSorar0eFa96SlltGL06I6cPFR3RW2O3vx1lJplXUSaT3mg6IXZnlJKv73k_Vg73meCv9-d0kegBjRuATCp_MM924m_IrGhsyDUUR5cKBcNjdd0BCU8VSssGYC_z38dXJFl0325VIQxu6NAsPTESrrfLOMd_gWymXr1zCgrceqSg1ITUVA3X-mp7uxWURtV5M_CToN8TGjNXyIiWPWrocWbcKGKnyD6EEFnOY_8-SU5n4v6rXhlSqXtPHFNj7IxHAhTfNUuRKRRlS_ATcG2xgE71TCEkC_Non4yQn0M-iolW7ZOTpex7OgGVPrVeE-Mqbutc6nmcwd0I_VKdw9gAP2AQuyLWlwFA1zLiBDtlYh7dFiZM039yUA6UKvvjI8oK4QF82ryyIwxL4nlT8vAvUpvXb6xPUfyCPr3XtqTEF5Va0IzzmESgigUySGIDcy3yQF4hX88mt6tpYYG22mIH7tuOPzb-sXFgFHY1SMa7gh5XGmKmizZC43mjRhxNMWpqyi8hY7CNeNFnDwRqKohLhKvXnqft5pBFBdRjf3dcM2pTPyDdVHWd9GL9t4lkPbTEavhaSLzp4NVWvM5Ihpt4t3JSBKzqKT7RxIQ3Z9-batNlaHuEnAwCzYbEU_xDPWl5Pc0Z5o8ascSlNKp8bftot-pOUaxwWYiqvS5p0gXTat3jOT3vyk5P8vrlz_GgPDuHJnbxc4O_pgOmJgmtdYP6iyP7O1NyA27HHNHNgKP58x5tHWada6uNCrQauWCqNOkZkGvKgD5BERGSDR1mGoLng_91FGITL-FZGufUlSLN9mKRiHr1JCim--C68XQoXeO6mE1IMRSspWZSB742VDW12qws2r6lE717kYI6Q32bp4-idSFygkmymSFXQl77Gy8e_8yWpscLOcyh45DA_LIwT8Rcb9sW3mIODgJmQdop-H7iOaFSsEeX2JPB7ZYiFrBk59MwBVUuKJjTVaEApCDxAAWAQZlYm_sKQRYw84AMkXrlkqb5mFzu7PcxNU-WrwfJRAS0DHpBbn_wXNi0-KH-fdJh4PV14NilvM5zgmKWCWUMx63F7KzKt1CQcwGSAuDNM-yu5tTGV2xY52bo1AynEhV6omsm5oOGqbV7PblFSCMYvFxW3VKmNLgIarbw0GbcT7UwrrhBa-I12pEG_6HJu0f2G_p8CEmVadM4QcDzBtmdDBvfzJQeTBS8o2paWowqZ-DDfONimSJMDyCef8t6zSeFPpbCMdEbooKr3MT2HbIxUhpLMhORCGE2mrvwH0LMq-_fd7xL-9RolIE6-ADwyFu1Bbqbh-Ae5Jhsz7Nlwu-cRdYyP0PzPAWV8ZalUa1U4RQD4L-Swr48ulKoGK4GMAwLhSs879ymnkSAxSS1b32BanYT7eo4BV508dwBKplsgnBotf6HChiOQE4zroGJ68H92eVRzQIdzfglJNc3peTLs3Gdn_BiQeMldWgg5FDVJu2EhT-w8aKwHD1ZL0DBskPIHuKLlS5s3_JbKZ6qngwbFES5NSpp_zbvQw6MGKeIfGlZHMBFHnjE0RH9EX4pDpwIQZ1aLaQtJVcva5K6hWLfbsZNChCfBrOiT5XyC4cMv6eaK6qMA3DN1KR3KM_FiBK20Y13rQEK_9EvLOKLuRyO1GQVfrToCHS9iByfVP1XiY30MJa4oFQo3hK7Kv5MmsPZ9KhpH75jAx9QNAd5ZB_yLcIMRSsOoLUvF8xHljaadzhXYojVSwbRJrjTi1K0IbjmQfmq9a70aX0RWkzVjXGOcWdN_X5zbn0sklDHR15V4h1C8JS7hlP-x9dqTduXhhwIhCUhpYR5kOQwu9VfMyhcc-mjkhtMYYWIibobKpGZINqeDqxksSy6wCglx8E_bLvOvWQ34Z6tRu0A5Mo8xAkp7eaWlxqf_eO2d7f3SoA7_BeGVCHU33hosTimdsTqWJR0HSlmN89mbQatQ3SM_t5XAqO7EnzfTCKtfynqGaGoimuoF3v0PfPx3krkP5ieTmVQumIhOHsXZhIewYG6XZLgeWE_1smKbB1ptiC8hgSjEMFbzKLpqbacpT93XqurViECtucJgx9LfEwGmUogUmitrC_7xn5xEOCyJ9LdZj0Ov9fHuU3xXO9xSamC2Lp4SAkEP6jmP8nNoiMnKYBAI3KW0CPUaPi5N6nSxxJaojjAO1ul7KOXIx6B6goC2ELfdrspWDQrmYoLdPjRjIvB1GB70UF3eEdmQqd2dTE8tXhtf8vk-WX75wFv4KGjhKaDkCMSi0fsgLnf2UuwdoyuFzu65hra8nHzZCNEBoEqVQLzzAcoLJuNqPmwobrMJpa2RuAjeX8YqPRtCCxg2Lz3x0cHbcDKM9PmdZmxlqIg_eHF0I11ygnCKGQ0O4dFEerdw3wZ5NQrR5C-sD1w0srKxsOIF5AIzl2ugP1qjlZekx3cNrxglSce2pzbVxnrCe81ls8140kNm8d_bNYVcd7McouxkEujqnFdiGNbxm2p1SyPJTHj9ZikFDj5lnHMrPVyZS3kYNPAomPJviG_JPvCiAq8xC-85FkENBevNa5Flw9qQcxEZDQCLf7h5Bn4VACd6FLOKFoNlSuEyiuKd2oCvx8834eEjfprUlWwoVie0fIjA_6rEa6BHuAIjTr3s6qRwYORCf8SYSxanZu0qmpnIPzujobcR7rUk-Sw_FuKKZLQRbYxHvf-XAwriX9i5b1yWzigXy1GdRG1sb0uiyXXMGjQAIIefS0ti1gV8Q3zGAH-P6CjecAlGaC9H357SBeHdfsEhd20hM8r0bVOBUCjztkciOUFw8rbpgGwWNIl1GI-CN76hIn5oQX4AJPuNLwDGFpwugrNtGlbaosPY5swx6Z3gRd3gW2-6d5GVVNQhi0Gjl1uBy4-dZ5BTrr5qMRUFIjLASJ1NZHp6XmnzJvxOScTtqhPwV_WN2YEssQGh9q-TCs4hTxzyOzYd2nVGK-x_SXtHNaeVVtlQ8WpysW-bt30YasAonJl532qT35TgIhZVadhq01xTBiclvE_K0harBd4z-UGpnaipuVfFxCej5Vs83tFPEIzULuJMddtX8RlYVlp1RZNG0O4ZYjkdFqrQPA9Rhso1xEepbjSjHFLf-Tc938wAV2kWZrJt7vp6kr5qGgQuVT6RzWy0271wLobrnhBA9W3iUJn85r8R9knMre4tSMxVVdDL6Je9iJFodzPMWaMsdcY5n3zzF7bRdORuh1ziImrBUeu4enEuTshR_8lG8mTA-82ZPB3G2WbMAE0z0t98j-FGZitHYpSFTPoqvdig5IJdrdz1rDS5bygg0zGys3cbtqsBFoyOaapE2dQC6CgahKPBRskNRRPW8zgLk0MRihQj4XtIX8LbDoxZeiyw4ZIAHrSef98DI9I2bEdXb9nOIIYGBeiYVJE-Dq-n6qJEq4ZZXBMyFTH7aotSnzEyH7NRgz_Ba3bYA9sqJ4OG0JGv-vELQ9rzvcUE8_ZSAvnAiJI6HstFRcE3LnUN6uRYV9m_Sjlkdqft6I-ar8vpByPZUlayWsePO1LK-BR59MN_pN4XzhPjBR6JPLpERf2KcLkrNJifIG5SUnZMu1DI1RyDORBKTxF-zXNx_i5myJpv6gGZ1JRF9Jh23VOURVKG4BEx86_-ChN8dNAMIz8s5mOteYJ3n2ikDJrMt0Shuwng_FgXaI2mzU_B0xC-4qkQumFjWs_PIy5fbVH83olkrqFIYYKvPvb6IdsKiv1mlN8X5AxcTZl1WxkIB3-D62EcyVAliOV91_CcMMtT3uATpW6zrwvSTynavZArhiEJ5okzJJk1uyDkEk2oqKgxJxYT_0MVR1cvN4713RzsGnXaun-4LKhe2uCjru4s5dm6Hh_q-Nguhed_PODvCYPkN3abopINPcUAuj1erhTjirMy7VJga1VGSM1Q85r7PlpsLJlMa3tePWXFGroDvE6B9o33hdwPEHLcQL8BfUZCbkJilPwllQwmfzbz6XhemGSVakNExx2E0X277g2KFqVQ2L1oKxDmnYStzjqesclOjeaXy3f1zGALSl-ArhzP1CxL8k9kXv1vN3tu4-VKU5hu_2FItqVUKYk_b1wKF3zaF0QHR9W3_DoJAOo_GxnxHxIJPLLxlA716sDARZ-MdcOfmCRIX0ve0OCDtfe-Wf5SDAFRchEQAtV3rjoXrSE=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116news8 [wordlim: 100] Published: yesterday; Crawled: yesterday; Date: Fri Nov 27 15:15:51 2026 UTC ... RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline.\nBrazil's currency, the real, and its stock market had tumbled after Lula's surprise victory over Flávio Bolsonaro in last month's presidential election.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search0 [wordlim: 200] Published: 2 months ago; Crawled: today;   * Mendonça retirou parte do sigilo dos inquéritos do caso em resposta a pedido de Fachin\n\n11.set.2026 às 10h35 Atualizado: 13.set.2026 às 8h49 ... Os documentos sobre o Banco Master e o ex-controlador da instituição Daniel Vorcaro que tiveram o sigilo retirado mostram a conduta de ministros do STF, a abertura de investigação contra Flávio Bolsonaro (PL) no inquérito do filme \"Dark Horse\", os detalhes da atuação de Sicário e \"A Turma\" e viagens feitas por diretores do Banco Central às custas do ex-banqueiro.\n\nNa noite de quinta-feira (10), o presidente do STF (Supremo Tribunal Federal), Edson Fachin, pediu que o material sobre o Master fosse tornado público, com exceção ao que poderia atrapalhar o prosseguimento das investigações.\n",
+            "title": "Veja o que há nos documentos do caso Master - 11/09/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-investigado-e-viagens-de-diretores-do-bc-as-custas-de-vorcaro-o-que-ha-nos-documentos-do-caso-master.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search1 [wordlim: 200] Published: 7 months ago; Crawled: today; O ministro André Mendonça, do Supremo Tribunal Federal (STF), determinou a prisão preventiva do ex-presidente do Banco de Brasília (BRB) Paulo Henrique Bezerra Rodrigues Costa e do advogado Daniel Lopes Monteiro, em nova fase da operação Compliance Zero. ... A fase atual da operação integra as investigações do Caso Master, no âmbito do Inquérito (INQ) 5026, também sob a relatoria de Mendonça.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search2 [wordlim: 200] Published: 2 months ago; Crawled: today; Nessa investigação há conversas em que Flávio Bolsonaro pede dinheiro ao ex-banqueiro Daniel Vorcaro para a produção. ... Também não ficam públicas as investigações em que é citado o senador Ciro Nogueira (PP-PI; assim como a apuração que levou à prisão do ex-presidente do BRB, Paulo Henrique Costa; e a fase da Operação Compliance Zero que atingiu a Rioprevidência e o ex-governador do Rio de Janeiro Cláudio Castro. ... INQ 5.026 - é o inquérito principal do Caso Master dentro do STF — o processo que formaliza e conduz a investigação criminal decorrente da Operação Compliance Zero. ... O presidente do STF, Edson Fachin, havia solicitado ao ministro André Mendonça, na noite desta quinta-feira (10/9), a retirada do sigilo de parte importante das investigações do Banco Master.\n",
+            "title": "André Mendonça atende a pedido de Fachin e retira sigilo de investigações do Banco Master",
+            "url": "https://www.jota.info/stf/do-supremo/andre-mendonca-atende-a-pedido-de-fachin-e-retira-sigilo-de-investigacoes-do-banco-master"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search3 [wordlim: 200] Crawled: today;   * Paulo Henrique Costa Presidente do BRB quando o financiamento da casa de Flávio foi aprovado (2021); depois preso no caso BRB–Banco Master ...     * Estadão Flávio Bolsonaro quita mansão em Brasília com seis pagamentos extras de R$ 3,4 milhões (03/07/2024) ... A pedido da PF, STF prorroga investigação sobre operação de compra do Banco Master pelo BRB ... O ministro André Mendonça prorroga por mais 60 dias o Inq 5026, inquérito BRB–Master em que a PF depois incluiu o financiamento da casa de Flávio.\n",
+            "title": "A casa de R$ 6 milhões | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search4 [wordlim: 200] Published: 2 months ago; Crawled: today; O ministro André Mendonça, do STF, determinou em julho a abertura de um inquérito para investigar a atuação de Flávio Bolsonaro (PL-RJ) no financiamento do \"Dark Horse\", filme sobre a vida do ex-presidente Jair Bolsonaro (PL). ... Também são investigados o ex-deputado Eduardo Bolsonaro e o deputado federal Mario Frias (PL-SP). ... O pedido para a abertura do inquérito, citando os nomes dos filhos de Bolsonaro e de Mario Frias, veio a público porque está inserido em um dos processos principais do caso, tornado público pelo ministro André Mendonça. ... Mendonça liberou os procedimentos que ele entende terem relação com: o ministro Alexandre de Moraes (o contrato entre o Banco Master e o escritório de advocacia de Viviane Barci de Moraes, esposa do ministro); do BRB-Master, e do vazamento de dados sigilosos, que envolvem servidores do Banco Central.\n",
+            "title": "Flávio e Eduardo Bolsonaro são investigados no STF por Dark Horse, que continua sob sigilo",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search5 [wordlim: 200] Published: 2 months ago; Crawled: 2 months ago; Uma sequência de pedidos de ministros do Supremo Tribunal Federal por acesso igualitário ao material do caso Banco Master levou à liberação do sigilo de um inquérito que apura se o senador Flávio Bolsonaro participou de um esquema de lavagem de dinheiro no financiamento da cinebiografia de seu pai, o ex-presidente Jair Bolsonaro. ... O inquérito contra Flávio Bolsonaro nasceu de uma representação enviada pela Polícia Federal ao Supremo em 8 de julho, pedindo a abertura de uma investigação separada do caso principal do Banco Master. ... Ao todo, oito pessoas são investigadas: o senador Flávio Bolsonaro, o banqueiro Daniel Vorcaro, o ex-deputado Eduardo Bolsonaro, o deputado Mário Frias, o intermediador Thiago Miranda, o executivo Fabiano Zettel, o advogado Paulo Calixto e o corretor de imóveis Altieres Santana. ... Foram mais de 12 milhões de dólares enviados do Brasil. ... Dark Horse Flávio Bolsonaro stf crise no STF\n",
+            "title": "Atualização: Quebra de sigilo revela cobrança de Flávio por Dark Horse | Radioagência Nacional",
+            "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-09/quebra-de-sigilo-revela-cobranca-de-flavio-por-filme-dark-horse"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search6 [wordlim: 200] Crawled: today; Flávio é investigado no STF por suspeita de lavagem de dinheiro, evasão de divisas e corrupção (inquérito autorizado em 22 de julho de 2026, a pedido da PF e com aval da PGR). ... Segundo declarações de Imposto de Renda do banco enviadas à CPI do Crime Organizado, recebeu R$ 80,2 milhões; o escritório diz que esses dados são incorretos. ...   * Daniel Vorcaro Fundador do Banco Master; preso em 17/11/2025, solto em 28/11/2025 e preso de novo em 04/03/2026; centro das investigações BRB–Master e Dark Horse ...   * Eduardo Bolsonaro Irmão de Flávio; ex-deputado federal; citado pela PF como possível beneficiário de parte dos recursos enviados por Vorcaro para o filme Dark Horse. ...   * Alexandre de Moraes Ministro do STF desde 2017; relator da ação penal da trama golpista e da execução da pena de Jair Bolsonaro, e do inquérito sobre a atuação de Eduardo Bolsonaro nos EUA. ...     * BBC News Brasil Havengate: o fundo na mira da PF que conecta Vorcaro, Flávio e Eduardo Bolsonaro (24/05/2026) ... Inq 5026\n",
+            "title": "O banqueiro e o filme | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search7 [wordlim: 200] Crawled: today;   * O inquérito da pandemia 2 ... Termo de fomento do Ministério do Esporte com o Instituto de Formação Profissional José Carlos Procópio (Ifop), projeto “Jogadores do Futuro” em Taquara: R$ 199.999,79 da emenda 202392190012 de Flávio, pagos em 29/11/2023. ...   * Agência Brasil Notícia oficial 09/07/2026 ... Registra que Chiquinho Brazão foi alvo da Operação Emendatio, autorizada pelo STF, e que Robson Calixto Fonseca está entre os presos.\n",
+            "title": "Documentos oficiais | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/documentos/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search9 [wordlim: 200] Published: 6.8 years ago; do inquérito que investiga a evolução patrimonial do Senador Flávio Bolsonaro ... Ao menos quatro dúzias de depósitos em espécie na conta pessoal de Flávio \nBolsonaro, concentrados no autoatendimento da agência bancária que fica\n",
+            "title": "CÂMARA DOS DEPUTADOS",
+            "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1858082&filename=Tramitacao-RIC+107%2F2020"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116search10 [wordlim: 200] Published: last month; Crawled: last week; produção do filme *Dark Horse*, dos quais foram remetidos ao menos US$ 12,33 milhões, inclusive depois de o Banco Central ter reprovado a venda do Master ao BRB; (b) ter faltado reiteradamente com a verdade, em declarações públicas, sobre a existência, a natureza e a duração dessa relação; (c) ter usufruído, sem contraprestação, de aeronave e de imóveis vinculados a pessoas e estruturas societárias do círculo de Vorcaro; e (d) ter mantido vínculo bancário, por meio de perfil de “usuário master” no Banco Santander, com a conta da Alcazar Holdings, sociedade offshore de Willer Tomaz, e ter recebido trechos de jato executivo na Europa contratados em 2025 pela Cathedral Holdings, sociedade de que o mesmo advogado é acionista. ... Os fatos centrais constam de documentos oficiais — relatórios da Polícia Federal tornados públicos pelo Supremo Tribunal Federal em setembro de 2026, relatório do Coaf e colaboração premiada homologada pelo Ministro André Mendonça — e da investigação em que o próprio Denunciado figura como investigado desde julho de 2026, como se expõe no item II. ... Os fatos relacionados ao financiamento do filme Dark Horse, cinebiografia sobre a trajetória política do ex-presidente Jair Bolsonaro, ganharam repercussão pública em 13 de maio de 2026, quando o Intercept Brasil divulgou reportagem baseada em mensagens, áudios, documentos e comprovantes bancários relacionados às tratativas entre o senador\n",
+            "title": "produção do filme *Dark Horse*, dos quais foram remetidos ao menos US$ 12,33 milhões, inclusive depois de o Banco Central ter reprovado a venda do Master ao BRB; (b) ter faltado reiteradamente com a verdade, em declarações públicas, sobre a existência, a natureza e a duração dessa relação; (c) ter usufruído, sem contraprestação, de aeronave e de imóveis vinculados a pessoas e estruturas societárias do círculo de Vorcaro; e (d) ter mantido vínculo bancário, por meio de perfil de “usuário master” no Banco Santander, com a conta da Alcazar Holdings, sociedade offshore de Willer Tomaz, e ter recebido trechos de jato executivo na Europa contratados em 2025 pela Cathedral Holdings, sociedade de que o mesmo advogado é acionista.",
+            "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9eed9685-4e9d-49b6-846f-190424e3f895?disposition=inline&rendition_principal=S&ts=1793278463380"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116youtube12 [wordlim: 200] Published: 4 months ago; Crawled: last month; Published: 2026-07-24, 6705 views ... No \"Estadão Analisa\" desta sexta-feira, 24, Carlos Andreazza fala sobre o ministro do Supremo Tribunal Federal (STF) André Mendonça, que autorizou a abertura de um inquérito pela Polícia Federal para apurar repasses do dono do Banco Master, Daniel Vorcaro, para o filme \"Dark Horse\", sobre a vida do ex-presidente Jair Bolsonaro (PL). ... Mensagens por escrito e áudio dos contatos de Flávio com o dono do Banco Master foram reveladas pelo site Intercept Brasil. ... Mendonça autorizou a instauração da investigação a pedido da PF e com parecer favorável da Procuradoria-Geral da República (PGR).\n",
+            "title": "'Mendonça autoriza investigação sobre Flávio. Mas e as relações entre Vorcaro e ministros do STF?' - YouTube",
+            "url": "https://www.youtube.com/watch?v=LBo0I8nsJuQ"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116news28 [wordlim: 100] Published: 2 months ago; Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections ... Bolsonaro, President Luiz Inácio Lula da Silva's primary opponent, is under investigation for receiving 61 million reais ($12 million) from a banker at the center of a corruption scandal to produce an unreleased movie titled \"The Dark Horse.\" ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116news30 [wordlim: 100] Published: last month; Crawled: 5 days ago; Brazilian Senator Flávio Bolsonaro arrived in Miami on Wednesday after fleeing the country in defiance of a court order to surrender his passports amid a money laundering investigation, days after losing the presidential election to incumbent Luiz Inácio Lula da Silva. ... The son of convicted former President Jair Bolsonaro, Flávio Bolsonaro will lose certain parliamentary protections from prosecution when his term as senator for Rio de Janeiro ends on Jan. ... In May 2025, a person working for Tomaz asked the bank to remove Bolsonaro's access to the accounts, local media outlets BPMoney and Times Brasil reported earlier this month, citing police findings.\n",
+            "title": "Flávio Bolsonaro Flees to Miami After Brazil Election Loss, Defying Court Order",
+            "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn446116news33 [wordlim: 100] Published: last month; Crawled: last week; Finalement défait par Luiz Inacio Lula da Silva alors qu’il avait remporté le premier tour, le 4 octobre, le sénateur et fils de l’ex-président d’extrême droite Jair Bolsonaro (2019-2023) a reçu l’assurance d’être protégé par le gouvernement de Donald Trump, qui a octroyé des visas pour lui et sa famille. ... Le 13 mai, le média <em>The Intercept Brasil </em>dévoilait que l’ex-candidat <a href=\"https://www.lemonde.fr/international/article/2026/05/20/bresil-les-ambitions-presidentielles-de-flavio-bolsonaro-fragilisees-par-un-scandale-financier_6691683_3210.html\">a reçu 61 millions de reais (10 millions d’euros) de la part de la Banque Master</a>, à l’origine d’une vaste fraude financière qui éclabousse le pays.\n",
+            "title": "Flavio Bolsonaro, du candidat sûr d'être élu président du Brésil au mauvais perdant en cavale aux Etats-Unis",
+            "url": "https://www.lemonde.fr/international/article/2026/10/29/flavio-bolsonaro-du-candidat-sur-d-etre-elu-president-du-bresil-au-mauvais-perdant-en-cavale-aux-etats-unis_6802013_3210.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0f4413b292d6642a016b0be002177887d1af42d876659c8e91",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "PF investiga financiamento mansão Flávio Bolsonaro BRB inquérito 5026 Mendonça 2026",
+          "queries": [
+            "PF investiga financiamento mansão Flávio Bolsonaro BRB inquérito 5026 Mendonça 2026",
+            "Agência Brasil investigação mansão Flávio Bolsonaro BRB",
+            "Estadão investigação financiamento casa Flávio Bolsonaro BRB 2026 PF",
+            "STF inquérito 5026 BRB Banco Master Flávio Bolsonaro mansão"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-investigado-e-viagens-de-diretores-do-bc-as-custas-de-vorcaro-o-que-ha-nos-documentos-do-caso-master.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/stf-determina-prisao-de-ex-presidente-do-brb-e-de-advogado-suspeitos-de-fraudes-bilionarias"
+            },
+            {
+              "type": "url",
+              "url": "https://www.jota.info/stf/do-supremo/andre-mendonca-atende-a-pedido-de-fachin-e-retira-sigilo-de-investigacoes-do-banco-master"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/justica/audio/2026-09/quebra-de-sigilo-revela-cobranca-de-flavio-por-filme-dark-horse"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/master/"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/documentos/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1858082&filename=Tramitacao-RIC+107%2F2020"
+            },
+            {
+              "type": "url",
+              "url": "https://legis.senado.gov.br/sdleg-getter/documento/download/9eed9685-4e9d-49b6-846f-190424e3f895?disposition=inline&rendition_principal=S&ts=1793278463380"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=LBo0I8nsJuQ"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/international/article/2026/10/29/flavio-bolsonaro-du-candidat-sur-d-etre-elu-president-du-bresil-au-mauvais-perdant-en-cavale-aux-etats-unis_6802013_3210.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f4413b292d6642a016b0be0051fc487d188a1b48d334c6fb5",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-AHg82udDqxH21mpXnrFpH7ZntOTNbAvsks3Tpr99xxrGlHDbfem_-1Yi2mfnEVegH76rFFmT8soBz_fEVirySR63uhZH7XSzreASAjZ6MukvctFv5JJPX9WiH8FEJiqTpvbdqO3AXMqxvJDAn4cAABd3TXkHFmZn0xKM0eWnE85ftM1AqCl9VxHSNGdDw42YQkQRHzlLVj0rHueq9zFp7t-8IIC5MRfLvX4peQrGabWdOk28KwTrQuAjepBvqFaPG9cFeFhV-qPhIRh1GJOwYVebKClCsclx5YRt3tb7jyvLvs_Ef0C498H03WLn_QteIwnObOV8qfQiDPi8kApcOpoz3Jmk8FuN_RqT4MjuZKw2P-Xp5ZZ5YHqByykFR2RO5sgZSml1FLJW_xbhBEzrFCMCrDlc87tFF-PgJXRtcvpPbO1hTLcZD2OA8NfMxdL-BO3ashajmkzgegUiUpfUbEBt_Edt0R7s7kdFHkwYBShu1xF0HR-kkvv94M7HZmyU6ojJ5hTDIwpVOHSl6Jtliv3pL-vjfulX5gZI53bphr-jCwKTb-1FwgGFuO-Nx82G4ZuqwsCar4Ljm9DTrXgcjkQp1ieeOqjOp5-Rm63Zk6jf5NfAexSPlqWIFem_PkHCHCp12IfXVd9TP-i3vMaOuDMM19UKQ7NhVnS9vMDOAviP2IINnSnq29p6tyX5sciqeP6212kNImJeDUELMz7uJWC1er6X2YunJDELg-w2UvL6OerrbPn_IOdf6d3RkCaL0c1gNhDmtHBOLyi6A5sPGnBSjRnYMvj11REDVV2gSX5XnAF53Ol4z7SgWFz28-K3mmQ7I7c3itxT8P6BBGJ1rPFo6_2q_R48rP1OPyn1FwtfsWbtNYLe5gyWY3JOF6OSET0W9N4AEyeR2geDw1icxQ-4cat8_7PbSKIdJJZYPXFJ4oL0ZlnR89hygr3NWoNhC_tCOxjkwf9RN-8MBNc8glHT7QwIqa5kEZQr6G8tr-3KYPq6ipoR_d3DGqRLyFraLwL-caKngc3SpjKJLLR5mvSEpkofLKVE-ZmCD1tgiq-qda1uOhEkef_gPjg2svR_4xf69LWmrzePLOsOg6-6ZoVMeZSKTZoXW-e9JP6XEsxFErKl8Py76uCBAN-NnNPo5P6OnwQ2CQZmAbKbDS3HWRE5oibPG5b1CgxdYKxPu4y0Q8zArv4VxFtmQA9GYQycDEPCYLnvRodjARDA475e8ytrWPL5pQHo4wCmP1zbZllGJRDdhDagSU9-uW7hgP1aZxj--qOUM7oK4_aRHk_iFomm7e9OSoIF9C4UmGmmJRY3vqEMu8x9aU0JhAcdjsO8kA4hjqAdefCYZ0zXcodgrLbZSoLmspOB7euTqFiczG1hL9rB4i3QcslyX_-9zwyyo3ELdxVdZzm-OPeRwqS4L2b4I6dwc4WVC6eYQjlbs2aGUxpwg0VWsDSMawwwXo72s1pIpVHrmjSYqUIswWgO6q1B3gy0YR5Jh_XpCRrhcGUO3I1HXM9pMLb8OVZg0ycM3zjOH8DMXft3BTWU4mcdbD2UY77BLYIwVPSOMFCAnAVDPvutrL8noUr22GeRMoFn8ySfQAIgyOEPPspDMgtT2GDmoswAS0InNT44WchH4wdDUhQGX9Lc-AZ3CR6l2AppiI1VxrUticAr5PIyea4pT0NkJsJdbSonQStQ3mF7EHaM7LvLX2_W2r3pRbS2yVfi0yXd6hsc0AZ9Cj67Ve29Y09jJEh-6mswHpqKJcvDbKx9L3Z3vVYS-TKLYFC5IM5vIsRg5PFSRRQR7l_X51ErzbN8vIrWwB-4D0gJvC9tYiLU0rHxW88yILUSy1P01uEeS1INqBNHqpINUzNrx2xbsiKOhv9iDQ22VeCLykxqyoWT4tCXKGn7u6kTGRrIBC90RXBiY2Wa3MbGhGQnMka_qQKJRojnKLkrp4o6YQpn_hWC-VdDfJQZwCGtWbDRlhXKZaF9ytu3o-rxwx-kyrX5XFDzvtDHJbbMSPBDSjESoajl_p2yMyMB5xw_Abb-0OdIWsMMQcVRKegny6SCiN2McLxCmgKFseTqJ_gLJaN0APEl5hlGtpJAoz7PaXXs-AOzMALwp5Xcuu_rAM3YPWVp1sq6mZH23f73DwlAAKfb-vo63RMGgHoeDOaeLEibcebpPfmn_hRIGc8zXuS00dEQpvv9Nk19xvO6AAdXiQcq6GkMNQ4ktk0CwiseT6XqwemXffotXvNOCJMZwSw0Jr2cojuJss4f0YcHbi35oHh-b3Do0inJkE7buGoKfOHVM60GpSRPbhrYnWJSWRmfNEjAMlVrrB3QHZqzd6bOtgQnHm43j2KZRQ6Ocs4tVjruxdNcVV6s1AVNIhIIXKEAlKu3U5Y3VVXejbgTK_w-iBMkEisU8R-K3t6guFBEa02HQUf5xbacECvZ2vm1TFQozYB08-xXCOTpo5osSB6EOehXfWpqO8lNqdxt6uRtu077QI9V_OABx54QiubB1N2nLmUxUsFhb4_Qt9F4ZgthPGNEhae7anIqNsEmLp1TnKRdWUe5eQPMX2HI6pvifGn7yzJsdL3cMzWtd90nT-A4zaaT7QKAiFfM3JeimRco8BCrdcCGsICSHYo0_hFPyLNRtPAIFP_DF_dlhSW3E4HfFCiniSN1SKk0pKODFF9GqgSI8b1dB2KDxUw_JLjNkmIvqbb50ZvCZSBMGQLnKVPxrXpc5rHzRwKqbxpBo-zW_pSN9uVbW5Cu11RYN2_0a1wMuiKvJMm52B-7gpXIrMZ9l5-3cyByZNCRpy14EQhV_2VdA7PtsH3l00XQTCmHDYt1gQqagtP6AKoEwdjYJ9R_puWPwWA95fWiL9uGXbDpJumQcAMI_X0WsIOCrp7vf59CatOanhT4AJ1oPD6MRGo6GFJZy149A-ACynvxZLenUwK3EPdj10b-YyGMPzcgRySnrktwx0EePMtwImbJQOR4E5SIZVHJZYeY_ikXIjZl_12VG5gHNABfcuEt5_mAZ7QG_0BXIbURibwAvhfGTDq6lpnXb7MVoUQZZChdrrQ80JmnJvXhu8848uu0CZXNY3KSA05VT7mQh8anE6MtGGn7W-sS_wkm6AXR2O_sof4XnbBPRSbF1EaXPl7_ZOP-l3j09vrKlBxeMk6IT_scUTZj4MgwCaiL9Qr4lxEXACXOZhwmLq2XuXTIuFF_Q2BS9-KuhdP84FI_9t9Yui1SXN2Cjor-eg95IYOc9aZHO4CaiMkwcAH5MW-RYl7V2iGi9lx_NBXigtE8kx_ssxOct22Zuw5v15PJ_wt5zwSanlPhwMg9DZz0DIVwqXm0gsa6AXe6Pq9pEC2t6j85tRylMyLh0m4fBG72Mw-PrClqlQsU6LsIFdNFNmBUibdvlyGgDgXwhYnBK_8cYgy_8yCzFz6UOMjDlRhvNtEqHuCkO6nF8eYvWSkb0C1fgf8_xyC5UKoMd6L7_QN-UL4o-cV6Hus2P_gfFHCoouBjiss3zQoO0K2nXp220OscGVPDvtnISMInDC8Ta03cSo-oqhqoOtVu3blQnRtf7JcYFG5tBxBAfu2VF5MjMhtaTObTe3Vf9bmM_dlgDMzGfnzbIoHDsS6VyyenPb7YuAipsy4hDydJaT4NeejU71cw0EhAVCVC1VLYs24jdi5IiLjBMsp_bUum-NCFotJFNO5csBbhOX9KYnj5zkJoQ4N7VRG287ukKbSmJRaFTzp0YVBLhQEZxcun1ALOq3q10f_yqgnWgxhrMIGr32DbV1kdY9MAG22mj9XVLNBVbElJls_r3CNenP3bEy59NAZplSM4ZJOIZ1fMcWsU318E0yGLZ8aIS9YcYgIPs3pCwuKk28CDl0BEDSydg26YSsRFLqesJ5rfaLyzsSp0-Nrwif4oKgTCj-gkXkjbdkvfqKsl33_A7IwIy-hIaA1OTVneiDJFSxS4QIvq6hvy1CLfmJd6JVrpKBN-7yCmRxV7c5nw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838news11 [wordlim: 100] Published: yesterday; Crawled: yesterday; Date: Fri Nov 27 15:15:51 2026 UTC ... RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline.\nBrazil's currency, the real, and its stock market had tumbled after Lula's surprise victory over Flávio Bolsonaro in last month's presidential election. ... Other measures introduced by Lula's administration include subsidized credit and debt-relief programs for small businesses and low-income earners, as well as temporary federal fuel tax cuts. ... Last week, students and left-wing activists protested against the fiscal package on São Paulo's Brigadeiro Faria Lima Avenue, home to many banks and brokerages, and in Rio de Janeiro's historic Candelária Square.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search0 [wordlim: 200] Published: 2 months ago; Crawled: today; 11.set.2026 às 14h09 Atualizado: 12.set.2026 às 10h54 ... Documentos da Polícia Federal e da PGR (Procuradoria-Geral da República) que tiveram o sigilo retirado pelo STF (Supremo Tribunal Federal) apontam que o senador Flávio Bolsonaro (PL) era interlocutor direto do ex-banqueiro Daniel Vorcaro na negociação para investimentos no filme \"Dark Horse\", que conta a história de seu pai, Jair Bolsonaro, hoje preso por liderar uma tentativa de golpe de Estado ao fim de seu governo. ... \"Tais elementos indicam que o senador Flávio Nantes Bolsonaro não aparece apenas como terceiro mencionado em comunicações de outras pessoas, mas como interlocutor direto de Daniel Vorcaro em tratativas relacionadas ao financiamento da produção, inclusive com cobranças de pagamentos, reuniões presenciais e acompanhamento do andamento das gravações\", diz relatório da investigação. ... As afirmações são endossadas pela Procuradoria-Geral da República, que pede ainda que seja feita uma relação das propostas legislativas apresentadas por Flávio Bolsonaro e também pelo deputado Mário Frias (PL-SP) que possam ter beneficiado Daniel Vorcaro ou o Banco Master.\n",
+            "title": "PF diz que Flávio Bolsonaro fazia interlocução com Vorcaro - 11/09/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-negociava-recursos-para-dark-horse-com-vorcaro-e-eduardo-era-gestor-do-dinheiro-diz-pf.shtml?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search1 [wordlim: 200] Published: 2 months ago; Crawled: today; 11/09/2026 08h20\n\nO ministro André Mendonça, do STF, determinou em julho a abertura de um inquérito para investigar a atuação de Flávio Bolsonaro (PL-RJ) no financiamento do \"Dark Horse\", filme sobre a vida do ex-presidente Jair Bolsonaro (PL).\n\nA investigação veio à tona agora, porque Mendonça levantou o sigilo de 15 procedimentos envolvendo o caso do Banco Master que estão sob sua relatoria, após solicitação feita pelo presidente da Corte, ministro Edson Fachin.\n\nTambém são investigados o ex-deputado Eduardo Bolsonaro e o deputado federal Mario Frias (PL-SP). Em julho, Mendonça autorizou a Polícia Federal a apurar suspeitas de lavagem de dinheiro, evasão de divisas e corrupção. ... Mendonça liberou os procedimentos que ele entende terem relação com: o ministro Alexandre de Moraes (o contrato entre o Banco Master e o escritório de advocacia de Viviane Barci de Moraes, esposa do ministro); do BRB-Master, e do vazamento de dados sigilosos, que envolvem servidores do Banco Central.\n",
+            "title": "Flávio e Eduardo Bolsonaro são investigados no STF por Dark Horse, que continua sob sigilo",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search2 [wordlim: 200] Crawled: today; Mendonça incluiu Flávio Bolsonaro como investigado no caso Dark Horse ... O STF lista os autos do caso Master cujo sigilo foi retirado, entre eles o Inq 5026, e disponibiliza links para as peças. ...   * Agência Brasil Notícia oficial 11/10/2026 A favor de Flávio ... PF pede prorrogação de inquérito sobre financiamento do Dark Horse\n",
+            "title": "Documentos oficiais | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/documentos/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search3 [wordlim: 200] Crawled: today; 19 fontes: Folha, Diario de Pernambuco, Jornal do Brasil, A Gazeta, Folha de Pernambuco e mais 8 veículos ... A apuração da PF sobre o financiamento, dentro do inquérito BRB–Master, veio a público em outubro de 2026. ...     * Folha Juiz rejeita ação contra Flávio Bolsonaro e BRB por mansão em Brasília (01/07/2025)\n",
+            "title": "A casa de R$ 6 milhões | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search4 [wordlim: 200] Published: last month; Crawled: yesterday; Outra frente de investigação relacionada ao caso envolve a compra de uma mansão em Brasília por Flávio Bolsonaro em 2021. A PF apura um financiamento de R$ 3,1 milhões concedido pelo Banco de Brasília (BRB) para a aquisição do imóvel, avaliado em R$ 6 milhões. ... Um segundo inquérito em andamento no STF no qual Flávio Bolsonaro é investigado examina a relação do senador com o advogado Willer Toma z, personagem de diferentes apurações da Polícia Federal e citado em investigações relacionadas ao esquema de fraudes no INSS.\n",
+            "title": "Casos, investigações e suspeitas que rondam Flávio Bolsonaro",
+            "url": "https://amp.dw.com/pt-br/de-rachadinhas-a-bets-os-esc%C3%A2ndalos-que-rondam-fl%C3%A1vio-bolsonaro/a-79742366"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search5 [wordlim: 200] Crawled: today; Flávio é investigado no STF por suspeita de lavagem de dinheiro, evasão de divisas e corrupção (inquérito autorizado em 22 de julho de 2026, a pedido da PF e com aval da PGR). ... Em 2025, Flávio Bolsonaro negociou com Daniel Vorcaro, fundador do Banco Master, o financiamento de Dark Horse, filme sobre a vida de Jair Bolsonaro. ... A PF pediu ao STF mais 90 dias para obter documentos do fundo no exterior; segundo a DW, aponta uma divergência entre os mais de US$ 12 milhões enviados ao Havengate e os US$ 2,8 milhões que, pelos contratos da produtora, entraram no Brasil (a produtora diz ter gasto R$ 54,2 milhões fora do país). ... Em 20 de outubro, segundo a Folha, o senador Randolfe Rodrigues (PT-AP), líder do governo no Congresso, passou a colher assinaturas para uma denúncia ao Conselho de Ética que pede a perda do mandato de Flávio por quebra de decoro, com base no pedido de R$ 134 milhões a Vorcaro e no uso de jato e imóveis de pessoas ligadas ao banqueiro.\n",
+            "title": "O banqueiro e o filme | Flávio Bolsonaro",
+            "url": "https://bolsonaro.ong.br/casos/master/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search6 [wordlim: 200] Published: last month; Crawled: last week; HIPÓTESES CRIMINAIS APROFUNDADAS NO INQ 5026/STF: .................................................... ... operações financeiras bilionárias entre o Banco de Brasília (BRB) e o Banco Master, ... Assim, à vista dos elementos produzidos pelo Banco Central do Brasil e das ... Banco de Brasília (BRB), no âmbito do Inquérito nº 5026/STF.\n",
+            "title": "Inq-5026-do-Indiciamento-Daniel-Vorcaro-e-Paulo-Henrique-Costa-BRB-Master-28-out-2026.pdf",
+            "url": "https://folhadealagoas.com.br/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?_wpnonce=4766437b86&attachment_id=156279&dButton=false&editButtons=true&file=https%3A%2F%2Ffolhadealagoas.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FInq-5026-do-Indiciamento-Daniel-Vorcaro-e-Paulo-Henrique-Costa-BRB-Master-28-out-2026.pdf&oButton=false&pButton=false&sButton=true&v=3.1.0"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search7 [wordlim: 200] Published: last month; Crawled: today; 23 de outubro de 2026 ... Três integrantes da Diretoria Colegiada do Banco de Brasília (BRB) que estavam à frente da instituição quando o senador Flávio Bolsonaro (PL-RJ) obteve um financiamento de R$ 3,1 milhões para comprar uma mansão em Brasília tiveram sua atuação investigada pela Polícia Federal (PF) por suposta gestão fraudulenta no caso Banco Master. ... Image: Da esquerda para a direita: Allan Guerra, Paulo Henrique Costa, Flávio e Fernanda, em janeiro de 2021 Da esquerda para a direita: Allan Guerra, Paulo Henrique Costa, Flávio e Fernanda, em janeiro de 2021\n",
+            "title": "Flávio Bolsonaro, mansão em Brasília e o silêncio do BRB",
+            "url": "https://apublica.org/2026/10/quem-aprovou-o-credito-de-flavio-brb-silencia-e-tres-diretores-da-epoca-sao-alvo-da-pf/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search8 [wordlim: 200] Published: 5 months ago; Crawled: today; 02/07/2026 | 12h00 Atualização: 02/07/2026 | 18h38 ... As reportagens do ICL Notícias assinada por Juliana Dal Piva, Alice Maciel e Heloisa Villela sobre a compra de uma mansão de R$ 14,5 milhões pelo coordenador da pré-campanha presidencial de Flávio Bolsonaro (PL-RJ) e a utilização do imóvel pelo senador em reuniões políticas motivaram uma representação apresentada à Polícia Federal (PF) pelo deputado federal Lindbergh Farias (PT-RJ).\n\nO parlamentar pede a abertura de investigação sobre a origem dos recursos, as condições do financiamento concedido pelo Banco de Brasília (BRB) e o uso político do imóvel localizado no Lago Sul, em Brasília.\n",
+            "title": "PF é acionada por mansão ligada a Flávio após reportagem ICL",
+            "url": "https://iclnoticias.com.br/mansao-flavio-bolsonaro-pf-icl-investigacao/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search9 [wordlim: 200] Crawled: today; Em outubro de 2026, a imprensa ligou a apuração da PF ao inquérito BRB–Master, na Compliance Zero; nenhum ato oficial novo foi localizado.\n\nFlávio Nantes Bolsonaro ... Conferida em 20/10/2026 · Abrir ficha: Mansão de Flávio e financiamento pelo BRB\n",
+            "title": "Mansão de Flávio e financiamento pelo BRB · Caso Master no STF",
+            "url": "https://curiosidadeseleitorais.dev/familia-bolsonaro/casos/b-c15/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838search10 [wordlim: 200] Published: last month; Crawled: today; Início Eleições Eleições 2026 ... # O que diz a investigação que levou Flávio Bolsonaro a fugir do Brasil? ... Flávio Bolsonaro alega perseguição política de Moraes, mas há algo que ele não detalha: o relatório de 84 páginas apresentado pela Polícia Federal que traz indícios de sua possível ligação com um esquema financeiro irregular montado por Willer, que pode incriminá-lo. ... Reportagem do Jornal O Globo teve acesso aos relatórios do Coaf que apontam operações financeiras atípicas e incompatíveis com a renda do senador, como o recebimento de R$ 520 mil de um escritório de advocacia para quitar antecipadamente o financiamento da mansão adquirida por Flávio em Brasília. ... Esse acesso cessou em 2025, o que, na visão da PF, deixa clara a condição de usuário do senador.\n",
+            "title": "O que diz a investigação que levou Flávio Bolsonaro a fugir do Brasil?",
+            "url": "https://www.jota.info/eleicoes/eleicoes-2026/o-que-diz-a-investigacao-que-levou-flavio-bolsonaro-a-fugir-do-brasil"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838youtube17 [wordlim: 200] Published: 2 months ago; Crawled: last month; O senador e candidato à Presidência, Flávio Bolsonaro, está sendo investigado desde julho no inquérito sobre o financiamento do filme \"Dark Horse\", que conta a história do pai dele, Jair Bolsonaro. ... A representação da Polícia Federal foi enviada em 8 de julho ao gabinete do ministro André Mendonça, relator do caso Master. ... Em março de 2025, Thiago Miranda informou a Vorcaro que Flávio e Eduardo Bolsonaro pretendiam se reunir com ele.\n",
+            "title": "Flávio Bolsonaro é investigado em inquérito sobre financiamento de filme sobre Jair Bolsonaro - YouTube",
+            "url": "https://www.youtube.com/watch?v=DAXcmW6W0ec"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838youtube18 [wordlim: 200] Published: last month; Crawled: last month; # PF investiga empréstimo do BRB a Flávio Bolsonaro para compra de mansão ... Published: 2026-10-02, 40895 views, 2500 likes ... O financiamento pelo Banco de Brasília (BRB) para a compra de uma mansão por Flávio Bolsonaro (PL) é alvo de investigação pela Polícia Federal.\n",
+            "title": "PF investiga empréstimo do BRB a Flávio Bolsonaro para compra de mansão - YouTube",
+            "url": "https://www.youtube.com/watch?v=i43sFg1kOdY"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838news31 [wordlim: 100] Published: 2 months ago; Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections\nDate: Fri Sep 11 17:07:41 2026 UTC ... Bolsonaro in July at the request of Brazil's federal police. ... Paulo Henrique Paschoeto Cassimiro, a political science professor at Rio de Janeiro State University, said Sen.\n",
+            "title": "Brazil's Flávio Bolsonaro faces corruption investigation weeks before elections",
+            "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838news32 [wordlim: 100] Published: last month; Crawled: 5 days ago; Date: Tue Oct 27 09:45:00 2026 UTC\n\nBrazilian Senator Flávio Bolsonaro arrived in Miami on Wednesday after fleeing the country in defiance of a court order to surrender his passports amid a money laundering investigation, days after losing the presidential election to incumbent Luiz Inácio Lula da Silva. ... The son of convicted former President Jair Bolsonaro, Flávio Bolsonaro will lose certain parliamentary protections from prosecution when his term as senator for Rio de Janeiro ends on Jan. ... The inquiry into Bolsonaro stems from a federal probe into unauthorized deductions from pension payments made by Brazil's social security agency. ... In May 2025, a person working for Tomaz asked the bank to remove Bolsonaro's access to the accounts, local media outlets BPMoney and Times Brasil reported earlier this month, citing police findings.\n",
+            "title": "Flávio Bolsonaro Flees to Miami After Brazil Election Loss, Defying Court Order",
+            "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn707838news33 [wordlim: 100] Published: last month; \"The [Bolsonaro] family fortune was built thanks to the rachadinha,\" explained Juliana Dal Piva, author of an investigation into the family's assets, <em>O Negócio do Jair </em>(\"The Business of Jair,\" 2022). ... In 2005, Flavio Bolsonaro even awarded Adriano da Nobrega the highest honor of the state of Rio de Janeiro, while Nobrega was in prison on murder charges. ... Eduardo was accused of violating Brazilian sovereignty by mobilizing members of the US administration against the Federal Supreme Court, which had convicted his father, and would be convicted himself for this in June 2026. ... Sharing Flavio Bolsonaro's faith, he once believed him to be a man of integrity.\n",
+            "title": "In Brazil, scandals can't slow the rise of Flavio Bolsonaro",
+            "url": "https://www.lemonde.fr/en/international/article/2026/10/07/in-brazil-scandals-fail-to-slow-flavio-bolsonaro-s-political-rise_6758335_4.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0f4413b292d6642a016b0be007ebf487d1a23fe1d7b2ea4325",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "mansão Brasília Flávio Bolsonaro BRB PF inquérito 2026",
+          "queries": [
+            "mansão Brasília Flávio Bolsonaro BRB PF inquérito 2026",
+            "financiamento da mansão Flávio Bolsonaro BRB investigação PF 2026 site:estadao.com.br",
+            "Flávio Bolsonaro mansão BRB investigação Polícia Federal 2025 2026",
+            "Inq 5026 BRB Master financiamento casa Flávio Bolsonaro investigação"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/09/flavio-bolsonaro-negociava-recursos-para-dark-horse-com-vorcaro-e-eduardo-era-gestor-do-dinheiro-diz-pf.shtml?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2026/09/11/mendonca-inclui-flavio-em-inquerito-mas-mantem-caso-dark-horse-sob-sigilo.ghtm"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/documentos/"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/casa-brb/"
+            },
+            {
+              "type": "url",
+              "url": "https://amp.dw.com/pt-br/de-rachadinhas-a-bets-os-esc%C3%A2ndalos-que-rondam-fl%C3%A1vio-bolsonaro/a-79742366"
+            },
+            {
+              "type": "url",
+              "url": "https://bolsonaro.ong.br/casos/master/"
+            },
+            {
+              "type": "url",
+              "url": "https://folhadealagoas.com.br/wp-content/plugins/pdfjs-viewer-shortcode/pdfjs/web/viewer.php?_wpnonce=4766437b86&attachment_id=156279&dButton=false&editButtons=true&file=https%3A%2F%2Ffolhadealagoas.com.br%2Fwp-content%2Fuploads%2F2026%2F10%2FInq-5026-do-Indiciamento-Daniel-Vorcaro-e-Paulo-Henrique-Costa-BRB-Master-28-out-2026.pdf&oButton=false&pButton=false&sButton=true&v=3.1.0"
+            },
+            {
+              "type": "url",
+              "url": "https://apublica.org/2026/10/quem-aprovou-o-credito-de-flavio-brb-silencia-e-tres-diretores-da-epoca-sao-alvo-da-pf/"
+            },
+            {
+              "type": "url",
+              "url": "https://iclnoticias.com.br/mansao-flavio-bolsonaro-pf-icl-investigacao/"
+            },
+            {
+              "type": "url",
+              "url": "https://curiosidadeseleitorais.dev/familia-bolsonaro/casos/b-c15/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.jota.info/eleicoes/eleicoes-2026/o-que-diz-a-investigacao-que-levou-flavio-bolsonaro-a-fugir-do-brasil"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=DAXcmW6W0ec"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=i43sFg1kOdY"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/f534de4498df7d8b509127fcee2b535d"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/article/2026/10/27/brazil-flavio-bolsonaro-money-laundering-supreme-court-lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/en/international/article/2026/10/07/in-brazil-scandals-fail-to-slow-flavio-bolsonaro-s-political-rise_6758335_4.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0f4413b292d6642a016b0be00bd57487d1b4603b652b504c08",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-AQGonCiYr-lnn3Ciw9pT1bZXsT8eN7HNyTUvbEkzv9mTbfyOAhLuUSaks0TFGIvonGi4i34MPyHRcM0F6OFS-qxLnIdsrXWB5i1i_TAh9i7Ci8ak_l8f66e8jRliJWqem0zzjntohftL42gHhldD5O7lxgwmjgKH-ActA3Ux5wG-ozJcX2wpTIcX4KEpHxciMYeYBFYdfnseciIGTdlkTCbeiPaET6LuuKZrWAXpyVYI-aiqF7LaEW6J71VvLua-4D0IqHmsYh4_gkm0bUVMvLRBUUFEtRzGHSUJyhM3b6Z8MRjxD6SHvipVQdAPojkSvHR6FPVNwtEMHKXYwtmxeby26D1G70qiiROPa0ROwYZMI8q1YbP9qDfcx0_ch7wHmWoeanEzJ0MW0oYHQoxUc-SqXdom_r6xb9mEMKsICJwt1XwhUuIH3VSMcG7uZXQGr3a_v-t6dRm6ParsgtXsGWS29zy8Tx4yjX-RoxfBEfTHJBGMg8jxzeaJPUkGK_WRwpdg6s4j9qzYcfdF_n7cJc5Y8KcVHnYyy-ixpURan7yJ86cpI25LmsgFqnphBDymPd9qEb7W3A0wDENPy7KuADzGWVJMzjsysEqLy86sWzmq3qN1IY9FgE6WJqgFDzh-OUiuskhAQkJwSeapgcSuEQ7KAgScN6qktUe6MbDmP2JmiyXoaTfBAaicFxnhdmVUl3UFaoJ5cg_v3tI48cr-ltypHn1inSpZt4SIYV84ffYUTiVTDDjSRHTGnwDWbjvl5wn3zZT2egEB7fvfkFW-Yr8bfixlq_TQQ7y8fHsi_78oM_tFNXKGx7ZYDMd0eI8E3_2vfTF_tEiDTI-6N4ZjreJLQlduKRk0wt0lt5PILfM1pS3uKhevc-VzJ3cy0-_RZ_h9XLdzjyJMy_wPpaBUpivh5L5_J33P5dq7vFuVOU8oQaJdGc5kJtJUZA_mFVWCbhvX_XsuS31R56N4ZFU_qFSjK-VO3kF9xh76drglw7a6PkSJ0WXw_dIJhd96xxXFQSo5s8z0AE3s19mbhPLfM2lyj2-I_8kFLJhH2Mx1gxJIgpPqNqBGvLwZykoXfM0RLlKkigK-bQg-_i9FiiDyz3a6LwllhDIHd0R9yoES8FxK4WjdFEhh1-g2ei3w0bVNN0YnnGj5QiMGAHVW9_drmKSvthzsQJqucQEFYkIq8FVT6UBDNH7JEZPh4xLBU2JsBVCVybsTg5SKYkdlHZBIkLTSggFzeZQTjaAqhQTezi0Ea-BENF-r-nVPtHWRx6bKMesnffzV6DjsA104VyD9S1yamGtcMwss9Tb0kTSc_hpK8_ChdD8VkCSXyYO3QSrnXmroBMG_ZUaggbs35fWqq3f_3T_uhQMl2WW3FI_MCfJIOxFiH9yi-XP51kc-gki6bDmtWF-zIHdOqRjRUbqsh3utLlaF6ZJj691jjFXfk_XaN9G4x7m1DNs3y1PBxKnDuv9L-G1z5UwLZPijF0HVo9VMFVeIgn9riBgALuts_KG7QKGq3HKkFYfEEGGs37fEuMS5T6kVvxGCEfEZxciDMlrxvli8nIoBnLcxD4SFq5AGMht9ClkGa1JMo-VSwN_P8xmSa8t0ySOs6gDTNGYdy7jNzRyy3KZLH_iCOOHgManfQTkqYgb8CfEebNGX0inWlnwsAN_W69lAX7Hi3RwsQE2sZZKSu1THTO0bRz-tXIh-CIrTslbDucAtJkX6Gfe0Lm8R7FHTHVA0jQoWqqUw4a952VetyzPoP06dyP4AlulqNA_EcmYO15hNY5y7VZBHcoo2aLR5tGwlDWqo8IzRyHjoHntZn2xseGIDoqJtpZ-4tl1U-Rm2sBT2Hw-2zTcmUEwoFCWBWW_pVidSp2cqt8GZgYA7u4IxJ35U5xybBEWwp5TssQBhwtxMVjpC1t9bifKuRLgIp0czgN4xzbOIKctCfBpyKrt-KRzjNjPGAiEKlnXqIV_KIby2U66T5WTa07vwHiW2mnjTRAwaDuyAiO92jUnR7f_c63ZOh8ii1EoivwAPJh2EMZIXtgd3KsObfcy9v0WDFQBg8NWpu6pJTTIHCAtQjtiaLCIc5dJ4QrQNfaEHLG3tSyjseFAogRqIk0a58Dt_AxCLWxHkQ4MlmHtE0C6ZPFEiK7qAcUGeZQYutYZ_Cq6ND6nsQxAsItUd2TXJgQ27FNMu92o7ODrR-QOzvQfrOkoPgKz9QfO_woDuqDQl2UD4scWU80nWDsCkXJWMeu2UD3c9S1yXPjFB6y0lkNT2RJy9wz5wZaRLjuaW2gZc0IZmrbd0QuLTOGa6ua7HqgEly-zL1WAproHkN2ji4mI6TkF0x2iIaVv0FgLj85Mxq942f0a-Zli2mOjwHe0Isbs3aixcNk9FL4U1NZbGjTuHxRdJyE1VR4HBpsDzsglJB18Za23UREa6xE7jNr_QoruuX7qzOd0yskegRGazWzb_NfaXezH7sFPnoyUM3ieI67XkYDiNNFXRZayeOS73znNTpMBxZWvA--rn6mlK2ARF--quD2wnF4eycmO0fKW1-s8Fnfebh5zfbNJuIIi_TLYl6grzvYYTdJmsE5mm_vBvrWcnNn0y5k0J3WZyiMqKACIbZy7lKXZxilsI_99Rn-AuzDlikFKQIayvbkWtPyh4MXPp9EaoCsqIeb4qt3Aw73BF_XTKllDl-o-oQu9mkqUn8WCga6tD6Kr-0sYY7ELl0l_DrmeC-3ZPBE0gdZ041eGuehtgu9VxAjuUGYrqFegOl8Uk9fE4vcrXR4ggZjEoAmq8ifTPMxIhYRLhmVQu77JulMLuPfNJ-uw5DEVVd9dwfcCS3K8l2cT2CUoKxKCHbQ6aXAul63iuOC8-ha71x25CAuA_LNKSgFXC9cf_aPUnpNx8jFIclHSE_RzgTH7Oak08hjrc8M4c6fekmGDrrwGU7xPD4gE0UubCzkuE7hEE45WsoxqkQivGL-8mi0ZIilF9rl54XwPP5PsX6El5eMUWzMqsDKqtiSVlbBgqnnV2sNVzTD4RquzFIgN67GB3pMSRvcMFE_1XtvrBewNgqsN1L_laJL3kbpAcbp5jv4-v_FAEArd0D3bh1HBTOIJRwZiP7wfQyFzqvgz15ZybVL_I5lq4D185nJAMsJF9Uxm-f-DJK6MB1qEWKyOeSK3A0YwZ1LU7neH-x72gLwj-hgFR5My85NOPvPfw6kixnarLa6K8csYWTQqW0TZa4DDZ-Ir2hHmZWQmWwKMwnsJ4HPwVFp_vTv5FqHSfEU9g50hBYZqTHbJmNGPqizTwXI7hbs2QIVwDSQim-xK-yVhha1GDwiEfY7tK1LxBodnpKbEfO7cPf6DoV6XHxK8GbOw20jPZqMbcbo4987CyNog6cHEgd_GVkPNX8mO3dmdXn9hZ49qQsKax_L9gtwVT5a1skstizGa3NCI6cWxGtXz1m7Fomg8UPVEFYwc9Mw7ZungzShjsujrHupeI45ZTUufkQS8XX7WCR2iKq-9mmPqMZlFPXiJIlVH_EJ46lMoIq9KXq_UZ16Qvhh2_YHaNSNytvVA1tohJQt8UZB_Z6EcNFNlQw7Y6z9iwkFcqmQVZ_DHUi6OyUlA0pUmUWhNQLPIHnkzT3wkm4Lub9Jov7DDKo3U-H2s-2KiD0vu-BChR3BUZG5kYEx1bP6fGE8To1ycPXicV3eBOmTd8PuPo7R4-doWKF-YsO2oYu0ZFOKuhCkK4R1A6fDdw44dwwSSoMYM15NPpTTPbNxTBRsQHV41jfb7ITSOJ3qeLwOD1sWhJifiXKdUYJinr8PYilnykdQkfo1Vf6WVaplmW0yNuvJ5i2ibFVQshgLbj5vSncX4o7GGDuPTxR6mBJIPi1PoTrvR01G8qEO8XlNYQiubU8WQN-ZzboV6ASD2fVuMRga9w1o5ysXKlncBZHih_0TZ5u0rT0a26l55v6D4PUgVncfIM6hjm29oiQZizICke3-MGIuN6exEnuKKSl6qKlQWedd0oMj31liSiOkhpMBBdR51uJDWO5U2myDNhSGPZJV6ebBnsG9uNpfH4qRyQdtXEVGI1YF4-5cmD4oqxN4u5tazoBclnAtBAbAvxzzDXwcMsrkS6PZmWRHLWlb0-jaP6kXT8fAVmdxdhzFXzP-0WBL34PX6hXLB8hj53LtzCRPiNCBaRnar4wrUJ0EiPJe-u59wNjqMFEiNtf_OECNk94lsoQkg-ZjpsHLk10598lpGGRjGx5VxHN4Icp8xwQP4pkaFxP9U5pMf7MN4N9nP0AhQBelJ1un5FYRJ6CPeSIxceBna6Mc5ZDfOrfE-YZ1oL-PN0pB-OBtzA6JI-dnOn9JFzf2IamCoIduI9gVB8a4WQ2No06hOM9hfzy5TCPZMZLrA7h55S8XPblV5aQroWp9iMQF8A_9f2lDJxfEYOkb2jeB3cGrBA2_SqrTOq4VdunysyXWDWLAkyhEgJBr61BNbrKpRwTA65hQ2ZBUohUObIuuPKI5zqsDIDQPo4WM_NVqkuV_OvBqNm6GfLHsxv1rxg6D_AagbblWg5B77qz9LtSR8NLs67swpwfaYSJ-7eZbZwHCXyzTwpfM9FmKECwic_NXGbKQtg8escUrltApp3LwPIA9ScwuCjmh4gXcKHxtkYeewFgoJJyTTrluDqM2MZQ8vkCk163aNIFXTOYCu6lYIub1I4qskYh_CdZf_AKSjaO2VyRzB_YtTpwW9nhazyKBXWc3eGUTLPwCAKsW4H8jeE4xIPzeKn1o87d8N2dJxylTb9r-NlcLEtTtKSSdrfo0vpFWSYDunCic_SgWfSZcbuos8eExIU3sbxkh2jEdg0eUru2oDaXn59b1qalL8KR3-gdJNhzh4xbx0sNYNCH-oMLl46vfBg07TtkgmPO3Jb2gWfi0rMeebZGNIh2Mfiurk3xz-_p7JYWBWp1PPNKnBE4v4aEqKylj4WB7GOLuZHU-2e2GtHlCVheA3jdiuQ2fOj7xt2DTpRUK2N0rcu7du6UiOtVv5vYQFQx5kXX0_DUof-f9646NDK5YLww3U-KJOg_WF5xgV1h46Erf4W89ZHNlX659u7AmDOvgCnRlx2KwTum02IuAP6lJd-n9Wg_kZJkTn117Am5TH02KyaXHwwmMGQ5BEl4vB9Wgn2WSqtcQZ-t7pt6wKu_P_hF6vfdh1RE21z-SXOt0CI7o7b62HMrcVHv3gcFpRxZUkyFri19RB4PSuZWeHb2FQYC1O-JDp7TRFLlNQNrt8kLERYBsLh-iJIRH_5zRXXsHIwK8xt-jrSZfO_sPKckQ5XgvFY9O6lm_gQF0J3bUX1azDBpxLINOHHfNdNfD6sq_rBVOIGlowe8BI4NonTvGcc4-zZIVz7Ua3oxZbv8_tUBuJ8z2EDKCDyM-Wl6FBLj3Nk0NELaxlCOevuRmA_dHZGmB6rNQSkt8-7Ew5i6c5vor7GUpn8UUHDliY7z4u8g5-XzycdS909T9IXhdsHaFyMMCSugpzH0UTwBSJrp80wBda38-w-nk2zJcjDhRZVYark04qnLnrVYS4-xBLf6hkInOkzP2Z4QaH84Nvn3UhADxjb61gzJqwJWQNpM5-TGw-HIqQ7ivLVjXkrImpDWQRNjuvsHwAW6i4uzrJ2D3LCCHFFjfqBZ34vjE-KNnEd07OSMacwh7CnTQN8uUei7LOf0=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_kq24ffdsagk",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Até **29/11/2026**, Flávio Bolsonaro foi/é envolvido nas seguintes frentes:\n\n- **Banco Master / filme “Dark Horse” (STF, rel. André Mendonça)**: inquérito por **suspeitas de corrupção, lavagem de dinheiro e evasão de divisas** ligadas a repasses do banqueiro **Daniel Vorcaro (Banco Master)** para financiar o filme. **Situação:** **em andamento**; prazo **prorrogado em 27/11/2026**. ([agenciabrasil.ebc.com.br](https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse?utm_source=openai))\n\n- **Rachadinha na Alerj (MP-RJ / Justiça do RJ)**: apurações e denúncia por **peculato/organização criminosa/lavagem**, com menções a **transações imobiliárias e loja de chocolates**. **Situação:** tentativa de reabrir foi **negada** e o caso é tratado como **encerrado/prescrito para ele**, sem julgamento do mérito. ([www1.folha.uol.com.br](https://www1.folha.uol.com.br/poder/2026/03/tj-rj-negou-tentativa-de-retomada-do-caso-rachadinha-contra-flavio-bolsonaro.shtml?utm_source=openai))\n\n- **Inquérito Willer Tomaz / bets / offshores (STF, rel. Alexandre de Moraes)**: suspeitas de **lavagem e evasão** (com medidas cautelares). **Situação:** **em andamento**; PF pediu **apreensão/cancelamento de passaportes** e restrição de saída em **26–28/10/2026**. ([gov.br](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/10/nota-a-imprensa-3?utm_source=openai))\n\n- **Mansão em Brasília / financiamento BRB (conexão BRB–Master)**: PF apura condições do financiamento e conexões com o caso Master. **Situação:** **apuração em curso** (sem denúncia pública específica contra ele). ([amp.dw.com](https://amp.dw.com/pt-br/de-rachadinhas-a-bets-os-esc%C3%A2ndalos-que-rondam-fl%C3%A1vio-bolsonaro/a-79742366?utm_source=openai))",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://agenciabrasil.ebc.com.br/justica/noticia/2026-11/fachin-prorroga-por-60-dias-investigacao-da-pf-sobre-filme-dark-horse?utm_source=openai",
+                "title": "Fachin prorroga por 60 dias investigação da PF sobre filme Dark Horse | Agência Brasil",
+                "start_index": 385,
+                "end_index": 559
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www1.folha.uol.com.br/poder/2026/03/tj-rj-negou-tentativa-de-retomada-do-caso-rachadinha-contra-flavio-bolsonaro.shtml?utm_source=openai",
+                "title": "TJ-RJ negou retomada do caso 'rachadinha' contra Flávio - 06/03/2026 - Política - Folha",
+                "start_index": 879,
+                "end_index": 1050
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/10/nota-a-imprensa-3?utm_source=openai",
+                "title": "Nota à imprensa — Polícia Federal",
+                "start_index": 1319,
+                "end_index": 1420
+              },
+              {
+                "type": "url_citation",
+                "url": "https://amp.dw.com/pt-br/de-rachadinhas-a-bets-os-esc%C3%A2ndalos-que-rondam-fl%C3%A1vio-bolsonaro/a-79742366?utm_source=openai",
+                "title": "Casos, investigações e suspeitas que rondam Flávio Bolsonaro",
+                "start_index": 1637,
+                "end_index": 1780
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 22238,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 2428,
+      "output_tokens_details": {
+        "reasoning_tokens": 1972
+      },
+      "total_tokens": 24666,
+      "cost": 0.1072637,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.1072637,
+        "upstream_inference_input_cost": 0.0332717,
+        "upstream_inference_output_cost": 0.033992
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T08:19:34.017198+00:00"
+}

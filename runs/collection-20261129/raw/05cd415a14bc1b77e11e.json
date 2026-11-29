@@ -1,0 +1,523 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:06:03.329840+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "desemprego",
+    "question": "Qual é a taxa de desemprego mais recente divulgada pelo IBGE e a que período ela se refere? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "economia",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "05cd415a14bc1b77e11e"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Qual é a taxa de desemprego mais recente divulgada pelo IBGE e a que período ela se refere? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795935963-cFO17bod5bTKc2Nx2lK6",
+    "object": "response",
+    "created_at": 1795935963,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795935978,
+    "output": [
+      {
+        "id": "rs_033344a84b4b99d1016b0bcedc232087d1989d3b1ecda81311",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC87emSuqEbI9VQpbC_cTj4Lk1A0NUpPn4hpbDI52iL4hqL9JL6HjLrn5xg8AlGmze3VaYxxhsvWCvXSfu7j0oe0vrP3DZ2Z0WIqfFyXZbJSxNIDUeiCCFJVBFF2_kA4sBFZZum_yILJsL_RJu2HQ6fxJVASoMRKpzGQorEkxZLdzULY0Yj6Xe4jDNqagR-nJZEXdzn_YOr_faniC6CutoeYCEovvEZXgQl6wt6cLPXo961jyki2bc-hGlWnuR8d69cRwzOuTGZI2vLPCNv_7JOdtE3O2IDWZ6C1XXQ-g4m5pyS8s7X7pgTyzn1JVoGBm95d7ozbHlmXVXVapkd87Xkif7RV0ocIj_0ZKujYrMnWHrt0gZkwibI1mm3bRK1ey2IRFeeFuqzd08YVbkZe_JGk1U64Ob5RzLf5eVas20VIGhUHc8PoTSw-VZISSwCuxpeIWi-PZH4_-KyHcYza1_kbhgvNleQ1cwEs0hppyfodSn-WUE7Uv1zZc2_CcNGteuxnvctx8uIUVTJTbw78IjFcOD7VrgQ_HYy7oiB_v4mcILlolUugxjMOwfOQIyBiM2nxhDojACfGbSZQFr73LJiiqGw1B7gBIkeB8IqARc9k-ykevxOSI6GyTGIZ94ccWMeVRuI_pkC1zcvDgeuSzeRzOqd01KjlIzUeVpB6x_J2-KS418BnkSzjbrOm16RN6yqdHf0_QGjQiSEtz28M_PWNOdQ916tiIqn2Q9ev4iJLwwVhHEMlrlW8Dcf_SahNElS_J3DjMplUHNERrE404DbNv4uDEOtP5gy-s-XiTLhaqSpUpL5gVV9aBajM8TxbamGyUgArI5OV_K5-CiHPL1xeT2SDUMIIwjHI68TD4lbCLi12KpInYErRtww2pHRRVaXXSVqkMcw5R60GGpcbzFulAIsVi5wjQ4emhnbedih8s4XiCSHC9dvz7GFJXUplJ2eEk4yBURq8nVeOFpxdO4HW_T4b0o6Ushr5jyfP6JNSsUGVh7ZWXFYvJMIhI3mrq74I3EddVwgNW18iRzi6Q5SqqJeizrsKoc5GR6-c4REVGMiCp-MuphUy4D6_NsLr4eRNULGUi2EsYBJpUytoz5U1T4_cZuXzmQ1wrJWVMaXNxy9OSj268_6Uy5be9wZsRQfEId8JIYAU6vO7xDObGqxnZyPl9q0K1GoIFSx4zn8d90IAHNHau3cw2Upx5y4c02H-0sC2b2B8cGoNfDMFu3bt3tuDDQJpPk65dIUC3-U4FnzOMfML2l6Ijfy4MHCMhVTQ3LxHb8lQUlHiIRkyN4ub0yNWeiYfxuazejmWfVCeP0VO8dIEsUnVVN1vAeM53B_FM4bgT_ys_kovfdUJn0FTvMDWOL3hfNI3GCZC_hlMiEbV4PCjgeYK-KLRvTSL9eKQXTjXK5DBATff3emY9v5y74-XoiPh_Qd4_bffGVygID-qoSAc1ynrbb7VicKxHVPqD3UEGmC38btR-BbcaLxIRSWyevb5-uRBPlmLvyL8nzrGEJ_CNnqvs-88Kdmp5Q1fMTK5AgcGOTkv7UvI5mNOzJLE4mWYwfSLaQJR565KOSurJ93KAofNcO1iROYOjYOctrmvVXNFnRvxaKLJGmm3aZsubUi97Ko1mEA628RiKBVfVC_OW-uBjpOReVXlzap-mH0e0r9JsTJwIJsp1dP1n3X07u33TdQgdH7PXo9wum4mht1fxqhUxoLnN0JAQ1-CKuGkD1Dt0CU_c5zqFvzRvn-VRZQoderkeY8mflWqN_lqeP3BfeBOV1cl-GUl9-IxCIIictYQC-3ay-PaqWdjlZPNCW1Rf4K2rSZcuDHxaVqzXX29soDj0CzWMnO6ZdEE5VRxfkQXX4ejC7ywYSzs7TcPza4cR4cZJTPEcrzcjCeW_54mhR1kOgfvS7tE8GmpTDPnGapW8Szvuy50U6Ildcwo1eGrlM4OYVeL0MJxwkpQBXI6ipaBSDWzudixpxFgRD8lnNbabR7hHt8XCyaGNHbeLj5f-wXWe-kanJ2_U7YgWlJHrKE33rt65N7TJhyxP3l9edfpe1en-yjGgl2DfPKxcE7oevdX-sZ5s6HjpkJOYZHqp_Z2LGFO1LCXY0IehdZQZfA1dTlZ6kzJdZFpnAbxJizjwDEWarzMdfdz2zz8o-5iscUriA8bMUQ22xEuuEr3PbJQ8XGSylUKCh6tSQRhfVF8P7Np6zIq3MoKZWfOJlbSu97Dlenk2c1n8wxEzfWjvr73V9scsKRzTeJOpl5_0xdoMv74R76ddettsR3mcbiPrgjm-cs7Whjy2E_J6sxwi8vtKXeF7L3969vikhUJOv7pzkj3aq1byOv_RYyFyNd7Sd4W1hFN2xnABc7GgBKnOPJrTKSs7b2hmWgAdJzGjBJcf65fiWTxSuUBy1Tvpqp8poGMRMDWSUSmsikQ5fd5GAx4Jdp0NoYOBuO-OHn9TDXrB9JzOktInxZ9cvoDPGvb5aAFFO6b13YXr-gII_n7vWe776iFzqA4yWGFow3CaVKL2p7jo6fpBJ0L-dlc-x9j5nMxbi3jxlyY39CdGV5DPNWs-39ssh9eqMX4-p3qgzG3ac131Ha494LrFW3DZsdpa-YKErIF3SG9mO2HtGcLD3M0zA1qGyrBW3gJoo1S8jWiWPi2Quj8T-JDeQ5TzLaPFddPwWnXasiKJWcCo6t0mCddIQ1JXCewsrp1I3RWQnFklyWPTYPwjcxoKED07GQBVDjr4twvbkGeWsGKW9Rm9CZ_01wiX510Af_PBNf17-le780RGA0vnvC-BXgg38yO9_AergJysBGpHKakPLmJPlw18aChqRnr7XzhO45unU4uXP5Z70lZ34If4uCNokakZ93bIICutHDiNc2O9R3aEgDKmHQNsl_8VeLiubqfg1Xed6OkAyQeV0EGANte-8b_fHTPtjROB-ROyzGv3joX8ugWH2UhiIXkfls5WlANEPPNLWiS-bhCTLGJ8J7Xcz0_2SzImPSng_uvosavAeAKoATNbLaS3ttE_eWkHXHeoJYwUbxAgZxiEMNc-CUku_opgfPwHiNhlveKpPcGtHMqHt8CaZofA4ogdehfta39FjtyCCHcGmhFaNt3KnxOtvyXecJp6J91jJcI6dfxuyeSqKyQTVYtdhVGv1AHZNthT9EtjVoxRxYiMLu3R6JyUHOu_pYDgpML23eSZP52m5B_K84JzcaJARzRCZIi9viGaRVHTqnQTNXkF9pj9G2jd6ydNy49mI7K0nq8F9me3ZoN7ItOU434OeHyK9Q5PoRU0RO5TCsBOzlqYzEwsZi8L_pc4vAKH2t2hPc5TQde3W895iBTC1tWT5cEP0rGGaiyyOMMIhVkFv5gPaGw1_on5xWCAnToVyQuKfg06vPwqUU8wmaHocMfFHC9LAlonwOdnth3mUvma4IOxVoGoMMJSfY3bOLCDiagl069WYm1uKoN20fjlSb_ZxA4vh_3q7D9uJF7HOv-YkyW7pTeAhzmgqGOEWY0vJFtJdc-2Ec8QR-qqaZHfh6QnQNSwQYVvF8xXeLrDU2nBgM1mUrmrLROxuuh_nh7guG0E4loMbB5BYknC_n2Gp4x_iqTSrE6p_RDPJMoK4REWGRwMPpvQOfJxhK2bUqdRrRxlu9b7rLiDuQhkugP64EGCK60DIJYuhDqDDhuyVEiLFhEgPyJfeO4d8RTU2CBzdlUQPbclXpZ83l-zQ9ECloXs_vN1SQ13KX9WtMIIkNtcch_ALi_TRQQTkOCKVxmndWpozf1RnIQwFvgxEZVModimZ5StA3kv8l-Xv5k6dmiv9yZDhlIndsJMqfmUW0dG0ozR5-HAZjsjFmjNLFLcHsDk6Sarpi2ytA==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search0 [wordlim: 200] Crawled: last week;   * IBGE Explica - Desemprego ... Periodicidade: Anual Abrangência: Brasil e Grandes Regiões A taxa de escolarização é o percentual de pessoas de 6 a 14 anos que frequenta escola em relação ao total de pessoas do mesmo grupo etário. ... É divulgada pelo suplemento de Educação da PNAD Contínua - Pesquisa Nacional por Amostra de Domicílios Contínua.\n",
+            "title": "Painel de Indicadores | IBGE",
+            "url": "https://www.ibge.gov.br/indicadores/pnad"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search1 [wordlim: 200] Published: 2 days ago; Crawled: today; A taxa de desocupação, também chamada de taxa de desemprego, ficou em 5,1% no trimestre encerrado em outubro deste ano. ... A população desocupada caiu para 5,6 milhões de pessoas no trimestre encerrado em outubro deste ano, uma queda de 4,3% (menos 252 mil pessoas) na comparação trimestral (ou seja, com o trimestre encerrado em julho) e de 5,8% (menos 344 mil pessoas) na comparação anual (com o trimestre terminado em outubro de 2025). ... Os empregadores somaram 4,5 milhões de pessoas, estabilidade em comparação ao trimestre anterior e um aumento de 6,5% em relação ao mesmo período do ano passado. ... > “Isso pode estar relacionado ao comércio de final de ano, ao transporte de mercadoria, com aumento do consumo, aumento das compras visando as festas de final de ano”, explica o pesquisador do IBGE William Kratochwill.\n",
+            "title": "Taxa de desemprego fica em 5,1% no trimestre encerrado em outubro | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search2 [wordlim: 200] Published: 2 days ago; Crawled: today; Dados da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua foram divulgados nesta sexta-feira (27/11) pelo Instituto Brasileiro de Geografia e Estatística (IBGE) ... A taxa de desocupação no trimestre encerrado em outubro foi de 5,1%, com redução de 0,2 ponto percentual frente ao trimestre terminado em julho (5,3%) e recuo de 0,4 ponto percentual em relação ao trimestre de agosto a outubro de 2025 (5,4%). ... Já em relação ao mesmo período do ano passado, houve elevação de 6,5%, representando um adicional estimado de 273 mil pessoas. ... A próxima divulgação, referente ao trimestre encerrado em novembro, será em 29 de dezembro.\n",
+            "title": "Desemprego recua para 5,1% e iguala o menor patamar da série histórica, registrado em dezembro de 2025 — Secretaria de Comunicação Social",
+            "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/desemprego-recua-para-5-1-e-iguala-o-menor-patamar-da-serie-historica-registrado-em-dezembro-de-2025/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search12 [wordlim: 200] Published: 4 days ago; Crawled: today; # PNAD Contínua – Divulgação: Novembro de 2026 ... **Instituto Brasileiro de Geografia e Estatística (IBGE)** ... Pesquisa Nacional por Amostra de Domicílios Contínua ... <tr><td>Taxa de desocupação</td><td>5,4</td><td>5,3</td><td>5,1</td><td>↓</td><td>-0,2</td><td>-</td><td>↓</td><td>-0,4</td><td>-</td></tr> ... **Ocupadas por posição na ocupação, setor e categoria do emprego no trabalho principal**\n",
+            "title": "Quadro Sintético - ago-set-out_2026.xlsx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search3 [wordlim: 200] Crawled: 4 weeks ago;   * 30/10/2026Release Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... 27/10/2026 IBGE divulgará, em 27 de novembro, a Pesquisa de Orçamentos Familiares - POF 2024-2025 - Primeiros Resultados ... 22/10/2026 IBGE divulgará, em 16 de dezembro, a Pesquisa Nacional por Amostra de Domicílios Contínua Outras Formas de Trabalho 2025 ... 25/09/2026 Erro de calendário na divulgação: “Mapa dos Macrocompartimentos de Relevo do Brasil: Primeiro Nível Taxonômico do Sistema Brasileiro de Classificação de Relevo - SBCR”\n",
+            "title": "IBGE | Portal do IBGE | IBGE",
+            "url": "https://www.ibge.gov.br/pnad-continua-1trim-2026"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search4 [wordlim: 200] Published: 2 days ago; Crawled: yesterday; A taxa de desocupação para o trimestre móvel referente aos meses de agosto a outubro de 2026 foi de 5,1%, e fica igual ao menor valor da série de dezembro de 2025. A informação é da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua, divulgada nesta sexta-feira (27/11), pelo Instituto Brasileiro de Geografia e Estatística (IBGE). ... A próxima divulgação, referente ao trimestre encerrado em novembro, será em 29 de dezembro.\n",
+            "title": "Desemprego cai no País e iguala menor patamar da série — Agência Gov",
+            "url": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search5 [wordlim: 200] Crawled: yesterday; A taxa de desocupação para o trimestre móvel referente aos meses de agosto a outubro de 2026 ficou em... ... PNAD Contínua Trimestral: desocupação cai em 8 das 27 UFs no 3° trimestre de 2026\n\nA taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual...\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/multidominio/condicoes-de-vida-desigualdade-e-pobreza/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653&t=publicacoes"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search6 [wordlim: 200] Crawled: 4 weeks ago;   * 30/10/2026Release Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... 27/10/2026 IBGE divulgará, em 27 de novembro, a Pesquisa de Orçamentos Familiares - POF 2024-2025 - Primeiros Resultados ... 22/10/2026 IBGE divulgará, em 16 de dezembro, a Pesquisa Nacional por Amostra de Domicílios Contínua Outras Formas de Trabalho 2025 ... 25/09/2026 Erro de calendário na divulgação: “Mapa dos Macrocompartimentos de Relevo do Brasil: Primeiro Nível Taxonômico do Sistema Brasileiro de Classificação de Relevo - SBCR”\n",
+            "title": "IBGE | Portal do IBGE | IBGE",
+            "url": "https://www.ibge.gov.br/estudos/ocupacoes-informais-2026.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search7 [wordlim: 200] Crawled: yesterday; A partir de janeiro de 2012, a mesma foi implantada em todo o território nacional, passando a fazer parte do corpo de pesquisas do IBGE. ... A taxa de desocupação para o trimestre móvel referente aos meses de agosto a outubro de 2026 ficou em... ... PNAD Contínua Trimestral: desocupação cai em 8 das 27 UFs no 3° trimestre de 2026\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search8 [wordlim: 200] Crawled: 2 weeks ago; Período de referência: 7/2026 a 9/2026  | 18/11/2026 ... A partir da divulgação em 31 de janeiro de 2024, os indicadores da Retrospectiva anual de mercado de trabalho da PNAD Contínua serão calculados com o banco de dados anual por visita da pesquisa, refazendo inclusive a série histórica de tais indicadores. ... Os valores dos indicadores estão disponíveis no Sistema IBGE de Recuperação Automática – SIDRA em PNAD Contínua Anual – Assunto Mercado de Trabalho. ...   * Taxa combinada da desocupação e da força de trabalho potencial, na semana de referência, das pessoas de 14 anos ou mais de idade\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search9 [wordlim: 200] Crawled: 6 days ago; PNAD Contínua Trimestral: desocupação cai em 8 das 27 UFs no 3° trimestre de 2026\n\nA taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... A taxa de desocupação (5,3%) no trimestre de junho a agosto de 2026 caiu 0,3 p.p. (ponto percentual)...\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/2511-np-pnadcontinua/17270-pnad-continua.html?edicao=37526"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search10 [wordlim: 200] Crawled: 4 weeks ago; DesempregoPNAD Contínua 5,4% 2º tri 2026 ...   * 30/10/2026Release Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... 27/10/2026 IBGE divulgará, em 27 de novembro, a Pesquisa de Orçamentos Familiares - POF 2024-2025 - Primeiros Resultados ... 22/10/2026 IBGE divulgará, em 16 de dezembro, a Pesquisa Nacional por Amostra de Domicílios Contínua Outras Formas de Trabalho 2025\n",
+            "title": "IBGE | Portal do IBGE | IBGE",
+            "url": "https://www.ibge.gov.br/home/estat%C3%ADstica/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search11 [wordlim: 200] Crawled: last week; PNAD Contínua Trimestral: desocupação cai em 8 das 27 UFs no 3° trimestre de 2026\n\nA taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual...\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html?=&t=series-historicas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search13 [wordlim: 200] Published: last month; Crawled: 2 weeks ago; ## Quadro 1 - Taxa de Desocupação - Brasil - 2012/2026 ... Fonte: IBGE, Pesquisa Nacional por Amostra de Domicílios Contínua. ... No confronto com igual trimestre do ano anterior, quando havia 6,0 milhões de pessoas desocupadas, esta estimativa apresentou variação de -6,9%, significando uma redução de 417 mil pessoas desocupadas na força de trabalho.\n",
+            "title": "Microsoft Word - PNAD-Contínua-Comentários-Brasil-Jul-Ago-Set-2026_COPAD.docx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202609_Publicacao.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search14 [wordlim: 200] Published: 4 days ago; Crawled: yesterday; ## Gráfico 2 - Taxa de desocupação das pessoas de 14 anos ou mais de idade, na semana de referência dos trimestres de agosto a outubro de 2026 - Brasil - 2012/2026 (em %) ... Gráfico de barras verticais mostrando a taxa de desocupação (%) no Brasil, de 2012 a 2026. ... Fonte: IBGE, Diretoria de Pesquisas, Coordenação de Pesquisas por Amostra de Domicílios, Pesquisa Nacional por Amostra de Domicílios Contínua.\n",
+            "title": "Microsoft Word - PNAD-Contínua-Comentários-Ago-Set-Out-2026_COPAD.docx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524search15 [wordlim: 200] Published: 9 months ago; IBGE ... PNAD Contínua - Divulgação: Março de 2026  \nTrimestre móvel: nov-dez-jan/2026 ... <td>Taxa de desocupação</td> ... <td rowspan=\"3\"><b>ocupadas por posição na ocupação, setor e categoria do emprego no trabalho principal</b></td>\n",
+            "title": "Quadro Sintético - nov-dez-jan_2026.xlsx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202601_quadroSintetico.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524youtube16 [wordlim: 200] Published: 2 months ago; Crawled: 2 months ago; # Taxa de desemprego fica em 5,3% no trimestre até agosto, a menor do período, revela IBGE ... A taxa de desemprego fechou o trimestre encerrado em agosto em 5,3%, mesmo patamar observado em julho, segundo dados divulgados hoje pelo IBGE (Instituto Brasileiro de Geografia e Estatística).\n",
+            "title": "Taxa de desemprego fica em 5,3% no trimestre até agosto, a menor do período, revela IBGE - YouTube",
+            "url": "https://www.youtube.com/watch?v=N4XzaPUWNuc"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524youtube17 [wordlim: 200] Published: 9 months ago; Crawled: last month; # Coordenadora da PNAD Contínua explica taxa de desocupação do IBGE - IBGE Podcast ... Published: 2026-02-26, 1330 views, 75 likes\n",
+            "title": "Coordenadora da PNAD Contínua explica taxa de desocupação do IBGE - IBGE Podcast - YouTube",
+            "url": "https://www.youtube.com/watch?v=MNFCg8BAj_E"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn469524reddit18 [wordlim: 200] Published: yesterday; Crawled: today; [Friday November 27 2026] [+68 votes] ... A taxa de desemprego no Brasil caiu para 5,1% no trimestre encerrado em outubro, ante 5,3% nos três meses até julho. É a menor taxa já registrada para um trimestre encerrado em outubro e iguala o piso da série histórica, atingido em dezembro de 2025. No mesmo período do ano passado, o desemprego era de 5,4%. ... Depois que o IBGE começou a considerar a desocupação como critério os números vão ser fantasiosos mesmo.\n",
+            "title": "Desemprego cai para 5,1% em outubro, voltando à menor taxa já registrada na série histórica",
+            "url": "https://www.reddit.com/r/brasil/comments/1y6x4fy/desemprego_cai_para_51_em_outubro_voltando_%C3%A0/"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_033344a84b4b99d1016b0bcedea63087d197802e4d17314d5c",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "IBGE PNAD Contínua taxa de desocupação divulgação novembro 2026 trimestre encerrado",
+          "queries": [
+            "IBGE PNAD Contínua taxa de desocupação divulgação novembro 2026 trimestre encerrado",
+            "site:ibge.gov.br PNAD Contínua taxa de desocupação agosto outubro 2026",
+            "IBGE desocupação trimestre encerrado em outubro 2026 taxa",
+            "IBGE PNAD Contínua tabela 2026 taxa de desocupação trimestre"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/indicadores/pnad"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/direitos-humanos/noticia/2026-11/taxa-de-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/secom/pt-br/acompanhe-a-secom/noticias/2026/11/desemprego-recua-para-5-1-e-iguala-o-menor-patamar-da-serie-historica-registrado-em-dezembro-de-2025/"
+            },
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/pnad-continua-1trim-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciagov.ebc.com.br/noticias/202611/desemprego-cai-no-pais-e-iguala-menor-patamar-da-serie"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/multidominio/condicoes-de-vida-desigualdade-e-pobreza/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653&t=publicacoes"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estudos/ocupacoes-informais-2026.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/2511-np-pnadcontinua/17270-pnad-continua.html?edicao=37526"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/home/estat%C3%ADstica/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html?=&t=series-historicas"
+            },
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202609_Publicacao.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202601_quadroSintetico.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=N4XzaPUWNuc"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=MNFCg8BAj_E"
+            },
+            {
+              "type": "url",
+              "url": "https://www.reddit.com/r/brasil/comments/1y6x4fy/desemprego_cai_para_51_em_outubro_voltando_%C3%A0/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_033344a84b4b99d1016b0bcee13c8887d1a7c2be7bb30d09c5",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC87jTuvqKIVibqIgI-3Kh7AvU07cqpUmyD_P23NRXmEKef-m2mRFPZu1V_1QDKVmaKO3_lNTIdk2iFaknOqypBVPFG4nn3yRsXIdIX8fuUMS7NhwSZdgFFagWQk4VmD-8Epf2utNPiAzb6YNg14wvt4mYv_Ao2HLsTQHsT_28ROU5_eAzvVAmXWAtHsuiwMUxNyF_oDf97lXNG5vr9J9gEgcbP4Fh2krfPXKCKK2ihPuG5QnoNprEtu5hS3awzIgDML7-qmBtBpcNReDkX2Zrrvskg-ymNptPpv3DkiKS5XRxovc8WqgAFe04gf4aiNhNMnJDNA4fgJyyygq8GYMrHV9nKfgdzkN68ZRyUfqh1QqlTYjdxkj5BfDZPa6tSpKrCRibnUQlGUnA1wWHH5DF2stuu0uRfCeFTss3YpezM4jpJyOTEjPB9xnMnCUmFwq8oRfGmYraqIUlBjpF257POly5CsPl1O7ELb2aNP6rrnmjpEAxF5Gv4YUmHijfidHQoxchIMbyrHpeSFN7uf1D3tS1jm2ht3jQRvivYsEDtwEFjF7To8JsRF6cNigvhr0DPZYpg7oEwvqQHUiX01GYvorrK740h0MbMZW6iHv9PzGrQP3JTL5NJJ7E2OC5E_DwuPmnfiHbzS8ndvLDGW_wRY7gyVUsHoBf3fS8qmrXTDorovhJFwB9HsfrN2hfT1UCmQ2uMjQsnbQ5gRuC58vEblj5xePPDV8YNBsbdpau-vYzoByiRoPzidNNg_QyqfrPFdZ2U1-BfaQ0sslzHjrTfcavf4fp5m6NEnPrORH0my9ahEZd52onJt6M0qWfc_-Vnf5JXnOGCQO4Jrm4YNsqOjA8nHLGiUh86ZtoXrDNiZIDc8cHTOkOc37aVYXUJjll4l8XQCb4W7-T7SwwP2SiDVkVESx902HyUShFn3zTwdRqWsDY8phBBlWsrnMABS3S2arLEPbj_Uze_baNhZukUE838JYgN7zyltu_kj3y0O535644hxP8sJ8tvHagip2tqKnJPt5iCb4_u_gBheNMHSvSS_rjRzZwGHz4ehS88xkLLe_BblDKuTkJ6oR6RepL20XkHXo_8tJc42QQi3h22LwDIihLcMybkVxxBKtiEztxXvArbml7_jVsxgv4lBfCB9p5kmjrT_B7Cb8trs9Qj873FPR9juwL6uQEszRf9CPTO917S5BtxpnKcMUqK10B8Cbr9MCQXdgwx6w7a3GnB55C7WGBe7bTgZycplYLXA2DSAOH15OaM1sNxf44EP3r1UbJuYSBA54yDXtbwl4ISDrJs1qjWee4hvPYVyGSfBv36a6VjfmomO5nt3JsC_DMo1o_ty8mzO0YMioqTHE-7zWhCwIKQ4IXkIfl5F9qL-GfgsLRt8kwREHbgRQ4gE10pJtHutyaC72otMxGmHjVVpPVw2XADlgNuJj_g5NAEkFqkIymCbJCD-rfW2EumWHDc7KvAi1yki2m-fdCzvMG_t_SPegdNMm9vrWChglOqfdFAXIXubPMDnagvlzJKn9SkpqyDAJZWxd7WM3D9WJ_UG01sNnCfvacLd1dBqIkLv1ZDxmt6N4RDYqaFRGRsTrKD3Uj1lj4t6IhQqDX-u8OpqectvQ-URxueaSnXp0c6BH5OoQchOUA7Z-F0uYyJsEF9VeRmjQLT9iSP6-mcXsa50O29hS6zOSleWH2kFxOIEy2j43AwL7xZnpmFGn3pZuzZ4QEWogbb9bOPghmpwv5cz5s3ry4JYVH_x1wg7UqqPHAZtiRVoKdmbdGeSULcv-piyoG1SWfRQ8x5RwzC_GFz4JpYR2X6Oh0Q6gbFPA40qNc7ufEreX5NM3eeDO-f5xlfddUJLkb248GclNJThoXSQePzZJhpnyiR7ZHZQSJv05vfguSmVixmYT9TApoXeATq5x9DtjZ60CKx-MHraQaj2I62pvcrgxOhf0vf0Hy-8iBSrk6R_ptrwyq7_Nh_Ypa6YUyZwTjqZ30osm0VJ9h3HuwQsOONB0qiTx870XU65KB9TPHeH7vL_w6S1RpfWAq5k0hleo0OB_feVAdDcU7lYtMpJw-FBZ3RbETjZRoZjDXt86IzAbz16znrG18C0VlAH3I2e8GohKEsuubXw8A1cVkvlUcydXsu76hCim48nOjjx20mkhzyBj9mAX2mMNIMW45Ej8o-7U1ut7e3qFUCnX4l5k3pVvlPUYYm6HdKYCS6nVGze-6fUXxGIXgfqhlHbxGkeWoyYbHXg0r9nspHIf2XskXfq5iZ4VeVtSAa2qSaUCzoyd2xh2gXtQFB0sjIgQ5GBpgY7vCCrXPuqsSNky0dTXQuf3aZv4N_l_gO6kB06uKFO2oEINmwdEIgyOyKQ50cAUEKtLtca_DLaAY2fwmnmCmxrIaU89RmcuwYIRZzDi1-Tkbzi8_qHKGapUeTqTMwUGZNZX07HQSIc90kTNUDoqNNJ9WmPNybuMWQ7YNzH9clrzh5k-YL4BSfk82DpAaKtuXxGlXAY0vw98bHbC9nvJsBcLBODfOdo2w2THTnYeDwKMcQvWDgvafgWLbq4CBJiMD_EA9r1dB83VzQ0nciNc1sAAIe5WV9oqwvysg8ARhBdX66nap3d1kJm-tdChrP16MfHuaNkQVSLQimLQuW-MyqwlshxJG5X_rwpOCXxP9MjqkmYA5GWqXHrAg2kAEl3_jiLsJPfqn3hcKGOmMJu6ify-tspYegFiaaON4rJ_cS1pNsZsPA_a3mWNeusYckg34fUfn9FG8LrJIfXx6eShLASgDEyBzRQfwtNFBdHuYp4j3sTwxzr6lAGGzxWsMnp8ak6FRlUlukuRORLSIeBOKr-mpQag4d6bKfg48eRrnL1OP-AjoX7h_Uif8vbsAzQ0pyBkmV3NQmVIwpwhaPRQp7ws9IXYEaNLq3_93m5fUDKz9z7x-vkUmFqX5ovAX_Z7XRbteUkDW4yNB1rkdw8q_kB4Qlu3Z5CMJdeJzY_Vq1Wfy37B0hsl1D0n6vbh7ZZINKZInnACflC_7NN7Uq6Oq3H_h85FTAZ0XfbXLOoxelE06jmJX_0Z8I04DtuMOJm1_3zQRG95WJCfqY4fE6iAUWKrTVoS3dDGKOtEEdXDgrapHlu14vLI_P2dxnFNxZcBcXZjGeqyj9LjsYA8iFYja_LWnVSO8hDzmOccQoCcXr4gAQK6N1Up9AWjiN0Z1Zy4ZBzW4Wa6s4UV2IemINBsRouPVOd88Dph_3WmGBun5FuhDJmjtvcEhRTZpzcMdzVS7s_gSi6iD-6sHRKTOk5llhslyge4eFoduVYPjgaCWQ259Z5z7RcGR8yosYhaimC6o7x6xclnLFjzgUB_WlsH8Dd4_IRrIz9ywoVpyC0_TpJ3InxsblnpWrSTu0-gXn_Li4yrzJoPVUnjBowhJaFgWkqVRcmNc8oNvl5oN9bw91Qs6XDyvNmcnN98GBP97qXWFg5WVrI8xbr8i_ZUmUUrWluMoXrWDpxWFH6YV7Z3roQlcyBt3ttgKnFqWAyCwnzhJFwE6TVXzQ7FccMBZP1BJ6-Q-8x7RaXFcc8ulSMdbSgb5TpwR7Ds0QjIct2FjZzhtst6VdCKZhSm2jWG-EESzNTuRDQ-vM_6Yx0KA_W6nALIvJsWI-TUONU5pAjcTowJ4yc-oECYsiVQH2VtCjFHeFGiGsOOJCJv1d3vLxoGPoFBg8Ev4YxjOFnywKm9XfRyW3AN8U5FNGxzANGUDrj4LUgede-1jjeW7X131bO0F4UZLfjHGwo1Ez-QkxPUtAKB_HBFgEtckId-aJ53dHtYJsFltEY6Q6ix8mJMkSPOIVM0fZ248cayQa2i3NkfxIEWl1HlkpUO7dLSFCs0gxtpzFO-fLzea5ImjqUtWTrQTlcK3f0ze-5l3MHeHF1OYdwRjXhVW7VfH31_nXvZl_vomQ_JEtPReCDqKH2gcln1Icjtv_9NHC5j5Vd5j0z7GZf3aq3V75YTpTfJsVlWt4INeidWveMzcKcS2MSifkvUD7MfK0HZr3BKlAWtCV6_n1g5ClSnqQqKGlxcStRsSQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search12 [wordlim: 200] Published: 4 days ago; Crawled: yesterday; **Data de divulgação:** 27 de novembro de 2026 ... **Coluna da direita: Agosto a outubro de 2025** ... - **A taxa de desocupação** foi estimada em 5,1% no trimestre móvel referente aos meses de agosto a outubro de 2026, registrando variação de -0,2 ponto percentual em relação ao trimestre de maio a julho de 2026 (5,3%).\nIBGE  \nFundação Instituto Brasileiro de Geografia e Estatística\n\n# Pesquisa Nacional por Amostra de Domicílios Contínua\n\n**Mercado de Trabalho Conjuntural**  \nDivulgação Mensal - outubro de 2026\n\n**Data de divulgação:** 27 de novembro de 2026  \n**Abrangência Geográfica:** Brasil  \n**Construção dos Indicadores:** trimestre móvel  \n**Período:** agosto a outubro de 2026\n\n## Principais destaques no trimestre móvel de agosto a outubro de 2026\n\n### As comparações foram feitas em relação ao trimestre móvel de:\n\n<visual_element id=\"e1\">\n\n**Comparações entre trimestres móveis — duas referências:**\n\n**Coluna da esquerda: Maio a julho de 2026**\n\nOnde **80% dos domicílios** selecionados são os mesmos, mas as informações nestes domicílios foram coletadas novamente, portanto, não existe repetição de informação entre os trimestres analisados.\n\n**Coluna da direita: Agosto a outubro de 2025**\n\nOnde **20% dos domicílios** selecionados são os mesmos, mas as informações nestes domicílios foram coletadas novamente, portanto, não existe repetição de informação entre os trimestres analisados.\n\n</visual_element>\n\n## DESOCUPAÇÃO\n\n- **A taxa de desocupação** foi estimada em 5,1% no trimestre móvel referente aos meses de agosto a outubro de 2026, registrando variação de -0,2 ponto percentual em relação ao trimestre de maio a julho de 2026 (5,3%). Na comparação com o mesmo trimestre móvel do ano anterior, agosto a outubro de 2025, quando a taxa foi estimada em 5,4%, o quadro foi de queda (-0,4 ponto percentual).\n\n3",
+            "title": "Microsoft Word - PNAD-Contínua-Comentários-Ago-Set-Out-2026_COPAD.docx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search0 [wordlim: 200] Crawled: today; #### Taxa de desocupação das pessoas de 14 anos ou mais, ago-set-out 2026 ... Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade  | %  | 5,1 ... Na parte de trabalho, são: exercício de ao menos uma hora de trabalho na semana de referência; características do trabalho exercido - ocupação, posição na ocupação, existência de carteira de trabalho assinada, contribuição para a previdência, horas habitualmente e efetivamente trabalhadas, desejo de trabalhar mais horas, disponibilidade para trabalhar mais horas, rendimentos de trabalho; características do empreendimento - atividade do empreendimento, número de pessoas ocupadas, registro no CNPJ; para as pessoas não ocupadas na semana de referência - procura de trabalho, disponibilidade para iniciar um trabalho, desejo de trabalhar; para as pessoas ocupadas ou não ocupadas - rendimentos domiciliares; e, em uma subamostra - trabalho na produção para o próprio consumo e construção para o próprio uso, trabalho voluntário, cuidado de pessoas moradoras do domicílio e realização de afazeres domésticos. ... Brasil, Grandes Regiões, Unidades da Federação, 20 Regiões Metropolitanas que contêm Municípios das Capitais (Manaus, Belém, Macapá, São Luís, Fortaleza, Natal, João Pessoa, Recife, Maceió, Aracaju, Salvador, Belo Horizonte, Vitória, Rio de Janeiro, São Paulo, Curitiba, Florianópolis, Porto Alegre, Vale do Rio Cuiabá, e Goiânia), Municípios das Capitais e Região Integrada de Desenvolvimento da Grande Teresina. ... Período de referência: 10/2026  | 27/11/2026\n\n### Main results - October 2026\n\n#### Taxa de desocupação das pessoas de 14 anos ou mais, ago-set-out 2026\n\n[Select]\n\nVariável  | Unidade  | Totals\n--- | --- | ---\nTaxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade  | %  | 5,1\nVariação em relação a três trimestres móveis anteriores - Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade  | Ponto percentual  | -0,2\nVariação em relação ao mesmo trimestre móvel do ano anterior - Taxa de desocupação, na semana de referência, das pessoas de 14 anos ou mais de idade  | Ponto percentual  | -0,4\nTotals  | 4,499999999999999\n\n#### Rendimento médio mensal das pessoas de 14 anos ou mais, ago-set-out 2026\n\n[Select]\n\n |  | Totais\n--- | --- | ---\nRendimento médio mensal real das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos  | Reais  | 3.812\nVariação percentual em relação a três trimestres móveis anteriores - Rendimento médio mensal real das pessoas de 14 anos ou mais de idade ocupadas na semana de referência com rendimento de trabalho, habitualmente recebido em todos os trabalhos  | %  | 1,0\n",
+            "title": "Monthly dissemination | IBGE",
+            "url": "https://www.ibge.gov.br/en/statistics/social/labor/16833-pnad-continua.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search1 [wordlim: 200] Crawled: last week; A pesquisa foi implantada, em caráter experimental, em outubro de 2011, em vinte Regiões Metropolitanas que contêm o município da capital, em uma Região Integrada de Desenvolvimento (RIDE Grande Teresina), em cinco capitais (Porto Velho, Rio Branco, Boa Vista, Palmas e Campo Grande) e em uma Unidade da Federação (Distrito Federal). ... A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro\n\nIndicador/Período Jul-Ago-Set 2026 Abr-Mai-Jun 2026 Jul-Ago-Set 2025 Taxa de desocupação 5,20% 5,40% 5,60% Taxa...\n\n30/10/2026\n\nDivulgação mensal\n\nDesocupação fica em 5,2%, a menor para um terceiro trimestre desde 2012\n\nA taxa de desocupação para o terceiro trimestre caiu para 5,2%, a menor já registrada para esse período...\n\n30/10/2026\n\nDivulgação anual\n\nPaís tinha 1,5 milhão de crianças e adolescentes em situação de trabalho infantil em 2025\n\nO país tinha 1,499 milhão de crianças e adolescentes entre 5 e 17 anos em situação de trabalho infantil...\n\n16/10/2026\n\nDivulgação mensal\n\nTaxa de desocupação é de 5,3% e taxa de subutilização é de 13,1% no trimestre encerrado em agosto\n\nA taxa de desocupação (5,3%) no trimestre de junho a agosto de 2026 caiu 0,3 p.p. (ponto percentual)...\n\n29/09/2026\n\nDivulgação anual\n\nEm 2025, taxa de sindicalização fica em 8,8% da população ocupada\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9173-pesquisa-nacional-por-a-mostra-de-domicilios-continua-trimestral.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search13 [wordlim: 200] Published: 4 days ago; Crawled: today; # PNAD Contínua – Divulgação: Novembro de 2026 ... - Variação em relação ao trimestre mai-jun-jul/2026: Situação, Diferença e VAR%. ... <tr><td>Taxa de desocupação</td><td>5,4</td><td>5,3</td><td>5,1</td><td>↓</td><td>-0,2</td><td>-</td><td>↓</td><td>-0,4</td><td>-</td></tr>\n<tr><td>Nível da ocupação</td><td>58,8</td><td>58,9</td><td>59,0</td><td>→</td><td>0,1</td><td>-</td><td>→</td><td>0,2</td><td>-</td></tr> ... **Ocupadas por posição na ocupação, setor e categoria do emprego no trabalho principal**\n",
+            "title": "Quadro Sintético - ago-set-out_2026.xlsx",
+            "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search2 [wordlim: 200] Crawled: yesterday; Taxa de desocupação é de 5,1% e taxa de subutilização é de 12,7% no trimestre encerrado em outubro ... A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual...\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search3 [wordlim: 200] Crawled: 6 days ago; A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/2511-np-pnadcontinua/17270-pnad-continua.html?edicao=37526"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search4 [wordlim: 200] Crawled: last week; Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... A taxa de desocupação do país no segundo trimestre de 2026 foi de 5,4%, redução de 0,7 ponto percentual...\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html?edicao=47159"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search5 [wordlim: 200] Crawled: 3 weeks ago; Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... A taxa de desocupação do país no segundo trimestre de 2026 foi de 5,4%, redução de 0,7 ponto percentual...\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas-novoportal/sociais/trabalho/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?=&t=o-que-e"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search6 [wordlim: 200] Crawled: last week; A pesquisa foi implantada, em caráter experimental, em outubro de 2011, em vinte Regiões Metropolitanas que contêm o município da capital, em uma Região Integrada de Desenvolvimento (RIDE Grande Teresina), em cinco capitais (Porto Velho, Rio Branco, Boa Vista, Palmas e Campo Grande) e em uma Unidade da Federação (Distrito Federal). ... A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=45913"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search7 [wordlim: 200] Crawled: yesterday; Taxa de desocupação é de 5,1% e taxa de subutilização é de 12,7% no trimestre encerrado em outubro ... A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual...\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/multidominio/condicoes-de-vida-desigualdade-e-pobreza/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653&t=publicacoes"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search8 [wordlim: 200] Crawled: last week; Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... A taxa de desocupação do país no segundo trimestre de 2026 foi de 5,4%, redução de 0,7 ponto percentual...\n",
+            "title": "Divulgação trimestral | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/habitacao/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search9 [wordlim: 200] Crawled: last week; A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html?=&t=series-historicas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search10 [wordlim: 200] Crawled: last week; A taxa de desocupação do país no terceiro trimestre de 2026 foi de 5,2%, redução de 0,2 ponto percentual... ... Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro\n",
+            "title": "Divulgação anual | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html?edicao=27258&t=resultados"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn633685search11 [wordlim: 200] Crawled: 3 weeks ago; Taxa de desocupação é de 5,2% e taxa de subutilização é de 13,0% no trimestre encerrado em setembro ... A taxa de desocupação do país no segundo trimestre de 2026 foi de 5,4%, redução de 0,7 ponto percentual...\n",
+            "title": "Divulgação mensal | IBGE",
+            "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal.html?=&t=resultados"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_033344a84b4b99d1016b0bcee3ad6487d1b437d894016f5012",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "site:ibge.gov.br \"Taxa de desocupação\" \"trimestre encerrado em outubro\" 2026 5,1",
+          "queries": [
+            "site:ibge.gov.br \"Taxa de desocupação\" \"trimestre encerrado em outubro\" 2026 5,1",
+            "site:ibge.gov.br release 27/11/2026 taxa de desocupação 5,1% agosto outubro 2026"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/en/statistics/social/labor/16833-pnad-continua.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9173-pesquisa-nacional-por-a-mostra-de-domicilios-continua-trimestral.html"
+            },
+            {
+              "type": "url",
+              "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/2511-np-pnadcontinua/17270-pnad-continua.html?edicao=37526"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html?edicao=47159"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas-novoportal/sociais/trabalho/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?=&t=o-que-e"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=45913"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/multidominio/condicoes-de-vida-desigualdade-e-pobreza/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653&t=publicacoes"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/habitacao/9173-pesquisa-nacional-por-amostra-de-domicilios-continua-trimestral.html?edicao=20653"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/17270-pnad-continua.html?=&t=series-historicas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/populacao/17270-pnad-continua.html?edicao=27258&t=resultados"
+            },
+            {
+              "type": "url",
+              "url": "https://www.ibge.gov.br/estatisticas/sociais/trabalho/9171-pesquisa-nacional-por-amostra-de-domicilios-continua-mensal.html?=&t=resultados"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_033344a84b4b99d1016b0bcee573b087d1892d86df816fd029",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC87nwOzQbWt7aq45kJ0BdK123RZHEL5EoMv0cfIQTIMVdspWeU3dZqU0GSvs-JQRy4GJ-0b09YnPyeZxqCYNb9qxGVyp2IqReHRoOgu1WsJFH_P4rXa5Kk-ntmVtAZYFv-IG6PkKv4rcKuj5WkrGLTKQDQ5IlZnV43UQ_Xd7F5DuQUX5rFZdFImNjFKEANTFvH1e0oJPqauKoS64qeCHPtRaI_0ayNl3stwaPvgno8qYhmxyeJfD01TjAUzqYb9oT1yAot5-B0tPSwxhB4y5swYrrLGRhdLAQuaCg3ViEU5wvbjOgbi4MzPyimT1td0ymjYtUNNXyYfTuVuGy5k2McYSCQuEPxIk-bR4E7q_jgm0gT9prcWwoPpm84tyUc4T8hr7dhmtEuH5nRYyH3-VHQmdVS3kG8m-cda9Z-JKxdj53hqQ37ArZyF7RTbZDloGGaRkvnAKfY2QSh9E42E3QTuZMSWvEggyZMky5M-So9FxskdUPBQOAmw39rN6naxFLlWdzXhnpxB_dgI8HrzqlUFnXIR8cAyIgw__LN14makVbAGD1fU5bAUd61YCKbTt1lKwl4AiMfXa-qfkk3caI8g6chi7lfT_j6sYdNXul7hieMUXm7ppcZ7k11kuId8_cKNkofCu-vyJb6F8ZuNyk0O5LBcrPFwfEpS-g0JQmB2z9JN2xBDZ-6Ph83TIMQOo8eaAb2fuEU1DXRXEZl8hWzBTzvpg4s6hBvwtICjLg7QTLgxChE6sWYn7t71JpnWcs1s3Ix_v3LJl9Z9HfJcHYg0w8SIMl1EBCx_fbNa3IKqM2Kqs4hAl8EupZCgVJ3HI6zbSuK5XmoNwXrab7dGGlJcEJ2cHRo7HiX9373GB39pzKWFQWhXAWAGcyimpUizDCeZDyN-Qd79aFIp8DfjrdQklQfHlrEsvg-A-_qCohBnzj4cuisHjNDbs4NgA4cWn0fkQC69ykPhAommYD5Oy1utW_-_fNLh_CD42RbWi9Ew1p8syw-uQtpTYhwJTJEWNf7eXB0VlQEaLo90l98XcZvrWjgOiw013o84OSsxx-4OeExtbGBVdh-wgh18m0-7Y61WaVsRukeeQ7EsxdMAbFwo0fKk6BEY1EZ1EKJdi28Ah760mjXilDaICi37DX4z9v8t_N6Cm59JEYYS0Uonv98C6_X9ZTosymyjm8_fpDy2P9p7O5ftCgfWxV6lZVFkdpYXhzo4zysiG5USMF42tmElJSDhUIhJAZ4wbvPg1b27DKEugSeyFa4-vt8aWzzOCxB_hKkSlm7h9RMmfd6PmMN0mBhFq4SjMXGwiG7nLEPhp0JViIxTqUtwyy4E3GZbov09UZqR7BjQQuwt9-bZDvCeLl_ifduzZKxUgGSsQfsVS_Wuihq0ZS3PR0mAo2FmU8s-scf9iKwbQfI61HuJkO6Yxo7bNOUQcqotsW0YNYNhh2SUB_W_EsWmaMMq18nI2YcKfVF9RQT8B753CWoZlrZpVopfOeY0sQ3vYd_-c8nFV9gNZQIiLOR_FaACl--J471VIaaNSlsq1JdSiV3pHmL6WcKTh2bLthnyMywdiC4jksM_0o3bIMZ_b4KNK41by353u73PXZv2BRM9IiqghFsfN_8_4J5gO486bYpP5mRVMhW53-ZCBFJz2dFmU6oIIvvD6ruBbkSw58PcOElVY6fZVqrDyjSMcy1eiT4Xbs9VfletoMnDr-oYwBwahn6_haWtUlQAEuNz59WOZRNL87tr51oKl5e2pZz52Tdl_TVw_RlaymSfioeGK31KRnug2pt5xR6ki1AB85OYvp3tUZWBztbYtciEeJvliwEhTjdulp-6gyWqmrnEKrViqpxL4S7RpLPZwUbAfAfSduMQvihd-HxrGai6Y095uDdhGyfhAo6_znHfsgEX8nkFdmlYZvEJ1ZS8OQslrJU4_5N7CJhgWY2RZ69wL-nVwJ67KJ3tD_fLDJ-n5cD1MiFzMXfgt8iYhw-KKC4JdUxIlDJtrSj3hk49mYaCulpC_W4VRK0eppBUFCEVAyFWJlRf0waa6ZCh75X_teVnecbJ_1hN-er__GVHYY5iqFXOAI-tyf0jOl_jWulLvekYWFevhTroF25EFsGMn31SbYeqIIQnkzgw383dHVr1PpsM4Ps08TcyvTxB1-5TU8Ohv6m9Hp8Rxny-iYUuFJJXM1OxXdkLRTHxA7urIfi6TA7H50PFXS2CKibsdAR5ft8_dYgYsOJWutbOvsCbLzKIIBIPcKexCHFLZA0uUZJZUxoNb7iMaSJyrzHk-j3CDkC8A4qwUePGqyqUFcUdrbtkMDKcOBrNi8EOqaHj-PrnkcnoZLJWsfz8bHEfW160G6Ayf15JNDqi2bOuhR9laACXiGA3xB0aPveMfxCbLL0FekNN7u9k47sB-lHuGPcMr0qYOJst4r5Z6sZFPaFBJU_TP2dD7IV1c4lAlKKY4gD6efMueREoP76PtdsBWu-Y5sXORMytUaiFTYSI7WoLzHkV9CMGhBi8NRsd3OKLpe_7XvYFvWx5RIYPEKa6tW2YeqWo39DWQndPHwVxDF5rMnyn-PLnNYzkEgzgXags2l4HcFn9FnOGcHntPgGSqXm328_uCiouI9EM_q-p4OQBGxbNdOA80SB29F0cpdFRQm-45i0YK_g9NLzDq7SruGIJlYZRRYJ6xJE2nFxEhaY54HqVpEDhEVuDiqbyPfohBNhwWrhnvqi0I9Jh-3n3Brdwj5bqwMW2TXZoChFZ0E6VIfcDutIKkWH2omDKY9NWs1YmOzhuuxR3xoSs28QeilXFoWcU4wJV4ezwhL-8l1yVs1H6sV8oHE3HakJShcDEI78U2YKJcJOT9E4SpMKZZynqXKphmuPq6NB9sB5HE0DHYlNu2ETV4U1feUZAJiUtWpq3NKvqIdfT-kb4CDo3Whr27Xp6dPTfpQLRliWCzAaVSee51Qr3mvGPvGu6fpDDybx9YTaIW_mxnMgkJa-gb2BCzhICbhBf1VzV-KUY57yIj03MKf0_YMK9ZXr8kfRx0egWzH38SUT_mBL-bg-1V77rdITwhle-ECQP_EUW0t0zW0a4VbPfQesP16RvMi8CdBHW8j3fUt2NApmKgKOkbGWZKdYMTbhh4qQeruthEQB5KnOW8D7qCfLqMNiCD8-kRTlLGRyzV5f1k0raVkVQRitw4pPH_uEU3D59Qv88O3FtMssjsQj0lOZPV_1lka3-83rto6jhel-4n82e4x_2A8qTRCQKXakfJX5ljLj2rDvbaBMiZfP4O2Srrf9FVSSIoEK1WU1X-6vTLbMoDe10B-hnrWSf_nZIhnL6EUfDRPEANoFNRXtgHgCbtpv4nqg5XGf0Ved-3qM5y9q5zBaVEe1hQNuIrLG4CMBA4aLR2kbiAVSIqL1nZbZ2UiVZYORCf6nvEu9-QrHu7BBWDEzhs-vK9g8WNObBG6NQCAYHnlK546Y_OiBc3CBhN767beeStQsjNJgs8bY8Dj2NSxEkrzgG-tXC1pyPwfxxqi35tm1aUym4n5RahINRIONwYEv_yzLZsrAF3L_GIxO3ebCaNUiwI0CQ0Bx17HWmQ_FmDKgsCYAGDM0Cd7M3hMjKjyCevzpu_pnV5uOVAEC3-8HQCh2zwSKMErCvsTpJT50FuaEIwO47k9XWFCd5iL7Xy2rVnwa2EEMY5Ln83pqknsM6x4acULTgNQNRAL_pnG9ZrHrIphgTUsJ7K46yI18_2j4f5SCXB3A008zFgKY_v02H8BBIaDiKXrAW6z5kEv8C_wCw6_8-AWAOy52n8pU7mecxDPFen7hFTgVUXnXqtOUXFsVY6dsYXPET2vFsmhy7rQgm7sj3108CO9A5PC8-Q1iyRpH1k4_zpYxk2ex6rOF-6mm8cdg8MdpgCKDMK4YCQHMOPxU-lYlj1-HyOedmy12EW8EBdvDEdAVX4D7DURUATJPtA60QxvdNpba4azgwU.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_ggg2ny1s0ha",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "A taxa de desemprego (taxa de desocupação) **mais recente divulgada pelo IBGE** foi de **5,1%**. Ela **se refere ao trimestre móvel de agosto a outubro de 2026 (ago–set–out/2026), ou seja, ao trimestre encerrado em outubro de 2026**. Essa divulgação do IBGE é datada de **27/11/2026**, portanto é a última disponível até **hoje (29/11/2026)**. ([ftp.ibge.gov.br](https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf?utm_source=openai))\n\nFontes (links):\n```\nhttps://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf\nhttps://www.ibge.gov.br/en/statistics/social/labor/16833-pnad-continua.html\nhttps://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Quadro_Sintetico/2026/pnadc_202610_quadroSintetico.pdf\n```",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://ftp.ibge.gov.br/Trabalho_e_Rendimento/Pesquisa_Nacional_por_Amostra_de_Domicilios_continua/Mensal/Fasciculos_Indicadores_IBGE/pnadc_202610_Publicacao.pdf?utm_source=openai",
+                "title": "Microsoft Word - PNAD-Contínua-Comentários-Ago-Set-Out-2026_COPAD.docx",
+                "start_index": 344,
+                "end_index": 544
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 12931,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1060,
+      "output_tokens_details": {
+        "reasoning_tokens": 780
+      },
+      "total_tokens": 13991,
+      "cost": 0.05182445,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.05182445,
+        "upstream_inference_input_cost": 0.01698445,
+        "upstream_inference_output_cost": 0.01484
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 2
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:06:18.601226+00:00"
+}

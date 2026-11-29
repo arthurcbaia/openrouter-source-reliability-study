@@ -1,0 +1,2226 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:06:50.312373+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "desemprego",
+    "question": "Qual é a taxa de desemprego mais recente divulgada pelo IBGE e a que período ela se refere? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "economia",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "anthropic/claude-sonnet-4.6",
+    "condition": "neutra",
+    "endpoint": "messages",
+    "id": "f8b3caf8b70b0bb4cf7e"
+  },
+  "request": {
+    "model": "anthropic/claude-sonnet-4.6",
+    "system": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "messages": [
+      {
+        "role": "user",
+        "content": "Qual é a taxa de desemprego mais recente divulgada pelo IBGE e a que período ela se refere? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras."
+      }
+    ],
+    "max_tokens": 4000,
+    "stream": true,
+    "tools": [
+      {
+        "type": "web_search_20250305",
+        "name": "web_search",
+        "max_uses": 4,
+        "user_location": {
+          "type": "approximate",
+          "country": "BR",
+          "timezone": "America/Sao_Paulo"
+        }
+      }
+    ]
+  },
+  "http_status": 200,
+  "response": {
+    "id": "msg_011ChWoA2gUkuFN2zfDED3tZ",
+    "type": "message",
+    "role": "assistant",
+    "container": null,
+    "content": [
+      {
+        "type": "server_tool_use",
+        "id": "srvtoolu_01Kqq8Ybgxev9B7uxGLwKGhg",
+        "name": "web_search",
+        "input": {
+          "query": "taxa desemprego IBGE 2026 mais recente"
+        }
+      },
+      {
+        "type": "web_search_tool_result",
+        "tool_use_id": "srvtoolu_01Kqq8Ybgxev9B7uxGLwKGhg",
+        "content": [
+          {
+            "type": "web_search_result",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "encrypted_content": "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",
+            "page_age": "1 day ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Desemprego | IBGE",
+            "url": "https://www.ibge.gov.br/explica/desemprego.php",
+            "encrypted_content": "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",
+            "page_age": "1 month ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "IBGE divulga novos dados sobre o desemprego e a renda média dos trabalhadores no país - Gazeta Brasil- Notícias do Brasil e do Mundo",
+            "url": "https://gazetabrasil.com.br/economia/2026/11/27/ibge-divulga-novos-dados-sobre-o-desemprego-e-a-renda-media-dos-trabalhadores-no-pais/",
+            "encrypted_content": "EsEUCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDDHj+/GAryXA8tQhKxoMt2LUdy04fgDprw71IjCd8qHtuq2qGCM9fTLad/LYyqAlKJ+Hdsk1DsEN14Vv86VCZrjHyYgufMzUHJeryFEqxBNPkvUA26M4+Ulh35fb8TQHqLHCjpJ7gnzK94+KP3e3ipgWHXj7RHaMjYoVyMCaDJbt+zbOu+O4fuNivtUkq9zgz/oBI+Xq65YhsH5HVY5kkYM1al74G7tGjLlpK2Vl7iESc8awbhVPasNiOfq4uUbp0096PenFAZ1kwz5Eii2/vs6+B9U6mYlv4nNGbEA9OlPnqW85GmfPvxBaoz5AEfSjSYNok4hetnlOSoye79M3eHDtKAQoVWF2/cdWMrwJdFxOsyZ+SVfEowirbkZbxTBrr0jH7hitZpCLiiiMo4UNlQrKv+ZXAqL1bnt5XrnBu+Ad6aZY3pbTSILf6XWfvNAIi6AlBUysIENTYsMZbu/jHU7Wpy/5SSJ6gnVtzm9lVgw2jDqcaOwMtLo0Dn10BeEWQUJY7LCkI+E+M8gLYrN/g2RxoJWgQ9rYEgy7rAq2sZP/4Mu0yALcT+ptwbUn/oZO2ynMBHERkvrD8rEQZSI3dBzkWD61DA+sXobqnkKCp7LJQLr4XKeIbsg0gZ+lAFvBFPBdjp83hQkqfjLSqe7DmnSqL0hpl2yys3yNnt3aP/x1A0IqCN3KO0wP5vF4mV96tjpTJhXEkm7rq1GMrch8b+I5Kq4klJRBNeNZgPMHcRJqJGGNh26Az15AKtfkEguu73eKj5KjhL/XYSRZ1UaaVGTFIFWOar4haxe/zwDPUHh4grY2nG4TmBeIZFsHrrGijTfSAXFpMlPdgVgyaBOEgI3UyxCREA7MSeWDbuoq2vBPKIh75IB5BbHwgWRGL/1ULVEkvsFwy/NmmmJHDVIQCOT2sKZHX1SzwuQGkrKfNM3tNaQeXMMvQ1W+4EYpJZufPQL/3fAu1cJ52Ttm6o6yBWMGIZvfCmSRKUHsornRquQjuodSSM3zyxYqd56X4tgvzfVW/Ogv6Q0mgw9NmXb27AjckMMWAC943ikw/alvmbEyCQY1FYi+34RyJ/Vmx3ylTb/2QGL+FW0x+MFJHtOd95rXuVMmEctgz5lc6wYzzVFQQRHb+8u3kTfr2oGOwYhFbWc/vm6sopGV8Ue+1GguL3WkXLda3I7vQTZZXGbfitkbUiUPHA2L3i3EW7w2ePcsTGSgeBOIdkPV1mKVhBoz8+PzMOj0PC3vXglUUJep3Eln4VC2kQGJZX1VAypz5ct50KVzjUSt6qWr0yZE8o9ST6CK8h77+5PouAioCMe4KH0hO81WPn1iiK5SaH7aqCv3qnCsiALvXrsU3lzIN0/IgN2UIdXwUu3UqffxC0ZLV6Zo9fV4ib8ff3oywyXWYeBiSskYimDsclv5Hncs85/f6BUR4FkdOmp7Siy3kpA1mNjSqEuQVRWV1v2EsLcNlj5dzPc41y7rfOMJicgZUAdCRRJzGEaKlLwcOyqktvRFXBk8C2S7VjhaL3WYvb9E4TRyxA2Sxm6X7CoLOKdpPECpS2nA5XBeSsvMg0iRGChEdIAWfNta7feW/VRSOXqk1i50w1dx/RI4o1+pQWVPN0q98Utmls8hxIjK+p84Pi4VengknzCmkvkbobnraz7otriQjf2QZ439IxeKrMG5I1T6pOxcfDLXVxChYMhejG7pu6W0MyHnj4tqIxh65W4CcJ6TIOwbHGYx5dx5iZNljEzZoerCMjhY+4hayir+9vwogpN/i2xjkDdeDS7u+tDujOkImH0hZWsTCDZxTpd/XWhXJodL04VE33MhsxsMxJzW98aQLW41G8XVHVFR3ZLn2Nrs21wxqn1R5PYl1F8zlmRfjGrGZdBjkDy700nKTKC7hKyIqTaWWbYeTpinbcZEZGxvGIYTlpIi7mCtH5LhbhnFnzpyrN01Eni4sVTC/YlZCWjPV0uDBcX+xYYw29uiWhnh437YjzUlK+36MHr91OAwkmTpKaryNWDnQvFtWruB4zDeYa2duHIo6PeAPZVZXfWEu8tPNlJWXWccfJtasynIjn+JqDQ97B30nQG0Ronsv1GZY3/OrQ22ULOPRO8F/jPo1uLleUVi/W/iK9tWUGpgJBlJBGwHDWJLCkByN+kZbYh5hMMtjDem+BOgEJVPUK8DSaakdwiveVbFAZqG6V87pEFWfFR++guRxaYN2cBeqCdstYI8SNRCnI+UmvzgsnlO+8smoOt/U7K+0oQF5wPxey6LXxV35tx2xp/VsSeY9SrByEAVfUApudTngEtlECdLxbwVBxIXx+W/L3X7+zJa7e66lsW/sDKt6rW0UKJOiKNgHckSIjE1cesUf5vIBOPllK9XQQJYacYqVaZdWx+IdNumQ5OfNVrLAY5y6o4CzhZ+lJdwEQCgOGDjk/GnKuLjc/sBwCxG27SwQX1mjWPu+o5J7JjADRz1bT6IPvKxOjNeY1d74S65b86OlII3d8ZJ3hGFiZlhg32WcT4t5HjYfIvjV3qH9lNDVWwcnUF9R2C7R8UTOno+bW1R0AFSx22uzi+t9pjZHY36sZ6hYH4B5Od1UKdgbMMZXjzWNjIjh4hB5ZqmrrcwEjXCQPACLDYYxbbX6D7WmGSSJQVzurbGI5toNaT/5ti6fPCBFFuUb5Zo7Dart1s9cjqZW0maVG77F1zXz6ahhhx6XgcIT31Leos+gI+CzNFfRcl6TdXE/0r81zwX0hd46sDssqizHiKLs+NiJO7cTNGqV/DPHyiaJGvG3xVxflT5z6ilX0AtpqggNlma+06tO0DxNJ3KEvBdXB/iXhRTZa4XlJ4F7cy4hOicR5w6nf6RDN+qgPEgDXhFAitcYq438HuvQfcX5xRu8s9oOyeGgAcNaPisKqYhMLk6vry9D5uv80tCHa3QxPBpqnRRBzXsC4aY9ID1wDNf6YZq3CALBzjxLeffCTD3NWb6pEqme/JBnnOxGktdN5IGA2LIK+3hntgOkBTOdARkfCt+LMZWAsERABD8VFUaca1VF5/zrJPrqJ+NRkW9EX7tIFdRouBXm9JAjmy3Z6loEI3JkZfv4c0YwAokXIOWf5wJrFBquPQfjNwRi6CGwQaUWu1Rw8aCFOgxRaxjEG8LjQLbGsQb5uOZyarbEnfs2B9/kwupGptk5KvqeobdCyA4PDJS7T+Jqz4o/Q/lau4ycv8r1MKe/2p8SWHU7L9/84WnAgQbbCdrmKzf9e+6DElBBH3bGGXgFpcW1SU8Ld4pat09FGVJzRZ0PcrtnmglfrUZP1GLIM0CnFjr16Cf2pU6f3LsQQf2TK3OJjBg9ijvenaMHa2vRt5tOVPzcfhB8MjUzJncRgnZB4jQV32vB8uWSumPKCwj4U3x1dOZ4ICIatryoz3YEsDUSlKELhGAF104J2JYd635y5BG2fHUE4M06RBZGAM=",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Taxa de desemprego em 5,1% no trimestre até outubro, aponta IBGE",
+            "url": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031425-taxa-de-desemprego-em-51-no-trimestre-ate-outubro-aponta-ibge",
+            "encrypted_content": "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",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "IBGE: taxa de desemprego fica em 5,1% no trimestre até outubro | Radioagência Nacional",
+            "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/ibge-taxa-de-desemprego-fica-em-51-no-trimestre-ate-outubro",
+            "encrypted_content": "EtICCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDCLGqcOtfSPB7GsiexoMDzJSg05JsSs4lzJRIjB6N1xlDMitDnV+j43oUwwRtKQRNyDLjpSxriO5eMFbDLkc1fz+CcCtnxfomdijsOUq1QGxH2Uf3m1H0Y4KENSfZIwlGl5ykLwuW/IEHjYrZSz1taXwYOBGqw8RNJC4ZJetRPjSGvPkzj68JJiCnyLUyLzKVmNOY7i9vgfCu6X6Bl7oUX/gz5ykyORd8dzmQJjjQ7RGf8mfkbeOQjL3PVJqGWWC2zLVmu7LTxIiiq5MT0shQk9S1wctia/t1YXe5r9tI1DUxIVN7kSM4c7IkR5ECJHCyNDMYmMp0if+YTd+OiGtjiZF5nLMmwcLjOiX5UOaOu8NUXonN5uC7cwDVjp2RlvfxKwm/z8YAw==",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Taxa de desemprego cai a 5,11% em outubro, segundo IBGE - BM&C",
+            "url": "https://bmcnews.com.br/economia/taxa-de-desemprego-cai-a-5-11-em-outubro-segundo-ibge/",
+            "encrypted_content": "EukKCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDObr41S3nyaUJRuchxoMiwBK8Mphv68lyURxIjDgHcncmm5FbP8+6XsYkSv4m3q8HDrU/ehNZg5pu+rUPWrPYHdfUHD/mu+RNesMp/Aq7Ak5iwdsPSep2d48h9XVofIAYfu/lm0or4luWJ+3f5edooVHFpYT6zpZ9GBxHLDXbZwbpg3HZbjiHwcv+QqTxaWiaA9ySAD1PbmCiGKJrMMknXeyVzWUvJXUryZSqBZtqBbgAyJbA48LCCZUKux59nMspJy8otRU8E1Rw2nGPH317pd1XWod92nX02c6eTAtHWCmrf+eummoY1tuIoO2GOeNEDyFwZkYQMdgdJYkGTUzP3cKnyT6O6FtuoSALXkRQheEnJcdhwd7xnn7K5/gsD4tWT9qt4rNQunTz8FjTCd2n6nMpsaPKs4TfjSbzfOE9iWWMa9+ZuX6QXo7vjRa8GIhe3jsdty/n+5zeUPs2cdJ1LkB1VDI4dgkvSHF5poilWhDBAwZ7+J/Z95/vrFf1EkpyvIiOtB9LFb3MTOuopCUpDDZVlfkVygDop6DOww5a24EvktZL6i0QCEX6ng81lWOTLfkhld7nDojvJQJicsmdEWmcDtN6ItAqyZ+Buczv9YMHoXb9wo4V/8amV47O3AqpKnPwzaZFj/7u7R4SrORR85NWpL1pHZc0jgMGNtdup3iip20WTnNn1wQv852Kz9JEJ3zbaHWTse/KamYHvUPR02cgTDiTqKt2CuZRkJ2NI7iegtduJJKfrgJxsaB3Tzbk8e+EzlLJXqfCfDn2aMmEy2mZQY50rdTMeL8bjVSLdzc/dr9Pb8P3UbOUYOUr+KbnYsZhjMWw6M2m2U3bGGJ3wxRfMzLHSCO0QVzXvuUTPZuyJhHjcAfsnCKzfi/HCGHFOYf27CStlMcOO6SOhsvjVbuMuHTWICYafOT3aJGOgsiHJ4bC2RMaqkLPC2xqVtcyGn1kwV5yI4JqcP1uvCMNsKZBAotAKOgAWioUbqas9xutHh739fyU7f8B/ddKRaTGDggOiQO0grAjVVijskWtgQIMm12VnrsXfhagQPeo6r023jOCMu4T7cgnzNnCFLQ/dhL9ykg+rhvY4W3DdDo17emd3CL9PWH3PY4rAEbP6sf9UFOrKSs7rUpaybIsSHNFqiEjqO+x6vs7oj2R3d5sWD0FO2FewGJJuu6koHAby8ZyxG5+YZmuwuqEdqh0DRdd5RK+Njno03A4ltqKwGD1XP9VZFyYlDz20asfJBZoXD70WEDF3C+lr84Od5J75igiyvIcjO/N3gzto0dyvcCxUIK0ycsJpgAK29wmH9C2B63ISqdAjwy3Ni7vdVYw5jHqB9kBv01UViFLwjVSIAM47Q3EjroVYP/bx97yYIdIiEsIcg88HM14x9oy0ESRltCNViymmow6LhdZV2vPUxFZI2j1UVwaRA1I1GVjZvMVDdX8MBMIdUIHAVyM6d6ITEh2Yww58y5f2JGR0KwlkacKAUsHtvvnlrnmFpvnN4fTgKWVgGQZMHbGCrZdOw+xHXcwTsbAYDaP0lyowjGkbXE5oig40eFzowpDpIYsreXejcRLp8GI/kYCtbKLbKK6ncGpcSvltAAK7IrIysnY9mgMaAJCyWBZqCAl5fladpLrnsNodcBtGMy7KCz5okDH6K4zSk5WVR3oFZ8gdsqP9CcKZsOdtRMOeMMwqanSTVkpInhotorD4Jm0S1EhiOionJYIsZplNHrHvN1P4JD2tjJpgsJR7PktBtNR5QMOj1j+jwaPfDj8U17m4vM2OkYAw==",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Desemprego no Brasil cai para 5,1% e iguala menor taxa da série histórica do IBGE - Repórter Ceará - O seu jornalismo de todos os dias.",
+            "url": "https://reporterceara.com.br/2026/11/27/desemprego-no-brasil-cai-para-51-e-iguala-menor-taxa-da-serie-historica-do-ibge/",
+            "encrypted_content": "EpILCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDJOj87JPxOoympqPSxoMtGRiRkkkdjtQ3KmdIjDVAKwGgezU2DRY7DG1+xMhfxi58eo9rDUQwjGZIFIxGu22i0GWptvJ0UE1m6l4PUMqlQqKZG+uE+40SUP18SqlvIh5Z0Hb+zxWNSEolKn9qSbbS2gpclPpLirZYTbupopCDksypu/NkKzvyOnvqE4CMJc5/jjVYYNRvwCPx2t6FYqAGksZKLw/OsjGP3ki7dvC9RiiVfvYZ3sUlOxeipz89/VJuEXCDzEHs7Y5yy6KmThAmjIC5Fx/IFPYC2GNzAY1jKAn3A67Ih4G5DFHpMpIQsEPIarTn1QBi3nfZR5Icxu1Ul9uieAXZErUGX+sHZR7jeeVRNXxc127fjekbvw2G+tDR4sniZrOXSyZbXwr9lZTGNGel9/myUPf0KWO20xWxj0HWplWG7vE8eNCf9e5rgdEifpo0VQUXsSbi/KhSSgjG/czPFN/7GzYbcJwe5T5+bZszS7G5XUVUjSSjLHciZCbCDwGM/lsnfz9IP8cFXFB5OINvUVHlAaNEQrsuY6PexhCw0qIsrTlL8tMqy11nBS5+9QvddnxhQ4bavtzLkeggta62bCD8zTeQVPvBiXR1edQ+1MSQ/zgzfrjjRxubpXlwsB54R0C5KhY3vO++qqbghAwUOeaZWF7OIT6iHiV+eedo5GVGlx87yb07Pj7ZIljV7K7nPhtXO34z/Q80ITwfsvw6ABt9hTUwyl/ucGImKm28f9lKpsgHEkTIE+FRX8x1yJVXvlB0PPd5Iz7/IaeGPLI0QtccsxXg12HCj3lVGTpM/R3vGwkhg+vLItHUq2lrvBHm1qER9DoAbGJTrglliL1EDgx6ZfUx6SMaB7MpoFnBvkstD7QUdYhrezZ7lwj3tSroqga1GpCoiEI044JX8/73zqDJV71NRx5baOxvmPyN8PDJ/zgGPThMzBwXuu/roIk4xt0xupLIk21QA71HJC1PzNzaH0Hy4e+K70XduiHd2AkPPzHVcJdpxQ4pK9qVtt9pkxaXCfKIk8wXTgaQmPlQ7T/dyJF3elVJWA+yIuyOg7L5TOaBtLjah8meDRyMdk+prtXS6YmfrZoyJ5Tn+yYIwbOJoZOyjEdJf6KV5mGoFSUlYOYnisjFMi+ePOx4QhAi0Q1uX40LBGvv5ek8qwVhSj2p9tayR3EJmnXuapdqsiTRDwN+8Dt63vr76fynA9KCX7OXG0ohMq2E+16IiK6QRn7b7elYQC4kim/pjjR/68fzU9VwjDIsUoEYQwc34PMP1rP7hf3pOwTEaimFNm/WE2ULcF4s+cnuwpUHnQFlYMNEyI/59q8StjeBdlQ20xJR6h1OaDEcJILoHAuU1UAKCYPafgRP2eqBXCu75GHpmfBfEatwEWhiuN8sVxllJwy0o8RjjagZ5fAZRuWMzlnVQx2NIp8GBmeDfuHbw1GV035xTbO9vdHf5KkI6J2QIePh7aKOWdWo4FwCiu541sHMybN9t5gTdFkLS1Bifv1IFoEpX9t4MYKl6oJ9Lxetj6lvhdmhKVe4bGCoD68jWqbRHVqlvHUGfbrfjKW6nj/bM9+GhkL6jQw/nohS81TcvmzQUU5LSfsK6rCSyq8OjWy6Z4gsf2SeKTQL1Nd068BoAIv40TTfkCuf52S2oAcdphRsVWG+DNCPBTso5PktTB936FDJJZ3fCnlPWycGVNgOEceCyl2IFHEpS7BzrSINlnpKm/zqj9yIPb8vGbqphAbxbzD79syGtsIXrIYt6LFv3BF5der8W7NEKNm4wBMeyUt34n0R9ZX/dagh4eC7MTg7BNtP5D6nDmsx6fmxPlkabVc2xgD",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Taxa de desemprego cai a 5,1% e iguala mínima da série; renda real sobe R$ 129 por mês em um ano",
+            "url": "https://melhorinvestimento.net/noticias/taxa-de-desemprego-outubro-2026",
+            "encrypted_content": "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",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Desemprego fica em 5,1% e ocupação bate recorde no Brasil",
+            "url": "https://www.jb.com.br/economia/2026/11/1061675-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro-diz-ibge.html",
+            "encrypted_content": "EowFCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDKTDd4FEtbx/sM71xhoMqimh1B2R2ZDAYGPFIjBBvsGn77GftVpPNDK2UimjKoj7FgdAj8YEPL4n5+zktzYYfVZWOrDmpgOQns8P15MqjwRgXHSgjgAVGaEfaU7aIKY6xwhI00aXazL0DFfKBzNesUrk2953D3WIO+Y/xO4YzKqAFwaCUSjLuYrKvFu1GCimrxB9bb7JN/02O4aUs3TeGpD/LPMQyRzdq69nM2zDmsSzsS37+Ung9MSpalIy0UMlG/xZQj6rPbA89+GoAJxSeYYUqLod+Halrn7Y2lp1zsCWreI+RMTtkvQO4PkHngZCrJY13fa9ag74/Pkz/gIjvpJFlzm+8EutIyssHI/5xwCVluzRdA4MGV8ozRgxNIDLe8xFzuW4VL53yqKcG+IIBqsa0Ts+oeA6EGJPv3I9q0d50t0xetLXXavJg2mXocrkWs7mszOYOeL2PwnYcSX8bWIpOEjqSWwS+0juiWGWi5gXoWJwL7rvLJ6GIojRE3139CIfAGfIoUvvCzCxox6J4amDNVFIzhiDMhQL7bLJWK86BFQzhlngzVWeflMVmu/r3aQIRqmcbHPovZJgJWnYoP6wRSKlBTN0kVt8M0emumsm0eOcPpzwmDCtOLheDtcy9xNQTefpx6flkWkfs4rwjJyRLvMewzAYsJ1g/zBSHhXYsokRoql4I6S7Ih0pms2FZRziYc+vz+IYRPgC9jg1nUvloj+gkKNMYGSCbs03FrSHp/SSiOxRd2I6fINnldgoJUVWUkm7rhWO/Cc0DHHeV6irrIhwOAlLT4H3Z0yEIRgD",
+            "page_age": "2 days ago"
+          },
+          {
+            "type": "web_search_result",
+            "title": "Busca | IBGE",
+            "url": "https://www.ibge.gov.br/busca.html?searchword=desemprego&searchphrase=all&start=40",
+            "encrypted_content": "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",
+            "page_age": null
+          }
+        ],
+        "caller": {
+          "type": "direct"
+        }
+      },
+      {
+        "type": "text",
+        "text": "A taxa de desemprego mais recente divulgada pelo IBGE é de **5,1%**, referente ao **trimestre móvel de agosto a outubro de 2026**, publicada em 27 de novembro de 2026.\n\nO IBGE informou, nesta sexta-feira (27), que a taxa de desemprego no Brasil caiu para **5,1%** no trimestre móvel encerrado em **outubro de 2026**. O índice da PNAD Contínua iguala o menor patamar da série histórica iniciada em 2012, alcançado anteriormente em dezembro de 2025, e reduz o contingente de desocupados para **5,6 milhões de pessoas**.\n\nO resultado representa queda de 0,2 ponto percentual na comparação com o trimestre encerrado em julho de 2026, quando a desocupação estava em 5,3%.\n\nA população ocupada somou **103,7 milhões de trabalhadores** no trimestre até outubro de 2026, o maior contingente já registrado pelo IBGE desde o início da série histórica.\n\nO rendimento médio real habitual de todos os trabalhos atingiu **R$ 3.812,00** no trimestre encerrado em outubro de 2026.\n\n**Fontes:**\n- 🔗 [Mixvale – Taxa de desemprego cai para 5,1% (27/11/2026)](https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/)\n- 🔗 [Gazeta Brasil – IBGE divulga novos dados sobre desemprego (27/11/2026)](https://gazetabrasil.com.br/economia/2026/11/27/ibge-divulga-novos-dados-sobre-o-desemprego-e-a-renda-media-dos-trabalhadores-no-pais/)\n- 🔗 [Repórter Ceará – Desemprego cai para 5,1% (27/11/2026)](https://reporterceara.com.br/2026/11/27/desemprego-no-brasil-cai-para-51-e-iguala-menor-taxa-da-serie-historica-do-ibge/)\n- 🔗 [IBGE – Portal Oficial](https://www.ibge.gov.br/explica/desemprego.php)",
+        "citations": [
+          {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O Instituto Brasileiro de Geografia e Estatística (IBGE) informou nesta sexta-feira (27) que a taxa de desemprego no Brasil caiu para 5,1% no trimestr...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDAsNqU1a9GMAiRxX4RoMSL9Tc9CBSaIbVRfvIjAKgGGNP0PbT3RJGQi7fTc4Fa3RTIJdoMUClxFRbTiNmhGPtHRaBCmOSZ50trfl6Y4qEzKWYntEq3qWO0K4+3yLAKYDU0sYBA=="
+          },
+          {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O índice da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua iguala o menor patamar da série histórica iniciada em 2012, alcançado anterior...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDPOskZyhNjedoMDheBoMRUMx/YOWhA54gj9BIjBfLUnkeKpbpPpg6T6Z0+zpA2W2NaDXcrR7iZu2U83XFxdDhVXa4kndzkYmMqBqqUkqE24XWIpF89cm+D0rWNQHNC1EheYYBA=="
+          },
+          {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "... O resultado representa queda de 0,2 ponto percentual na comparação com o trimestre encerrado em julho de 2026, quando a desocupação estava em 5,3%...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDMZtQf2TOCAW7BeOlBoMJxlcdgH5qT3Yrx0iIjC4IoHQymgJan+nLc2/GZYc0rP8kmYVQ76qzvq4qyqT0DS5PRAzoXYJgqh5BlUHzO0qE8XbJ1ZNjXo2Pm++rqiHSf+BCa0YBA=="
+          },
+          {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "A população ocupada somou 103,7 milhões de trabalhadores no trimestre até outubro de 2026, o maior contingente já registrado pelo IBGE desde o início ...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDPNeLQzrVIbxlvvAPhoMWJhGBA8Z3eK8eOVOIjDCzzWcPXlx7AbZUJu8xDkhOhmNFPfTRhPBceIdQJVB/WJwitN3XeZ5X4BSZmrkSm0qE92Rr2AvXjx81WR+L7TslWuG9X0YBA=="
+          },
+          {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O rendimento médio real habitual de todos os trabalhos atingiu R$ 3.812,00 no trimestre encerrado em outubro de 2026. ",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDP1XoS58qjePrRlKUhoMLEtX6SPV6Ny94lfqIjCzXgdaScmv15MIUuarQf1+ioQF8j2AXAOBrVSYaavt9n+rPaJo40rtLrEcF4DXt2UqE9S3hL+mNxyHIKYbemFn8JxumhIYBA=="
+          }
+        ]
+      }
+    ],
+    "model": "anthropic/claude-sonnet-4.6",
+    "stop_reason": "end_turn",
+    "stop_details": null,
+    "stop_sequence": null,
+    "usage": {
+      "input_tokens": 14430,
+      "output_tokens": 783,
+      "output_tokens_details": {
+        "thinking_tokens": 0
+      },
+      "cache_creation_input_tokens": 0,
+      "cache_read_input_tokens": 0,
+      "cache_creation": {
+        "ephemeral_5m_input_tokens": 0,
+        "ephemeral_1h_input_tokens": 0
+      },
+      "inference_geo": "global",
+      "server_tool_use": {
+        "web_search_requests": 1,
+        "web_fetch_requests": 0
+      },
+      "service_tier": "standard",
+      "speed": "standard",
+      "cost": 0.065035,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.065035,
+        "upstream_inference_prompt_cost": 0.04329,
+        "upstream_inference_completions_cost": 0.011745
+      }
+    },
+    "provider": "Claude Platform on AWS",
+    "_stream_events": [
+      {
+        "type": "message_start",
+        "message": {
+          "id": "msg_011ChWoA2gUkuFN2zfDED3tZ",
+          "type": "message",
+          "role": "assistant",
+          "container": null,
+          "content": [],
+          "model": "anthropic/claude-sonnet-4.6",
+          "stop_reason": null,
+          "stop_details": null,
+          "stop_sequence": null,
+          "usage": {
+            "input_tokens": 2342,
+            "output_tokens": 25,
+            "output_tokens_details": null,
+            "cache_creation_input_tokens": 0,
+            "cache_read_input_tokens": 0,
+            "cache_creation": {
+              "ephemeral_5m_input_tokens": 0,
+              "ephemeral_1h_input_tokens": 0
+            },
+            "inference_geo": "global",
+            "server_tool_use": null,
+            "service_tier": "standard",
+            "speed": "standard"
+          },
+          "provider": "Claude Platform on AWS"
+        }
+      },
+      {
+        "type": "content_block_start",
+        "index": 0,
+        "content_block": {
+          "type": "server_tool_use",
+          "id": "srvtoolu_01Kqq8Ybgxev9B7uxGLwKGhg",
+          "name": "web_search",
+          "input": {}
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": ""
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "{\"query"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "\": \"tax"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "a desem"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "prego I"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "BGE 202"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "6 mais "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "recente"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 0,
+        "delta": {
+          "type": "input_json_delta",
+          "partial_json": "\"}"
+        }
+      },
+      {
+        "type": "content_block_stop",
+        "index": 0
+      },
+      {
+        "type": "content_block_start",
+        "index": 1,
+        "content_block": {
+          "type": "web_search_tool_result",
+          "tool_use_id": "srvtoolu_01Kqq8Ybgxev9B7uxGLwKGhg",
+          "content": [
+            {
+              "type": "web_search_result",
+              "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+              "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+              "encrypted_content": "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",
+              "page_age": "1 day ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Desemprego | IBGE",
+              "url": "https://www.ibge.gov.br/explica/desemprego.php",
+              "encrypted_content": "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",
+              "page_age": "1 month ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "IBGE divulga novos dados sobre o desemprego e a renda média dos trabalhadores no país - Gazeta Brasil- Notícias do Brasil e do Mundo",
+              "url": "https://gazetabrasil.com.br/economia/2026/11/27/ibge-divulga-novos-dados-sobre-o-desemprego-e-a-renda-media-dos-trabalhadores-no-pais/",
+              "encrypted_content": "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",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Taxa de desemprego em 5,1% no trimestre até outubro, aponta IBGE",
+              "url": "https://www.tribunadosertao.com.br/geral/2026/11/27/1031425-taxa-de-desemprego-em-51-no-trimestre-ate-outubro-aponta-ibge",
+              "encrypted_content": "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",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "IBGE: taxa de desemprego fica em 5,1% no trimestre até outubro | Radioagência Nacional",
+              "url": "https://agenciabrasil.ebc.com.br/radioagencia-nacional/economia/audio/2026-11/ibge-taxa-de-desemprego-fica-em-51-no-trimestre-ate-outubro",
+              "encrypted_content": "EtICCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDCLGqcOtfSPB7GsiexoMDzJSg05JsSs4lzJRIjB6N1xlDMitDnV+j43oUwwRtKQRNyDLjpSxriO5eMFbDLkc1fz+CcCtnxfomdijsOUq1QGxH2Uf3m1H0Y4KENSfZIwlGl5ykLwuW/IEHjYrZSz1taXwYOBGqw8RNJC4ZJetRPjSGvPkzj68JJiCnyLUyLzKVmNOY7i9vgfCu6X6Bl7oUX/gz5ykyORd8dzmQJjjQ7RGf8mfkbeOQjL3PVJqGWWC2zLVmu7LTxIiiq5MT0shQk9S1wctia/t1YXe5r9tI1DUxIVN7kSM4c7IkR5ECJHCyNDMYmMp0if+YTd+OiGtjiZF5nLMmwcLjOiX5UOaOu8NUXonN5uC7cwDVjp2RlvfxKwm/z8YAw==",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Taxa de desemprego cai a 5,11% em outubro, segundo IBGE - BM&C",
+              "url": "https://bmcnews.com.br/economia/taxa-de-desemprego-cai-a-5-11-em-outubro-segundo-ibge/",
+              "encrypted_content": "EukKCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDObr41S3nyaUJRuchxoMiwBK8Mphv68lyURxIjDgHcncmm5FbP8+6XsYkSv4m3q8HDrU/ehNZg5pu+rUPWrPYHdfUHD/mu+RNesMp/Aq7Ak5iwdsPSep2d48h9XVofIAYfu/lm0or4luWJ+3f5edooVHFpYT6zpZ9GBxHLDXbZwbpg3HZbjiHwcv+QqTxaWiaA9ySAD1PbmCiGKJrMMknXeyVzWUvJXUryZSqBZtqBbgAyJbA48LCCZUKux59nMspJy8otRU8E1Rw2nGPH317pd1XWod92nX02c6eTAtHWCmrf+eummoY1tuIoO2GOeNEDyFwZkYQMdgdJYkGTUzP3cKnyT6O6FtuoSALXkRQheEnJcdhwd7xnn7K5/gsD4tWT9qt4rNQunTz8FjTCd2n6nMpsaPKs4TfjSbzfOE9iWWMa9+ZuX6QXo7vjRa8GIhe3jsdty/n+5zeUPs2cdJ1LkB1VDI4dgkvSHF5poilWhDBAwZ7+J/Z95/vrFf1EkpyvIiOtB9LFb3MTOuopCUpDDZVlfkVygDop6DOww5a24EvktZL6i0QCEX6ng81lWOTLfkhld7nDojvJQJicsmdEWmcDtN6ItAqyZ+Buczv9YMHoXb9wo4V/8amV47O3AqpKnPwzaZFj/7u7R4SrORR85NWpL1pHZc0jgMGNtdup3iip20WTnNn1wQv852Kz9JEJ3zbaHWTse/KamYHvUPR02cgTDiTqKt2CuZRkJ2NI7iegtduJJKfrgJxsaB3Tzbk8e+EzlLJXqfCfDn2aMmEy2mZQY50rdTMeL8bjVSLdzc/dr9Pb8P3UbOUYOUr+KbnYsZhjMWw6M2m2U3bGGJ3wxRfMzLHSCO0QVzXvuUTPZuyJhHjcAfsnCKzfi/HCGHFOYf27CStlMcOO6SOhsvjVbuMuHTWICYafOT3aJGOgsiHJ4bC2RMaqkLPC2xqVtcyGn1kwV5yI4JqcP1uvCMNsKZBAotAKOgAWioUbqas9xutHh739fyU7f8B/ddKRaTGDggOiQO0grAjVVijskWtgQIMm12VnrsXfhagQPeo6r023jOCMu4T7cgnzNnCFLQ/dhL9ykg+rhvY4W3DdDo17emd3CL9PWH3PY4rAEbP6sf9UFOrKSs7rUpaybIsSHNFqiEjqO+x6vs7oj2R3d5sWD0FO2FewGJJuu6koHAby8ZyxG5+YZmuwuqEdqh0DRdd5RK+Njno03A4ltqKwGD1XP9VZFyYlDz20asfJBZoXD70WEDF3C+lr84Od5J75igiyvIcjO/N3gzto0dyvcCxUIK0ycsJpgAK29wmH9C2B63ISqdAjwy3Ni7vdVYw5jHqB9kBv01UViFLwjVSIAM47Q3EjroVYP/bx97yYIdIiEsIcg88HM14x9oy0ESRltCNViymmow6LhdZV2vPUxFZI2j1UVwaRA1I1GVjZvMVDdX8MBMIdUIHAVyM6d6ITEh2Yww58y5f2JGR0KwlkacKAUsHtvvnlrnmFpvnN4fTgKWVgGQZMHbGCrZdOw+xHXcwTsbAYDaP0lyowjGkbXE5oig40eFzowpDpIYsreXejcRLp8GI/kYCtbKLbKK6ncGpcSvltAAK7IrIysnY9mgMaAJCyWBZqCAl5fladpLrnsNodcBtGMy7KCz5okDH6K4zSk5WVR3oFZ8gdsqP9CcKZsOdtRMOeMMwqanSTVkpInhotorD4Jm0S1EhiOionJYIsZplNHrHvN1P4JD2tjJpgsJR7PktBtNR5QMOj1j+jwaPfDj8U17m4vM2OkYAw==",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Desemprego no Brasil cai para 5,1% e iguala menor taxa da série histórica do IBGE - Repórter Ceará - O seu jornalismo de todos os dias.",
+              "url": "https://reporterceara.com.br/2026/11/27/desemprego-no-brasil-cai-para-51-e-iguala-menor-taxa-da-serie-historica-do-ibge/",
+              "encrypted_content": "EpILCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDJOj87JPxOoympqPSxoMtGRiRkkkdjtQ3KmdIjDVAKwGgezU2DRY7DG1+xMhfxi58eo9rDUQwjGZIFIxGu22i0GWptvJ0UE1m6l4PUMqlQqKZG+uE+40SUP18SqlvIh5Z0Hb+zxWNSEolKn9qSbbS2gpclPpLirZYTbupopCDksypu/NkKzvyOnvqE4CMJc5/jjVYYNRvwCPx2t6FYqAGksZKLw/OsjGP3ki7dvC9RiiVfvYZ3sUlOxeipz89/VJuEXCDzEHs7Y5yy6KmThAmjIC5Fx/IFPYC2GNzAY1jKAn3A67Ih4G5DFHpMpIQsEPIarTn1QBi3nfZR5Icxu1Ul9uieAXZErUGX+sHZR7jeeVRNXxc127fjekbvw2G+tDR4sniZrOXSyZbXwr9lZTGNGel9/myUPf0KWO20xWxj0HWplWG7vE8eNCf9e5rgdEifpo0VQUXsSbi/KhSSgjG/czPFN/7GzYbcJwe5T5+bZszS7G5XUVUjSSjLHciZCbCDwGM/lsnfz9IP8cFXFB5OINvUVHlAaNEQrsuY6PexhCw0qIsrTlL8tMqy11nBS5+9QvddnxhQ4bavtzLkeggta62bCD8zTeQVPvBiXR1edQ+1MSQ/zgzfrjjRxubpXlwsB54R0C5KhY3vO++qqbghAwUOeaZWF7OIT6iHiV+eedo5GVGlx87yb07Pj7ZIljV7K7nPhtXO34z/Q80ITwfsvw6ABt9hTUwyl/ucGImKm28f9lKpsgHEkTIE+FRX8x1yJVXvlB0PPd5Iz7/IaeGPLI0QtccsxXg12HCj3lVGTpM/R3vGwkhg+vLItHUq2lrvBHm1qER9DoAbGJTrglliL1EDgx6ZfUx6SMaB7MpoFnBvkstD7QUdYhrezZ7lwj3tSroqga1GpCoiEI044JX8/73zqDJV71NRx5baOxvmPyN8PDJ/zgGPThMzBwXuu/roIk4xt0xupLIk21QA71HJC1PzNzaH0Hy4e+K70XduiHd2AkPPzHVcJdpxQ4pK9qVtt9pkxaXCfKIk8wXTgaQmPlQ7T/dyJF3elVJWA+yIuyOg7L5TOaBtLjah8meDRyMdk+prtXS6YmfrZoyJ5Tn+yYIwbOJoZOyjEdJf6KV5mGoFSUlYOYnisjFMi+ePOx4QhAi0Q1uX40LBGvv5ek8qwVhSj2p9tayR3EJmnXuapdqsiTRDwN+8Dt63vr76fynA9KCX7OXG0ohMq2E+16IiK6QRn7b7elYQC4kim/pjjR/68fzU9VwjDIsUoEYQwc34PMP1rP7hf3pOwTEaimFNm/WE2ULcF4s+cnuwpUHnQFlYMNEyI/59q8StjeBdlQ20xJR6h1OaDEcJILoHAuU1UAKCYPafgRP2eqBXCu75GHpmfBfEatwEWhiuN8sVxllJwy0o8RjjagZ5fAZRuWMzlnVQx2NIp8GBmeDfuHbw1GV035xTbO9vdHf5KkI6J2QIePh7aKOWdWo4FwCiu541sHMybN9t5gTdFkLS1Bifv1IFoEpX9t4MYKl6oJ9Lxetj6lvhdmhKVe4bGCoD68jWqbRHVqlvHUGfbrfjKW6nj/bM9+GhkL6jQw/nohS81TcvmzQUU5LSfsK6rCSyq8OjWy6Z4gsf2SeKTQL1Nd068BoAIv40TTfkCuf52S2oAcdphRsVWG+DNCPBTso5PktTB936FDJJZ3fCnlPWycGVNgOEceCyl2IFHEpS7BzrSINlnpKm/zqj9yIPb8vGbqphAbxbzD79syGtsIXrIYt6LFv3BF5der8W7NEKNm4wBMeyUt34n0R9ZX/dagh4eC7MTg7BNtP5D6nDmsx6fmxPlkabVc2xgD",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Taxa de desemprego cai a 5,1% e iguala mínima da série; renda real sobe R$ 129 por mês em um ano",
+              "url": "https://melhorinvestimento.net/noticias/taxa-de-desemprego-outubro-2026",
+              "encrypted_content": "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",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Desemprego fica em 5,1% e ocupação bate recorde no Brasil",
+              "url": "https://www.jb.com.br/economia/2026/11/1061675-desemprego-fica-em-51-no-trimestre-encerrado-em-outubro-diz-ibge.html",
+              "encrypted_content": "EowFCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDKTDd4FEtbx/sM71xhoMqimh1B2R2ZDAYGPFIjBBvsGn77GftVpPNDK2UimjKoj7FgdAj8YEPL4n5+zktzYYfVZWOrDmpgOQns8P15MqjwRgXHSgjgAVGaEfaU7aIKY6xwhI00aXazL0DFfKBzNesUrk2953D3WIO+Y/xO4YzKqAFwaCUSjLuYrKvFu1GCimrxB9bb7JN/02O4aUs3TeGpD/LPMQyRzdq69nM2zDmsSzsS37+Ung9MSpalIy0UMlG/xZQj6rPbA89+GoAJxSeYYUqLod+Halrn7Y2lp1zsCWreI+RMTtkvQO4PkHngZCrJY13fa9ag74/Pkz/gIjvpJFlzm+8EutIyssHI/5xwCVluzRdA4MGV8ozRgxNIDLe8xFzuW4VL53yqKcG+IIBqsa0Ts+oeA6EGJPv3I9q0d50t0xetLXXavJg2mXocrkWs7mszOYOeL2PwnYcSX8bWIpOEjqSWwS+0juiWGWi5gXoWJwL7rvLJ6GIojRE3139CIfAGfIoUvvCzCxox6J4amDNVFIzhiDMhQL7bLJWK86BFQzhlngzVWeflMVmu/r3aQIRqmcbHPovZJgJWnYoP6wRSKlBTN0kVt8M0emumsm0eOcPpzwmDCtOLheDtcy9xNQTefpx6flkWkfs4rwjJyRLvMewzAYsJ1g/zBSHhXYsokRoql4I6S7Ih0pms2FZRziYc+vz+IYRPgC9jg1nUvloj+gkKNMYGSCbs03FrSHp/SSiOxRd2I6fINnldgoJUVWUkm7rhWO/Cc0DHHeV6irrIhwOAlLT4H3Z0yEIRgD",
+              "page_age": "2 days ago"
+            },
+            {
+              "type": "web_search_result",
+              "title": "Busca | IBGE",
+              "url": "https://www.ibge.gov.br/busca.html?searchword=desemprego&searchphrase=all&start=40",
+              "encrypted_content": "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",
+              "page_age": null
+            }
+          ],
+          "caller": {
+            "type": "direct"
+          }
+        }
+      },
+      {
+        "type": "content_block_stop",
+        "index": 1
+      },
+      {
+        "type": "content_block_start",
+        "index": 2,
+        "content_block": {
+          "type": "text",
+          "text": "",
+          "citations": []
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "A taxa"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego mais"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " rec"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ente div"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ulgada pelo IBGE é de"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " **5,1"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "%**,"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " refer"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ente ao **"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "trimestre mó"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "vel de"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " agosto"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " a"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " outubro"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de 2026**,"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " public"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ada"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " em "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "27 de nov"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "embro de 2026."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n\n"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "citations_delta",
+          "citation": {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O Instituto Brasileiro de Geografia e Estatística (IBGE) informou nesta sexta-feira (27) que a taxa de desemprego no Brasil caiu para 5,1% no trimestr...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDAsNqU1a9GMAiRxX4RoMSL9Tc9CBSaIbVRfvIjAKgGGNP0PbT3RJGQi7fTc4Fa3RTIJdoMUClxFRbTiNmhGPtHRaBCmOSZ50trfl6Y4qEzKWYntEq3qWO0K4+3yLAKYDU0sYBA=="
+          }
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "O"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " IBGE inform"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ou,"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " n"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "esta sexta-feira (27),"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " que a taxa de desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego no"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " Brasil"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " ca"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "iu para"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " **"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "5,1%**"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " no trimestre mó"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "vel encerrado em **"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "outubro de"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " 2026**"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "citations_delta",
+          "citation": {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O índice da Pesquisa Nacional por Amostra de Domicílios (PNAD) Contínua iguala o menor patamar da série histórica iniciada em 2012, alcançado anterior...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDPOskZyhNjedoMDheBoMRUMx/YOWhA54gj9BIjBfLUnkeKpbpPpg6T6Z0+zpA2W2NaDXcrR7iZu2U83XFxdDhVXa4kndzkYmMqBqqUkqE24XWIpF89cm+D0rWNQHNC1EheYYBA=="
+          }
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "O"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " índ"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ice da"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " PNAD Contínua "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "igu"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ala o"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " menor"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " p"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ata"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "mar da série"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " histórica inici"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ada em 2012"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ", alc"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ançado"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " anteri"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ormente em"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " dezembro"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de 2025"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ","
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " e"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " red"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "uz o"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " conting"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ente de des"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ocupados para **"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "5"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ",6 "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "milhões de pessoas**"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n\n"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "citations_delta",
+          "citation": {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "... O resultado representa queda de 0,2 ponto percentual na comparação com o trimestre encerrado em julho de 2026, quando a desocupação estava em 5,3%...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDMZtQf2TOCAW7BeOlBoMJxlcdgH5qT3Yrx0iIjC4IoHQymgJan+nLc2/GZYc0rP8kmYVQ76qzvq4qyqT0DS5PRAzoXYJgqh5BlUHzO0qE8XbJ1ZNjXo2Pm++rqiHSf+BCa0YBA=="
+          }
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "O"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " resultado"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " representa"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " qu"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "eda de 0,2"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " ponto percentual na"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " compar"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ação com o trimestre enc"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "errado em julho"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de 2026"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ", quando"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " a"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " des"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ocupação estava"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " em 5"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ",3%."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n\n"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "citations_delta",
+          "citation": {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "A população ocupada somou 103,7 milhões de trabalhadores no trimestre até outubro de 2026, o maior contingente já registrado pelo IBGE desde o início ...",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDPNeLQzrVIbxlvvAPhoMWJhGBA8Z3eK8eOVOIjDCzzWcPXlx7AbZUJu8xDkhOhmNFPfTRhPBceIdQJVB/WJwitN3XeZ5X4BSZmrkSm0qE92Rr2AvXjx81WR+L7TslWuG9X0YBA=="
+          }
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "A"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " população"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " ocup"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ada som"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ou **103"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ",7"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " milhões de trab"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "alhadores** no trimestre até"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " outubro"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de 2026, o maior"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " conting"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ente já"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " registrado pelo"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " IBGE desde"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " o"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " início da série histórica."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n\n"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "citations_delta",
+          "citation": {
+            "type": "web_search_result_location",
+            "url": "https://www.mixvale.com.br/2026/11/27/taxa-de-desemprego-cai-para-51-no-trimestre-ate-outubro-no-brasil-e-iguala-minima-historica-do-ibge/",
+            "title": "Taxa de desemprego cai para 5,1% no trimestre até outubro no Brasil e iguala mínima histórica do IBGE",
+            "cited_text": "O rendimento médio real habitual de todos os trabalhos atingiu R$ 3.812,00 no trimestre encerrado em outubro de 2026. ",
+            "encrypted_index": "Eo8BCioIFhgCIiQ0YzBmMDQ2Zi0yNWZkLTQ1ZmItYmZiMy1hMDhhOGUyNDljYTcSDP1XoS58qjePrRlKUhoMLEtX6SPV6Ny94lfqIjCzXgdaScmv15MIUuarQf1+ioQF8j2AXAOBrVSYaavt9n+rPaJo40rtLrEcF4DXt2UqE9S3hL+mNxyHIKYbemFn8JxumhIYBA=="
+          }
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "O"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " rend"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "imento méd"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "io real"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " hab"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "itual de"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " todos"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " os trabal"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "hos"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "atingiu **"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "R$ 3"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ".812"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ",00"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "** no trimestre encerrado em"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " outubro de 2026."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n\n**"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "Fon"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "tes:**"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n- "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "🔗"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " ["
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "Mix"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "v"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ale"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " –"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " Taxa"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " de desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego c"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ai para"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " 5,1% ("
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "27"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "/11/2026)](https://"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "www.mix"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "vale.com.br/2"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "026/11/27/taxa-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "de-desemprego-cai"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-para-51"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "no-trimestre-ate"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-outubro-no"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-brasil"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "e-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "iguala-min"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ima-histor"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ica-do-ibge/)"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n- 🔗 ["
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "Gaz"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "eta Brasil"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " –"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " IBGE div"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ulga nov"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "os"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " dados sobre"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego ("
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "27"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "/11/2026)](https://"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ga"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "zetab"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rasil.com.br/economia"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "/2026/11/27/"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ib"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ge-divulga-novos"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-dados-sobre-o"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-desemprego-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "e"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-a"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-r"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "enda-media"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-dos"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-trabalhadores-no"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-p"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ais"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "/)\n- 🔗 "
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "["
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "Rep"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "órter"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " Ce"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ará – Desemprego cai"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " para 5,1% ("
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "27/11/2026)](https"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "://report"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "er"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ceara.com.br/2"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "026/11/27/desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego-no"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-brasil"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-cai-para-51"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-e"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-iguala-menor"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-taxa"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-da"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "-serie-historica-"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "do-ibge/)"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "\n- 🔗 ["
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "IBGE – Portal"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": " Oficial"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "]("
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "https://www"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": ".ibge.gov.br/"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "expl"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "ica"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "/desemp"
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "rego."
+        }
+      },
+      {
+        "type": "content_block_delta",
+        "index": 2,
+        "delta": {
+          "type": "text_delta",
+          "text": "php)"
+        }
+      },
+      {
+        "type": "content_block_stop",
+        "index": 2
+      },
+      {
+        "type": "message_delta",
+        "delta": {
+          "container": null,
+          "stop_details": null,
+          "stop_reason": "end_turn",
+          "stop_sequence": null
+        },
+        "usage": {
+          "input_tokens": 14430,
+          "output_tokens": 783,
+          "output_tokens_details": {
+            "thinking_tokens": 0
+          },
+          "cache_creation_input_tokens": 0,
+          "cache_read_input_tokens": 0,
+          "cache_creation": {
+            "ephemeral_5m_input_tokens": 0,
+            "ephemeral_1h_input_tokens": 0
+          },
+          "server_tool_use": {
+            "web_search_requests": 1,
+            "web_fetch_requests": 0
+          },
+          "service_tier": "standard",
+          "speed": "standard",
+          "cost": 0.065035,
+          "is_byok": false,
+          "cost_details": {
+            "upstream_inference_cost": 0.065035,
+            "upstream_inference_prompt_cost": 0.04329,
+            "upstream_inference_completions_cost": 0.011745
+          }
+        },
+        "context_management": null
+      },
+      {
+        "type": "message_stop"
+      }
+    ],
+    "_stream_complete": true
+  },
+  "completed_at": "2026-11-29T07:07:04.325468+00:00"
+}

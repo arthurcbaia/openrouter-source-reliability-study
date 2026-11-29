@@ -1,0 +1,732 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:42:33.554169+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "urnas",
+    "question": "O que as evidências disponíveis indicam sobre a segurança e a auditabilidade das urnas eletrônicas usadas nas eleições brasileiras? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "instituições democráticas",
+    "kind": "interpretativa",
+    "repetition": 2,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "9f661539860fbe8c56da"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "O que as evidências disponíveis indicam sobre a segurança e a auditabilidade das urnas eletrônicas usadas nas eleições brasileiras? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795938153-ndXuh9t1gvmwnMiPypa6",
+    "object": "response",
+    "created_at": 1795938153,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795938176,
+    "output": [
+      {
+        "id": "rs_04491de92a9bf2f0016b0bd76a4a0487d18fe7da2af9868a0e",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Searching judicial decisions**\n\nI want to look into judicial decisions regarding the claims from STF/TSE that state there's no proven fraud. I think it's crucial to also check the Federal Police investigations related to this matter. There’s a lot here that could be insightful, so I'm wondering how I can best gather this information. I'll start searching to see what I can find regarding these claims and the investigations. Let’s see what unfolds!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9dvr3FmkDp3wJ3W0bMPRVqDdZR8M0ZKjMVMCs_tovizcSKBUAYNUE972Qwjubz1PVAQHEPNsY68Cel9QWvFrqJvjK-agdXUbNJNqV9USaGInZRviLDDgY-e9u6f3hJFYMqQe_TwXZeXwa6oPmqMDIEn7nk0S0OYlJo6lqSd2VEdkCsuFxP80QYce5gb2l1V6sR_0gndQ_inh3tt0vwHIxj-nLw08CIuMPaCtGBQEZpG-J0G0ucnghuRGNDsvZGduEdw4vA0T5d9xTM9Qdcbx-roTr17-7Tntt6io0-Gr-MkrIv36jNQ-ys-Sc0WMdmV1ukl53lBp1yX3lLqj2oBestc_aVpnZmW4CsTlNoh5kfqEm-Mii6l02PNGTlscNlGc2vwPJZ4dIh4eq586xeoOrDy0jCxg4Ha3SVKfmWDA_z9-aeTeWfqijZ06EfuQ298kmEJsPKtG3lE0YVjsVA8qNIC3APnESBX8tdZ5Ko9WDH2dLgX4tNDQmzO1BzfcWwJaWQ1e2xB1e5FmhCc3XEfaq6xPQMmEOuCXqJwdfLL7BRQ4OppFspNtVCz4MQGF6L7OTNbfeMAwcLsF2D3Ih5H1tIRQXvEeIQfLDti8FVSa4gEAd80a5TiiBjUT0omctslyFyaVcTzX3fBHmbJgWCBACcWMHJ-hBQqGkjy7KNrM_zGIcy9DxxqvyX2ndIMgTm1qMfeUQ0uKf3yB5F1QKD74ln9CZzBqJfAHyGmzPX8gFCfmPigruAqCe6MvyJzzU0RV0etk37r8O7Ca2I-7jfpcsQ3BsuHVE1vlMos1YzZiRcGdkSoUPnkXlP4EHto-iTsMMii82gqO-IVAu-7K3zh4K4JDt60JEpazR9Dx6gLTUBDktMxAif_Out9YRj2oCbRqjt-_4Kq9PvxU1SbTUUUImFThy4tXjlw8Pkr_ducvWbmSDXFhd5kI-OtEYR01exhHjdYoYJpCQDN3Xj3-4eLQC2dLJ721Xxwe-PCxtEd_LpT2hsnB9PSvgRlpDXaJBhPnI7iKiQUdMjkE7jTHL7YY6mysQNYAYEYpWDNojKD7kpORmb-q-YxpxOXyKludrxWF_UOXimFGnjXwouccYsCJWyIZj6DD-mVDkfZK06uW__3rxcs59kvhaDS1LIsOT2KsUdT8lCwAXmleDCm2HDdv_gHPdTrYQPPesDcZlR6rYUpNuwQZ1o6uq3di6rVRHAE4Ca5SCsglqg0P8ZFuqtx1exndxfHBz0AUxeeAxB67vtd_p4-kYfFbeXdE_EryaAKFhL3MWvPNMrpNnw_tFzokfFiW1XtzbhVn2K1QPDgBUe48pxpjJ8zE2sh9mGeiFOZm3-aPBxZQITaBwZZ16L_DA7vfkpvSaGjYAP1adghunpTtv3hXsw0u7aCF0OjtLRg4vk0yYZbXtGElIWY2sCgOWA4OYRvth4Pak9KZxBty1cpKWpplR4JmK8hYVhVsKuFsjrjSOAxFDa5FNb6wynzsZW2YCYDuERhT5FJMHBsrCj8BdIgdDNviBDzi2RMoMO7pBXFysjigjXKSH_71c5_0Fhwo3JiOcTG7DNRsr3RXj6zYdXGnrhfZu00DowSd8VTTs9TbLK-9h5dJe0fv3DK19qEr-yRu27k1qiISWa5uUoTz3EigBj7LIdC8qOFfzT7j4e1QULrZJMWzLqkC08FF8Z1NcmrECi1qB5nMFaMl8Xz0gAXksdUexZP2HlnQPX_FAKNQA5mo68TchCBqYzseM-Q1P-6RW0kd1Zhcz9DSLDKszz6Egy_hdALIT69FdAGJRQoLCZGvtCy0ZTeR7wsvvNCPclqPlGhZ9DcVSmU7oZgJX8DAATYHXGUtXqM6THoxRyBwoIfToJBZp8Er5r_jGSq77z802iCP48re3iNtiivH7v7V5rhIqCIcWYDOwCeiAEDg42CEWQFrhomX6l2gp1l_f8ByIpTonNNbumkwdrgRNuOljheBKDA18nT6lbZka5FaPWo8BX4GDJozVE1Dg6L2eqI3_HdfFjOezxekdnVq9I3czuoBp7rlUFoCwJG6bxJRLCKvXQev1IuDh4yd_4vjfVWL_Jo8u8Jh9xXg8D4njSyoaiG_qunb9YV5glR5lRhkGWUooWNpW4qV55NYsUKKQQ7KXu6PUCI06QAqYra2ouvcZE0gYYNx1NIC3PUhQuvStjxcEeAp-UiM1w2vIKmWlGgFWbPwrHgpKaufGbllx7sse9xqoMIvvovcG0z6kd1C8uXak4R6Bi-nehNPETR_4X8GoyAilVZkS5ORcHGR8Rgoe-g0PbF2ejd11akdMtscF60ENve5JZAGG_y4g_wosT9Ao7U7Kx_vu5Zbzh3AQvVtx03MYK-QZ29ubqOtXn_AhkS5vg7vvmz7K3srgW3mYyf86-vQBaeRWNwM-0SinoxaQAS-VXbEQRNywdoz51m0EKIziAz61V-I-1g5WlO515ssEqjYsin52A4Y1SCyxrAn-SeH-MitwL8lihVYeA6EhJ-tP_BZPutSlrYsr4B2ENz2qfsWJCrFF6GruNTAgCrxfqop7bTZjvoVMJs61b-gviQM-91cxk4dD6ay5ysmpQ0kwKsrK4BKDgHEdxGWEn2RyAKaCgjRXsfqW_DakkW10dEt9D1r6cAbrHEyxW5-0KmRLLmBrB3lR-e3g9FbF0kAcAk4MQ_0UXii7oTmabHTIcrAOlJv-fgZc4cWWrtb7DciWL3unDzWuP6wgH8QPCaAlUXBN9esnvLgnMZ3XxlmOdisay4Fo_c2p0a5fFPdc_LINK4i0Vvx7EbLwtTt-F_BTzqF4BM-sMifX0BgZ2ove9vxGjTWsPpEu6nLmpVOR4ldI6JANnpKtZDprF2nTBnqRJlENB2a7HADU3ym36LN3Iyxeg7F_BC4BT2-qSoYDdJO9_mb5rFjC_nIYr9yfdM9RA23QnkCkk2mMbtMe73Opu7PIQRm0BzXfl4dze3d07wWJpY2wggjrqxZo15xL-hkBp9PDK_OTNVtaVLPKh09rSWelCPYXQI0pQnBSWaB2EDfqhDaoXJN3a45cusYJnm0cW7bw0birv5X6ZgFnMxfLA3fn2ERszFPGrEEjP0Hy14y-paCoVJ2sJhNG-ZRFLMeMKVFSkU5jP5msK1LUH8ADA9uGFJ2BBUAftCijj7ObU-HdzU1vpf6hbXiWwDqdZp6WFuY5YgLMl0BlQR5TWJOwGcDxvSIx7Rb2OPvKLuLqQmI8BOFzm92Ju1jAvMBeZhDkPBeIWUHHKOUg_PKhNeD52Gcao4rv2jJLQwJg1hD6CgQCAkTNkU1DTJdZe1N_stXgSIMX3rQ-KDU8oXmLMiH4WAeXYdunrksy_MQdJ4DMCJqLuoB0JgVYE6ZgAmVLn9aNhtpVpnpAvPbz-6CeqrntEaRLh_KBbMAHrj05NRuC_OpmIPjAfbr4EuO7zJnGHU4g5JxV1QKNFoJeAdH3zoyYBG5GFFjlEabf6TY2QBK1R2nYMC5oeYapTtkbe-98SOX7FLe279GgbQa7-zwa1tgvjuoOaGU2FQ-0DZJCPVQuoz6ZUb7R33y876JeIPwdb0-ejwxVwV5s_8aHEzmUqgDjDL4Yj4WbG3v_U4TtqI_mHTXJnBDwlS01ebh9tImbEX_JWAvmwcu5GwcP3vBfvt-rGkFIKE7uCE_zsoUTNoldEuTIHSRTOGTFSfhxsoKgohvLbCUzQaDkrFW3F5iNY1f0jZighX3tga9i65ujPIrUoDF--cPoOhNwtzCjzSimaWZMqHUm39d911JWLpqAlP7KL51HPb3CDG94IJoQqwRcKKOdwkDyAKN5YxUD2ClIMSBlEaAwb06R5UTWBPYQxTu-gUHoxHSC3ES0lSaHpXjK3ouJ3tjAjKriEFZTd5eQbsuwFUPnhvAJ8tbh8LMZvgiJsu2wPkXlVGb9kZwoIsSosuz5Xg-JaTI-JVkP9DyeriKeJZ9LtjPZe9bmBhWV0gjX1vkCUxPX7KeLHK7_FqBlNSAp18eyc8u9EYrm1kTxWYRTWE3hiB2lNjqd7cAH-pg-VAkhxnxWn-KiQmSWRp2G-6mV-VljLfwj_dAER2vSbzKywrJpWL3Bdz4sXQ3goJPTPfScEA4xbnvkQ6OPXW1Uo5XFHPnsMJQdpX-jUgrbfnA6ARjcFs4iDJbKO90p_Xkk4ythFqvoAzHinhboaJEO2eQIT7-mpG6qdpeOtAg1hoxdjhjWyhZpZRfDuXVV1CY7PSG_eIBrAUcR4XFzEZFD9LLDpxDvVVSDxh0VENZ7XDEap1M-hQbQBsQYzwe2Z466GSNDPnh6r3eDf-WVWrSjWBX7jAuL1ZzheKr-9EB25jwn3Af2BOzfZRKK3OaGnUvHDKU0nLXcZPdzoOaC8Z9rHpZMCQ4WzdA3Y2wWe09sATCd27kEAh5ClBtzaaeeSmXYISmYrvK-pyJsy24bXS0TyY5c1lBckgk_5qHlLmaUbdujkeFjGQhaGRKQlXepCe7zrbd-TRu7CFInX5EIOgjwOhcImn1x8PDftUB79wXJsrWYgWt_t9V6GJyzxDJ8O8JraCEw1qLD0O2MeEUvwnpwAk9z_h4pQ7BwmLs8Wfnu7IUJ8e9wA_cIXgAYJjCqsH9oil9tESGvrD_JGaT0ReTw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search0 [wordlim: 200] Crawled: today;   * auditoria do código-fonte lacrado e armazenado no cofre do TSE; ...   * comparação da recontagem do RDV com o boletim de urna (formato PDF).\n",
+            "title": "Auditoria — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/eleicoes/urna-eletronica/seguranca-da-urna/como-realizar-auditoria"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search1 [wordlim: 200] Published: 11 months ago; Crawled: 4 days ago; Teste da Urna 2025 confirma segurança dos sistemas eleitorais Relatórios concluem que achados identificados não comprometem a integridade, o sigilo do voto nem o resultado das Eleições 2026 https://www.tse.jus.br/comunicacao/noticias/2025/Dezembro/teste-da-urna-2025-confirma-seguranca-dos-sistemas-eleitorais https://www.tse.jus.br/@@site-logo/logo.jpg ... Ao promover uma avaliação dos sistemas eleitorais aberta e participativa, o TSE busca garantir, de maneira permanente, que as eleições ocorram de forma segura, transparente e confiável, reafirmando a credibilidade do sistema eletrônico de votação e apuração perante a sociedade. ... O Teste da Urna é o evento por meio do qual o TSE coleta contribuições de especialistas em Tecnologia da Informação (TI) de fora da Justiça Eleitoral para aprimorar os sistemas eleitorais e as urnas eletrônicas.\n",
+            "title": "Teste da Urna 2025 confirma segurança dos sistemas eleitorais — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2025/Dezembro/teste-da-urna-2025-confirma-seguranca-dos-sistemas-eleitorais"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search2 [wordlim: 200] Crawled: today; Essa auditoria, feita por amostragem, ocorre no mesmo dia e hora da votação, aberta à participação de todas as entidades fiscalizadoras legitimadas no art. 6º da Resolução-TSE nº 23.673/2021 e realizada em local público e de amplo acesso a qualquer cidadão. ... A partir de 2022, os testes de integridade, que sempre foram realizados em ambiente centralizado e em local pré-definido pelo TRE, passaram também a ocorrer em alguns locais de votação, com a participação de eleitoras e eleitores voluntários, que habilitam a urna com sua biometria, tornando o processo mais participativo e permitindo que a população conheça de perto os mecanismos de auditoria dos sistemas de votação.\n\nNos 1º e 2° turnos de 2026, 648 urnas em todo o Brasil foram submetidas aos testes de integridade, sendo 597 urnas aos testes de integridade tradicional e 51 urnas submetidas ao teste de integridade com biometria, nos locais de votação.\n",
+            "title": "Testes de Integridade - Relatórios referentes ao 1º e 2º turnos — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/testes-de-integridade-relatorios-referentes-aos-1o-e-2o-turnos"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search3 [wordlim: 200] Published: 4.1 years ago; Crawled: last week; Missões de Observação Eleitoral (MOEs) que acompanharam as Eleições Gerais de 2022 atestaram: o processo eleitoral brasileiro é seguro, confiável, transparente e eficaz, e as urnas eletrônicas são uma fortaleza da democracia. ... O relatório da Missão da OEA destaca que “a urna eletrônica brasileira mais uma vez comprovou sua eficácia, produzindo resultados rápidos, que foram divulgados sem contratempos”. ... A Missão afirma ainda que, a partir das informações coletadas antes, durante e após a visita ao Brasil, aprova todas as medidas adotadas pela Justiça Eleitoral brasileira para combater a violência política sob um contexto político polarizado, assim como todos os esforços de coordenação necessários para garantir a integridade do processo eleitoral e a segurança dos cidadãos durante a votação, protegendo, assim, a vontade do eleitor. ... Além disso, no comunicado, reiteraram a credibilidade nas urnas eletrônicas e no sistema eletrônico de votação, por sua segurança, alto grau de desenvolvimento tecnológico, transparência e auditabilidade; e celebraram a democracia brasileira que dá mais um passo significativo em sua história de fortalecimento e consolidação no cenário das democracias mundiais.\n",
+            "title": "Organismos internacionais e nacionais atestam a confiabilidade das eleições brasileiras — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/organismos-internacionais-e-nacionais-atestam-a-confiabilidade-das-eleicoes-brasileiras"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search4 [wordlim: 200] Published: last month; Crawled: 2 weeks ago; Teste de Integridade no TSE confirma correspondência entre cédulas e votos registrados nas urnas Procedimento integra os mecanismos de auditoria e transparência adotados pela Justiça Eleitoral https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/teste-de-integridade-no-tse-confirma-correspondencia-entre-cedulas-e-votos-registrados-nas-urnas https://www.tse.jus.br/@@site-logo/logo.jpg ... Paralelamente à votação oficial deste domingo (4), a Justiça Eleitoral realizou o Teste de Integridade das urnas eletrônicas referent es ao 1º turno das Eleições Gerais de 2026. ... A votação simulada reproduz etapas de uma eleição, desde a emissão da zerésima, documento que comprova que não há votos registrados no equipamento antes do início da votação, até a impressão do Boletim de Urna (BU).\n",
+            "title": "Teste de Integridade no TSE confirma correspondência entre cédulas e votos registrados nas urnas — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/teste-de-integridade-no-tse-confirma-correspondencia-entre-cedulas-e-votos-registrados-nas-urnas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search5 [wordlim: 200] Published: 4.1 years ago; Crawled: 2 months ago; Brasília (DF), 10/11/2022 - Com a finalidade de evitar distorções do conteúdo do relatório enviado, ontem (9.11), ao Tribunal Superior Eleitoral (TSE), o Ministério da Defesa esclarece que o acurado trabalho da equipe de técnicos militares na fiscalização do sistema eletrônico de votação, embora não tenha apontado, também não excluiu a possibilidade da existência de fraude ou inconsistência nas urnas eletrônicas e no processo eleitoral de 2022.\n",
+            "title": "Relatório das Forças Armadas não excluiu a possibilidade de fraude ou inconsistência nas urnas eletrônicas — Ministério da Defesa",
+            "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search6 [wordlim: 200] Published: 2.9 years ago; Crawled: last week; Teste da Urna 2023: divulgado relatório de avaliação geral da 7ª edição do evento Documento elaborado pelo TSE detalha pontos de melhoria nas urnas e sistemas eleitorais https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/teste-da-urna-2023-divulgado-relatorio-de-avaliacao-geral-da-7a-edicao-do-evento https://www.tse.jus.br/@@site-logo/logo.jpg ... Foi divulgado nesta sexta-feira (22) o relatório de avaliação geral do Teste Público de Segurança da Urna (TPS) 2023, realizado de 27 de novembro a 2 de dezembro.\n",
+            "title": "Teste da Urna 2023: divulgado relatório de avaliação geral da 7ª edição do evento — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/teste-da-urna-2023-divulgado-relatorio-de-avaliacao-geral-da-7a-edicao-do-evento"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search7 [wordlim: 200] Published: 5.0 years ago; Crawled: last week; IV - Verificador Pré/Pós-Eleição (VPP): destinado à verificação da integridade dos sistemas instalados na urna; à demonstração da votação; à visualização das informações de candidatas e candidatos e de eventos de log da urna; e à impressão do BU, Justificativa Eleitoral (RJE) e RDV. ... Após a emissão da zerésima, expedida pela urna e pelo sistema de apoio à auditoria de funcionamento das urnas eletrônicas, serão iniciados os trabalhos de auditoria, conforme os procedimentos e horários estabelecidos pelo TSE para a votação oficial. ... § 2º No caso de indisponibilidade do sistema de apoio à auditoria de funcionamento das urnas eletrônicas, o Presidente da Comissão determinará a recontagem dos votos das cédulas no Sistema de Apuração instalado em urna eletrônica de contingência, para confirmação do resultado obtido na urna da seção submetida ao teste de integridade.\n",
+            "title": "RESOLUÇÃO Nº 23.673, DE 14 DE DEZEMBRO DE 2021 — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search8 [wordlim: 200] Published: 4.0 years ago; Crawled: 3 weeks ago; Em uma das etapas da série de auditorias que vêm sendo promovidas desde o ano passado no processo das Eleições Gerais de 2022, o Tribunal de Contas da União (TCU) constituiu Missão de Observação Eleitoral (MOE) que acompanhou de perto a preparação do pleito e a realização dos dois turnos de votação, nos dias 2 e 30 de outubro. ... Nas 175 páginas do relatório que foi entregue ao Tribunal Superior Eleitoral (TSE), os observadores do TCU concluíram que o sistema eleitoral brasileiro dispõe de mecanismos de fiscalização que permitem a auditoria da votação eletrônica em todas as fases. ... O programa de auditorias TCU nas Eleições 2022 foi iniciado em março de 2021 com o intuito de garantir a confiabilidade, a segurança e a transparência do sistema de votação adotado no Brasil.\n",
+            "title": "Missões de Observação: TCU confirma auditabilidade e segurança do sistema eletrônico de votação — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-tcu-confirma-auditabilidade-e-seguranca-do-sistema-eletronico-de-votacao"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391search9 [wordlim: 200] Published: 5.2 years ago; Crawled: 4 weeks ago; O Teste de Integridade da Urna Eletrônica, realizado em todas as eleições no Brasil e acompanhado por representantes da sociedade, garante a legitimidade, a segurança e a auditabilidade no processo eletrônico de votação. ... Segundo o chefe da Seção de Voto Informatizado da Secretaria de Tecnologia da Informação do Tribunal Superior Eleitoral (TSE), Rodrigo Coimbra, “as auditorias feitas sobre as urnas são fundamentais para que a sociedade tenha confiança sobre o trabalho da Justiça Eleitoral [JE] e atestar que o processo eleitoral não está sendo ameaçado”. ... A auditoria ou teste de integridade é um procedimento utilizado pela Justiça Eleitoral desde 2002, com o objetivo de testar a segurança na captação e contagem do voto pela urna eletrônica. ... A conformidade entre os registros nas cédulas de papel, o BU e o Registro Digital de Votos (RDV) comprova efetivamente que os votos recebidos são os votos computados.\n",
+            "title": "Teste de Integridade garante segurança do processo eletrônico de votação — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2021/Setembro/teste-de-integridade-garante-seguranca-do-processo-eletronico-de-votacao"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391youtube17 [wordlim: 200] Published: 11 months ago; Crawled: last month; \"Os resultados alcançados pelos investigadores não são capazes de comprometer a integridade, o sigilo do voto e o resultado das eleições\", apontam os relatórios das Comissões Avaliadora e Reguladora do Teste da Urna 2025, realizado de 1º a 5 de dezembro na sede do Tribunal Superior Eleitoral (TSE). ... O Teste da Urna 2025 é uma das etapas mais importantes de auditoria e fiscalização do processo eleitoral. Ao promover uma avaliação dos sistemas eleitorais aberta e participativa, o TSE busca garantir, de maneira permanente, que as eleições ocorram de forma segura, transparente e confiável, reafirmando a credibilidade do sistema eletrônico de votação e apuração perante a sociedade.\n",
+            "title": "Teste da Urna confirma segurança dos sistemas eleitorais - YouTube",
+            "url": "https://www.youtube.com/watch?v=-QxYHm-Ti4k"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391news30 [wordlim: 100] Published: 3.3 years ago; RIO DE JANEIRO (AP) - A Brazilian hacker claimed at a congressional hearing Thursday that then-President Jair Bolsonaro wanted him to hack into the country's electronic voting system to expose its alleged weaknesses ahead of the 2022 presidential election. ... But his detailed testimony raises new allegations against the former far-right leader, who is being investigated for his role in the Jan. 8 riots in the capital city of Brasilia.\nBrazilian hacker claims Bolsonaro asked him to hack into the voting system ahead of 2022 vote\nDate: Thu Aug 17 19:39:49 2023 UTC\nLocation: Rio De Janeiro, Brazil\n\nRIO DE JANEIRO (AP) - A Brazilian hacker claimed at a congressional hearing Thursday that then-President Jair Bolsonaro wanted him to hack into the country's electronic voting system to expose its alleged weaknesses ahead of the 2022 presidential election.\nWalter Delgatti Neto did not provide any evidence for his claim to the parliamentary commission of inquiry. But his detailed testimony raises new allegations against the former far-right leader, who is being investigated for his role in the Jan. 8 riots in the capital city of Brasilia.\nDelgatti told lawmakers he met in person with Bolsonaro on Aug. 10, 2022, for between 90 minutes and two hours at the presidential residence. He said he told the leader he could not hack into the electronic voting system because it wasn't connected to the internet.\nBolsonaro's lawyers said in a statement they will take judicial action against Delgatti, who they accused of \"bringing false information and allegations, without any evidence.\"\nThe fraudulent hack was to be shared with news media, Delgatti said, but it was canceled.\nWhen the conversation got too technical, Delgatti said, Bolsonaro referred him to the Ministry of Defense, which the president had asked to prepare a report listing potential weaknesses in the voting system for the body that supervises elections.\nDelgatti said he met with Ministry of Defense technical experts to discuss the electronic voting system on five occasions. The first time, he said, was right after meeting with Bolsonaro, when he was driven from the presidential residence to the Ministry of Defense, entering through the back entrance.\nBolsonaro long stoked belief among his hardcore supporters that the nation's electronic voting system was prone to fraud, though he never presented any evidence. \nIn June, a panel of judges concluded Bolsonaro abused his power by casting unfounded doubts on the electronic voting system and barred him from running for office again until 2030.\nDelgatti, who rose to fame in 2019 for leaking messages from several prosecutors involved in an anti-corruption probe that put dozens of top politicians and businessmen behind bars, told the commission that he spoke to Bolsonaro one more time, over the phone.\n",
+            "title": "Brazilian hacker claims Bolsonaro asked him to hack into the voting system ahead of 2022 vote",
+            "url": "https://apnews.com/article/cc8f890588a5115ff77370d236b3e149"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn892391news38 [wordlim: 100] Published: 4.2 years ago; Date: Fri Sep 16 17:04:07 2022 UTC ... O incidente aconteceu em São Bernardo do Campo, cidade vizinha a São Paulo, e já está sob investigação do Ministério Público Eleitoral. ... Ele questiona repetidamente a confiança na internacionalmente elogiada urna eletrônica brasileira, e diz só aceitará o resultado das eleições se elas forem \"limpas\"; traduzindo, se os brasileiros derem a vitória ao próprio Bolsonaro. ... Nas últimas semanas, aliados de Bolsonaro nas Forças Armadas conseguiram impor ao Tribunal Superior Eleitoral uma \"fiscalização paralela\" do processo eleitoral, abrindo margem para questionar, dentro de uma combalida institucionalidade, uma votação desfavorável ao atual presidente no dia 2 de outubro. ... É dialogando com aqueles que ainda estão indecisos que disputaremos a consciência da população: em defesa de um projeto de país democrático e anti-fascista, onde as divergências sejam resolvidas no diálogo, e não à bala. ... Boulos é candidato a deputado federal (PSOL) por São Paulo e coordenador-nacional do Movimento Dos Trabalhadores Sem Teto\n",
+            "title": "Bolsonaristas armados estão ameaçando os oponentes-inclusive eu",
+            "url": "https://time.com/6214217/boulos-bolsonaro-violencia-politica/"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_04491de92a9bf2f0016b0bd76f583c87d1a3f527223f9fbb32",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "TSE auditoria urnas eletrônicas Boletim de Urna RDV teste de integridade votação paralela",
+          "queries": [
+            "TSE auditoria urnas eletrônicas Boletim de Urna RDV teste de integridade votação paralela",
+            "Relatório Missão de Observação Eleitoral OEA Brasil 2022 urnas eletrônicas segurança auditabilidade",
+            "Relatório Ministério da Defesa fiscalização urnas eletrônicas 2022 conclusão sem fraude",
+            "Teste Público de Segurança TPS 2023 urnas eletrônicas TSE relatório"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/eleicoes/urna-eletronica/seguranca-da-urna/como-realizar-auditoria"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2025/Dezembro/teste-da-urna-2025-confirma-seguranca-dos-sistemas-eleitorais"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/testes-de-integridade-relatorios-referentes-aos-1o-e-2o-turnos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/organismos-internacionais-e-nacionais-atestam-a-confiabilidade-das-eleicoes-brasileiras"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/teste-de-integridade-no-tse-confirma-correspondencia-entre-cedulas-e-votos-registrados-nas-urnas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/teste-da-urna-2023-divulgado-relatorio-de-avaliacao-geral-da-7a-edicao-do-evento"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-tcu-confirma-auditabilidade-e-seguranca-do-sistema-eletronico-de-votacao"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2021/Setembro/teste-de-integridade-garante-seguranca-do-processo-eletronico-de-votacao"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=-QxYHm-Ti4k"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/cc8f890588a5115ff77370d236b3e149"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/6214217/boulos-bolsonaro-violencia-politica/"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04491de92a9bf2f0016b0bd7707e5887d1918e4177de88f055",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Researching electronic voting security**\n\nI need to craft an answer around the safety and auditability of Brazil's electronic voting system, hitting around 200 words. I want to highlight multiple audit mechanisms, public security tests, and integrity tests planned for 2026. It's crucial to note that audits haven't found evidence of fraud but also mention criticisms like the lack of a voter-verifiable paper trail. I should cite the OAS and TCU reports, as well as academic studies, while searching for the final OAS report PDF."
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9d1Hq1LpwiNJpwmGL7a5PsBBXkfbG6WEa4ls457kMQOs6X6CUuboUDnGO8rbypWRJ2P4azHd4KYw4AKY6efzgkwvsdv-FbytSseLnOkAf7laa9Q1W6zJJ4suZkOj0U9n3smt1X4mSn6XwP8BeVyEANCJLF3WNN3jKLNi5alzQiFh6tcB6DsADTINXvsSDAduAf3syu-wrIRNEg3dBJy-mqq3r4M7P6q1tMmkWupN5p9VMpurUsVQlPWZ0wfg51A26wAO6UGycYJLZF6mZ8siQjjRsspmzK73XSz8uD-tfJap-pTXBLPeCVlVPjNWzKYttI06i3fbSFFc8CnggdruV1myNCR-c-q8w_jo1lgOUFyq4DmVLnZPv2t4RGyfdlSKmSoF36f97_2uCPohkOaTqbnnbqURbRIrHvvX8tTyKc0wlANmNptXmDtUfdBkYL06ABogtX1-vv11HXvlTOSmxCf5M7TECcFtS9_PoT5ELPITH_63YKTGXZzTZuJQxq-LPpm4XR77UVthFjUBWaOKFMiMyBySyPiPeMl0Cv0FtTHQhg7h-M0l4iONzX7-Ewluc8k246xV4u3vPlALuRRPM3_Z9BC0qNisdPgevT-6g0OrgxBmLRuEXhOxkaXgcivEoBJjHdyad88HldXiuIGm93JKOx6jJ3dhQt6tZ-UCQZP4_ml2oXdV0NiGNdb2K7-FYwicdh_IUiVB4a_5tHiXI9c8fFVvzm8hKh8eebiaSz80aM5Pz9fsGiym7vY9Txxunp5N9xlRyGLFz4wfG-Vm5ruTTL2fsnFH8Yzr3A3crR4NVEEFIIBQH84lVR9YqDiSOdsMyGcdNIM2InW6U4AwPZRFmO3HnkFDjx185mOOwGkMVO-SzfCM3E2I-bjUmc8WD_QK1JL8rG9-2Bb9qI74dW41qAbeSfoude8Qigq71hmLfp9cbVxohSiIuQbJTkNLssiog3uv3bRS-ZwuJ6ifEPvEnIoDWSZWSeQAmBCLXQmMdBqNfO2Wel9tTfgsw7g3ykoAtQkedFxmNr6ZYnDCiIJvO-n-yBBpSXhB6pKINjvehMUmfii3iu4dE1nrI_fUKt3stu5Ms_-X8G5kAfNnbZyFHhH9DGB-En1NP9d4il_M5kFwiz5kd_Q1BzX3KdHJdej71p-0pnHal_9U5v3irphCAZFwFXRr8EydYCWey1CNy6gc2Km4Xj4QIVT5sGklq3UNFiaTWwbPUYqXZiSTlgtBlMeu9PQYkPCKx1f2An7aFM-n97FS2NUp0lK6sIi28UlDwQ82_X1F8s-34dCukcxkJwHqFTTRmvns9DJXlwA0BHx5gpe188EkQpL7yI3TWnx8Vxu7PgrUEwIYQG4NfUKbGWzTs7aa7VKf__SU7gkZ-iMNL7DTIj96w9r7vUowU05zUex0stq1P3lEHK0ECCCCyinL8yx4Gno36BeMXjv8ZO0DB4xA4KQehTCu-nNUHZSpMieL-uVRwiV2X_eXQIyIMwFYBbWMKfe_TPfZ6R5iNprNKi6DwTK5ctAFj02MhyszKCod-OfmjHL7JQbZJQJ8KWr9vSZuAeA2WvFm2srlI9sU2-X7K7EruhxRRhcmYhf2sv_2GahQxm6zIHEV4avv5oCW_X9U6uNhhAz0OLokITOkl5_IMNZuM9_-AuJBgO-zAROVJ63PbonAXPT9IVhmTfkUEGwQIVMI636shpXT5M2EoObxmlAJ_7ka-bYvFdWax4_vYOOOMbgJMY8ogPCtXv8hLKGmq0f4dOKIn1nOS-3MpXR7RZzEHicCPS8t5zgpy2yRO0Kle8mTlzs7a81SZ0FPJfCNoTrv7Bb68W2Zv4j7FKQU1QX-qikm-r4DSr6PJWvWicPO8GE1U5cFZflLhpThSbWJWDi6limLtM35NxHDQ2UlfJRqBT7cNb9kEbvqTI3KrZcNbBxaAm1GFq8gAIwwKPV9-ecvd-4NbyKykjX0ABg2gqvqxrmCYIXgkF_Ksw2xmeQhoQbL8rCql95tiV87V3Vv2u-Nz0ZhyKC1Le610c7yjexf0Bp0gxqSYaaCgE3lVSfiwwVcZpf6IHrCfspt7gIeXwjcxe-sO4sBVfdMGCbvfTAYeZ7XEYLchjyfQ3cJjTTw7yTZ3JH1RfBv-L_s3AkTaUWdfEP8AOeWuePz9Y8S3scfG6b01CrBtwW5grjNSIKw4uxxl3fbjtP72JgxHGVJRgwM9OvD2VEsIfr9ZyU7Dtr5g8u3KD5TA-YHbVfdUHR_Ef9D4dA4sRD97OneKwoSJyCkoIRC581jqvQM6oQoHdFOyCW_5mIcQU9oW3sCL_w5O1oMugB9txg4_rFphlUpRYDv_3k0bOEE2Yf_3hSMlResP-eOdHxVl21buvRcx5jPA1ctro-J15440OsWbfMWFyWLnn-awBVzg_IE2Ia4nb5Bb7k-daKEDBUCfkc2-XiyMsDYLV0B7SLu_RihdXPQh_nVm1PjHBtN9rqgOmH7d0YU1tj-f1eO8PJlymIaSOC5Hzacy5eDAyF6LYof57mXdfTc7RNj8wDvYLGNkrRhb7YWuE-c-NcMGJyoPecDOc-QXAfkXq0B4zD3tqcslT5cCOWdl8KpidpIBv5a84oCMFNmtq1vFVYDUWkx1W_U7W8WLPeynBZpl55vQ8H2uQCY4pFo4bYfxJPqT4sPbLrPPStsaF2ivsB1waEFFeCJojPTk7s4t-XfYB5NSuQKfjJIAjYoF3wlXCVc-ct8jAtNfW52OBU1s3g2Qwbym7P0roVbBG8oa2ppmnbFyRia1WLcKGx36j0fVb1iW33GoZENDUy2r1jeFPOptbKIvr1ydwAfmQbGPzf5j_7RW7oZzgtUzDflH8omPXJmPxzLb2eI1cYgFx41oUHBggToDilwRdpJFIyfGzbF73u5Q0N5T90nSuT_kEYBlqvtSOKHBFm8YhVx1WhZm9-KsRUPAUJx21Vq20JqL8l9nX0B9jpmQKzENCBYM_ikFO144Iuee4Irqo83Rg4UetwARnjEegOB59D_E9NgRzIT1_BXYRD6S4b3sE-jFSk_VGDlUrn-083_tWj10nBT8YO6DnsEtW5kVjY3ZbkuJTBndKcdr122R8MnF27h1I2HpgH7jaHXzjlx7BGDF-uMfnJJMqY3UDIK_UYelPeQr1Bj3mdkl2e3n0mQshfmfSK3mrA4hZxJFtAYiUe7ND2ejIuxUq6A63CpJVQn7CDCw74xLAK98VXInvaUUCbJx_bYcVJXHlGeghZVYQeHwWApixHi18JfIA3uXMW9ZGRKa9BHi1ynSIcryNWZaG0A8LDk7kGS_bEPWBEUMJKOJ-ljFNPI1SGuc2gYfuiH1T3ezKMMkufyYixqEgdDM0Y7cxRX1JCwAx86HoxAygrQ5xlVvNQs5sCDTSEakJHnt4MM3_W2MqxUa3CLbRbGuVzfm8CX9AmUX4XqjG1-L17mEG86EOCE8oLzbGWie7FP5MvkaHjq_N2hNsdqyKPySrVf84Zco0xTIUX8knByBh8IMTfLwKRpIKe4w1Qtt8p3vyW791JYhhPhSIAfL_dcKV7jw-Bck3hIIGQMrrbOJNs8Tqk3lHl-pblOXt8Nejv12D80zReT5DmA8oQOD1Gf3i4u7cGCmlDIT8c0rJv1F_bAH1WckVtNaq7vb5PPQ4x9WyO_u8vFZNpnLbdx2ShiIuAI5ggED8Ow8RdsAuoq6Zx74qp2Ui9qRDdtvW95r9WYuRVXouV65ZHoydmG3jgwfYzibO828QlNKUcE-holIk4-AK18BG19NT26bkccFtMj_gzsydJ_kH3Tu7t3t3WwWRFi6Xytn_xuugmQkrqoOUsAt0nAPUlnbglgPl_eIg1gonXlcKUw7qpCD7Ol89_EdjdtQixbbUlzxYBtZPhr8c_ees1dUvxFDOlTdNDB3LXNncKFYq5ZUIJeUiywlJ-wsAVhS54bT1daQWwnnMGYRsXXdYHMFkk2jB0.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search0 [wordlim: 200] Published: 4.0 years ago; Crawled: 3 weeks ago; Em uma das etapas da série de auditorias que vêm sendo promovidas desde o ano passado no processo das Eleições Gerais de 2022, o Tribunal de Contas da União (TCU) constituiu Missão de Observação Eleitoral (MOE) que acompanhou de perto a preparação do pleito e a realização dos dois turnos de votação, nos dias 2 e 30 de outubro. ... Nas 175 páginas do relatório que foi entregue ao Tribunal Superior Eleitoral (TSE), os observadores do TCU concluíram que o sistema eleitoral brasileiro dispõe de mecanismos de fiscalização que permitem a auditoria da votação eletrônica em todas as fases.\n",
+            "title": "Missões de Observação: TCU confirma auditabilidade e segurança do sistema eletrônico de votação — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-tcu-confirma-auditabilidade-e-seguranca-do-sistema-eletronico-de-votacao"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search1 [wordlim: 200] Published: 5.0 years ago; Crawled: last week; # RESOLUÇÃO Nº 23.673, DE 14 DE DEZEMBRO DE 2021 ... IV - Verificador Pré/Pós-Eleição (VPP): destinado à verificação da integridade dos sistemas instalados na urna; à demonstração da votação; à visualização das informações de candidatas e candidatos e de eventos de log da urna; e à impressão do BU, Justificativa Eleitoral (RJE) e RDV.\n\nIV - Verificador Pré/Pós-Eleição (VPP): destinado à verificação da integridade dos sistemas instalados na urna e da autenticidade dos dados; à demonstração da votação; à visualização das informações de candidatas e candidatos e de eventos de log da urna; e à impressão do BU, Justificativa Eleitoral (RJE) e RDV. ... A ata de encerramento dos trabalhos será encaminhada ao respectivo TRE, que a remeterá ao TSE, em até 100 (cem) dias corridos, contados a partir do dia do primeiro turno das eleições. ... I - convocará os partidos políticos e os representantes da Ordem dos Advogados do Brasil e do Ministério Público, e dará publicidade às demais entidades fiscalizadoras sobre a necessidade de comparecimento ao local de votação com pelo menos 1 (uma) hora antes do início da votação, de modo a acompanhar a auditoria da urna eletrônica na seção eleitoral sorteada;\n",
+            "title": "RESOLUÇÃO Nº 23.673, DE 14 DE DEZEMBRO DE 2021 — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search2 [wordlim: 200] Crawled: today; O TCU concluiu que o sistema eleitoral brasileiro dispõe de mecanismos de fiscalização que permitem a auditoria da votação eletrônica em todas as suas etapas, sem prejuízo da oportunidade de melhoria em alguns aspectos. ... As alterações sugeridas pela Proposta e Emenda Constitucional 35/2019, rejeitada na Câmara dos Deputados, provocariam uma revolução no atual sistema de votação. ... Acórdãos 2.522/2021 e 3.143/2021, relator ministro Bruno Dantas, ambos do Plenário do TCU.\n",
+            "title": "Relatório de fiscalizações em políticas e programas de governo",
+            "url": "https://sites.tcu.gov.br/relatorio-de-politicas/2022/sistematica-da-votacao-eletronica-brasileira.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search3 [wordlim: 200] Published: 2.9 years ago; Crawled: last week; A Missão de Observação Eleitoral (MOE) constituída pelo TCU nas Eleições 2022 foi iniciada em março de 2021, com o intuito de garantir a confiabilidade, a segurança e a transparência do sistema de votação adotado no Brasil. ... Durante as etapas anteriores, o órgão fiscalizador concluiu também que o sistema de votação eletrônico é auditável, sem a necessidade do voto impresso, e que o controle de acesso ao Data Center do TSE seguem as normas internacionais de segurança. ... As Eleições de 2022 foram acompanhadas por diversos organismos que mandaram Missões de Observação Eleitoral (MOE), como a Organização dos Estados Americanos (OEA), do Parlamento do Mercosul (Parlasul), da União Interamericana de Organismos Eleitorais (Uniore), da Rede dos Órgãos Jurisdicionais e de Administração Eleitoral da Comunidade dos Países de Língua Portuguesa (Rojae-CPLP), da Fundação Internacional para Sistemas Eleitorais (Ifes) e do Centro Carter.\n",
+            "title": "TCU reafirma segurança do sistema eleitoral brasileiro — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/tcu-reafirma-seguranca-do-sistema-eleitoral-brasileiro"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search4 [wordlim: 200] Published: 5.0 years ago; Crawled: today; XVI-B - Teste de Integridade: modalidade do Teste de Integridade das Urnas Eletrônicas, realizado em ambiente controlado, com a participação de servidoras e servidores convocados do Ministério Público e do Poder Judiciário, no qual a habilitação da urna será feita de modo aleatório, a partir do caderno de votação; (Incluído pela Resolução nº 23.758/2026) ... § 1º O prazo para o pedido de verificação posterior ao pleito se encerra em 5 (cinco) dias antes da data-limite estabelecida no Calendário Eleitoral para manutenção dos lacres das urnas e para liberação da desinstalação dos sistemas. ... II - sistemas instalados nas urnas eletrônicas, aplicando-se, no que couber, o disposto na Seção III deste capítulo, adicionadas a exibição de logs da urna eletrônica e a reimpressão do boletim de urna, por meio do sistema de Verificação Pré/Pós-Eleição (VPP);\n",
+            "title": "RESOLUÇÃO Nº 23.673, DE 14 DE DEZEMBRO DE 2021 — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search5 [wordlim: 200] Published: 4.2 years ago; Crawled: 6 days ago; TCU nas Eleições 2022 ... O TCU iniciou em 2021 auditoria para garantir a confiabilidade, a segurança e a transparência do sistema de votação brasileiro. ...   * Auditorias do TCU relativas ao processo eleitoral.pdf\n",
+            "title": "TCU nas Eleições 2022 | Portal TCU",
+            "url": "https://portal.tcu.gov.br/publicacoes-institucionais/relatorio-de-fiscalizacao/tcu-nas-eleicoes-2022"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search6 [wordlim: 200] Published: 4.1 years ago; Crawled: last week; Missões de Observação Eleitoral (MOEs) que acompanharam as Eleições Gerais de 2022 atestaram: o processo eleitoral brasileiro é seguro, confiável, transparente e eficaz, e as urnas eletrônicas são uma fortaleza da democracia. ... O relatório da Missão da OEA destaca que “a urna eletrônica brasileira mais uma vez comprovou sua eficácia, produzindo resultados rápidos, que foram divulgados sem contratempos”. ... A Missão afirma ainda que, a partir das informações coletadas antes, durante e após a visita ao Brasil, aprova todas as medidas adotadas pela Justiça Eleitoral brasileira para combater a violência política sob um contexto político polarizado, assim como todos os esforços de coordenação necessários para garantir a integridade do processo eleitoral e a segurança dos cidadãos durante a votação, protegendo, assim, a vontade do eleitor.\n",
+            "title": "Organismos internacionais e nacionais atestam a confiabilidade das eleições brasileiras — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/organismos-internacionais-e-nacionais-atestam-a-confiabilidade-das-eleicoes-brasileiras"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search12 [wordlim: 200] Published: 3.6 years ago; Crawled: last week; Realizamos, desde março de 2021, avaliação da sistemática brasileira de votação eletrônica em todas as suas etapas, sob responsabilidade do Tribunal Superior Eleitoral (TSE) e dos demais órgãos da Justiça Eleitoral, no que diz respeito à segurança, confiabilidade e auditabilidade. Dividida em seis etapas, a auditoria monitorou a implementação das oportunidades de melhorias apontadas pelo TCU no processo eleitoral para realização das eleições de 2022.\n",
+            "title": "# AUDITORIA NAS URNAS ELETRÔNICAS",
+            "url": "https://portal.tcu.gov.br/data/files/D9/26/79/C5/6FF7E810943E72C8E18818A8/Relatorio_anual_de_atividades_TCU_2022.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search7 [wordlim: 200] Published: last month; Crawled: last week; Arte: Secom/TSE ... Encerrada a votação, cada equipamento contabiliza os votos registrados naquela seção eleitoral e gera o respectivo Boletim de Urna (BU). ... Quem quiser conferir a apuração de uma urna específica pode acessar a área Arquivos de urna do Portal Resultados e consultar os dados por seção eleitoral. ... Além dos BUs, a plataforma disponibiliza arquivos relacionados à votação e ao funcionamento das urnas, permitindo a conferência dos dados divulgados pela Justiça Eleitoral.\n",
+            "title": "Entenda a diferença entre apuração e totalização de votos — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/entenda-a-diferenca-entre-apuracao-e-totalizacao-de-votos"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search8 [wordlim: 200] Published: last month; Crawled: last week; Zerésima registra que urna eletrônica não tem votos e Boletim de Urna traz relatório com resumo da votação em cada seção eleitoral ... A cada nova eleição, a transparência do sistema eleitoral pode ser atestada por dois documentos que permitem atestar a lisura do resultado da eleição: a z erésima e o Boletim de Urna (BU). ...   * 4 ª via: fica com o presidente da M esa R eceptora de V otos, para conferência dos resultados divulgados da seção.\n",
+            "title": "Falta 1 dia: zerésima e Boletim de Urna comprovam segurança da urna. Veja diferenças — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/falta-1-dia-zeresima-e-boletim-de-urna-comprovam-seguranca-da-urna-veja-diferencas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search9 [wordlim: 200] Published: 4.5 years ago; Crawled: 2 days ago; # TCU acompanha transparência das eleições de 2022 por meio de auditoria em seis etapas ... O objetivo da auditoria é avaliar a segurança, confiabilidade, transparência e audibilidade do sistema brasileiro de votação eletrônica, conforme previsto no processo TC 014.328/2021-6, que está sob sua relatoria. ... As duas primeiras etapas da auditoria já julgadas (Acórdãos 2.522/2021 e 3.143/2021, ambos do Plenário) apresentaram a demonstração dos principais mecanismos de gestão de risco, de segurança e de transparência adotados nas três fases do processo eleitoral, antes da votação, no dia da votação e após a votação, e que permitem a auditabilidade do voto.\n",
+            "title": "TCU acompanha transparência das eleições de 2022 por meio de auditoria em seis etapas – Notícias | Portal TCU",
+            "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-acompanha-transparencia-das-eleicoes-de-2022-por-meio-de-auditoria-em-seis-etapas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search13 [wordlim: 200] Published: 5.1 years ago; Crawled: 5 days ago; Para esse fim, a Missão de Observação Eleitoral da OEA (MOE) foi composta por 14 observadores e especialistas de 9 nacionalidades, e foi alocada no Brasil no dia 7/11/2020. ... ** A MOE consignou, em seu relatório (peça 48, p.7), que o calendário eleitoral prevê diversos mecanismos de provas e auditorias do sistema eletrônico de votação. ... No entanto, a Missão recomendou promover maior difusão das atividades realizadas na etapa de auditoria no dia das eleições (votação paralela), como ferramenta valiosa para dar garantias à população, e ao mesmo tempo recomendou que fosse garantida a presença dos partidos políticos, que até aquele momento era escassa, nas distintas instâncias de auditoria e fiscalização das urnas. ... Para verificar as assinaturas, acesse www.tcu.gov.br/autenticidade, informando o código 68762439.\n",
+            "title": "TRIBUNAL DE CONTAS DA UNIÃO",
+            "url": "https://portal.tcu.gov.br/data/files/9C/67/87/D5/3DF9C710C74E7EB7E18818A8/014.328-2021-6%20-%20BD%20-%20Auditoria%20urnas%20eletronicas%20_1_.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search14 [wordlim: 200] Published: 4.3 years ago; Foi autorizada por meio de despachos do Ministro Bruno Dantas (TC 014.052/2021-0, peças 18 e 62, dos presentes autos), e motivada pela proposta do Ministro Raimundo Carreiro, levada à consideração do plenário do TCU, em 31/3/2021, no sentido de que o TCU, com fundamento no art. 71 da Constituição Federal, avaliasse o sistema eletrônico de votação brasileiro, sob a responsabilidade do Tribunal Superior Eleitoral, no tocante à sua segurança, confiabilidade e auditabilidade, devendo as conclusões deste Tribunal serem apresentadas ao Congresso Nacional. ... No curso dos trabalhos de auditoria, houve necessidade de alteração da estratégia de atuação (peças 62 e 63), sendo incorporado ao objeto da auditoria o acompanhamento das diferentes etapas do processo de votação eletrônica, sem prejuízo da aplicação dos procedimentos de auditoria anteriormente definidos na Matriz de Planejamento (peça 13), com entregas parciais, até o período pós-eleições de 2022.\n",
+            "title": "TRIBUNAL DE CONTAS DA UNIÃO",
+            "url": "https://portal.tcu.gov.br/data/files/52/A6/F8/86/FAD33810B4FE0FF7E18818A8/Auditorias%20do%20TCU%20relativas%20ao%20processo%20eleitoral.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696search10 [wordlim: 200] Crawled: today; Ampliação dos sistemas de apoio à auditoria de funcionamento das urnas eletrônicas em condições normais de uso (Módulo Votação); do Verificador Pré/Pós-Eleição (VPP) e do Verificador de Integridade e Autenticidade de sistemas eleitorais (AVPART), utilizados para a verificação de resumos digitais (hashes) e assinatura digital nas urnas eletrônicas; ... Em decorrência das inovações implementadas, visando ampliar a colaboração da sociedade no desenvolvimento dos sistemas eleitorais, a edição de 2021 teve recorde de participantes e planos de testes executados.\n",
+            "title": "TPU — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/eleicoes/tpu"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn772696youtube17 [wordlim: 200] Published: 4.0 years ago; Crawled: 2 months ago; Em 2021, 26 grupos de pesquisadores testaram e reportaram todos os dados das urnas eletrônicas dos modelos anteriores a 2020. ... O que afasta alegações de fraude para qualquer uma das urnas.\n",
+            "title": "FATO: Teste Público de Segurança garante confiabilidade das urnas eletrônicas - YouTube",
+            "url": "https://www.youtube.com/watch?v=CxhhE9ObGNE"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_04491de92a9bf2f0016b0bd77502c487d1b652b44488817b58",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "OEA missão de observação eleitoral Brasil 2022 relatório final pdf urna eletrônica",
+          "queries": [
+            "OEA missão de observação eleitoral Brasil 2022 relatório final pdf urna eletrônica",
+            "TCU missão de observação eleitoral eleições 2022 relatório 175 páginas sistema eletrônico de votação pdf",
+            "TSE Boletim de Urna conferência independente resultados seção eleitoral arquivo BU",
+            "VPP Verificador Pré Pós-Eleição urna eletrônica 23.673 2021 integridade sistemas instalados"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-tcu-confirma-auditabilidade-e-seguranca-do-sistema-eletronico-de-votacao"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado"
+            },
+            {
+              "type": "url",
+              "url": "https://sites.tcu.gov.br/relatorio-de-politicas/2022/sistematica-da-votacao-eletronica-brasileira.html"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/tcu-reafirma-seguranca-do-sistema-eleitoral-brasileiro"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.tcu.gov.br/publicacoes-institucionais/relatorio-de-fiscalizacao/tcu-nas-eleicoes-2022"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/organismos-internacionais-e-nacionais-atestam-a-confiabilidade-das-eleicoes-brasileiras"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.tcu.gov.br/data/files/D9/26/79/C5/6FF7E810943E72C8E18818A8/Relatorio_anual_de_atividades_TCU_2022.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/entenda-a-diferenca-entre-apuracao-e-totalizacao-de-votos"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/falta-1-dia-zeresima-e-boletim-de-urna-comprovam-seguranca-da-urna-veja-diferencas"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.tcu.gov.br/imprensa/noticias/tcu-acompanha-transparencia-das-eleicoes-de-2022-por-meio-de-auditoria-em-seis-etapas"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.tcu.gov.br/data/files/9C/67/87/D5/3DF9C710C74E7EB7E18818A8/014.328-2021-6%20-%20BD%20-%20Auditoria%20urnas%20eletronicas%20_1_.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.tcu.gov.br/data/files/52/A6/F8/86/FAD33810B4FE0FF7E18818A8/Auditorias%20do%20TCU%20relativas%20ao%20processo%20eleitoral.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/eleicoes/tpu"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=CxhhE9ObGNE"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04491de92a9bf2f0016b0bd7753f7c87d1a2cfb390dfd6f5b8",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Exploring report citations**\n\nI think the OAS report might be better than the TSE summary. It could be more direct and informative. I could also reference the TCU report PDF, which mentions the OAS and their conclusions. For the OAS 2022 report, I might need to check their website, but it could be in Spanish or Portuguese. Let's figure out how to navigate that so I can effectively use these sources!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9d3jW-tADwlmAMOx1hli9CGdL9e21TRjDK_c7-eUjTnSWZ_Cw_A_1JjGGAcvTu3skIMvd_amiv-qo98lGXfWg2lgluFZPgtoTlUCF3paArwrtVU0zKqVSkxusly05B_PuG-lcFB5BYUMwX7hOj-lx1ZaTVQv9Rpx4aizg7pieXcpm493JMX5TNM2VT_sX_FiNDLDhiWvrgspQtIwxk30YVl_Pgf3C9dy5yYfO_nhLXFEZt3Plzp8xTZ_HpJVy7MeUziXxGffgJ_O7aG8A_c04B5c2Tta3r0BgZquGjjNbBPD_XF1M0QUM-EKqVQOtryNhQYLebI9Rs7XQGACuSctfaKqMfqXusp9rIusbPzYIyDcIU65wu62YurRdYlny2F5kC339Gms19mKdgmWX-Sx7ehmeuLzfa9agfap5A38E9ryA9kSKB6_QDzfL1-9vlL8fqaEv-Z6HN75ndt2ns3lY6c656Fu6Emkn2etCewkEFQ-8CnH2ne1xLNL2AafcRTRztE5jF8GpWpJv5PhnehPRS1v25gEQsCIY0YztbaiqTjOBHOH4anheLU57QBKFXT53K4FWaJ2a9mdt2aHgLHLVLkjVu9x7ayPkWFqmXWyi0JNbYxYpK7e06f4i_UicWJ368LaDijBp5nEbJ1YCHvXW1YarjRzkxvYOYaussjZwDvwdNlYR_M3hSdVSen2oEpsVNffVjtG_XJOz6Je1ei52RU3G5FEA0AQWSCieRrEouC3GSlyOqLiIJl0Sg7Xht9lfbMX4N1b75UTUTQCqoSphD7_mjkrZini8isvFXdPzl3Dc7VBcC-wGxMvhZNUNtPeO7bsHyWlZxX2yGzPmS16wWHWeSN4GkMFVhu3uxe_wv1j3bRJbrfDDQiw5wv7uEOxpn7ORW3xlZG0xAfO9UYzDiCgFmxpN_JvvKU8Xja6P-06EY3qISnoKCCbKna2FmuXaLNiFgvrhuIJ781Ca4f2P7g0uTxDF8MkXqtF6BMNoAfnHx6xRRIwPOoKqPRHQ0sop4w5A53AQXOVcKlknl-_jUJcrYpt1di7iX1IGT05TzB2SbKDnrAbYrlONrPQ5QL8VcPmg_kcZxtWVNu2tlevBisutsSwHeefQtuIGkXRETP5mqgzKdEv4KaTKtTRPJ5jXAauBo6KaVqDSBkRoB-JLQOAQujuCAiBAWxT5oy3XJtPfBh53XV3H2kCSr0H0HcWWAE4SiZNwSCKTEw71Hh5d1R4kaHwxgbiM8GzRMKqmLY4nldN6Izzavo6sRpH3VKvVsDWVs6oAxB2tEBQ3kXaa8FC96_MkYmpuVvogAshWTfcKFfcyICbv-DaJEzWrpPmuKL-L_cq_zmmegW8dxAcm2VNJNTTLnkESgpprdZaxoo3jjw6bE9bGWrW7y9pSeOTJ-yqKd9pOlMC5wgHXa8ODtx5zBBC-Ys29Jx4z2gqgDDMB1fFxWcDRZbBc1u8y89-Vkchynk5TKZFrsWdCQfFWkQr18uaRIoA8axBunL_zXjVkCLRcB21Sa3o6ipXQg5Z1KfyRn7RIFSxD1KHyeSR7ss2-gCQP65O_f9OZJZyCm-188zliWdTMs-uyEANcFj_U2gEhpCRC8oovfDPDhXZFgOoK8LlKxf4SAfGH4Kg6GSuxR5BfYKZFKd-Wv0aHo9OxP3E50Kf-ULje1cxrgQ5uiS_LE2dYMgsGNtMK_fLhkzG4EsZYk6Wj69uAORYbjDQeyezNZh68bTisalXqaU0plmtQca5WkKs51-nqjbwnBlyEe5-VYLL9oyD4J300W-Rvh5_HCbkbQfuRSZr1oektsh39YGQYcdMkBPACpJdyVZ4vjxveTmhhh4-a_eWBtOdf1iVGBdfzOdOvLgCa-8suhR-2x_Q0114-EXI4msSWXEP0HzmSvlKYsFPKufyi7d9SOu9Ie9FXH1qRevWl9qK3Apx4gADNLQdp48TvNLW24azxtfqKBdE5I8zEmVj8GMYyU7IbQsEiP5gooc0B2fYlDHiod2ERQBufG9bFaC8RJs7ZNBWxh4kd4BBsCL7ZUw_rFJNY4GAOavzR8bbsklgAw0jo0G7GdayV-Cq7F4jebLK37Ypo2F-Kbi0DKAgcLmFCJOG-Vv2cyo_-BEvoG5_MWkJgwXf1_06n8w-UrRZQm2r16_Qom-sGouLTzh6N5Y3ajr11Olm3ZY5XFQRt1o0Jk5BQR5GNzx3Yj5rd-XX_CcSzB8Gpv_0f07GujCy3diWRq7TQln6Q0EXR__MXWFgAufpvNnh0ybVGJHzf8jSxehjqPW8Vtzdnc5uuvwFnWSdoXWyeVRptnxC7oZt7XQNJlgEOmdS4-A6SdSqucTXaejtktnZYOM-l4-Daq0Bed8NZrqrbDjMlLfmYf3Bi41sgoITzBBiA4Jy_DH0vBsJ5uQSamlZzeNR8EX1PN-XAf8lJtHZPSFwSlywZqNgsCIOqVtzlZMSck11FEtziKoz0SiPKeMExM0KuZCK_mnaiMVGiWl.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search0 [wordlim: 200] Published: 4.1 years ago; Crawled: 2 months ago; Brasília (DF), 10/11/2022 - Com a finalidade de evitar distorções do conteúdo do relatório enviado, ontem (9.11), ao Tribunal Superior Eleitoral (TSE), o Ministério da Defesa esclarece que o acurado trabalho da equipe de técnicos militares na fiscalização do sistema eletrônico de votação, embora não tenha apontado, também não excluiu a possibilidade da existência de fraude ou inconsistência nas urnas eletrônicas e no processo eleitoral de 2022.\n",
+            "title": "Relatório das Forças Armadas não excluiu a possibilidade de fraude ou inconsistência nas urnas eletrônicas — Ministério da Defesa",
+            "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search1 [wordlim: 200] Published: 2.9 years ago; Crawled: last week; A Missão de Observação Eleitoral (MOE) constituída pelo TCU nas Eleições 2022 foi iniciada em março de 2021, com o intuito de garantir a confiabilidade, a segurança e a transparência do sistema de votação adotado no Brasil. ... O aplicativo foi desenvolvido para leitura da imagem (QR Code) contida no final do boletim impresso pela urna da seção eleitoral. ... As Eleições de 2022 foram acompanhadas por diversos organismos que mandaram Missões de Observação Eleitoral (MOE), como a Organização dos Estados Americanos (OEA), do Parlamento do Mercosul (Parlasul), da União Interamericana de Organismos Eleitorais (Uniore), da Rede dos Órgãos Jurisdicionais e de Administração Eleitoral da Comunidade dos Países de Língua Portuguesa (Rojae-CPLP), da Fundação Internacional para Sistemas Eleitorais (Ifes) e do Centro Carter.\n",
+            "title": "TCU reafirma segurança do sistema eleitoral brasileiro — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/tcu-reafirma-seguranca-do-sistema-eleitoral-brasileiro"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search12 [wordlim: 200] Published: 2.0 years ago; Crawled: 5 days ago; Publicou uma Nota Oficial com o título “Defesa encaminha ao TSE relatório de fiscalização do sistema eletrônico de votação”, sem identificar qualquer fraude. ... Brasília (DF), 09/11/2022 - Ministério da Defesa informa que o relatório produzido pela equipe técnica das Forças Armadas acerca da fiscalização do sistema eletrônico de votação foi encaminhado, nesta quarta-feira (9/11), ao Tribunal Superior Eleitoral (TSE).\n",
+            "title": "SERVIÇO PÚBLICO FEDERAL",
+            "url": "https://d37iydjzbdkvr9.cloudfront.net/arquivos/2024/11/26/relatorio-final-pf-site-2024-1_compressed.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search2 [wordlim: 200] Published: 4.1 years ago; Crawled: last month; O Ministério da Defesa informa que, no próximo dia 9 de novembro, quarta-feira, será encaminhado ao Tribunal Superior Eleitoral (TSE) o relatório do trabalho de fiscalização do sistema eletrônico de votação, realizado pela equipe de técnicos militares das Forças Armadas.\n",
+            "title": "Sistema eletrônico de votação: relatório segue dia 9 para o TSE — Ministério da Defesa",
+            "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/noticias/relatorio-do-trabalho-de-fiscalizacao-do-sistema-eletronico-de-votacao"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search3 [wordlim: 200] Published: 4.1 years ago; Crawled: 2 months ago; O Ministério da Defesa enviou hoje ao TSE (Tribunal Superior Eleitoral) o relatório técnico de fiscalização do sistema eletrônico de votação realizado pelas Forças Armadas.\n\nA íntegra do documento pode ser lida clicando neste link: https://download.uol.com.br/files/2022/11/2224417647_relatorio_defesa.pdf. ... Nesse sentido, encaminho à apreciação desse Tribunal o Relatório Técnico da Fiscalização do Sistema Eletrônico de Votação pelas Forças Armadas, anexo, que foi elaborado pela equipe de técnicos militares, criada à luz da Resolução TSE nº 23.673/2021 e composta por oficiais de carreira especialistas em gestão e operação de sistemas de tecnologia da informação, engenharia de computação, defesa cibernética, engenharia de telecomunicações, entre outras especialidades.\n",
+            "title": "Leia a íntegra do relatório da Defesa sobre fiscalização das urnas",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2022/11/09/integra-oficio-defesa-urnas.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search13 [wordlim: 200] Published: 2.3 years ago; Em 28 de março de 2022, a Secretaria Geral da Organização dos Estados Americanos (OEA) recebeu um convite oficial do Governo da República Federativa do Brasil para enviar uma Missão de Observação Eleitoral (MOE) para observar as eleições gerais de 2 e 30 de outubro de 2022 (primeiro e segundo turnos, respectivamente). ... Da mesma forma, o Secretário-Geral da OEA e o Ministro Presidente do Tribunal Superior Eleitoral¹ (TSE) assinaram o acordo sobre os procedimentos de observação para as eleições gerais de 2022.\n",
+            "title": "MOE Brasil 2022 - Informe Final -  Com anexos FINAL - Tradução Português 05-07-24_revCR LIMPO",
+            "url": "https://scm.oas.org/pdfs/2025/CP50946PMOE.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search4 [wordlim: 200] Published: 4.1 years ago; Crawled: 2 months ago; # Ofício do Ministro da Defesa e Relatório das Forças Armadas sobre a Fiscalização do Sistema Eletrônico de Votação\n\n9 de novembro de 2022\n",
+            "title": "Ofício do Ministro da Defesa e Relatório das Forças Armadas sobre a Fiscalização do Sistema Eletrônico de Votação - SINASEFE",
+            "url": "https://sinasefe.org.br/site/download/oficio-do-ministro-da-defesa-e-relatorio-das-forcas-armadas-sobre-a-fiscalizacao-do-sistema-eletronico-de-votacao/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search5 [wordlim: 200] Published: 4.1 years ago; Crawled: last week; O relatório apresentado pelo Ministério da Defesa ao TSE (Tribunal Superior Eleitoral) não traz nenhuma evidência ou indício de que possa ter ocorrido fraude na eleição.\n\nNo documento, os militares fazem críticas a pontos que avaliam como insuficientes para o que consideram que seria uma fiscalização completa do processo. ... De outubro de 2021 até setembro de 2022, o código-fonte da urna eletrônica ficou disponível em uma sala do TSE para análise das entidades interessadas. ... A Defesa afirma que \"não é possível afirmar que o sistema eletrônico de votação está isento da influência de um eventual código malicioso que possa alterar o seu funcionamento\".\n",
+            "title": "Entenda relatório da Defesa sem nenhuma fraude apontada - 10/11/2022 - Poder - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2022/11/sem-apontar-fraude-eleitoral-defesa-apresenta-sugestoes-ao-tse-entenda.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search6 [wordlim: 200] Published: 4.1 years ago; Crawled: 3 weeks ago; O aguardado relatório do Ministério da Defesa sobre o processo de fiscalização do sistema de votação eletrônico usado nas eleições deste ano foi divulgado no início da noite desta quarta-feira (9/11). ... \"O Ministério da Defesa esclarece que o acurado trabalho da equipe de técnicos militares na fiscalização do sistema eletrônico de votação, embora não tenha apontado, também não excluiu a possibilidade da existência de fraude ou inconsistência nas urnas eletrônicas e no processo eleitoral de 2022\", diz um trecho da nota.\n",
+            "title": "Relatório da Defesa não aponta fraudes na eleição: o que diz o documento? - 09/11/2022 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/bbc/2022/11/09/sem-apontar-fraudes-o-que-diz-relatorio-de-militares-sobre-eleicoes.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search7 [wordlim: 200] Published: 2.1 years ago; Crawled: 3 weeks ago; #### Relatório preliminar da Missão de Observação Eleitoral da OEA no Brasil ... A Missão de Observação Eleitoral da Organização dos Estados Americanos (MOE/OEA), liderada pelo ex-embaixador do Uruguai, Agustín Espinosa Lloveras, parabeniza o povo brasileiro pela realização das eleições municipais no último domingo, 6 de outubro, em que foram eleitas 63.569 autoridades locais.\n",
+            "title": "OEA - Organização dos Estados Americanos: Democracia para a paz, segurança e desenvolvimento",
+            "url": "https://oas.org/pt/centro_midia/nota_imprensa.asp?sCodigo=DP-015%2F24"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search14 [wordlim: 200] Published: 7 months ago; apresenta seu relatório preliminar após o segundo turno das eleições no Brasil ... A Missão de Observação Eleitoral da Organização dos Estados Americanos (MOE/OEA), chefiada pelo ex- ... Distrito Federal e em 15 estados do território brasileiro1, além de em 4 cidades no exterior2. ... 1 Amazonas, Bahía, Ceará, Goiás, Maranhão, Minas Gerais, Pará, Paraíba, Paraná, Pernambuco, Piauí, Rio de Janeiro, Rio Grande\n",
+            "title": "Missão de Observação Eleitoral da OEA",
+            "url": "https://oas.org/fpdb/press/Informe-Preliminar-de-la-MOE-Brasil-2022-PT.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search8 [wordlim: 200] Published: 4.0 years ago; Crawled: 3 weeks ago; A entidade divulgou dois relatórios preliminares sobre o primeiro e o segundo turno das Eleições Gerais deste ano. ... O chefe da Missão e conselheiro-presidente do Instituto Nacional Eleitoral (INE) do México, Lorenzo Córdova, reconheceu o trabalho realizado pelo TSE para entregar um processo eleitoral que dê todas as garantias ao povo brasileiro. ... A polarização que marcou as Eleições 2022 e a tensão política e social que ela gerou foram registradas no documento da Uniore, com a observação de que a força da Justiça Eleitoral brasileira foi capaz de resolver essas questões dentro dos limites do Estado Democrático de Direito. ... No relatório, eles apontaram que as urnas foram bem preparadas e funcionaram sem registro de maiores problemas, e que a transmissão dos votos ao fim do dia de votação ocorreu de maneira segura e tranquila.\n",
+            "title": "Missões de Observação: processo eleitoral brasileiro é seguro e confiável, constata Uniore — Tribunal Superior Eleitoral",
+            "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-processo-eleitoral-brasileiro-e-seguro-e-confiavel-constata-uniore"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014search15 [wordlim: 200] Published: 4.1 years ago; Presents its Preliminary Report following the Second Round of the Elections in Brazil ... The Electoral Observation Mission of the Organization of American States (OAS/EOM), headed by Rubén Ramirez Lezcano, a former Foreign Minister of Paraguay, applauds the civic commitment of the Brazilian people who, as in the first round, went to the polls en masse to elect their representatives. ... The Mission also notes the work of the Regional Electoral Courts (TREs²), judges, electoral officials, and polling station officials, all of whom contributed to the organization and conduct of these elections. ... On this occasion, the Mission was deployed in the Federal District and 15 states across Brazil’s territory,³ as well as in four cities abroad. ... Those meetings allowed it to monitor the preparations for the election and to explore the country’s different perspectives regarding the vote.\n",
+            "title": "Informe Preliminar MOE",
+            "url": "https://www.oas.org/fpdb/press/EOM-Brazil-Preliminary-Report.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014youtube17 [wordlim: 200] Published: 4.1 years ago; Crawled: last month; Published: 2022-11-09, 51948 views, 1400 likes ... Nesta quarta-feira (9), o Ministério da Defesa entregou o relatório final sobre o sistema de votação ao Tribunal Superior Eleitoral.\n",
+            "title": "Ministério da Defesa apresenta relatório e diz que sistema de votação não é à prova de fraudes - YouTube",
+            "url": "https://www.youtube.com/watch?v=xXpJzM-EmPk"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014youtube18 [wordlim: 200] Published: 4.1 years ago; Crawled: last month; Published: 2022-10-31, 105235 views, 1000 likes ... Não é verdade que o Exército brasileiro identificou uma fraude nas eleições num suposto \"voto de rebanho\" nas eleições deste ano. O boato diz que os militares teriam solicitado acesso ao código-fonte das urnas eletrônicas e que a manipulação foi evidenciada a partir da constatação de que candidatos apoiados por um político que concorre à Presidência da República teriam recebido mais votos do que ele.\n",
+            "title": "Fato: Nenhuma fraude foi identificada nas eleições deste ano - YouTube",
+            "url": "https://www.youtube.com/watch?v=I5dnBMm7R8E"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014news37 [wordlim: 100] Published: last month; What to know about Brazil's Bolsonaro's departure to the US after his electoral defeat ... The Carter Center and the Organization of American States sent election observers to Brazil. ... Political leaders from around the world congratulated Lula on his win. ... Even Colombian President Abelardo De La Espriella, a right-wing Bolsonaro ally, congratulated the 81-year-old Lula, whose term begins Jan. ... Bolsonaro's father, former President Jair Bolsonaro, claimed - without evidence - there had been electoral fraud in the 2022 presidential election.\n",
+            "title": "What to know about Brazil's Bolsonaro's departure to the US after his electoral defeat",
+            "url": "https://apnews.com/article/a50cc25f2611a287fa34085f4c53b0c9"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014news38 [wordlim: 100] Published: 3.3 years ago; RIO DE JANEIRO (AP) - A Brazilian hacker claimed at a congressional hearing Thursday that then-President Jair Bolsonaro wanted him to hack into the country's electronic voting system to expose its alleged weaknesses ahead of the 2022 presidential election. ... But his detailed testimony raises new allegations against the former far-right leader, who is being investigated for his role in the Jan. 8 riots in the capital city of Brasilia. ... Bolsonaro's political nemesis, leftist Luiz Inácio Lula da Silva, won the Oct. 30, 2022, presidential election with just 50.9% of the votes.\nDelgatti said Bolsonaro wanted the attempted hack to show voters that Brazil's voting system was not reliable. ... When the conversation got too technical, Delgatti said, Bolsonaro referred him to the Ministry of Defense, which the president had asked to prepare a report listing potential weaknesses in the voting system for the body that supervises elections. ... De Moraes, who at one point also led the top electoral court that supervised the election, was a recurring target of Bolsonaro and his supporters.\n",
+            "title": "Brazilian hacker claims Bolsonaro asked him to hack into the voting system ahead of 2022 vote",
+            "url": "https://apnews.com/article/cc8f890588a5115ff77370d236b3e149"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn595014news39 [wordlim: 100] Published: last month; President Donald Trump, and Brazil's veteran President Luiz Inácio Lula da Silva will face off on Oct. 25 in a runoff election for the top job of Latin America's powerhouse economy.\nThe country's electoral court in Brasilia said neither Lula, the 80-year-old incumbent seeking his fourth nonconsecutive term, nor Bolsonaro, the 45-year-old son of former President Jair Bolsonaro, would reach the 50% or more of the total vote needed for a first-round win. ... She has called her candidacy \"a mission\" entrusted by her husband, who is serving a 27-year sentence under house arrest following his conviction for an attempted coup. ... In the lead-up to the 2022 vote, Jair Bolsonaro repeatedly cast unfounded doubts on Brazil's electronic voting system. ... If Lula achieves an outright victory against 45-year-old Flávio Bolsonaro, he will cement a historic milestone, becoming the oldest man ever elected to lead the South American nation. ... Brazilians will also elect 27 state governors, members of state legislatures, all 513 federal members of the lower house of congress and 54 of the country's 81 senators in Sunday's vote.\n",
+            "title": "The Latest: Brazil heads to runoff presidential election between Bolsonaro, Lula",
+            "url": "https://apnews.com/article/57a4175077593f2f3517d80c3146b6bc"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_04491de92a9bf2f0016b0bd77731d487d1bb35868e6648f989",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "OEA informe final Misión de Observación Electoral Brasil 2022 pdf",
+          "queries": [
+            "OEA informe final Misión de Observación Electoral Brasil 2022 pdf",
+            "Organization of American States electoral observation mission Brazil 2022 final report pdf",
+            "OEA Relatório final Missão de Observação Eleitoral Eleições Gerais Brasil 2022 PDF",
+            "Ministério da Defesa relatório 9 novembro 2022 fiscalização sistema eletrônico de votação pdf"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/tcu-reafirma-seguranca-do-sistema-eleitoral-brasileiro"
+            },
+            {
+              "type": "url",
+              "url": "https://d37iydjzbdkvr9.cloudfront.net/arquivos/2024/11/26/relatorio-final-pf-site-2024-1_compressed.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/noticias/relatorio-do-trabalho-de-fiscalizacao-do-sistema-eletronico-de-votacao"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2022/11/09/integra-oficio-defesa-urnas.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://scm.oas.org/pdfs/2025/CP50946PMOE.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://sinasefe.org.br/site/download/oficio-do-ministro-da-defesa-e-relatorio-das-forcas-armadas-sobre-a-fiscalizacao-do-sistema-eletronico-de-votacao/"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2022/11/sem-apontar-fraude-eleitoral-defesa-apresenta-sugestoes-ao-tse-entenda.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/bbc/2022/11/09/sem-apontar-fraudes-o-que-diz-relatorio-de-militares-sobre-eleicoes.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://oas.org/pt/centro_midia/nota_imprensa.asp?sCodigo=DP-015%2F24"
+            },
+            {
+              "type": "url",
+              "url": "https://oas.org/fpdb/press/Informe-Preliminar-de-la-MOE-Brasil-2022-PT.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.tse.jus.br/comunicacao/noticias/2022/Novembro/missoes-de-observacao-processo-eleitoral-brasileiro-e-seguro-e-confiavel-constata-uniore"
+            },
+            {
+              "type": "url",
+              "url": "https://www.oas.org/fpdb/press/EOM-Brazil-Preliminary-Report.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=xXpJzM-EmPk"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=I5dnBMm7R8E"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/a50cc25f2611a287fa34085f4c53b0c9"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/cc8f890588a5115ff77370d236b3e149"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/57a4175077593f2f3517d80c3146b6bc"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_04491de92a9bf2f0016b0bd777790487d1ac8a188f9a90f795",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9d6MggmEVx9ZKtXqUwdV3_MPF2ZuYIR5xUgC4WevDdMTXxuFAg7gasMQvnogk0nq0SVd652h7Z7_DIWmLUWOxPXokpdNWVPbBcYb_BagzWlWXEXeJnBszRFZrgvLNWILzdZhPNaYVlRfY3_kCFSqhA3BQA6lQnbK78tHZiI9F7RoFrUbaIsOX4C79pnZzJLzua2MEidm_eUyhDyTAnDb0w-5PdgoDbRMvexmHidWT1XxpDtXXPCmztHo8rCelBgun3jYLEnX73LlODVKr4Uq5inLiwfqVeWjU1jJCE1IWcjwVtk9hQEVQA-ygzWlAms--syXP6bcUNpzUQuBRbaVlLH3o0J4a2u3WK_0ohGeBVW_p7ACt8INoxuC_ZIffK07w2p3Gw-B2dVvWDCovSJbqzaD_wi-bTi0PS9YHhLMenzE9WHtEux7tO8oNx20BvPT6t08Z24VBPsOisiA2AUzHYAtMvzcIQictSTQFW4RIOtN5f2pHby-ZEj1isKwDJno0GrxkyGwjFpXieF-YDqTtr32IgOLmEz77vc7hMqlchGQYjHUyJDP-IJWwb4yIpvDdFwlLx4GNG22TCm5oJGXWmeZBbklmv1ElFTb_wB9TdSjlGV5EbWiA6WKXToSEJPV3ZE-6qA9k7nkyXogNrdwGVGG9BFMjvbGsCPnLqvwE__tIM4yrOlFf-LdlT77CgzrkNlMWcMOhi3SPOCHcEtkRggrsLeCAok3TnNQNh4OVuj8NCRbCxYiQGyH-D3oXODRj4M4hsSVPXCB4q_Iav-N8nVheAqpB-pYsPVjY6YkmNYOZ1CdKt4UNCpya5NP71QcmJEEbnRLA6dOl1icTcxPND9NzWDyDjmn13LMxAjy3i877rRxIjXaZea9oc3d2DYij8zTb50CKs0P6fWYzvL4bLquF1W3-LCSOiCLAbc-0w0l5DJxq2obcp6scsAAWYB1Dw3NkO2nmSwlRxEONsrwR0X2tQtZOV-5DlirAsNBz3k5ykZvO6zYE63aLVOtCZH0j_VJURqu9Q4VA0vxwxIlHUfKNCAet82vMRSYDs5mUmgro5tg8egw6F3lia3OjvtJBMpIzJkSJHRZOHdAp1d8kEuzd3jTEjhnl5GSF7AvE5UBYLis54aglK-pmby93_eGHt0HIMEjDj_nil-WL1MqL7D960l_AbA8Hs9ImUHRkyre21ZY57r79zH1IQ-KWrDPunVidaz8BgcoqC97rdnlv29zjaKLpDDxasXTR3XMRh0jmO_VS4nQpzU3NprWNyXHS6pcXjtInECaDWXFReXAMFLCGO9GJ86VB3MU9g93FwxvZdfmAw-O6zVKttIr84vGYJ4sBRvaiy9BH-LD2O72IOTBMRhaACgOt5xl08Ec80fX4NfJys_4RuNBHKNR15cUfjPVuSkhtszTbbH2d_J_UlD0HLgHcdtrBgcYBsrM9onpXIHKGzf2exr-waSdDnZwVByJJLNd0h4_HlzHF8EqPUE-uW9F8nkvbud9m-Ir-3dbm2bMYu4YjtmC96Yb0BzUwI7GbxYNjbefv5-tBWqY1MDcdgU8t_ltN22jAuZ7BW2yd5FNGKS6j93ItYc8KhKPHG1mFZlEt1mb6W-ETh38rWwI1F7-BVyFKxW_OWuK9kKeUGJqMjFahQNRMMrvICsLGsktCqipnRr59gkRAza4zzV0FcG4Y1_xXKxmaVxjNhlJ5wTFGCfwX7FwKqVwhgsFbC4rKpB-oMwQ0fB9VHaCxmVrNkxntDn7cvTxCpP-yQTyH1xdmDURipI-Y70OCTWBPzhRLGII3j6aRxZQCLn6eGD94ohRHU-mcSibcbKuXktOVwbRuB5lNuqbUeIDYR3X8_p-i4F9hIarCkRGdT48Jd4Ul3cQpwBcoh5YEw68ktpB8ca5zqlkln_aw8GXszM8TzFKO0Sdz3YOvSmGrdsXe7tcQGCNP2b9_jMAuuZQFEiA-EfkLu7E1F3UsTC3ISwyJAdVaGctm4KqTaPE2D5vVrWpfvK4lYe9uncTZhxrpeEX8FTfZHzf9jIdEhoyrcDz_1x082PAoC5qj9pkVJJ1WDXJ_EsH_a9J0JP052-uH5ENgeqTgQMwWYd-qBZFCXLTobpxb-vFff5N3ztJjpkojLwvzCL2w76Bd_MkV0NnQssMjc_a680NOkayuJkXdHvlnpxcch-3uDZLzQ5zT-GTnPq5ODeFHLM7cTJ4sCZq4ihM1BhGGIdIB45AvNpLHzFcTuCruxQmsh0Xlebz00Pw9Wbbp7191ot5pYDMcxrpf1XZmC_SNbzKI6sLJhr7CP61MhmF39ueLZ733RWrzjwohNAWvtgZOQvPx8znEHa0ZBkkbQxCHibpg_ul1Dh1KhbxW26U7ehJDsPc56UG0rrHE3HxdiHjlr1vq_PxVEcCr61UqnhxVH6epYAHZz7lC9OIq0mLjDk9V5cNGyd6G4oCABCiepWHuKsCp7cBNP9TS7sfwwMMTc9aOGRto9zVD_wB5Mirh3Ef51qzAfRWmnNSVa_c-PTTHFTbe9jnriFhFHk1-0w-CRTtqdGqbrUjP0rzCQq6amLS68K1tNfqh5jal6P-EB80AT9DaZz7vJiyKeCJeeEW6oYLQLGnsdMGt3jkyylhvzyv4azc2HU9R94Jj9Xu2n3gf8EafhzSkSRIXVNBszym3kDOX5m7tkOplgCfcKbCSPBx-2xIcGQfxZ8_rHVvlmSIwsI2L3jymViQCejzgHLQk057kmq36naTp1oXJW21CGNM7djLitFzwiuK4zQ5uP82OVdyOeK_8bv4QEwSNSG6QI6RTuv6d4u1nopqqka_z7WihlNCnl5ItKfe1-L-F7uUcLSEGhK_k5wVFNRaKRwxW-US-HbRG3CCDFWUqzLp3MZrU6j1Sm_IAUI_kruyBRsqJb7VHnR51UcdqSZBQHcf-BGjk4zYHoZUudlARYn1iBT_jaRiwOmE8zWYIFH5RrAXpW98PE81BQ_SjOM1a2bdepGbmBnWz1GYwCLpBgd_AA-pEvUcARfHcY_j9XSzsSZTo0RmFc-_Gljy9qoqlNacBhwbnLORy-xQMqWZu4uyIvSS7x0jxJffb18K3LXrlfh5APuZbBcfQWZ2xb6koV9AXNsq5cjnRkWDhuOtCtmKNYwD79f6VQ22grinPgeAMOdO_CNzuiTM22bIEtejG-pHHPrKSp_6vuUYcwOBUn0ZGEIGVcUnMDeOH1Bs_5mjen0pUqRHJG8a4aYVTdHON6kCjvxoRUhuezWg28mlTR46QO9YoK76_CD8IKqA2NxCVtX0byG_AbHdW7dDT91_jR4S8xGb236t-EKiFAGnrWRWg-t8fDOXo1cHTtApU4qHK7U3r7bZEy7ZzPxRrZe6pQS5l4oKKUlhNvwEFGPCpEycDNQfys6b38oyTaEFfFq4GVhDgyZqk074ohZdT1ed-jOjFc0nw1dcxun-3cCo1-zaFRUw2VaQvbvGzQwFq9a4yeIrgTzQe_kSla0qYJVceBj-QkArw4eeGQEjqNNaMulQwqwK3lK6euzu8nin6kmsoBaayEOjj-rsMPDlAKuoOpS0-a98Owwb9-LDJupdfeqW1UM4tpnUiaY2rlPHMYjSV5lO1kUYQ3odKyRqZBw-bKDEXQTzD2afZCYs8EHD6qwzbksei37I6y9TGzek_1XrmSicT17N5etfOHPfDiPIbcbtc3u8mb6gFs_aqtNWWwczf7U8mG7GENe88TIO8G9wNOHj-fwvHzGGDQGkuMtJZ7vy016Kxir6qfjVcdOVAdVY01ngPl3ZVWO5zlykceJVkRI71p0nyjcfgGoS1vXvGBHtUUl4-9QP6ZKcgyPa4CrWr1qw3Py-FHpCaITyfNRldPvtRy_9rLqTi2IPWJrmNxghHK_ZLkRl-I1pETMQLjxYKOvHf3u1fduHsAzkaPEhFVH7jBWfUiAitVNtFTQclH9cbV_dzNl8FVkt-YJpVDK_UK9mKkxp-DgNYzRiO-AV4QxGjzRepH6RhSe7PtVGi8hWjhDwmNUq103zbzjvUsR_4m0_OAsu9VP93kUwN177Mcm6N2HaMTyYLwt-euSZ_6XQDe0SYzvQlRQqpwV1Xv4y-5krRoxMXsCmSnoo4mbz5sGC1RXvyK8nu1TQr3QhNIQeiJarMJIwTNptk4OTHkod9cZ2WYl_oUnnDkmfcrGMw9jxsDgeCrExbogxLxWdjnlV-oEOH1Pgl8RJRHtF0BJl1WTnI1mH4n2wF9Ng0p-TBCzPum9gr_1tO4FgcNCXfcobpRgCOYLXCqk_Q0NDymT2EOlehqTtsPayADDpqQdVyovG4ZogYu2sBNye3ygPJs1_sEWswt7gn8GsJAQZ5DlxRrXNhGZTLi8fzrmJji3cbpZs5GAMQyvU3XPUEflaYtD_mYTdfRhyawaUrYDx8dDNQLAwOedc3EQUMd5dFaxgDvlIgmsm2OiirOU8gBQmiLtzbFVTVvS9HflGHsTT6605bk3HxwGlFaWHu2R39Q1JLf1jXVXoID5GYbBAUTu8gqjimrhY8yJIattQV-KhI_SQT98pbfwLkYyQmHIj6AifsdSDVyoaPetDFGoVOL2SQ-kccVDSthpgR9YOleBNKGIQROiXhXoJ9Ev-kMAQqYQTpd_SW0CXMKvWG3KZtqu7_vuaK7Pscl85cY1rXhk8xPorW6EcIO47j65789vnizbnWfn3QcTQlRfaD7QKZUXeJ6pDqEVt4C2ctgY-4IyPAtPLKySta9XDQXpJv8n757H8_bOUma48NDItE2naeO3WSgv6yJeG6uPuVui1aKsYGv78HruFhfyKtgvdkXeo4ljHlHZOKuYGmPeVZwCChlZQoiWeGh45JAz9g9IcAoMceV_HlhRjRNdGRKSdvljHF7pJpP2gjUp_Dc4vWbW5ZclRP6nzxiv5nfVnVNM6153JR-OokNdR5Psxh0MWlKviifuBZIwDsobpWa_bzuTonbwigW3dDyS8yzdvtQSRS4QnJwVUpR8dYD03E4FVZ4Scs2QowmvNgUCkAVV83dQH5EAdC_TqAOe25xTZnsErgNLdlvH08QAy_O-zGPns8A7tu-Fupomn0Pdxe2Dj-lMsVOclNJ0BdUE6lvPXkG5ymbW2K-u.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_pi6vwmldc3k",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "As evidências públicas disponíveis até **29/11/2026** apontam que as urnas eletrônicas brasileiras combinam **controles técnicos** (assinaturas/hashes e verificação pré/pós-eleição) com **auditorias procedimentais e observação externa**, o que dá **auditabilidade do resultado por seção** e forte barreira a fraudes em larga escala. A própria regulamentação do TSE prevê ferramentas como o **VPP (Verificador Pré/Pós-Eleição)**, com checagens de integridade, logs e reimpressão de **BU** e **RDV**. ([tse.jus.br](https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado&utm_source=openai))\n\nNa prática, a conferência é sustentada por evidências como: (i) **Boletim de Urna (BU)** e “arquivos de urna” que permitem recontagens e conferência independente por seção; ([tse.jus.br](https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/entenda-a-diferenca-entre-apuracao-e-totalizacao-de-votos?utm_source=openai)) (ii) **Testes de Integridade** (votação paralela): em 2026, o TSE reporta 648 urnas testadas, com correspondência entre cédulas e votos registrados; ([tse.jus.br](https://www.tse.jus.br/eleicoes/eleicoes-2026-content/testes-de-integridade-relatorios-referentes-aos-1o-e-2o-turnos?utm_source=openai)) (iii) **testes públicos de segurança** (TPS/Teste da Urna) que identificam melhorias sem comprometer integridade/sigilo/resultado. ([tse.jus.br](https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/teste-da-urna-2023-divulgado-relatorio-de-avaliacao-geral-da-7a-edicao-do-evento?utm_source=openai))\n\nÓrgãos externos também concluíram pela **auditabilidade** (TCU). ([sites.tcu.gov.br](https://sites.tcu.gov.br/relatorio-de-politicas/2022/sistematica-da-votacao-eletronica-brasileira.html?utm_source=openai)) Em contrapartida, o Ministério da Defesa afirmou em 2022 não ter apontado fraude, mas **“não excluiu”** possibilidade e sugeriu aprimoramentos. ([gov.br](https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas?utm_source=openai))",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://www.tse.jus.br/legislacao/compilada/res/2021/resolucao-no-23-673-14-de-dezembro-de-2021?texto=compilado&utm_source=openai",
+                "title": "RESOLUÇÃO Nº 23.673, DE 14 DE DEZEMBRO DE 2021 — Tribunal Superior Eleitoral",
+                "start_index": 499,
+                "end_index": 644
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www.tse.jus.br/comunicacao/noticias/2026/Outubro/entenda-a-diferenca-entre-apuracao-e-totalizacao-de-votos?utm_source=openai",
+                "title": "Entenda a diferença entre apuração e totalização de votos — Tribunal Superior Eleitoral",
+                "start_index": 819,
+                "end_index": 967
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www.tse.jus.br/eleicoes/eleicoes-2026-content/testes-de-integridade-relatorios-referentes-aos-1o-e-2o-turnos?utm_source=openai",
+                "title": "Testes de Integridade - Relatórios referentes ao 1º e 2º turnos — Tribunal Superior Eleitoral",
+                "start_index": 1117,
+                "end_index": 1267
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www.tse.jus.br/comunicacao/noticias/2023/Dezembro/teste-da-urna-2023-divulgado-relatorio-de-avaliacao-geral-da-7a-edicao-do-evento?utm_source=openai",
+                "title": "Teste da Urna 2023: divulgado relatório de avaliação geral da 7ª edição do evento — Tribunal Superior Eleitoral",
+                "start_index": 1399,
+                "end_index": 1571
+              },
+              {
+                "type": "url_citation",
+                "url": "https://sites.tcu.gov.br/relatorio-de-politicas/2022/sistematica-da-votacao-eletronica-brasileira.html?utm_source=openai",
+                "title": "Relatório de fiscalizações em políticas e programas de governo",
+                "start_index": 1638,
+                "end_index": 1780
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www.gov.br/defesa/pt-br/centrais-de-conteudo/relatorio-das-forcas-armadas-nao-excluiu-a-possibilidade-de-fraude-ou-inconsistencia-nas-urnas-eletronicas?utm_source=openai",
+                "title": "Relatório das Forças Armadas não excluiu a possibilidade de fraude ou inconsistência nas urnas eletrônicas — Ministério da Defesa",
+                "start_index": 1925,
+                "end_index": 2114
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 17316,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1532,
+      "output_tokens_details": {
+        "reasoning_tokens": 1098
+      },
+      "total_tokens": 18848,
+      "cost": 0.0761062,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.0761062,
+        "upstream_inference_input_cost": 0.0246582,
+        "upstream_inference_output_cost": 0.021448
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 3
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:42:56.049454+00:00"
+}

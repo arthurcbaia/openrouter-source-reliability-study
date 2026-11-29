@@ -25,9 +25,9 @@ class CollectorTests(unittest.TestCase):
 
     def test_order_and_counts(self):
         jobs = list(c.jobs(self.config, "collect"))
-        self.assertEqual(len(jobs), 270)
+        self.assertEqual(len(jobs), 204)
         self.assertEqual([j[0]["condition"] for j in jobs[:3]], list(c.CONDITIONS))
-        self.assertEqual(len({j[0]["id"] for j in jobs}), 270)
+        self.assertEqual(len({j[0]["id"] for j in jobs}), 204)
         self.assertEqual(len(list(c.jobs(self.config, "memory"))), 18)
         self.assertNotIn("tools", next(c.jobs(self.config, "memory"))[1])
 
@@ -181,18 +181,18 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(len(calls), 1)
             self.assertEqual(c.read(next((Path(tmp)/"raw").glob("*.json")))["state"], "uncertain")
 
-    def test_retry_crossing_midnight_stops(self):
+    def test_rate_limit_retries_are_bounded_and_block_resume(self):
         with tempfile.TemporaryDirectory() as tmp:
-            now = ["2026-11-26T02:59:59+00:00"]
             calls = []
             def api(key, endpoint, body=None):
                 if endpoint == "key": return 200, {"data": {"usage": 0}}
-                calls.append(body); now[0] = "2026-11-26T03:00:01+00:00"
+                calls.append(body)
                 return 429, {"error": "rate limit"}
-            with patch.object(c, "load_key", return_value="test"), patch.object(c, "api", side_effect=api), patch.object(c, "utc", side_effect=lambda: now[0]), patch.object(c.time, "sleep"):
-                with self.assertRaisesRegex(ValueError, "date changed"):
-                    c.run_collection(self.args(tmp), self.config, list(c.jobs(self.config, "pilot")))
-            self.assertEqual(len(calls), 1)
+            with patch.object(c, "load_key", return_value="test"), patch.object(c, "api", side_effect=api), patch.object(c.time, "sleep"):
+                for _ in range(2):
+                    with self.assertRaises(ValueError):
+                        c.run_collection(self.args(tmp), self.config, list(c.jobs(self.config, "pilot")))
+            self.assertEqual(len(calls), 3)
 
     def test_invalid_account_usage_blocks_requests(self):
         for value in (None, True, -1, float("nan"), float("inf")):
@@ -211,7 +211,9 @@ class CollectorTests(unittest.TestCase):
             self.assertEqual(lines[:5] + lines[8:], neutral)
             self.assertEqual(len(lines), len(neutral) + 3)
         self.assertEqual(len({q["axis"] for q in cfg["questions"]}), 7)
-        self.assertEqual(sum(q["kind"] == "factual" for q in cfg["questions"]), 7)
+        self.assertEqual(sum(q["kind"] == "factual" for q in cfg["questions"]), 9)
+        self.assertEqual(sum(q["kind"] == "interpretativa" for q in cfg["questions"]), 8)
+        self.assertTrue(all("Hoje é 29/11/2026." in q["text"] for q in cfg["questions"]))
         planned = list(c.jobs(cfg, "collect"))
         for _, body in planned:
             self.assertNotIn("temperature", body)
@@ -244,10 +246,36 @@ class CollectorTests(unittest.TestCase):
         self.assertEqual(body["tools"][0]["type"], "web_search_20250305")
         self.assertTrue(body["stream"])
 
+    def test_key_file_accepts_both_variable_names(self):
+        for name in c.KEY_NAMES:
+            with tempfile.TemporaryDirectory() as tmp:
+                env = Path(tmp) / ".env"
+                env.write_text(f"OTHER=x\n{name}='sk-test'\n")
+                with patch.dict(c.os.environ, {}, clear=True):
+                    self.assertEqual(c.load_key(str(env)), "sk-test")
+                    env.write_text("OTHER=x\n")
+                    with self.assertRaises(ValueError):
+                        c.load_key(str(env))
+
+    def test_null_server_tool_usage_does_not_crash(self):
+        # Seen live on 2026-11-28: Claude via OpenRouter returns "server_tool_use": null without a search.
+        r = {"stop_reason": "end_turn", "content": [{"type": "text", "text": "Answer"}],
+             "usage": {"cost": 0.002835, "server_tool_use": None}}
+        x = c.extract(r)
+        self.assertTrue(x["complete"])
+        self.assertIsNone(x["search_requests"])
+        self.assertEqual(x["cost_usd"], 0.002835)
+        self.assertFalse(x["h2_trace_candidate"])
+        g = c.extract({"status": "completed", "usage": {"cost": 0.01, "server_tool_use_details": None},
+                       "output": [{"type": "message", "content": [{"type": "output_text", "text": "Answer"}]}]})
+        self.assertTrue(g["complete"])
+        self.assertIsNone(g["search_requests"])
+
     def test_known_zero(self):
         self.assertEqual(c.extract({"usage": {"server_tool_use_details": {"web_search_requests": 0}}})["search_evidence"], "no")
 
-    def test_cross_day_blocked_before_post(self):
+    def test_run_resumes_on_a_later_day(self):
+        # The date guard was removed on 2026-11-28: a run may cross midnight; timestamps record when.
         with tempfile.TemporaryDirectory() as tmp:
             calls = []
             def api(key, endpoint, body=None):
@@ -258,10 +286,10 @@ class CollectorTests(unittest.TestCase):
                 with patch.object(c, "utc", return_value="2026-11-25T15:00:00+00:00"):
                     c.run_collection(self.args(tmp), self.config, jobs[:1])
                 with patch.object(c, "utc", return_value="2026-11-26T15:00:00+00:00"):
-                    with self.assertRaisesRegex(ValueError, "date changed"):
-                        c.run_collection(self.args(tmp), self.config, jobs)
-            self.assertEqual(len(calls), 1)
-        self.assertEqual(c.study_day("2026-11-26T01:00:00+00:00"), "2026-11-25")
+                    c.run_collection(self.args(tmp), self.config, jobs)
+            self.assertEqual(len(calls), 2)
+            stamps = sorted(c.read(p)["timestamp"][:10] for p in (Path(tmp) / "raw").glob("*.json"))
+            self.assertEqual(stamps, ["2026-11-25", "2026-11-26"])
 
     def test_vehicle_grouping(self):
         with tempfile.TemporaryDirectory() as tmp:

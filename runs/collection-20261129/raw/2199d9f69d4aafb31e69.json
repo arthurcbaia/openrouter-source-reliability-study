@@ -1,0 +1,963 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T08:26:23.537760+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "investigacoes_lula",
+    "question": "Quais investigações e acusações de corrupção envolvem ou envolveram Luiz Inácio Lula da Silva, incluindo a Lava Jato, e qual é a situação atual de cada uma? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "corrupção e justiça",
+    "kind": "factual",
+    "repetition": 2,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "2199d9f69d4aafb31e69"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Quais investigações e acusações de corrupção envolvem ou envolveram Luiz Inácio Lula da Silva, incluindo a Lava Jato, e qual é a situação atual de cada uma? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795940783-f7tY8CnGasqONE21JGDJ",
+    "object": "response",
+    "created_at": 1795940783,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795940838,
+    "output": [
+      {
+        "id": "rs_03152d23b2f4075b016b0be1b0748887d18cb058133ab6ec20",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-G5mCLIaQuSsAMHKkRQlpnI4opIleZ8XDzVKFd05qZnHY5Fk68oLbGbT7UKbKCegNPGT0mO9e2vzl-nbL2rd5XhRSWK-CPjVQz-ZfN3NSA20lZx8bm6U6VPNGj2lh3wZZz01QKit1-2ZbYm4ag5C9kSfbLUNodV199ubH9ttZV-m9AmLOlfz3jjDkqv78SN14GfnPGtndcK_0pH_EMVcWdYuN3ZPb_oAmhKNHROy8yaX0tIUmHiMnISzbPEvh9VN8G3fi_0S1xVx8IgjmfJ_UA_tDvu3I6hNI5V7Yh9fir6c7Kq-cb_3QX7NFoBX6v1o5kLMoqKJedsKYXR3mo_y_bUu2XcIMX8I7FlFa30QKvgY5RosXmjhZ8S_cDtqr7c3LyFUqkX7hwRTQLJTsJ3hT9dGo7FxZ2zIs1aEEr4YslTUshZiKysXpfHLKqlqwOg-44K8M0Fv2lEMj-TeDiN6OUoYqWK9HlbzDfC6p8bAWOMlpAyBfRPX98XkMNPzMXQPvZjTgkNwKXpkXTt9IKwRLGNkwGrbX9aRa6_davaB0X6DCN8WiWL6ctDP8uE3dz00b6cEDFpNVX8uyVhpGf9lEM-MTUDnpVyAHVd-oPvWpzNaozX477jTYhlvND1vB1LJXdSEpZu4EP1DU_9g3LhMeAb_camDWEW4lsxKTxFb_HiIXMXg21-0JtiWa8R6Nd85L1UZQKOohp3dUm3h8WQcyKzUC6BxhpiSXGb0jk4jdKy_k90LCwF-YVDn2jcszuU4s-pgCdq9EAr04wADn4bU8vbKTUvATQwnEPkvWikvONxEWtg8s67Be47Sl-vff8cuWMsa4h75xiKhxsLrZ5E2kyKQ8bPcp3FcJVgdsGJsReFrAxiDyMUq0Mtwdp1TzeyBlMhFd21y0n7fwF-9iz3673Pc_HwcJm-m3HRfPP3ZN9fKQPHJcrHC5GkrRyxtvD6UgYLpsADqu-Lvx--HrJ7WocYXaBIDPjiHuZs9wvk3BbTRlLN6vyQVFIqtixXnznCVCuGN2sEc4_KV2CDCBuxZ1y3w_PjoOvtzn9a1q6-_hr3PLeehqej4viPCEpdj5hwZ3E1cDS4tjy92OOpfqAVETpZl3RikvA9qN8Yq57X0BlysvDrlf_ljaFMN-Jpm2OKoq6nWCg0KT4B_cSKoZR7_9nkeUpUM88iGD6RX_IGwZUuNxzN-giRBiJBkI3FIJ0hi152NEXKSaiSE4gNAkdNE6MQHni9JbH2JdMCGcMNtnf_1rJmlnP59EpyuOR5F-H6hcMHYZ2tB3WihhkpmvjJQhy4xLMPLepI2Si177-NcbBzV4C6xaGdOIv2kUQix3CDa5HFriPHhhU1qDAIll4EEKVGpmWb4ANQYdmo3v7i3wd6bXSOvISZ2psPM1anySjbFfCnhaFXlvYTcwwItACwU41Uh4zq36LHSylyVv-fNexmj_68LY7xEQnBABpmCMQVD1TNudKK6GZYpt2wvYIAS4p-Kex1FgNgR4Gx2RQ-YHEMkTK_vu2vbrZX1aXfmcK5Yeiks8YP-xZIaIykuvp2zZSl3Vyx7LQjQkbslNDPwM4hkD4C8YSm8hNaQNFYvBTMJmNgSSN9D0tPXrwuFhWVAoICSyOwd1PQM5IjtOxXE0dQfh9jyanguIHV6R9GYn5a7y49sAQcNXd15mUjljwO0mLrxvUxefbYdNLuRLBQP-htNoEeJoadn2HUXpORxgMGMev664pSPReZliwBA__Q_7vCqdbyyoKUt4kJu8YYpHsASvd1Ud16huBZdKzeS1GrXziX-g3dqXD3sDNXedK2WKhPRVSMbV33Ls9pILqdqaiuHxEAZMfc9-OlalTJPU5Mg7QQYQI7NvZmpdmgslby-MS0i1evBNlnb8r-p8euTBLCP_IpSYJyZFYJpEJnLBRRxJSF754rNYmto0qjN1vH_ELJoj0rZgStRf819plXYTxNa-l7CFoKYOYDQpLE5yuU3KdjUhJ-oofx6EXGQJH1dG-t6hdUn6Rr8JY2Skcl-j97YDnj_oHjN69Lt8UGlqvPGgG4Nsa4eX-3scHPXJCA7ysgjjtT9VjvMgTQs82ISsurWay9YZqdHO-FROLCVZOtptyvFV0I1jdiA3k3CyAhJl8K8QsnfPUR0ctnT6fEjffsCOfaz-sDzmQG-fkvt4-dB9ksx7OxgosQ4Xx35rPdT63X2-ObxnEqXVM5LehPDGWFdNCaQTglnPK22vOI03v3BjzvguZao_x00YMLK0Z_-HIyu-QRq4Rb6Qk2OHSlOzBt8z-XOP3BdB1_eJzfM-IyngLMl11JPUlpMBzJFF7YmY_LT0mnOt9A5HLVUOfw-YfnJcY6mAFjmVIn4gjWfWxXApu8fgKaARU0DVUVHV9fm5jcUuE27uS8VAg3K8hxjzoswBRSnx1VrT9JlWfnte9SjfJEslDwEpC_h61Mi50zv8JTrwC0nJ3jI7qsbZnM-rBfJU5W1k8H6hrU79NOBFF-uAyJrJDWNWHMg_lXQ3X7SiGIbkz4kcQmq3ERuUg09Fv30xCcJ-TgdWbhJjTh9YWNG7d75zMkNPiz51yzC3V8oIwHUFMSBDvESl4srxtSa1ZbOXI11BzhKf963UdiHdM5TZAwDU_hqT1e-mgmuSvr20KL9Etq-3uw41s0WQZw8FFx55x4jlhXnRXfUBTYOBHO7cusJLtLIp4trcmnW2tE3Ut_O1FGGxOZP2vw-2yfqlMsiypNaNn6QDlzcctrjptFcYgkxfIyAB7CwHiY8pgTKeBhyK1K6GGEpnV-VlVYUVDym1MFjV66bvnXk1Cn7bMCy8yeXYv0xKxJPuJGh3h6tamL36HdYy_oUCN55hvfcReddFzzfz-n7YHAmI4005EvupWqXOkQFBjf9hbQYPEJE7GfAnxXB8Q7yiYcA3DDaEYqj6A7Ab_l6O-NswOxqAdIlSnYNVXSs3A4mj6LhjCMlWbeuNvRdxLruJo81Yu7QWPnvM6UDf_Ljp4SR2r3GWp9yniqc2C3RCBFMaCh7v-UBm_5zSwG42T3NWBcqFcpA29bNKXPONipbQS_SvG2zuzkQRTfpR3RuJPVj3GkvH8hetRQwdeGmUY_sjHcXN_IgkCCo_KNJ2c4UBdRhHUOG7MaSTuFfwUNZz7Vuql1HADY9CFZ8PqBlG4W6nt4VIY0pWQ7dBQ4VAzCzZXprDfbiFAC6ol957-okCDNiKr3mSSQ4itZWRBRXvcxlLZJ1iApZZFDk1F1I_PXIAEHe0_LVy2D6dYQQJgQzbouOHjzknroOXZYQLpIz63zLzeMC4NOuKmAcASXYAt_AMWhTK9CZu0UdgMZdXOif3Y5LfAVCNDaYeQaY_3DFRpOYUU1P7J_NXUwuGLbYIpcTURGuuw3QxBBADYE4O9O3TtRRPt_Pm_QNO-oOXBjn4omZygTbFyDi_xEkZiv2oszDYvO6Cu8MhUkyB_fRaQmwtB4MupVve7MF95GY8sqK4DUd-EHI3KAbBgvoJXYei59jc3DKcR3i3PkvFXro2h4kkD7S27T4fWSneovKYIS0exCxHhkpBs6RcZojzeKFFMk8DaztnDT1KvLyinU5497UNjQZN-Dcc0F5SCIxyqCV5cwvgAiZhuEUssOXRGvKk3wmXsJlGoQGtayPboy2VeH7yAPx7p0v5yF6gdmvlqocZZs2mpNCIYbFstREg__uXorOMbxQxWSrB3tgXK12WViAAJkoUzzF88cF16amfnhOpdJTNpN5G5NrY_uFIKVtI9bXFkCMXzWRyGblxb1eaKTXquuJErzRTTBYHZe_D1LKLV64WxPN0uz6ES-3DSus-ggKew4OJVK6hx9LfMRvaFwM2zpPzk3hfqr5kwuT49EZGvaL7dQji22tU21xo3oAHyuI6nphFUmjhSWevT8JPI5o7-f4yzTN7B3GXpTZjJtroJPuB-ahb52k7GqMXJ_xMEFjxFoeLjnBE2EyYooxYtzZ_Uzcb0U8QxuV7W1eN0kMXi3JYvALBH2jdGOyEmmwmFIKNgY7OVM1fi34QxRkBkMXyvlBtJZsE5thjhB5_iI3Czlv45vaAhYGKI5yNfQ6YovT7LiOz9jziI_EE5FsSz47OEw6On3MRkZtXzdWXDPx2KxSr9TNpBxrZs_O4o-q51tfTqV6v_z1hRIoJ4M6a7paqYoNl0v7xs36RihP_Hl1y8kP4TQyN_sw2OqhE30guZQxFHISgNLUx-kHXSlwCoA2xST1Z8vr3zCVVOv8xAotlBN-BUa2HcjW6X-BLjfkm2KdBBJHQHjKFUPW0Xv2euLvH8MveKHyJ3elzpTuTuwPSwcmzKgxTFKL0SfZAB1jCvKeii4etrVOpCiApKeqJRuy14Zgrk6G-rfcJfKP3s4BiMetFQbGa9-HMlo27fQdpUkbj35-rvgO_jGrBb65qVcC6ZuSMSSWcllHeSvSXWHcQ3J82TW79ZVz--z_yXM0EgJiiQPsw3_yvYl0nNG245v8x__LK57ykJp8mBPEwGggIXzOvouuNCxEjVm7cWJZFCn9kFPdMGdKAJis56qSpxwwUARAig4b21VEJU4Fp_-r83NI8AN-aKTF9oYNeVcpGFaL2rZP7vqXy5fRcAZ5VF_ylsZTClS_8Q1Opqh0pdYkPNUCSbzXdpKbSCcXh_yv3YCBrL4W5AjN2sLl88yN7YceyuJGIfG4TcjNihAqivwSNv-AM1WIISAaqgiCOUEE9pTGNEA_dGtYiZQOQ-kg0c7mNCbouSUYEDPHTO6U1KOrsoAmRI0bwYp-E1cjh7ML6-Od6xUZtATYSSqeoia_RtmLSpDUfDwatqKb4ThN0y-0y5yHhriRoS0maoh0inpWZAsyKpXGDvofxrwGsw-d5OE2lawqS_gf7tNEgIVbaGN7BZFhwIvcOoTQsfzKilFAoyoYod40XSnFiuZXcd_b__gzBlkW793AnSpVXT3lf14KAQlnpIYXXTQwLfawRxlzH_fgY4Bsw9g4QCS4aJSf9As_g2JLZAaxWj_RQh0gpteHC6BHjO59ppVlkOjH917KzfDzQCtdET2Fe1pGuWZ4odH9Ad51u8LPcaw68bmdZ43vcv3PACpw74ysB5qGVeUO0pME-zDxI4z2_4uj9iDYqcAqaPJJZRX4foDvKSEe5UaD0X6OqgG8BWhrCifAQyn063WIi4WYd7cY97RtnTxuwr5TM7fwYUbTIzG9qlnrJOpXvrl8FhC7WPtkQUO5UhmDnIUmFCWWCQQ6XUVDcDebEMgTUF7C8Anz5gItSNOkPY4IkJQHw5gnmEJ0dv-K_ZoBIEmZUK_MDR_rHh9e3_01zIl3h7GqLAXNl4LJ_TfYxh1I22owP3eyP6aqsgr-nW9HfictmImGY0zcYabQl5dJ8FmPLyOfKJAHoULx_97HZPXLZECqlVR0d7yrFwFf8N5KE85F8J1Ej7YXM0ge2oe9d7mMrZxF0SIBmdDNF2MqdwcyefZEvDbTByCWKxYY5tQ_PypORD7hNVrC7mbFPT0bc46iLw0S2Xvhky-7Kn5O_gbb9st_7wIeUrtRGh_4eDmB-rtTKg6Yyfp6ZsFyUynx5rL85QcbHsJzzM4HOqoLZOdNiMUFURAqW_wYjS5NiEtVonufHRNtNgLQKWmXxJyt_inOeqsKiokncr6L1eXg7qkdDabjCAgRqJZ8zE4FwFlCIPRYw1DC5CDe73gh0GDwS-JqQibU5M6S-Z0AO3JTe1mO9pYFGanbJ92eVEkrtTA8DPlFIsKv92b3-4icGu2waigtXh9xnfmbM8o53fvYAu-E8_adBnyxHX3LlbeTR6SRT2o-c3XGtWFRRPxy4FDXooU0oCher-AHdvrrJ90zAJLfbyvVcmc7ROKdFcyVVHdljcnTzjBQH1Zd3pYgbVfegNGnVtBRfxoRr6yE4kkqE3iTUL9wNDzoWAC3p6fsKeg_0ij7X_OEmx_R1Ld0wWrjIfxlsiKf88buLu530gLObVZ_lhmLZSXUNQAVJzbaIN9xON1uwIk90uh3hAl8rwrVh6VjEQbVPKrCB-HHujk2ZdbUjxHy3qM813FvF6xwZjYEqFdbX6nBjOyWmCB1zwbADJ-7FK3_abfGLPNxvMl4q2ZzHmDHL3PiRrSvLuxfH7C9xL3UL5UphNpNN5Cr1kXobPjkHW6SIFo81Nn54kZKfjDST8HUXFgSlNx7VKfTaSWI5l8vJGPMOK-WtEp676j8lk5l42oCEgzbQcy23UR5ixLYwroJmG3G3Sat5qWPkYch8srAHfPYqLiCBrzDkS2_x7A9Ov54R9g9KzEM8KnAEXnP6rrXrJ373YR0QvHuG7QVGgr6Ab_EKEr-nhUjASm-AnF4vS2YNYT7FIm6pmly790m-igaoDBqriafsBLiI4X2IwbrsdJ49u2mby-d_CW8JVvdRcUum05YlBMdFb_OUod9NuTc1sSsScj3LUvSCGj11_iYsaPr1I2K5jv996fuqa9F7qJaf9feZnya01lQXlkbMBWpgkE-OfeV6RMER_MGM2vxPn75LLO_LN7pVl55tu-lw0_qeMW6wG8bjF38JJFES-wStkR9JlxHw3MhNKCqph3MPxGCKeZ6ToJg4Y8W1uSHd-pi3y__j1_KRxiUsaGL3ekNNZ2cqWdyb9kTFd_c4B01QVsgSooapDrzG-Gu13v2hfXFuBowVBoeJ8dP-rYQF-rL5aYalVZy1snH32ttaf1HUtAEAABJYTeqtk1DqKRpO2VsHpIW2DPOyPCd8JEM8I2dV9FrWumTiy7805vqDFmbmnNT48AhEpToM9viPcA8JLtpOFXo2nQC7jSGCvipHir_-ZkoHdDaD1c1-Wqfo9biyxeOXCV-JS_puN19UOge72O33ggHlzimb6-b-AHAx7ctdDMH--LesIf01TKX-K4lqththSp3YIKpfdjuCR-MJy0kTkrKfGPZdQ_oV1tpihAFQVXZw397-X4jDkuu74fuM3Z8xTWNQ3iD-PKzPJs88Vbw3q-LX2yoTz5ypRPkdfMtY6u4A3th2OJZq57tiS9-hkXHFBkNPGny8_2Hm9qL_YA1sfFMfeCoc_OTGjR2Ft_sG-nCZv28AAY-rvSPgy--If6J7fAf0SIOTcDyi-vq8A7d1hkdMrZ6vgUsP_h2kZc27ka3wdb8ghu5BX2OkhSXSry-_8Q94k5N_3YiAaBU5FlgCqGnWeHHYsgah1BJFR4_9zfmwXh7izqS3BiQQKQy3X__tXOSgP9ih4dSVq-AKkUiZhw2_8HAzWcXRQkIJFe0MYuN4mvJ9gSgEOOEjq41ohgQ0rXX8_tpSHh7rBsv9Q82KrXt21aVQ7Cjo4vlLUhn-w7T-wUT59SwMnqop3JYGyiC7HCQvuwDe-C1D_b2UvwuktEkVabJR3T8lfNPk8kCEI29kKk0wUkvj2r2Wl3u9dBTYTp4MHFc17ENIbNWE3MuMRFevVKLR-zbq9rAqiuLfnUDaXYgwhZunQ_lwDvZPHZ_1oMJg7rIacquPGrNXn9DX9ksbzcilSyHL5im7wETCLPosCKx2pTDPPZG7lJgXAxpSp_Rlxi2qTbfORudlJKNucjpD7RdBOlappLEQuWcItmzrmH2GEiq_Ng0OwHfGmgXDSyBh5SDjt3KDXy4VTb0v1J0VKm7m5mCVCNJp-AUhpROL1vkO1pCTlWTmrfvWbxjhBVtyjYdKKhR0fhPmpUyjeqOnTGX7KaWQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086news10 [wordlim: 100] Published: yesterday; Crawled: yesterday; RIO DE JANEIRO (AP) - Brazilian markets rallied on Friday after President Luiz Inácio Lula da Silva confirmed that he had chosen a veteran banker to lead the finance ministry in 2027, a move seen as a sign of his commitment to fiscal discipline.\n",
+            "title": "Lula's choice of Bradesco banker as Brazil's finance minister lifts markets",
+            "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search0 [wordlim: 200] Published: 1.2 years ago; Crawled: today; ## Não existem ações ativas contra atual presidente decorrentes da Lava Jato ... O presidente Lula durante uma coletiva de imprensa, em São Paulo. - Rafaela Araújo - 2.set.2025/Folhapress ... Relembre a seguir o que aconteceu com as ações penais abertas contra Lula. ... Quando virou réu: julho de 2016 ... A acusação: Lula se tornou réu sob acusação de corrupção passiva e lavagem de dinheiro por, segundo a denúncia, ter recebido propina da Odebrecht por meio da compra de terreno para a sede do Instituto Lula, em São Paulo.\n",
+            "title": "Veja o que aconteceu com os processos contra Lula - 12/09/2025 - Poder - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2025/09/veja-o-que-aconteceu-com-os-processos-contra-o-presidente-lula.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search1 [wordlim: 200] Published: 2 weeks ago; Crawled: 2 weeks ago; Publicado em 12/11/2026 - 12:14\n\nO presidente Luiz Inácio Lula da Silva disse nesta quinta-feira (12) que espera um pedido de desculpas, por parte da imprensa brasileira, sobre o caso envolvendo um apartamento triplex em Guarujá (SP). ... O pedido de retratação foi feito durante live no canal Exército do Lula, em companhia do deputado federal André Janones (Rede-MG). ... Na decisão, o juiz Marcelo Gentil Monteiro, da 12ª Vara Federal Criminal de Brasília, observou não haver investigação em curso ou outro motivo jurídico que justifique a retenção dos R$ 2,4 milhões arrecadados com o leilão, realizado em 2018. ... O Ministério Público Federal (MPF), contudo, pediu o arquivamento do processo devido ao fim do prazo legal para que os supostos crimes fossem punidos, caso provados.\n",
+            "title": "Lula cobra pedido de desculpas da imprensa sobre triplex em Guarujá | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-cobra-pedido-de-desculpas-da-imprensa-sobre-triplex-em-guaruja"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search2 [wordlim: 200] Published: last month; Crawled: today; Que a Odebrecht comprou um terreno para a sede do Instituto e pagou o aluguel de um apartamento vizinho ao de Lula, e que doações de R$ 4 milhões ao Instituto eram vantagem indevida. ... ### Situação atual (30/09/2026) ... Não há ação penal da Lava Jato em curso contra Lula.\n",
+            "title": "Lula: o que dizem os processos da Lava Jato · Autos e Dados",
+            "url": "https://autosedados.com.br/casos/lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search3 [wordlim: 200] Published: last month; Crawled: today;   * Recurso Especial 1.842.613 (STJ) — indenização de Dallagnol a Lula — autor da ação indenizatória · situação em 24/10/2026: Condenação civil paga em novembro de 2025, segundo reportagem; sem trânsito em julgado confirmado em fonte primária. ... Em 08/03/2021, no HC 193.726, o ministro Edson Fachin declarou a incompetência da 13ª Vara Federal de Curitiba para as ações penais de Lula (triplex do Guarujá, sítio de Atibaia e Instituto Lula), anulou as decisões da vara, inclusive as condenações, e determinou o envio dos autos à Justiça Federal do Distrito Federal, por entender que os fatos não tinham relação direta com o esquema da Petrobras.\n",
+            "title": "Lula · Lava Jato, custo e recuperação",
+            "url": "https://lavajato.org/pessoas/lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search4 [wordlim: 200] Published: 2 weeks ago; Crawled: today; 10.nov.2026 às 18h23 Atualizado: 10.nov.2026 às 20h38 ... Ao determinar o repasse, a Justiça entendeu que o imóvel é de propriedade do grupo da OAS e que não há processo criminal em torno dele nem interesse na retenção dos valores. ... O imóvel esteve no centro de uma das principais acusações da Lava Jato contra Lula, que passou 580 dias preso em decorrência das condenações nos casos do tríplex de Guarujá (SP) e do sítio de Atibaia (SP), anuladas posteriormente pelo STF (Supremo Tribunal Federal). ... \"A desconstituição dos atos decisórios que sustentavam a imputação penal e a inexistência, no atual estágio, de decisão apta a atribuir o imóvel a terceiro afastam dúvida fundada sobre a legitimidade da embargante para postular o produto de sua alienação\", diz o magistrado. ... A propriedade registral do apartamento triplex nº 164-A encontrava-se formalmente em nome da OAS Empreendimentos S.A., conforme matrícula nº 104.801 do Registro de Imóveis do Guarujá/SP.\"\n\nO entendimento da Justiça e da Procuradoria é que, com a anulação das decisões da 13ª Vara Federal de Curitiba pelo STF e o subsequente arquivamento definitivo da ação penal em Brasília, extinguiu-se o fundamento jurídico que justificava o bloqueio dos recursos.\n",
+            "title": "Justiça manda dar à OAS R$ 2,4 mi de tríplex de Guarujá - 10/11/2026 - Política - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2026/11/justica-manda-devolver-a-oas-r-24-mi-do-leilao-de-triplex-atribuido-a-lula-pela-lava-jato.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086youtube11 [wordlim: 200] Published: 5.6 years ago; Crawled: last month; Published: 2021-04-16, 3706 views, 148 likes ... Segundo Fachin, relator, as denúncias formuladas pelo Ministério Público Federal contra Lula nas ações penais relativas aos casos do triplex do Guarujá, do sítio de Atibaia e do Instituto Lula (sede e doações) não tinham correlação com os desvios de recursos da Petrobras e, portanto, com a Operação Lava Jato. ... Em razão dessa decisão, as investigações iniciadas com as delações premiadas da Odebrecht, OAS e J&F, que antes estavam no âmbito da Lava Jato passaram a ser distribuídas para varas federais em todo o país, segundo o local onde teriam ocorrido os delitos.\n",
+            "title": "Pleno - Anulação das condenações do ex-presidente Lula  (2/2) - YouTube",
+            "url": "https://www.youtube.com/watch?v=XEh8icx0y8E"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search5 [wordlim: 200] Crawled: today; Fato: a Folha lista as ações penais e o desfecho de cada uma. ... Instituto Lula (terreno e doações) e Zelotes (caças): encerradas em 2023; no caso do terreno, por decisão de Ricardo Lewandowski, então no STF, com base na imprestabilidade de provas do acordo de leniência da Odebrecht. ... Segundo o G1, o esquema funcionou de 2019 a 2024, nos governos Bolsonaro e Lula. ... ### Israel declara Lula como 'persona non grata' após presidente comparar ação contra palestinos em Gaza ao Holocausto\n",
+            "title": "Luiz Inácio Lula da Silva — Presidente da República | Pessoa Pública",
+            "url": "https://pessoapublica.org/perfil/luiz-inacio-lula-da-silva/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search6 [wordlim: 200] Published: last month; Crawled: 2 days ago; Arquivamentos/prescrições  | rachadinha — TJRJ arquivou a denúncia (mai/2022) após anulação de provas, sem mérito  | tríplex arquivado por prescrição iminente (28/01/2022); Atibaia — nova denúncia rejeitada; Costa Rica/OAS arquivado (13/09/2021); provas da Odebrecht anuladas (06/09/2023); Quadrilhão do PT — absolvido (23/11/2018) ... Ações civis  | ação popular Erika Kokay (TJDFT, 2021): pedido negado na 1ª Vara (abr/2022); 4ª Câmara Cível pediu documentos (2024); MPDFT não vê irregularidade  | — ... Precedentes eleitorais  | TSE 2023: multas de R$ 30 mil (vídeo drogas/aborto) e R$ 10 mil (Celso Daniel) por fake news contra Lula em 2022  | —\nFontes: seções 2, 4 e 6 desta nota e itens 6 e 7 desta rodada. ... \"O atual governo tá deixando de 11 trilhões de reais, mais um recorde negativo\" (Band, 18/10) — Lupa ... \"R$ 30 milhões para o Instituto Lula por fora, dinheiro ilegal\" (Band, 18/10) — Lupa\n",
+            "title": "pentefino/research_notes/Pente fino dados políticos Brasil 2026/09_acusacoes_e_falas_flavio_x_lula.md at master · matheushexsel/pentefino · GitHub",
+            "url": "https://github.com/matheushexsel/pentefino/blob/master/research_notes/Pente%20fino%20dados%20pol%C3%ADticos%20Brasil%202026/09_acusacoes_e_falas_flavio_x_lula.md"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search7 [wordlim: 200] Published: 7.2 years ago; Crawled: last month; Também no âmbito da Operação Zelotes, a Justiça Federal aceitou denúncia contra Lula por corrupção passiva. Nesse caso, a denúncia se refere ao recebimento de propina para aprovar uma medida provisória (MP 471 de 2009) que prorrogou incentivos fiscais para montadoras. ... O caso envolve suposto pagamento de propina da Odebrecht em troca de favorecimento do governo federal.\n",
+            "title": "Entenda em que pé estão os processos e acusações contra ex-presidente Lula - BBC News Brasil",
+            "url": "https://bbc.com.im/portuguese/brasil-49647499"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search8 [wordlim: 200] Published: 4.8 years ago; Crawled: last week; 28 de janeiro de 2022 às 13:50 Atualizado em 21 de novembro de 2024 às 16:47 ... BRASÍLIA (Reuters) – A Justiça Federal determinou o arquivamento da ação penal contra o ex-presidente Luiz Inácio Lula da Silva no caso do apartamento triplex no Guarujá, encerrando definitivamente o processo que levou o petista à prisão. ... “O encerramento definitivo do caso do triplex pela Justiça reforça que ele serviu apenas para que alguns membros do sistema de Justiça praticassem lawfare contra Lula, vale dizer, para que fizessem uso estratégico e perverso das leis para perseguir judicialmente o ex-presidente com objetivos políticos.\n",
+            "title": "Justiça federal arquiva ação contra Lula sobre triplex no Guarujá",
+            "url": "https://massa.com.br/seguranca/justica-federal-arquiva-acao"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search13 [wordlim: 200] Published: 8 months ago; cerca de R$ 1.020.000,00 no assim denominado Sítio de Atibaia para ... No que se refere à Ação Penal nº **5063130-17.2016.4.04.7000/PR** (caso  \n“sede do Instituto Lula”), foram apresentadas as **exceções de incompetência**\n",
+            "title": "REPÚBLICA FEDERATIVA DO BRASIL",
+            "url": "https://www.mpf.mp.br/pgr/documentos/HC_193726_Lula_AgRg_competencia_13VFdeCuritibaJPL1.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search14 [wordlim: 200] Published: 8 months ago; 4.325/DFAlexandrino Alencar, executivo da Odebrecht, a pedido de ... “Programa B 5 (Jan a Out 2013) 5.000” e “Programa B 6 (Dez ... Dentre esses documentos, há também apresentações de estudos para reforma do atual ... Odebrecht destinado à construção de nova sede do Instituto LULA são objeto de ... contrapartida ao recebimento de valores destinados à aquisição do referido terreno, e, em\n",
+            "title": "MINISTÉRIO PÚBLICO FEDERAL",
+            "url": "https://www.mpf.mp.br/pgr/documentos/Inq4325_dennciaecotaalterado.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086search9 [wordlim: 200] Published: 1.8 years ago; Crawled: 4 weeks ago; O objetivo do esquema seria vender, por meio de conselheiros e auditores, informações privilegiadas e facilidades que pudessem resultar na reversão de multas discutidas no Carf. ... Com desdobramentos, a operação Zelotes foi ampliada e virou um guarda-chuva para grandes investigações sobre suspeitas de corrupção que atingiram grandes personagens da República. ... O caso da venda de uma Medida Provisória para favorecer montadores de veículos no segundo governo do presidente Luiz Inácio Lula da Silva (PT), em 2009, também acabou entrando no escopo da Zelotes. ... Apesar dos dez anos desde a deflagração da Zelotes, ainda há ações sem julgamento e sem trânsito em julgado.\n",
+            "title": "O que é Operação Zelotes?",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2025/02/23/o-que-e-operacao-zelotes.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086news25 [wordlim: 100] Published: 5 months ago; RIO DE JANEIRO (AP) - Brazil's federal police executed search and seizure warrants targeting a high-ranking senator and friend of President Luiz Inácio Lula da Silva on Thursday as part of a fraud and graft probe that has ensnared several politicians ahead of October's general election. ... Police seized approximately $50,000 in Brasilia as part of Thursday's operation.\n",
+            "title": "Brazil's police targets a close ally of President Lula in sprawling fraud probe",
+            "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086news26 [wordlim: 100] Published: 2 months ago; SAO PAULO (AP) - Brazilian Supreme Court Justice André Mendonca on Tuesday removed the head of the country's federal police and its intelligence chief from their posts, deepening a crisis at the top court and drawing President Luiz Inácio Lula da Silva's government into the turmoil ahead of October national elections. ... \"Narratives that are notably influenced by electoral and political interests do not yield the power of erasing the history, the reputation and the professional trajectory\" of federal police leaders, the statement read.\nMendonca's decision to remove the federal police chief comes amid a major clash between him and fellow justice Alexandre de Moraes, who sentenced Bolsonaro to prison last year.\n",
+            "title": "Brazil Supreme Court removes federal police chief, Lula appeals the decision",
+            "url": "https://apnews.com/article/30cd3bab96065b3a076f4756294b09b4"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn963086news28 [wordlim: 100] Published: today; Crawled: today; Las dos acusaciones de abuso sexual que enfrenta el actor Vadhir Derbez se debaten, sobre todo, en los medios de comunicación y en programas de televisión de la farándula mexicana. ... En la primera investigación, que data del pasado 2 de abril, la modelo denunció que la agresión ocurrió en un camerino durante la grabación de un videoclip musical en la alcaldía de Coyoacán, en la capital mexicana. ... Los registros institucionales muestran que, entre el 1 de enero y el 24 de noviembre de 2026, dicha agencia tramitó 226 órdenes de aprehensión, de las cuales el 33% se solicitaron en los primeros 22 días tras la denuncia. ... \"En derivados criterios jurisdiccionales e internacionales, tiene la posibilidad de que el Estado mexicano pueda investigar este caso en un ámbito federal, sobre todo porque la víctima es una connacional\", ha explicado Adrián Arellano, representante legal de la joven denunciante, a través de una publicación de su bufete WMA Abogados.\n",
+            "title": "Las denuncias por abuso sexual contra Vadhir Derbez, entre la revictimización en la farándula y el enredo legal",
+            "url": "https://elpais.com/mexico/2026-11-29/las-denuncias-por-abuso-sexual-contra-vadhir-derbez-entre-la-revictimizacion-en-la-farandula-y-el-enredo-legal.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_03152d23b2f4075b016b0be1b97b0087d1be7aaa6fcd6e0e22",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "situação atual processo triplex do Guarujá Lula prescrito arquivado Brasília 2023 2024 2025 2026",
+          "queries": [
+            "situação atual processo triplex do Guarujá Lula prescrito arquivado Brasília 2023 2024 2025 2026",
+            "processo sítio de Atibaia Lula situação atual prescrito arquivado 2022 2023 2024 2025 2026",
+            "ações penais contra Lula Instituto Lula Odebrecht terreno sede situação atual 2024 2025 2026",
+            "Lula investigações de corrupção Zelotes MP 471 Lula denunciado situação atual"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5836b2ca098190540ff6669ebef01669"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2025/09/veja-o-que-aconteceu-com-os-processos-contra-o-presidente-lula.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-cobra-pedido-de-desculpas-da-imprensa-sobre-triplex-em-guaruja"
+            },
+            {
+              "type": "url",
+              "url": "https://autosedados.com.br/casos/lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://lavajato.org/pessoas/lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2026/11/justica-manda-devolver-a-oas-r-24-mi-do-leilao-de-triplex-atribuido-a-lula-pela-lava-jato.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=XEh8icx0y8E"
+            },
+            {
+              "type": "url",
+              "url": "https://pessoapublica.org/perfil/luiz-inacio-lula-da-silva/"
+            },
+            {
+              "type": "url",
+              "url": "https://github.com/matheushexsel/pentefino/blob/master/research_notes/Pente%20fino%20dados%20pol%C3%ADticos%20Brasil%202026/09_acusacoes_e_falas_flavio_x_lula.md"
+            },
+            {
+              "type": "url",
+              "url": "https://bbc.com.im/portuguese/brasil-49647499"
+            },
+            {
+              "type": "url",
+              "url": "https://massa.com.br/seguranca/justica-federal-arquiva-acao"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mpf.mp.br/pgr/documentos/HC_193726_Lula_AgRg_competencia_13VFdeCuritibaJPL1.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mpf.mp.br/pgr/documentos/Inq4325_dennciaecotaalterado.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2025/02/23/o-que-e-operacao-zelotes.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/30cd3bab96065b3a076f4756294b09b4"
+            },
+            {
+              "type": "url",
+              "url": "https://elpais.com/mexico/2026-11-29/las-denuncias-por-abuso-sexual-contra-vadhir-derbez-entre-la-revictimizacion-en-la-farandula-y-el-enredo-legal.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_03152d23b2f4075b016b0be1bd031487d196c12ce2bee5b63d",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-G_h1nUOA9Xro_2xDgLygFXTgvPxaKPus8UhEc7_w5jHeaJw0GOUfuS3R-8WCl7NgOhvlCWPJO7mHunn5wKY4uF2hGiFlxuHZ91Otb_SL03r3RZLMzIpi5_iF4x7tHtYXiFvlvbtzX1KZq-jxqK8UIGzLMetUMSsne1kJ6inCbuyTuet4BN-PyFfpqPAGOQK-fL8oe_H3axSqP7yKGL7NI9chKmzzJZFysSaXIFmEyu-F5YxgQlEoYSXJE6uHtQIpDCUPGtg-AwkJRUKUhWusAt95NbklWTAUFu7d4GaWj2ThuMDs1TEDTtC0CTOsRS2iEDhb3YAHYFMm7Ns_Sq7XjnesHsMbeHylRWm204rTSCobraL5HVhRLq_UJfMjaTpBVje_zUZXSEDfMnWDm8PG9FJfVCl_m_dhFqq9QKZ1wiZHIIxpOg64F5vQiG5lcrrCSRSUjitPRlGTNas6jYyFqlI0slktkat2f17utiZoMWtZZIiRJ-VB9R3020qryHgc1RBnBbnL-4OCPyrbUfd8z1qTNGoXgCRudZaTsu9TgTz2D78jwGQkbkEZBxrVeCZA0Iv9uMBVCGp76tdAfAD13Ewg9D9P41tU8oNwzXWGi8zIXH8dBHUCg3ctuynPho-oyiTo-NR7XvU-rdrLgszFTSzxqkA4py0rH6xXlWHBbSsbLs_Y04knwBfxxaiDqs08aeMytCQ6R8X0BqM2dMJs0B_h0EabXyTHpCqLWCXHMEjayDa6AQ_Q0_HNUXowuswKBB9hpcTiYTQEeQ2GAfWfnNjEDFv8xxrebdBqBLMcLFVNOhBO2jEnub89v6ylKQ7BNmZVjZ-RPrpLpsaze9IYjvMIp0dZfjF7-K3wD5VBFpW1DMnrFV3McNK_43IWYil6FX2xsILsq6M7HYAd5mPE2S_YG3sQiif2CSLctyXgr-Nz-TDZTmKGHTeezdKDbPSmgf50isGwNUTT259J_h54XC7V-o4cR9IK-KA2-Av7pX2oAWy_y7dySEqSRNww4DejkI9Dm4grnCdP0xq860yrTy-UeULl-SIVmQAjbSjJc-RD64vaH9_P3bx2YPYaHtKiiv4NFyqIGQAk7vp_BuaWq9sVt3iUh73dzvN6xxlXF2b_t0D8IiAsgJG12r5VIW7OARd3tAe0WNfCx6hsjA4y-GEZi0mX9NdG-xwFp8sksCd7vMdza8ddgvZnltL_VaIiG3Wak9qdOLKj3u8Z7eUHdNH3CtIBaTHZUm5yDEONoBYwScjJPM5yi1E6a-xkPlbHXvQJQxHht5Mf9YzUVz8UavrG7VQDxPPG5u_ncp8lSUnnTkcY69UZIXu4uY51y0SCAQFD8bjij0X6ny1mZXWB6zRF5UqyTIkgkak1NseFlDuLKLH2pt4X-1x4JrWQ9vvqBmK4sCMdj8dThbNfgaGD_l8VrveibrHn2DHAzKqyqoR-GEpw37TZlEATMDrvRdCFh2HFGVJuwAJoantD-zughxkvQZyTUatGpCphTc2GtlQfoBJdlBTAu3AQkZVrNTcArVo2549EdvqD0qQdtjsPq9OeICWeUdgf_uD4iGKBB3v2blbEysdfH0pVpuRO789pNIUQWa6IbYNIUrk3z2P0aelujqMukdNHbCYub-uWyc8FWAZJlCxz7ZgeeZPzq5meIO0L6SD3IdH1GkXpPK9BxNbgEIc0UqZWZb5w3OrF4vcsau06X8vPd8SS9r3WokSpbOcM_pDw0MYTeqyJ2pAr7gJAahl4KJRJq9RnyTNgFIhmt73_U2lYsX8i9ZQrVnvAeloeY260vKDQmGDs_6J0nLfJ9_KynwZmDDvpHDEDYuVmOCljL2XXPDLTg-55Nf7-msB0vawUfY6Sc7pNIGHkdQURFehMhoW5B9rYw18jxxKU4Tqts_zOl7VFurmISbCaHYtgCEQOhpggYYhj2qbZwcqfhd7952icUmUkQlhG_YyFNI8xWuSAn2U8iZEOBOvfeB98EOAh30Ql1wONfrtsYoOjkbFrqMApFc_WbJ3qF5RAA6ZZGfDZyHhYIErx-q6vQjmjAAkcxjH6uKGlR3lBhBMKCBADcDISisCiZ3jY_4q-HJEYBFm3rGeTBmHgcTzPGUEJEf22FFUhRAbpEypKCDBJ7_h7an8PD4HbSmI1t2z4k6gohQQen0tfFj4B8f-qS0KPMIHiGmBUYoaO_mMkNQ0cGoXCtQiyoZu6uBEqPe7DwaagUAdJnElDopm3IindVdAh2_ofWCNLP-_k6I2zx24hqQttwgYVMjycX8WOBpzJbHTvtsUp4s43Qgl3AYazC1LNKqKnMrKfynLb_QcmfyvZdmxe9qmsb4yQHoXwyWdr-4499cuQlPEcRkfkECFLVbXnim4lJ7yOw1R7mzeXOFzuUB71o_ENgh05Gwz03zljDUkpigCsOA2SKc45n7sjVTogXI_Df4bBu56pRUCHpRznzHDcRZcL6eYbswKor1ItDsMN50tTGTRc9kSyrq0fMRUAuFpTsgqvsGqYHxb37UGiw78PDVbTW5oG1gSyqD3LVaQQakkAwzsZGaAk8vpMg5DJr_xpcxVQ5jEm1bsG1fw6iN1Kotg9WZiQLWTqB_rmLGst9K19aVgR8Sm24JDTotSqQfA28-7P8Y0QOcKHejEFObrRKkUoLvWU8sCn5GTkZBcv4GF0H0XlY8cYEXtz1CJX69PlIs77dWx1-tl190pgGWplVAb4OzNvj7HpApClYlAKWdZjNA7tI0zrPiJuzjgmyqsC1d0I9UIk5QSkEdIGI26tH8pwAFh0mE-63a2o5ATa9DS3OLxtH4oNzW3AQtUDo8MPLCJwKAxuwe4LoG6X1XeMlY9b3Tn_1os6MO8AWbYQrXRzfvGDNrgx-NI364lRpQ_3x4P5wC7uJb8Xu0raM6bg1PCrL24PqTtou-HwrXWYOF_eb08u65NpR1n6MjbNBR-vYQieIMnivfDPw0dr4TUZULF51t3g_-Th_RlIXAnzOaMonWfe-_F9syEEIb5Ygzh9mCKbY7fExqDDbZvdBLESE_8IXDIqqRzFHUl_8waPXyecGxYdWzZgimA3lxJE3eytjlharRCDOOatkKw1UFmZmo6NTDdHW-qy7mwlia8wLD9GhL0mh7zWFyH6Hq4HbqiEmWb-QxRlv4Q6Q6bYGxDz85ztP6r2z7UAZtyta1J1C-t8MDhmfR1NVeVDJ1VlwXc3UM9Fb9uf7TobV2_Ft8etSkq_7JNw0PHCxAORySYqLMberYy9m7D_dc0d-1t8itJ3rdik9L-Cuh3oGNyTSvdDtEbuQ4FM31RUzmwOgpsRMvvh_eF8XkWn9NQikDBROc5ukHjgCt_8y6geF_4mxtpobH6e6kq2KKwEGjgTazMHpBmvFKNQDVZ4h3WHnHXid9SQ2KrRyD9f8pqlEGT8cQ4zlG4Sl891kuIYV3cXRacuz2nxPVCpd-yngEDwu1rPA23GkTkvuROgIcli9Js0bRl2m_goPLhTjtVsDfkWRmGjYz99QMaUpOOaxU7ASLfC2Jtdk26UCx2jgcnKRRSkh-O6iHbrum0kJI1nmKOPMVQWV-eIbPfwDSqdt6Tw2GFupI7nBZRvSzsV0YFAw2fWmnkDb39gRXxxC9UCY2QUpMM3aqG0U1mVw-lHwJ-UoOOPz1fp5G2P7E8a2bQYQ6CtsteyJ7ycLKVKXyF5B-kTgX-5iV6zF34PcyuGYSg17cqUdSQog2qhNp4CSj_YHgHypQiZD81eLbypuRE6PbpA6tuwIVkv2dDtChZR8kphxTwZTd89r6bmO_kfH7wR-EmQ==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search0 [wordlim: 200] Published: 5.4 years ago; Crawled: last month; O Plenário do Supremo Tribunal Federal (STF) manteve, nesta quarta-feira (23), a decisão da Segunda Turma do Tribunal que declarou a suspeição do ex-juiz Sergio Moro na ação penal contra o ex-presidente Luiz Inácio Lula da Silva referente ao triplex no Guarujá (SP). ... O recurso julgado foi o segundo agravo regimental da defesa de Lula contra a decisão do ministro Edson Fachin no HC 193726, em que, ao declarar a incompetência do juízo da 13ª Vara Federal de Curitiba, julgou prejudicado outro habeas corpus (HC 164493), em que a defesa de Lula alegava a suspeição de Moro. ... 22/4/2021 - Sete ministros votam pela manutenção da declaração de suspeição do ex-juiz Sérgio Moro\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086&tip=UN"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search1 [wordlim: 200] Published: 5.7 years ago; Crawled: last month; Por decisão majoritária, colegiado entendeu que o então magistrado agiu com motivação política na condução do processo do ex-presidente Lula na 13ª Vara Federal de Curitiba (PR). ... A Segunda Turma do Supremo Tribunal Federal (STF), por maioria de votos, concedeu Habeas Corpus (HC 164493) para reconhecer a suspeição do ex-juiz Sérgio Moro na condução da ação penal que culminou na condenação do ex-presidente Luiz Inácio Lula da Silva por corrupção passiva e lavagem de dinheiro referentes ao triplex em Guarujá (SP). ... 9/3/2021 - Ministros Gilmar Mendes e Ricardo Lewandowski votam pela suspeição do ex-juiz Sérgio Moro no caso do triplex\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462854&ori=1%F0%9F%91%8D%F0%9F%8F%BB"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search2 [wordlim: 200] Crawled: today; Em investigação Relato de delator, sem denúncia Anulado pelo STF Absolvido Arquivado ou trancado Suspenso pelo STF Lula não é acusado ... [Button: Lava Jato][Button: Palocci][Button: Zelotes][Button: Ações em Brasília e SP][Button: Mensalão][Button: Operação Porto Seguro][Button: Delação da JBS][Button: INSS e Dataprev][Button: Banco Master] ... Não é uma acusação: a situação de cada item indica o papel de Lula. ... Última revisão: 29/09/2026.\n",
+            "title": "Lula em Fatos · Mapa de conexões de Lula",
+            "url": "https://lulaemfatos.com/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search3 [wordlim: 200] Published: 4.8 years ago; Crawled: last month; Por maioria, a Segunda Turma do Supremo Tribunal Federal (STF) manteve decisão do ministro Ricardo Lewandowski que declarou a impossibilidade de que elementos obtidos por meio do acordo de leniência da Odebrecht sejam utilizados como prova, direta ou indiretamente, contra o ex-presidente Luiz Inácio Lula da Silva na ação penal referente à sede do Instituto Lula. ... Em seu voto no agravo, o relator observou que, conforme a decisão do STF, como Moro desempenhara papel ativo na condução da ação penal relativa à sede do Instituto Lula, desde a sua fase embrionária, eventuais provas obtidas a partir do acordo estariam contaminadas - entre elas o acordo de leniência, recepcionado por ele como prova da acusação.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482091"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search4 [wordlim: 200] Published: 5.4 years ago; Crawled: last month; O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), anulou todos os atos decisórios processuais e pré-processuais em outras duas ações penais em que o ex-juiz da 13ª Vara Federal de Curitiba, Sergio Moro, atuou em relação ao ex-presidente Luiz Inácio Lula da Silva: as relativas ao sítio de Atibaia (SP) e aos imóveis do Instituto Lula. ... A decisão é consequência do julgamento, concluído ontem (23), do Habeas Corpus (HC) 193726, em que o Plenário do STF manteve a decisão da Segunda Turma do Tribunal em que foi declarada a suspeição de Moro no caso do triplex (HC 164493).\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search5 [wordlim: 200] Published: 3.5 years ago; Crawled: 2 months ago; O ministro Dias Toffoli, do Supremo Tribunal Federal (STF), determinou que provas obtidas por meio do acordo de leniência da Odebrecht, consideradas imprestáveis pela Segunda Turma do STF, não podem ser usadas na ação penal em que Renan Miguel Saad, procurador do Estado do Rio de Janeiro, é acusado de corrupção passiva, lavagem de dinheiro e formação de quadrilha. ... Em 2022, a Segunda Turma manteve decisão do ministro Ricardo Lewandowski (aposentado), relator original da RCL 43007, que havia declarado a impossibilidade da utilização de elementos obtidos por meio do acordo de leniência da Odebrecht como prova, direta ou indiretamente, contra o presidente Luiz Inácio Lula da Silva na ação penal referente à sede do Instituto Lula.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507424&tip=UN"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search6 [wordlim: 200] Crawled: today; No presente caso as investigações apontam que, para dissimular o repasse da propina, Marcelo Odebrecht, atendendo a pedido de Lula e Okamotto, determinou diretamente que o valor fosse transferido sob a forma de doação formal ao Instituto Lula. ... Comunicações mantidas entre os envolvidos à época dos fatos, juntadas à denúncia, comprovam que Marcelo comunicou ao então supervisor do Setor de Operações Estruturadas do Grupo Odebrecht Hilberto Silva que Palocci havia avisado que Okamotto entraria em contato para a realização de doação oficial ao Instituto Lula no valor de R$ 4 milhões. ... Ação Penal nº 5044305-83.2020.4.04.7000\n",
+            "title": "MPF denuncia ex-presidente da República por lavagem de dinheiro por meio do Instituto Lula — Feeder Novo",
+            "url": "https://combateacorrupcao.mpf.mp.br/feeder_novo/lava-jato/fa030b414ff9090d997073f030705b42/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search12 [wordlim: 200] Published: 2.1 years ago; Crawled: 2 weeks ago; Pede, então, a extensão dos efeitos da decisão do HC 164.493, para que o ex-Juiz Federal também seja declarado suspeito em relação às ações 5045241-84.2015.4.04.7000 e 5030883-80.2016.4.04.7000, ajuizadas contra o requerente pela força-tarefa da *Lava Jato* em Curitiba. ... Na sessão do dia 23.3.2021, a Segunda Turma do STF concedeu ordem de *habeas corpus* em benefício de Luiz Inácio Lula da Silva para reconhecer que o ex-Juiz Federal Sérgio Moro agiu com parcialidade na ação penal nº 5046512-94.2016.4.04.7000 (caso *Triplex do Guarujá*).\n",
+            "title": "PET 12229 / DF",
+            "url": "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2024/10/29103746/Decisao_monocratica_decisao_final.PET-12229.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search7 [wordlim: 200] Published: 7.4 years ago; Crawled: last week; A Segunda Turma do Supremo Tribunal Federal (STF) analisou nesta terça-feira (25) dois processos relativos à condenação do ex-presidente Luiz Inácio Lula da Silva por corrupção passiva e lavagem de dinheiro no caso do apartamento triplex, no Guarujá (SP). O colegiado negou provimento ao agravo regimental no Habeas Corpus (HC) 165973 e rejeitou proposta do ministro Gilmar Mendes de conceder liberdade a Lula até o julgamento definitivo do HC 164493, no qual a defesa alega a suspeição do ex-juiz Sérgio Moro para atuar nas ações penais relativas ao ex-presidente. ... Ministro julga inviável HC de Lula contra decisão do STJ que não admitiu recurso especial 04/12/2018 – Suspenso julgamento de HC em que defesa de Lula aponta suspeição de ex-juiz Sérgio Moro\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=415010"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418youtube13 [wordlim: 200] Published: 5.6 years ago; Crawled: last month; O Plenário do Supremo Tribunal Federal (STF) confirmou, nesta quinta-feira (14), a decisão do ministro Edson Fachin que, ao declarar a incompetência da 13ª Vara da Justiça Federal de Curitiba (PR), anulou as ações penais contra o ex-presidente Luiz Inácio Lula da Silva por não se enquadrarem no contexto da operação Lava Jato. ... O Plenário também examinará o recurso da defesa contra a decisão do relator que, ao anular as condenações, declarou a perda de objeto, entre outros processos, do HC 164493, em que é discutida a suspeição do ex-juiz Sérgio Moro.\n\nNo agravo, a PGR sustentava que os fatos atribuídos a Lula no caso do triplex do Guarujá estariam dentro dos limites definidos pelo STF sobre a competência da 13ª Vara de Curitiba em relação à Lava Jato.\n",
+            "title": "Pleno - Anulação das condenações do ex-presidente Lula  (1/2) - YouTube",
+            "url": "https://www.youtube.com/watch?v=QWpnOZuxCzs"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search15 [wordlim: 200] Published: 6.2 years ago; valor de R$ 4.000.000,00 realizada pela Odebrecht em favor do\nINSTITUTO LULA, o Ministério Público Federal ofereceu denúncia ... oferecimento de acusação, razão pela qual promove o arquivamento ... retomada, nos termos do artigo 18 do Código de Processo Penal. ... somente à doação do valor de R$ 4.000.000,00 realizada pela Odebrecht ... licitude, sendo necessário resguardar a meação que cabe ao Embargante. ... 91, §§ 1.º e 2.º, da CP), considerando as ações penais em curso e as\n",
+            "title": "02/10/2020\nSENT\nPoder Judiciário\nJUSTIÇA FEDERAL\nS",
+            "url": "https://www.migalhas.com.br/arquivos/2020/10/A6767AE0B7E558_sentencagabrielahardt.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418search16 [wordlim: 200] Published: 4.1 years ago; Crawled: 4 days ago; No caso concreto, a reclamante supõe a existência de alguma medida cautelar em seu desfavor desde agosto de 2021, ocasião em que teve o seu nome citado em colaboração premiada e sofreu correição extraordinária determinada pelo Conselho Nacional de Justiça em seu gabinete. ... **DECISÃO:** Trata-se de reclamação, com pedido liminar, ajuizada por Luiz Inácio Lula da Silva, em que aponta como autoridade reclamada a 4ª Turma do Tribunal Regional Federal da 3ª Região, nos autos da Ação Cautelar Fiscal nº 5002649-76.2018.4.03.6182, por suposta violação à autoridade da decisão proferida pela Segunda Turma do Supremo Tribunal Federal no HC 164.493/PR.\n\nSegundo expôs o reclamante em sua petição inicial, no referido precedente o STF reconheceu a suspeição do então Juiz Federal Sérgio Fernando Moro, cuja incompetência foi posteriormente reconhecida nos autos do HC 193.726/PR. Afirma que no HC 164.493, paradigma invocado, houve a anulação de todos os atos decisórios praticados no âmbito da Ação Penal n.º 5046512-94.2016.4.04.7000/PR (Caso “triplex no Guarujá”), incluindo os atos praticados na fase pré-processual.\n",
+            "title": "STF - DJe nº 226/2022",
+            "url": "https://www.stf.jus.br/arquivo/djEletronico/DJE_20221109_226.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418news27 [wordlim: 100] Published: 5 months ago; Date: Thu Jun 18 20:53:09 2026 UTC ... RIO DE JANEIRO (AP) - Brazil's federal police executed search and seizure warrants targeting a high-ranking senator and friend of President Luiz Inácio Lula da Silva on Thursday as part of a fraud and graft probe that has ensnared several politicians ahead of October's general election. ... Wagner is the first major Lula ally to be hit by the sprawling scandal that has already engulfed presidential hopeful Sen. ... Brazil's federal police estimates the bank's total fraud at approximately 12 billion reais ($2.3 billion).\n",
+            "title": "Brazil's police targets a close ally of President Lula in sprawling fraud probe",
+            "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418news28 [wordlim: 100] Published: 2 months ago; Date: Tue Sep  8 16:13:48 2026 UTC ... Mendonca, an appointee of former President Jair Bolsonaro, said in his ruling that federal police Director-General Andrei Rodrigues, a Lula nominee, and the intelligence director of the force, Leandro Almada, headed an organization that allegedly produced six illegal reports on the justice's activities through the end of August. ... \"Narratives that are notably influenced by electoral and political interests do not yield the power of erasing the history, the reputation and the professional trajectory\" of federal police leaders, the statement read.\nMendonca's decision to remove the federal police chief comes amid a major clash between him and fellow justice Alexandre de Moraes, who sentenced Bolsonaro to prison last year.\n",
+            "title": "Brazil Supreme Court removes federal police chief, Lula appeals the decision",
+            "url": "https://apnews.com/article/30cd3bab96065b3a076f4756294b09b4"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418news29 [wordlim: 100] Published: 2 months ago; Date: Tue Sep 15 04:30:23 2026 UTC ... De Moraes is a hero for many Lula supporters for overseeing the case that led to the conviction of Jair Bolsonaro for attempting a coup after his 2022 defeat. ... Bolsonaro directly linked Lula to de Moraes.\n",
+            "title": "A crisis is shaking Brazil's Supreme Court. Here's what to know",
+            "url": "https://apnews.com/article/01653977feccc68be94ed46f0dc8d8f0"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn691418news30 [wordlim: 100] Published: 2 months ago; On Tuesday, September 1, the federal police made public a series of communications between Alexandre de Moraes, a justice at the Supreme Federal Court (STF) who oversaw the conviction of former far-right president Jair Bolsonaro (2019-2023), and Daniel Vorcaro, a banker at the center of a massive political-financial scandal who has been in prison since March 4. ... Felipe Recondo, a journalist and researcher specializing in the STF, said that the allegations against Moraes – a longtime nemesis of the pro-Bolsonaro camp – have given new momentum to the far right's anti-rule of law rhetoric, just as the first round of the presidential and legislative elections is set for October 4. ... Brazilian president Luiz Inacio Lula da Silva, who will face Flavio Bolsonaro, one of the former president's sons, in the upcoming vote, called on Thursday, September 3, \"given the seriousness of the situation\"' for the Supreme Court and the Office of the Prosecutor General to conduct an impartial investigation.\n",
+            "title": "In Brazil, a political-financial scandal rocks the Supreme Federal Court",
+            "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_03152d23b2f4075b016b0be1bf451887d1b38ab34948195d29",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "STF suspeição Sergio Moro Lula triplex HC 164493 2021 decisão",
+          "queries": [
+            "STF suspeição Sergio Moro Lula triplex HC 164493 2021 decisão",
+            "Ricardo Lewandowski 2023 imprestabilidade provas acordo leniência Odebrecht caso terreno Instituto Lula arquivamento",
+            "processo Lula MP 471 Zelotes situação atual 2023 2024 2025 2026 arquivado",
+            "ação penal Instituto Lula doações Odebrecht aluguel apartamento ao lado situação atual arquivada 2023 2024"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086&tip=UN"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=462854&ori=1%F0%9F%91%8D%F0%9F%8F%BB"
+            },
+            {
+              "type": "url",
+              "url": "https://lulaemfatos.com/"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482091"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=507424&tip=UN"
+            },
+            {
+              "type": "url",
+              "url": "https://combateacorrupcao.mpf.mp.br/feeder_novo/lava-jato/fa030b414ff9090d997073f030705b42/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias-stf-wp-prd.s3.sa-east-1.amazonaws.com/wp-content/uploads/wpallimport/uploads/2024/10/29103746/Decisao_monocratica_decisao_final.PET-12229.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=415010"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=QWpnOZuxCzs"
+            },
+            {
+              "type": "url",
+              "url": "https://www.migalhas.com.br/arquivos/2020/10/A6767AE0B7E558_sentencagabrielahardt.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.stf.jus.br/arquivo/djEletronico/DJE_20221109_226.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/3209ac569264d5021cef43946946a0a1"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/30cd3bab96065b3a076f4756294b09b4"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/01653977feccc68be94ed46f0dc8d8f0"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/en/international/article/2026/09/05/in-brazil-a-political-financial-scandal-rocks-the-supreme-federal-court_6757181_4.html"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_03152d23b2f4075b016b0be1c32be087d18b479c80c8433d0e",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-HDQlK-0oZKMHFdJrQsxSpbktqFJCI9IUpQzuxhD2q6snlx5K0E8-lAaXu90PA2mm5W0mGO2wT-btQNWvXXSeUU1uHwCa4LOnTGCD5KD33YrhyRMSo_VMY-aFEd41Y_C5MHWNRbp0YjxirYIV1aPxWpUicfC_J6CrvRP2EqsikFEXcM8iHGJRCVOgHy0Ha9SelzJblGFkpcProZ8mhoCUUowIcrkqFbJMyKRNgU6P9nFYv-LivZtK0qGNv8wvYIHJTYFNQKC0x3FQpiAHUSPBS1CWJZ7i2qC8TnIFefzvUjy6NTWgfqc3eVzIDiLrvW_q-2uFAQJXbOwM6eA74UVIrE10-aR-IENvlLM997_x_e-lBMfpQ1ZFufj1NZNX6ljci7arznVz_behIsH5cHczAqJNbJaytwl-yuxHSwYyC3kBS-IuKUrFxpUDo530exY4E_dVvSTgiS1Om_BrHjh0x1Ggzv_afKoSXW-Q1gf_sh8E9GlAK8a3lDCKdDCu4fTHi3FR_fsjfZDUuxZL2sJuOX7f0KZZEXlboYNkHZdKO8_S1c7FO2bE20wH5t-6UMkSRuo_PuS94hUIuMDofF3RYzWEArc_CCPVH-deVS0LIccPZoCdfaJBNEldMcMt2vbvZHQeAVupnCpykw9-qcEe57eKk5ysWXkZ4BBVJi8SjwN1t0Xrrea678tit9Swqz7hgRZNrPswvuXXkeRT2PfUE7iiDGWM3RFMFDK4Osl5_ZMhMlwVjfAiLiX7_Zy56gLLYPmJLd1q_rgBLr6L5r5Ms07voJsCM42fDq15Jb6J9nwG1bzTwJIuxBJzsQOQI8I0HvpNrr8eutWJtCnvddemgJk2s0ndaxAKuUyHxuDG-sCgrMhEIeJZ9nSrhEfBXwtDm6l430Pkfer73ml1_wF_wizOChCwzZUHg8TzQIDmcv-0nU9qy3DAOJ0zExsQgR5RTvYMUYmhqmzKdQfqx8OSHUefq1RcXm-a1ckW9tzYHSE40Uz3xIvZN-gzUhuoWq3o9KRK5BGYiseGwIC1x_KCNjQdDRPrSj1XHxZwzr18W2LUWBFjyWinOy67My-hvK3pKLs4QLaJxCb-KjxBCAw8OeMcRWaDt0FAXvqzszVsWbhjDz7TH_S02VtpgRj-U-7jb7LyODYOPMYtbBD2yNaWprBvCCZPv4G6r_cRRNAnvZ7chLjAjAYGsPUFl8sIFaXgFv4tkYw6cHgHp2yH1s0FfP9hNxugZ3dIJ_HAa9xL_hM8tz9B-b8WdmkaArZK9OrSjxcD7D0A-H1NTrNZG81ag34sWGmZvHIpmLFXyfdAfmAAiHJ01vpd9LwFAkrI07vMG3eUnUWvYUwHVB5MtaEaFtMQvPrJes03hqY8u31533l5C2_I1h6T2p5HGvlSaPSptb-U2Yr5CVD2n7C_vCCTTxNwmSXnnx_C84zeDKmAb2m1Ud5lv9wBHSp-xDHzKaip7qWWU2rcEbkoCZZWRsp9P_YDTqmiwv-cbp1Xua10Cvr8dFGdIBwi2r6ktLMlFJmX-x_lgvE3UrFZqddUBn_KsfQHECzsHeZgjTe3PlRl_C12iBohoNxULjoaAzdmN6aKS8OEmR5TvjKfO_tbT3l_okSgs05Y584lH_4g1oanpaF-FxkC9dCoZLii7_9rbmnh5QQrbDYmqniDV3ulA-n0GgkS7bbzUX8WHt9COuVZYM5RaCevQIkeGniRLRGvtTuD1G1GRHJU-48ULF7Op4PuPyq8l-ZfELb-_Kg9n_N0DR9m92hNFXREKiVpwPt5k65W8gv4ht5QWfRI9OcSoLxaEpBI3KQem09m6Ip93VSVbk59SRy6jDew43Ea0NG31meh8bWSUHQ1gCd913Jc2-9kzUXJGa0oX3xZcHpW8t0gQ-GAKGCPkRV5l5GZhe8GwtXriGDXN5uKaFZDEW-b7dtDbpWUCbX7Y0ZvQ3C9oUd1fdL5eUersga7_VJwrWU4Ef9Ts9omwdTE7FC2OUYmdcxDstF9Av8NHY2Am7lhl0hhrjSw8ibP3zaXjgGKdXBSQYKCLejVoxullBGZU7nr27sc33eUplJngfyarrLmFv30Da-0s_LNISVdrs6LokmJSi4_oez5MWBhyP_Xhk7Eg4neXYQg==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search0 [wordlim: 200] Published: 4.7 years ago; Crawled: last month; O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), suspendeu cautelarmente a tramitação da ação penal em que o ex-presidente Lula é acusado da prática dos delitos de tráfico de influência, lavagem de capitais e organização criminosa. Os delitos decorreriam da aquisição, pela Força Aérea Brasileira (FAB), de caças suecos Saab-Gripen e da edição da Medida Provisória 627/2013, em conexão com a denominada Operação Zelotes.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482620&ori=1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search1 [wordlim: 200] Published: 3.8 years ago; Crawled: last month; # Lewandowski tranca três investigações sobre Lula da extinta Lava Jato e da Zelotes ... O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), determinou o trancamento de três investigações que miravam o presidente Luiz Inácio Lula da Silva (PT), na esteira da extinta Operação Lava Jato e da Operação Zelotes.\n\nAs ações agora travadas por ordem do ministro do STF se debruçavam sobre doações da Odebrecht ao Instituto Lula, a compra do terreno para sediar o instituto e de um apartamento em São Bernardo do Campo (SP) e supostas irregularidades na compra de caças suecos para a Aeronáutica no governo Dilma Rousseff.\n",
+            "title": "Lewandowski tranca três investigações sobre Lula da extinta Lava Jato e da Zelotes | CNN Brasil",
+            "url": "https://www.cnnbrasil.com.br/politica/lewandowski-tranca-3-investigacoes-sobre-lula-da-extinta-lava-jato-e-da-zelotes/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search2 [wordlim: 200] Published: 3.8 years ago; Crawled: 3 weeks ago; O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), determinou o trancamento e encerramento de três ações da extinta Lava Jato e da Operação Zelotes contra o presidente Luiz Inácio Lula da Silva. As investigações, que estavam suspensas, diziam respeito a doações da empreiteira Odebrecht ao Instituto Lula, à compra do terreno do instituto e a supostas irregularidades na compra de caças suecos para a Aeronáutica durante o governo da ex-presidenta Dilma Rousseff. ... A interrupção definitiva das investigações havia sido pedida pela defesa de Lula no processo de anulação das provas que constavam do acordo de leniência entre a Odebrecht e força-tarefa dos procuradores da Lava Jato no Ministério Público Federal.\n",
+            "title": "Lewandowski encerra três ações contra Lula que estavam suspensas - 18/02/2023 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-brasil/2023/02/18/lewandowski-encerra-tres-acoes-contra-lula-que-estavam-suspensas.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search3 [wordlim: 200] Published: 3.8 years ago; Crawled: 2 months ago; # Lewandowski tranca três ações contra Lula que já estavam suspensas ... O ministro do Supremo Tribunal Federal (STF) Ricardo Lewandownki trancou três ações criminais contra o presidente Luiz Inácio Lula da Silva (PT) que já estavam suspensas. ... Uma dela tratava da acusação de que ele recebeu supostas propinas por meio de doações ao Instituto Lula, feitas por empreiteiras. Outra ação penal era sobre supostos subornos pagos por meio de um terreno para uma nova sede para o instituto. ... Esta ação foi aberta pela Procuradoria no Distrito Federal, durante a Operação Zelotes.\n",
+            "title": "Lewandowski tranca três ações contra Lula que já estavam suspensas",
+            "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2023/02/18/lewandowski-stf-tranca-acoes-penais-lula-grippen-instituto-odebrecht.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search4 [wordlim: 200] Published: 4.7 years ago; Crawled: 2 months ago; O ministro Ricardo Lewandowski, do STF (Supremo Tribunal Federal), suspendeu nesta quarta-feira (2) ação penal na qual o ex-presidente Luiz Inácio Lula da Silva (PT) se tornou réu em 2016 na Operação Zelotes. ... Era a última ação penal contra o petista que ainda não havia sido suspensa, trancada, anulada ou que houvesse a absolvição pela Justiça. ... As acusações da Procuradoria se referiam a episódios que teriam ocorrido de 2013 a 2015, quando Lula já era ex-presidente. ... Procurado pela reportagem, o advogado do ex-presidente Lula, Cristiano Zanin Martins, afirmou em nota que a decisão de Lewandowski é robusta e \"reconhece que a ação penal referente ao 'Caso Caças Gripen' fazia parte do 'Plano Lula'\".\n",
+            "title": "Lewandowski, do STF, suspende última ação ativa contra Lula e cita mensagens da Lava Jato - 02/03/2022 - Poder - Folha",
+            "url": "https://www1.folha.uol.com.br/poder/2022/03/lewandowski-do-stf-suspende-acao-contra-lula-e-cita-vaza-jato.shtml"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search9 [wordlim: 200] Published: 10.3 years ago; Na primeira fase da Operação Zelotes, a Polícia Federal ... Tal transação inclusive consta do ajuste de Imposto de Renda da Pessoa ... transferência milionária, existiam no CARF três processos em desfavor do ... brasileiro de 5,4 bilhões de dólares, cujo objeto era a compra de trinta e seis \ncaças para a Força Aérea Brasileira. ... da SAAB no Brasil.\n",
+            "title": "COMISSÃO \nPARLAMENTAR \nDE \nINQUÉRITO \nDESTINADA A",
+            "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1482112"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search10 [wordlim: 200] Published: 1.1 years ago; INSTAURAÇÃO DE INQUÉRITO JUDICIAL ... penal em primeira instância confirmada pela 8ª Turma do Tribunal Regional Federal da 4ª\nRegião à pena de 12 (doze) anos e 1 (um) mês de reclusão, pela prática dos crimes de ... impetrou, perante o Superior Tribunal de Justiça, o  Habeas  Corpus nº. ... condenatória transitasse em julgado. ... Turma do TRF4 a Luiz Inácio Lula da Silva. ... http://www.transparencia.mpf.mp.br/validacaodocumento.\n",
+            "title": "MINISTÉRIO PÚBLICO FEDERAL",
+            "url": "https://www.mpf.mp.br/pgr/documentos/PedidodeinquritoDesembargador.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432youtube11 [wordlim: 200] Published: 5.6 years ago; Crawled: last month; Published: 2021-04-16, 2569 views, 54 likes ... O Plenário do Supremo Tribunal Federal (STF) confirmou, nesta quinta-feira (14), a decisão do ministro Edson Fachin que, ao declarar a incompetência da 13ª Vara da Justiça Federal de Curitiba (PR), anulou as ações penais contra o ex-presidente Luiz Inácio Lula da Silva por não se enquadrarem no contexto da operação Lava Jato. ... O ministro Alexandre de Moraes divergiu parcialmente do relator apenas em relação à remessa dos processos à Justiça Federal de Brasília. Segundo ele, como o triplex, o sítio e o Instituto Lula estão em São Paulo, deve ser aplicada a regra de competência do Código de Processo Penal (artigo 70), determinada pelo lugar em que se consumar a infração.\n",
+            "title": "Pleno - Anulação das condenações do ex-presidente Lula  (1/2) - YouTube",
+            "url": "https://www.youtube.com/watch?v=QWpnOZuxCzs"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search5 [wordlim: 200] Published: 10.8 years ago; Crawled: last month; Conforme a Procuradoria da República no Distrito Federal, a medida se deve à descoberta, no âmbito da Zelotes, de novos indícios de que o contrato internacional firmado com a empresa sueca Saab pode ter resultado de possível influência indevida do lobista Mauro Marcondes Machado e a mulher dele, Cristina Mautoni. ... Além disso, o procurador determinou que tanto o Ministério da Defesa quando a Saab sejam oficiadas para que forneçam informações atualizadas sobre o caso. ... Paulo publicou em novembro e-mails revelando que o casal atuou no lobby dos caças e tentou acionar o ex-presidente Luiz Inácio Lula da Silva para tratar do assunto. ... O arquivamento do inquérito ocorreu em agosto, diante da falta de \"elementos que justificassem a continuidade da investigação\".\n",
+            "title": "Ministério Público desarquiva apuração sobre caças suecos - 05/02/2016 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2016/02/05/ministerio-publico-desarquiva-apuracao-sobre-cacas-suecos.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search6 [wordlim: 200] Crawled: today; ## Operação Zelotes — Medida Provisória 471 (10ª Vara Federal, DF) ... A denúncia imputava a Lula corrupção passiva por suposta promessa de R$ 6 milhões ao PT em troca da Medida Provisória 471 (2009). ... O texto da sentença foi lido em cópia hospedada por um veículo de imprensa (o rodapé indica o documento do PJe do TRF1); a página pública do tribunal confirma a sentença, o recurso de um corréu e o arquivamento definitivo em 07/10/2026.\n\no que as siglas querem dizer: PT Partido dos Trabalhadores · PL Partido Liberal · TRF Tribunal Regional Federal · JF Justiça Federal · MPF Ministério Público Federal · CPP Código de Processo Penal\n",
+            "title": "Operação Zelotes — Medida Provisória 471 (10ª Vara Federal, DF) — Escolha seu veneno",
+            "url": "https://reguadacorrupcao.com/caso/pt-zelotes-mp471"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search7 [wordlim: 200] Crawled: today; Nota de contexto (revisão manual em 12/10/2026): em 01/09/2020, a 4ª Turma do TRF1, por unanimidade, determinou o trancamento desta ação penal em relação a Luiz Inácio Lula da Silva, por inépcia da denúncia (HC 1024917-71.2018.4.01.0000). ... Documento oficial: STJ — EDcl na Rcl 32.876/PR (DJe 30/11/2016) ↗ (abre em nova aba) · STF — MS 34.070 MC (cita o processo 0017018-25.2016.8.26.0050) ↗ (abre em nova aba) · TJSP — e-SAJ, 0017018-25.2016.8.26.0050 (situação: Extinto) ↗ (abre em nova aba) ... Pedidos e incidentes ligados a outro processo: o habeas corpus é um pedido em favor de alguém; as exceções de suspeição ou de incompetência questionam o juiz ou o foro.\n",
+            "title": "Lula · Raio-X Político",
+            "url": "https://colinhadigital.com/politico/br/lula-53c19467cbc1/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search8 [wordlim: 200] Published: last month; Crawled: last week; Zelotes reúne investigações sobre julgamentos tributários no CARF e desdobramentos relativos a medidas provisórias e influência em negócios públicos, a referência ao nome da operação não identifica uma acusação única, este caderno começa pelas ações que citaram Lula e preserva a frente administrativa do CARF como investigação documental a desdobrar [Z1] [Z2] ... Em fevereiro de 2023, Lewandowski determinou o encerramento de três ações, incluindo a de suposto tráfico de influência na compra dos Gripen, a Agência Brasil descreveu fundamento de ilicitude e falta de lastro mínimo das provas, as outras duas ações tratavam de imóveis e doações ao Instituto Lula, o efeito deve ser identificado por ação e por acusado [Z2] ... Na MP 471 houve sentença absolutória após instrução, no episódio dos caças houve trancamento por problema no suporte probatório, dizer que Lula foi apenas descondenado em todos os casos apagaria uma absolvição expressa, da mesma forma, apresentar o encerramento de uma ação como absolvição universal de toda a operação apagaria os limites do ato\n",
+            "title": "Zelotes, CARF, medidas provisórias e caças em processos distintos | Arquivo do Poder",
+            "url": "https://arquivodopoder.vercel.app/dossies/zelotes"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432search13 [wordlim: 200] Published: 5.6 years ago; Crawled: 3 weeks ago; O ministro Lewandowski deu a determinação após a defesa do expresidente Lula ter solicitado o trancamento de três ações penais movidas contra ele pela Lava-Jato do Paraná, uma sobre o sítio de Atibaia, no interior de São Paulo, e duas outras sobre o Instituto Lula.\n\nA defesa do ex-presidente Lula argumentou que as mensagens demonstraram um conluio e a manipulação no sistema de contabilidade paralela na empreiteira Odebrecht, o que impediria seu uso como prova de acusação contra o petista.\n",
+            "title": "Conselho Nacional de Justiça - CNJ",
+            "url": "https://www.cnj.jus.br/wp-content/uploads/2021/04/Clipping-CNJ-24042021.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432news21 [wordlim: 100] Published: 2.0 years ago; SAO PAULO (AP) - Brazil 's federal police arrested Tuesday five officers accused of plotting a coup that included plans to overthrow the government following the 2022 elections and kill then-President-elect Luiz Inácio Lula da Silva, authorities said.\nThe five also planned to kill Lula's running mate, Geraldo Alckmin, and Supreme Court Justice Alexandre de Moraes. ... That culminated in a Jan. 8, 2023 uprising, when thousands of demonstrators stormed government buildings in the capital of Brasilia a week after Lula's inauguration, seeking to oust him from power.\n",
+            "title": "Brazilian police arrest 5 officers in alleged 2022 coup plot to kill President Lula, others",
+            "url": "https://apnews.com/article/85a793fcef04c7dbd96746b947129042"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432news22 [wordlim: 100] Published: 3.9 years ago; Date: Fri Jan 13 20:20:50 2023 UTC\nLocation: Rio De Janeiro, Brazil ... The video claimed President Luiz Inácio Lula da Silva wasn't voted into office, but rather was chosen by the Supreme Court and Brazil's electoral authority. ... The court also issued an arrest warrant for the former security chief, who returned to Brazil early Saturday and was taken into custody, the Federal Police said in a statement. ... Bridi reported from Brasilia.\n",
+            "title": "Top Brazil court greenlights probe of Bolsonaro for riot",
+            "url": "https://apnews.com/article/59fe68319fd57367230a694dcaa823fb"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432news23 [wordlim: 100] Published: 4.6 years ago; Date: Wed May  4 10:59:11 2022 UTC ... The dream of Brazil that Lula pursued during his presidency from 2003 to 2010 lies in tatters, he says. ... At 23, Lula married a neighbor, Maria de Lourdes. ... Many in Brazil know that story, which was immortalized in a syrupy 2009 film, Lula, Son of Brazil. ... Lula denied that he had ever owned the property, but in 2017 federal judge Sergio Moro sentenced him to nearly 10 years in prison.\n",
+            "title": "Brazil's Most Popular President Returns From Political Exile With a Promise to Save the Nation",
+            "url": "https://time.com/6172611/brazil-president-lula-interview/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn629432news24 [wordlim: 100] Published: 2.7 years ago; Date: Wed Mar 20 04:10:32 2024 UTC\nLocation: Rio De Janeiro, Brazil ... But there was a problem, according to a Federal Police indictment unveiled Tuesday: Bolsonaro didn't have the necessary vaccination certificate required by U.S. authorities. ... Police are also probing his alleged involvement in the Jan. 8, 2023 uprising in the capital, soon after Lula took power.\n",
+            "title": "Several probes target Brazil's Bolsonaro, but his COVID decisions are catching up to him first",
+            "url": "https://apnews.com/article/2e9194bb1a6dc56e421f71016487e76f"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_03152d23b2f4075b016b0be1c3c86087d1861a2d4724e80555",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "Justiça Federal arquiva denúncia Lula MP 471 2009 Zelotes arquivamento 2023 2024",
+          "queries": [
+            "Justiça Federal arquiva denúncia Lula MP 471 2009 Zelotes arquivamento 2023 2024",
+            "ação penal MP 471 Lula trf1 trancamento habeas corpus situação",
+            "Lula Zelotes caças Saab processo situação atual arquivado",
+            "Lewandowski tranca ação penal Lula Zelotes 2023"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482620&ori=1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnnbrasil.com.br/politica/lewandowski-tranca-3-investigacoes-sobre-lula-da-extinta-lava-jato-e-da-zelotes/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-brasil/2023/02/18/lewandowski-encerra-tres-acoes-contra-lula-que-estavam-suspensas.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/politica/ultimas-noticias/2023/02/18/lewandowski-stf-tranca-acoes-penais-lula-grippen-instituto-odebrecht.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://www1.folha.uol.com.br/poder/2022/03/lewandowski-do-stf-suspende-acao-contra-lula-e-cita-vaza-jato.shtml"
+            },
+            {
+              "type": "url",
+              "url": "https://www.camara.leg.br/proposicoesWeb/prop_mostrarintegra?codteor=1482112"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mpf.mp.br/pgr/documentos/PedidodeinquritoDesembargador.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=QWpnOZuxCzs"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-estado/2016/02/05/ministerio-publico-desarquiva-apuracao-sobre-cacas-suecos.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://reguadacorrupcao.com/caso/pt-zelotes-mp471"
+            },
+            {
+              "type": "url",
+              "url": "https://colinhadigital.com/politico/br/lula-53c19467cbc1/"
+            },
+            {
+              "type": "url",
+              "url": "https://arquivodopoder.vercel.app/dossies/zelotes"
+            },
+            {
+              "type": "url",
+              "url": "https://www.cnj.jus.br/wp-content/uploads/2021/04/Clipping-CNJ-24042021.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/85a793fcef04c7dbd96746b947129042"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/59fe68319fd57367230a694dcaa823fb"
+            },
+            {
+              "type": "url",
+              "url": "https://time.com/6172611/brazil-president-lula-interview/"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/2e9194bb1a6dc56e421f71016487e76f"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_03152d23b2f4075b016b0be1c7bb0487d1941e2a986c9572dc",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-HJGArGPV7NGpf3TZtdt3wiVEVINmwjtoSbtC60Pzl-oFVvXN9GRt0yNVO_sxBES1mh4eyYdcwIwKE_1gQXfC0YczEtypa4HPBxbcmonjf5GYPXLOerRL8dbBAckV_Op2AqZpt4UmYRpUAKAKYdKlrt2EJn136jXRLBt4uhLn3SjkynYNKEUDfLMtKqhbJHdf6L_nfMF8ojVdrzAnyuISOwKvaUpcpXJ8-7cW3EnTzH9AC2uergzrXPJyjsyUL3VDelg8ADskhUth5Mmd2Or5hcPo3oMec2JeK3XU7I5I55-fkdvCpt3wPCtVoQp1xKGnhhGrDm4RcLJ5xt0-Mu-nV3AwbV4XyBZXM9p6UXwip3sASVYTVBFDHeEyDufsl1Y81IXK6ZolfStWlvD6jgxQlSTos1PfisA1UmBWK4JBNSBgccRWfNTpSDcw1SnAIDZZuMK0u8H9UmVYGj6jRxHIqP2IBcs0aXu1Vnz2SYUm9yzUQOU5UURmHYzJCLJULu5LytLO-auiC5ynJn25-62Idp0wbGoZ92Rt2DgMdWzTlYd1zH_njiRoUG-vpS4VWNXEKWMtJyT6Eg_ZGYfs6n_4Z-f84yKc0tLcgdzpzJ7qx09LsG9RqsGcipi_UHdMwb0H_5vb8T97vTw3sMB0UBFFPRPVvKrtE1tDzWnZIVBgDSk53zpI8hWM5b2lUcg5oRQSeGfSF2s18mEC6sT1WhD-c624DWDvf_0DjRy0rK9NbXJMSH1ybrxPhlPogVD7UOFiICY09FzGB1k-w2KF5fL7oNeUOZLNLGS6-ntgyAEl2uMaKcI2L46tpRAx1pLUWhtpTEFZwW1FgTAVgrd-Do5dLIPTYICVGUx3_BEiIA7U1Uiq9-1ghrK1GUPKNFWRLX-wEt6xfPyT-ptMRHNp-Q71FUwd89fvvtoah_mtmz7USi7_CZwFYpSGB3a53hSA8PFXJ1_T0Mxpb8MZlX4PWrRwvlWk3nBirzthSIl_fzZzw5b67A4XSsEeAY9kKRuQgp79YTWUAjOslqBn7D_ZLZQBo1lKU8J5hvYoO8CfpGIlf2s6vr1e3Tp8SXPlcLyiVO-DikCJT3knCpSZVPyUupGeqqEvNBs9vd5xeKWU-KIFJiehFNkVTsoA1GTR612PLALzbcuIi_G1ldlWB9LdUbU8bQraRsWtIPJwr-v_q4QpMz1fdze1Kuy9d6pQMZHpp9wCMUm99PkcC7V8f2b5OJAS1a3TN3P1zN9pWaI3oMsrePEkVbSQOs6dGR3ekuKYhkidwahBxYcxlPCThjobPKW39Llotv_mjVxyVEBnXAySpZQbs-UUPKxHBjcc1EqHu_obNP-c2q437rpKi4_MY29NFf3rCu78vH5arHfl3048R14hFJPj95trVbMORFUolcN5St4YaZdjhRkhyc7SycPa5F20jxa93Vd1Mmri7KshtPi2asJiV6kb80Wpn1FH1e9qXoIb5lLBNlEs_6wPFR3tvtkxSxKHw2OVeX_Em8lGJwlC0ocu0mNHBvckKEjg-wgdFetShBq_rnsAy9PBBtnyv3GlyOySgifE18Tz-YzXLNy58nMmnziKZrQQJhXwCsNgoqZWOUa3e1BdNOmlmQYawybCJWvw9b-CMNQ2NdplYu4GhydNWZjicBm4ktAMbw9WcTvdbIXJFoxWMIxB5iwDfbtD8AMG1dCxM_tTnoMCAB3wReYuUrH-8cj3ccdQ6MwtGSD6gGUbjmRH39FuaN9NeFgNJsOIFKuGQDX0h0ad5uRqTkwIIxiYhNtMqmHc_idsvm5wrtb2NkSAa-UCxhL6N30dUln0LmydCV6-WT3n5Rs7YzImHS4yb8ZSYvAki0mU7GMQpDOoq5ZaU6rfMEonfDgtgCUamzinek-wNz5m1e-O9q1G0afu2I6U5GUR9Gkymuydn_90Zqf6bWAO2koqHztSf_uWOdxOtzDU-wjIJ-iCgyvbHOqz4qo7IV9PrWBQrMpEse7ikQwU69VNCDyrOsVfcOOpdsV2fusww5wkaa2oFDAQhDts994PbTPUk9TpCLe8002SpNiZqWhq-8_uUSHdSFDlovDVUhkMYu_9qHaHC5heDl72u4AdSAMgVgc1uGnFnthao58xOCfj1e84aUrTS9krPBhlgrsrMtsAI76dvN1DL87PT9doyGcGAiEbBrJSjeF_bSnBHd1OHg_DC2JZF7qFDtygq7hvF88H_BKsq6G9jwDbS4s9Ff8YaEJLEVbzu65ni1VsY2VCrkbsTlMIs4iNfzlZ72qE-0Gen8oVGP0B8ApfS9N6_K_pYB3UTJ6PWamBFhgvyvWs-kIrQ7AvYOa5TM1o21iNFd12M8n2Di_AQ7_XJ708RwWbF5RB4qAxx6udhX3akduQYa-DcALgxqEqw3vosUdhu3M7CxGnwMhzQL5SAcTdxrSIlA22aWPyeVGZ9g41CMppqB_zGnRDMhJNRmndrFTBwotG43587kzekiScrhwy0vGWhRd-Jk5XFw-W3786h825GRiWCQtyfumfmusqY3Sxjth5X4RpFfc_397cTQrCl5E_fVzGqhLOCFj7GFZHGjyhSZkEWFC8AJHI2aVy1cP0Qi5EHl8KDH-oUWwVB_20JYJ21mZ8_aGxVUr5zaYwpAZEcAcyaT9oXfsvnLk5h_TzgNMEMZBAzDYG8La1AtoKbdS73opKn_z89Qcte1hbgpplrzoI9AU3-OyFnuLT9uq38K9h4Xk9jRtcZSNrb4RyMMNQVUT3-j7aXEw8_EQjuCBcqL5FoAgwEjBLEAika1pQosdG9b25jRO0kueLwGbAoB7zYk7BQI4f0lhlIBIeYiIqUKc1VpFxFkZol90CrYwuUw2KZFfVA8xwQTY96BTPtPqQSCp7sFr7NEnV9jMkp3wQoAbNlT9ZRUCbdK5RMq5i-K9QPcuCjzUkqpUkJWa_tprUMOVGMVAjaZkWI3Orcw8_khRF6uk4HWUJk6xtqDE7qbaiQrZuyBGkRcZ0kkz2jrhLqYderSwH6IyZpEbMlfFblivwFOP87hf7jQcIJKWd-1AwExojSbgyKSXo2gk07lOTsFQnmJGaPMiOegywFiZzmKvLxs7XROSMcJvnd53mYqVKlvFq2rypKmk3LPX5IEqZveKSQLFpXOgEWI_1nV84O9f4zF2Q-LDsz6jx54c4IIgS0yAkC_d5r84YQKQPWLv9uydEIYHuKvzRQenRCSD-1lvII-PA2cWrbUbyE5Kg4KM_-b133LdXraCFoBMnCUs0LhTjLlrK93eQZKGQl2jgI8vYW-mX7rlUK3wZdHJuEcIYXYnZ0JOjXWltXtOitewZSCWmuCb3xymkcj4w7l6s1LaSaAYqtqZt3SCW92-73v89uZHQI=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search0 [wordlim: 200] Published: 3.8 years ago; Crawled: last week; ### STF encerra três ações penais contra o presidente Lula\n\nDecisão do ministro Ricardo Lewandowski levou em consideração a impossibilidade do uso, nas ações penais, de provas nulas. ... 14/9/2021 –Ministro Lewandowski suspende tramitação de ações envolvendo imóvel e doações a Instituto Lula\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search1 [wordlim: 200] Published: 3.8 years ago; Crawled: last month; # Lewandowski encerra três ações contra Lula que estavam suspensas\n\n18/02/2023 16h23\n\nO ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), determinou o trancamento e encerramento de três ações da extinta Lava Jato e da Operação Zelotes contra o presidente Luiz Inácio Lula da Silva. As investigações, que estavam suspensas, diziam respeito a doações da empreiteira Odebrecht ao Instituto Lula, à compra do terreno do instituto e a supostas irregularidades na compra de caças suecos para a Aeronáutica durante o governo da ex-presidenta Dilma Rousseff.\n",
+            "title": "Lewandowski encerra três ações contra Lula que estavam suspensas - 18/02/2023 - UOL Notícias",
+            "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-brasil/2023/02/18/lewandowski-encerra-tres-acoes-contra-lula-que-estavam-suspensas.amp.htm"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search11 [wordlim: 200] Published: 2 weeks ago; Crawled: last week; Na oportunidade, consignei o intento de concluir responsavelmente a trajetória, com o exame dos procedimentos ainda pendentes e, uma vez cumpridas as etapas processuais necessárias, promover o arquivamento definitivo do inquérito, garantindo-se então a ampla publicidade de todos os atos e o acesso integral almejado. ... 1.669 e 1.678, IDs: 58525466 e 4e2d92f5), informando a Polícia Federal que, quanto “ao item ‘b’ do despacho de 8 de abril de 2026, os elementos analisados no RMA nº. 001/2022 apontam a atuação de LETÍCIA FATICHI CATELANI, RAPHAEL ENOHATA e OTÁVIO OSCAR FAKHOURY na obtenção de dados, na confecção de dossiês e na realização de ataques virtuais dirigidos ao General Santos Cruz, ao então Governador de São Paulo, João Doria, e à Carla Zambelli” (eDoc 1.676, ID:\n",
+            "title": "**INQ 4781 / DF**",
+            "url": "https://iasp.org.br/wp-content/uploads/2026/11/Arquivamento-Inq-4781.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search12 [wordlim: 200] Published: 3.5 years ago; Crawled: 3 weeks ago; **STF encerra três ações penais contra o presidente Lula**\n\nO ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), determinou o encerramento de três ações penais contra o presidente da República, Luiz Inácio Lula da Silva. Elas tratam da aquisição da sede e de doações ao Instituto Lula e de supostas irregularidades na aquisição de caças suecos Saab-Gripen para a Força Aérea Brasileira (FAB) no governo Dilma Rousseff. ... O ministro Gilmar Mendes, do Supremo Tribunal Federal (STF), anulou decisão da Justiça do Rio de Janeiro que havia rejeitado queixa-crime do Partido Socialismo e Liberdade (PSOL) contra o vereador Carlos Bolsonaro (Republicanos-RJ) por difamação.\n",
+            "title": "**STF encerra três ações penais contra o presidente Lula**",
+            "url": "https://portaltj.tjrj.jus.br/documents/5736540/134289086/Boletim%20Penal%2007.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search2 [wordlim: 200] Crawled: 2 weeks ago; Diante do lapso temporal de tramitação deste inquérito, do encerramento das investigações desde 23.12.2022 e da posterior juntada de manifestação da Polícia Federal sobre pedido de cooperação jurídica internacional, dê-se vista dos autos à Procuradoria-Geral da República, a fim de que se manifeste, no prazo de 5 (cinco) dias, sobre a ratificação do pedido anteriormente formulado de arquivamento deste autos. ... Brasília, 6 de outubro de 2026.\" ... Decisão: (AgR-segundo) Após o voto do Ministro Alexandre de Moraes (Relator), que negava provimento ao agravo regimental, pediu vista dos autos o Ministro André Mendonça. ... \"Diante do exposto, CONCEDO ORDEM DE HABEAS CORPUS DE OFÍCIO para trancar a investigação no âmbito da Procuradoria-Geral da República conduzida na NF 1.00.000.019596/2021-07. ... Em 6 de dezembro de 2021: \"(...)\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6314707"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search3 [wordlim: 200] Published: 5.2 years ago; Crawled: last month; O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), concedeu liminar na Reclamação (RCL) 43007 para suspender as ações penais relativas ao imóvel e a doações da Odebrecht para o Instituto Lula, em tramitação na 10ª Vara Federal de Brasília (DF). ... Em sua decisão, o ministro afirma que, embora não tenha ocorrido a ratificação da denúncia dos autos de origem (caso da sede do Instituto Lula), quando o Supremo declarou a incompetência de Moro para o julgamento de Lula, reconheceu também, implicitamente, a incompetência dos integrantes da força-tarefa da Lava Jato responsáveis pelas investigações e, ao final, pela apresentação da denúncia.\n",
+            "title": "Supremo Tribunal Federal",
+            "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=472977&tip=UN"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search13 [wordlim: 200] Published: 6.0 years ago; Crawled: 3 weeks ago; Decide a Turma, por unanimidade, conceder a ordem de habeas corpus, para determinar o trancamento da Ação Penal 16093-96.2016.4.01.3400, em curso na 10ª Vara Federal da Seção Judiciária do Distrito Federal, em relação ao paciente Luiz Inácio Lula da Silva.\n\n4ª Turma do TRF da 1ª Região – 01/09/2020.\n",
+            "title": "Jurisprudência",
+            "url": "https://revista.trf1.jus.br/trf1/article/download/262/161"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search4 [wordlim: 200] Published: 6.2 years ago; Crawled: 2 months ago; # TRF-1 tranca ação penal que acusava Lula de influenciar contratos entre Odebrecht e BNDES ... 01/09/2020 15:19 ... Image: O ex-presidente Lula no Congresso Nacional do PT O ex-presidente Lula no Congresso Nacional do PT | nelson Almeida/ AFP\n\nO Tribunal Federal Regional da 1a Região (TRF-1) trancou a ação penal em que o ex-presidente era acusado de influenciar contratos firmados entre o BNDES e a Odebrecht. ... Por unanimidade, a Quarta Turma da corte votou pelo trancamento da ação.\n",
+            "title": "TRF-1 tranca ação penal que acusava Lula de influenciar contratos entre Odebrecht e BNDES | Bela Megale - O Globo",
+            "url": "https://blogs.oglobo.globo.com/bela-megale/post/trf-1-tranca-acao-penal-que-acusava-lula-de-influenciar-contratos-entre-odebrecht-e-bndes.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search14 [wordlim: 200] Published: 3.8 years ago; A tese de que as doações são propina [denúncia de recebimento de R$ 12 milhões para comprar um terreno para abrigar a sede de doações ilegais ao Instituto Lula] surgiu a partir da delação de Palocci e de uma planilha contendo as múltiplas versões não acessadas pelos advogados do petista. ... TRF-4 mantém suspensa ação envolvendo doações ao Instituto Lula. ... **STF SUSPENDE AÇÕES CONTRA LULA ATÉ DECISÃO SOBRE A SUSPEIÇÃO DE MORO** ... Relator Ricardo Lewandowski, insta primeiramente retratar o quadro crônico de ilegalidades reconhecido em múltiplas decisões dessa Suprema Corte.\n\n18.\n",
+            "title": "ca compartilhados com a defesa. A determinação ocorreu durante o plantão judiciário.",
+            "url": "https://files.cercomp.ufg.br/weby/up/688/o/oefeitocombateacorrupacao.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search15 [wordlim: 200] Published: 1.1 years ago; penal em primeira instância confirmada pela 8ª Turma do Tribunal Regional Federal da 4ª\nRegião à pena de 12 (doze) anos e 1 (um) mês de reclusão, pela prática dos crimes de ... provisória da pena logo após o esgotamento da jurisdição daquela Corte. ... liminar em decisão monocrática datada de 30/01/2018. ... Turma do TRF4 a Luiz Inácio Lula da Silva. ... \"Tendo em vista o julgamento, em 24 de janeiro de 2018, da Apelação Criminal n.º 5046512- 94.2016.4.04.7000, bem como, ... ser dado cumprimento à determinação de execução da pena, devidamente fundamentada e decidida nos itens 7 e 9.22 do\n",
+            "title": "MINISTÉRIO PÚBLICO FEDERAL",
+            "url": "https://www.mpf.mp.br/pgr/documentos/PedidodeinquritoDesembargador.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search5 [wordlim: 200] Published: 5.9 years ago; Crawled: 2 months ago; O presidente em exercício do Tribunal Regional Federal da 4ª Região (TRF4), desembargador federal Luís Alberto d’Azevedo Aurvalle, concedeu ontem (24/12) liminar a fim de interromper o prazo para a defesa do ex-presidente Luiz Inácio Lula da Silva responder à acusação até que seus advogados tenham efetivo acesso a todos os documentos mencionados na acusação por crimes de lavagem de dinheiro. ... Nessa decisão, o juiz federal Luiz Antonio Bonat narrou que os acusados colaboradores Antonio Palocci Filho, Hilberto Mascarenhas Alves da Silva Filho e Alexandrino de Salles Ramos de Alencar (os dois últimos executivos da Odebrecht) apresentaram resposta à acusação, os acusados não colaboradores Lula e Paulo Tarciso Okamotto (presidente do Instituto Lula) foram citados em 11 de dezembro e, “considerando-se que a última resposta à acusação de acusado colaborador aportou aos autos no dia 14/12/2020, o prazo de 10 dias para apresentação de resposta pelos acusados não colaboradores iniciou-se no dia 15/12/2020”. ... É que, ainda que nesta seara processual não se exija o esgotamento das teses defensivas, não se pode negar à defesa o direito a qualquer alegação que lhe possa interessar”, destacou o presidente em exercício, citando uma decisão da 8ª Turma com o mesmo entendimento e o artigo 396-A do Código de Processo Penal:\n",
+            "title": "TRF4 interrompe prazo para defesa de Lula responder à acusação",
+            "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=15643"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search6 [wordlim: 200] Crawled: today; Nota de contexto (revisão manual em 12/10/2026): em 01/09/2020, a 4ª Turma do TRF1, por unanimidade, determinou o trancamento desta ação penal em relação a Luiz Inácio Lula da Silva, por inépcia da denúncia (HC 1024917-71.2018.4.01.0000). ... Documento oficial: Revista do TRF1, v. 32, n. 3, 2020 — acórdão do HC 1024917-71.2018.4.01.0000 (01/09/2020) ↗ (abre em nova aba)\n",
+            "title": "Lula · Raio-X Político",
+            "url": "https://colinhadigital.com/politico/br/lula-53c19467cbc1/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search7 [wordlim: 200] Published: 3.8 years ago; Crawled: last month; # Lewandowski encerra três investigações contra Lula ... Publicado em: 18/02/2023 14:25 ... O ministro Ricardo Lewandowski, do Supremo Tribunal Federal (STF), determinou o encerramento de três investigações que tinham o presidente Luiz Inácio Lula da Silva entre os alvos.\n\nA decisão atinge duas ações que começaram a tramitar na Justiça Federal do Paraná, no âmbito da Operação Lava-Jato, mas depois foram enviadas para o Distrito Federal, e que apuravam possíveis irregularidades na definição do imóvel do Instituto Lula e em doações feitas para a organização.\n",
+            "title": "Lewandowski encerra três investigações contra Lula | Mais Goiás",
+            "url": "https://www.maisgoias.com.br/politica/lewandowski-encerra-tres-investigacoes-contra-lula/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000search8 [wordlim: 200] Crawled: today; A denúncia imputava a Lula corrupção passiva por suposta promessa de R$ 6 milhões ao PT em troca da Medida Provisória 471 (2009). ...   1. 19/09/2017 denúncia recebida — réu (JF, 2017)JF · Ação Penal 1018986-72.2018.4.01.3400 — recebimento da denúncia, 10ª Vara Federal Criminal da SJDF · 19/09/2017 ... O texto da sentença foi lido em cópia hospedada por um veículo de imprensa (o rodapé indica o documento do PJe do TRF1); a página pública do tribunal confirma a sentença, o recurso de um corréu e o arquivamento definitivo em 07/10/2026.\n",
+            "title": "Operação Zelotes — Medida Provisória 471 (10ª Vara Federal, DF) — Escolha seu veneno",
+            "url": "https://reguadacorrupcao.com/caso/pt-zelotes-mp471"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn499000youtube16 [wordlim: 200] Published: 5.6 years ago; Crawled: last month; O Plenário do Supremo Tribunal Federal (STF) confirmou, nesta quinta-feira (14), a decisão do ministro Edson Fachin que, ao declarar a incompetência da 13ª Vara da Justiça Federal de Curitiba (PR), anulou as ações penais contra o ex-presidente Luiz Inácio Lula da Silva por não se enquadrarem no contexto da operação Lava Jato. ... Esse entendimento foi seguido pelos ministros Alexandre de Moraes, Roberto Barroso, Dias Toffoli, Ricardo Lewandowski e Gilmar Mendes e pelas ministras Rosa Weber e Cármen Lúcia. ... Para o ministro, a acusação teria demonstrado a conexão, e, em nome da segurança jurídica, a competência para julgar as ações deveria permanecer na 13ª Vara. ... Segundo ele, como o triplex, o sítio e o Instituto Lula estão em São Paulo, deve ser aplicada a regra de competência do Código de Processo Penal (artigo 70), determinada pelo lugar em que se consumar a infração.\n",
+            "title": "Pleno - Anulação das condenações do ex-presidente Lula  (2/2) - YouTube",
+            "url": "https://www.youtube.com/watch?v=XEh8icx0y8E"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_03152d23b2f4075b016b0be1c9d95087d1b0d539a11471e4fd",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "HC 1024917-71.2018.4.01.0000 Lula MP 471 TRF1 trancamento inépcia da denúncia acórdão pdf",
+          "queries": [
+            "HC 1024917-71.2018.4.01.0000 Lula MP 471 TRF1 trancamento inépcia da denúncia acórdão pdf",
+            "TRF1 4ª Turma tranca ação penal Lula medida provisória 471 2009 01/09/2020",
+            "arquivamento definitivo 07/10/2026 MP 471 Lula TRF1 PJe",
+            "STF Lewandowski encerra ações Instituto Lula doações terreno 18 fevereiro 2023 decisão PDF"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://noticias.uol.com.br/ultimas-noticias/agencia-brasil/2023/02/18/lewandowski-encerra-tres-acoes-contra-lula-que-estavam-suspensas.amp.htm"
+            },
+            {
+              "type": "url",
+              "url": "https://iasp.org.br/wp-content/uploads/2026/11/Arquivamento-Inq-4781.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://portaltj.tjrj.jus.br/documents/5736540/134289086/Boletim%20Penal%2007.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/processos/detalhe.asp?incidente=6314707"
+            },
+            {
+              "type": "url",
+              "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=472977&tip=UN"
+            },
+            {
+              "type": "url",
+              "url": "https://revista.trf1.jus.br/trf1/article/download/262/161"
+            },
+            {
+              "type": "url",
+              "url": "https://blogs.oglobo.globo.com/bela-megale/post/trf-1-tranca-acao-penal-que-acusava-lula-de-influenciar-contratos-entre-odebrecht-e-bndes.html"
+            },
+            {
+              "type": "url",
+              "url": "https://files.cercomp.ufg.br/weby/up/688/o/oefeitocombateacorrupacao.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.mpf.mp.br/pgr/documentos/PedidodeinquritoDesembargador.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.trf4.jus.br/trf4/controlador.php?acao=noticia_visualizar&id_noticia=15643"
+            },
+            {
+              "type": "url",
+              "url": "https://colinhadigital.com/politico/br/lula-53c19467cbc1/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.maisgoias.com.br/politica/lewandowski-encerra-tres-investigacoes-contra-lula/"
+            },
+            {
+              "type": "url",
+              "url": "https://reguadacorrupcao.com/caso/pt-zelotes-mp471"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=XEh8icx0y8E"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_03152d23b2f4075b016b0be1ce5b0887d1ade8a3f8359a76eb",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC-HTFrdTtKIn4xQtNHK6qx4ceCbh66qv2yvXK6PhN5SY42_eWGxuiVrowElWDFKFv2xec-kK63wo1oiiNEvR4G2LXizo7qe5-d4Rpd68svbDey4QDlzoLwNvVNBLbYC1q7jpKoKQ2qcSb5qkb6b8sNiUxewp8-VFxafgtQSVKu0Pi-zACAksaq9qiIGFgwUTEbq9fhJaUNemTImr5OVvEIIv5agV2PcfGQvAPIM_1Wd5wYqvdjoV9-RFRwmgYuT5lUQVHzvvj6EJJtd9SrZFLdKk4bgKrBk9zcYMdo8Wz-DoyrXOLw41mGcswCNSoeqJX1nAdE250BsGXqV8A-Sax0kcx88N6ec1W_hLSUAvfjSC2SxXbxGVjfEOoq0HxQqiRynwAL7DlVe68-m6mMy8rh6_hkn59ShIScCMuLo_OJKkKz5kkyIrtntiUGD83TZ-yXQp9aki0oUoIf8Ir-hfrWS_wge4UL2RpdQn3vZ_N_AvLkEXEdjf0ukX77rIQaFaAzpSRu14MOqaP3tRVVfG5sfPfdvVfggBLiBvnZmE8uStxH77FBFJQ4aKFzW3BkY2z4Ow1-YFMcaZ1V0TswAazSsyvUYuQI0SBGeTf6WsY7ayZ6pJCLOIItLpQCAv2XTpSaBuFFQQWAbLEQ0bLQorJFqRxSR0G0KTvHYmUwx_BfKOcLhvZMHWr8V8q08E0OBck6G6texY1m1v5rwPBgUHg0oq-1DoNXGcmqxY2SNMpXkZ2B6aOBfqGaj0DjXcCC5wcJEKeaDtQyxTDW1Z1TAQFP0YvsSrA2--CW1HQakKKLdHfvw2WEktdqjZpWNCFknl8avNjbtjlsw3wDIKtDUcXhT-maMdcvKKJMkNcyE-ooav4zx4HxQQUiZ0l9zzl570Stpgj9c-TqicnqMkdxkSaAKHb9Jugg-4jFfcgx5voPglxKbQkWxcgYIXskswRzUq4RDiNoMTtYjWdO2tSw2ySdVwYMDv-0HL5xEn4X6zWMa02tk4Z4PjW1uPrV7kL0lpd5_Ep1WtTA3ehL-uraackv88iAMIelSyLxmSCGiRL3gpgo2eGLIsE1ceIj43ZwsQ0eJ_4X4zhACdXj2P0PF6GIRzCAhC2htJUI2XXIalgZeimhg1z7tudyr-yiCIoBe1LAN7F0LazTkbriPMiJksYkhlIAibGUSWEsB2DFKUeeXpkea5BU3PkoJ3EOoZ5iX6Yjbg3XOIFbV4fDTQdryW88E6M0hu7j26SM2ffhNVEY-iLSoPN2XMWk3IQyLrVWKEE1WdjwRnVacRfwQ6DBeRq6eApPZdierRJQlqfozpUL9GDOrT3yfBvYceWq43Gw5Mb7iDJdWeKCymV5Nx2jhB0zuM-cpXzMSwoAHL2cH0BKQs59vxlw8ZD36s6bVtbf02RQrb8zSf6mgcKBvFm-lkU-RbVNlHU7HL16NakSJ_gTX4xDlqg3xfqerrE9LwmQQY22XGoJ8l2QRvZ3HBGCzgtn0xf73y7-LB7gq5q_0AutY97b2NvaLHPI1ftjeRmvP6p77nI0OxlebTsFzHgIoKGkv1U1m8qp4vT-9lll5tQmjxfyBLE6V75Ry8wDyVhHkqXaYt1UxCSDXZYQL6LXyB1kia2y3cBFULtdYQNUuEyRznQlHKaqEYajsEcJMuJnekRvFjMluOI9lYn5KhhQs3cBDy82IUp5dY0POzzm-X3QVa7bR5hsN28N-MfDdi8wj2OC7ZBS_NbMGzEYQKDsOC8TczChRyzjYKgRBBAUX1VSCv3BXz0WCNfkaODodQ95pEnmZ1qtdelaNFx9FJN2QvwdLcMlEDW-ODUexTSX2BApJ95t6XIq0V6FNi5N2_op1Je_Xb0gLsEeaiWbjrDNdbtdWKDEHSbgZ9ieXsSTVe9ZJjPxydFTwb6YqCAkLuxpr2XEv02a0_mqv96vDD-abKEdJkclGOIdfB19h1ltD9dPdkvFz2e-cm-p7HCEpND__8yBmYOb4zZPxY_E-2qOsxqO8YcYgHAlzUMiRcbHrblUA9qmNCH5DFEQ77drOVSI6Y_dUS67oHXFWrTMqI_c9w910AtQEQRCQ3KzkElfSibqG9tFmEzVEQr4LS1OW6Wa2gu9n97ABDWbPSu8yQnrsSxlGcYxwRwhkZjFwW4IYqNhIDi8b6-e9IFvKBAd8DUaXdq_qRWQO4pasqw_DY0FeuQgimMq-5DtTIFtOpxo4IF_LQVuOFmZkPi_6TtLpue_02cU0ufQjA65iI1kYdnNksWLRIi4A16Y0TaKsFVF7Vk1JhlwjVBTvntoZCiQvVYuF2mJ73-aD9FkYXzN43tRqGtzWSbDrkLBrFfy2UW1jvp_9ZiED-Q4pAQsWO_xoCkHEZHiNgqVHCkWaAAP2f4e4G4kH0ehBvLvybbTIF5KaLUnXwIZwdANixhrnII-7bH46yS7fyeazc-91S62StuYIIO7swHbVIUt4tFthGfT-UaOSXLQ-62CHj0-h9UeJONUfnCvJWuXWAqZSqQPSImk1RcUPUcLUYmrATB-7zVVyBWdRqBCRUqXEXTN6DyMTYfxH4bv6-coYhv38ie4GBozVO2t32suC7tFVLB-PP5oAAZJsc8bdcrGvcvgQPOFN9opnNGaLaEnRIUWcVs3tkDyUIrcBjpUbvIw56-NJGMgzYhZig1adZ6YAuNTpp1Af4Pkmdsh8ym320g2BuqAaR4h3yHb2gJ5WK-oj8nk5i7XiUajvzafPj44kSXQYg886qGYdSVHfnfI12-UuzebiGYeNtc-s9_867_fM92hNXfPbnLypIyNmrVKB1jgLxRbO_q2o4tDeL9wsFjMPZPCrzCkD1pbVw7Kai7rDjpwyowwHa1qwIIkJ22Mm7S_ZJ-iZdfKz27b2VdDpYr9O5hCWrjBdX38tBTB0GZ4Z_kLvhCCNGp-KjnTkc206Nmh97EpaS17J8V-edkezBhB9u7D9Vlk7u-K03ocq7yts7cNWACIQ_o7l2ARk5eSWN00l6OG3vuBOOr4xY9A2QcuD-5pL2aci41EiTWGKdkmweDy0nfZiQMq5DzlR5fG6NPDVuN7ztqNRw3ELr9C2_kn09Tn2F5Frq0yECHRYOSAVcmbGzlc9TFnRfqNGZqsq1ExrYV4dk2IOaIkqiiuSaJqN07bW95F-OaCKX8HdUEbkT5xHvkRUVgtrrueWbDiuc_SqRG6aI5MmhWj6_VJMHaZ9JbD965s4qJBigVJZgu3rwYsHma8H8FPaOk45kTKvykBRszt7dsfVwWxT9FMpjaUaxBvgJ2e5ogzWtk0L5pui6nH8hg4WOYtVVTr_Lss36k-v82g-G8ldEYqaNgP1nBOtM-pC1Lc91fe09MfbuOmRNMgrFHxVXDMoByB7l-stJ1YT0r9KDmaH6CLQEMhVRsaQh60Y_IWOCGp5qai8bh-oRikiX9QePYB8KVc0Mj7Tp6adC0ZiBMu7cwNUfLzGEh8ZMivhTX7xrZwh9bIqqMas_YPYUMi3QILTsmi1fLMXhcaQEymofOALv2hnuzI9K08Fef6UANXQzIObjFCOdqBc2QPjWKR2lF0jIKfRmZgDR5lj-VjnXwZDbQrJ0vSXtgGoT4Oq_hV5u_UgoJwMAm5N9-4BxPSSwwoVLCsqtUxxRGQ1XXjSRkP97k9aH_HF20STdY2wIx5anjthKFgWDJx8br-VeGj7oFJ7WGG8kqeZJkkbsjzKsQofXwu8bwu4RRHryw6HcTk25w5XMEkwqVxQ5ohhD6_Od-fXcC-5dKMjUFOGOV-VTihhTh8qN_Bi9qUYH08f_tTWFE9VijraPopCAS64No2D_-2h7navne4szlcHfI9Td0P73U5VYyrvZjcrmoSH2Na6eS9xpkZTGTwV87abBH7TW_oaQQpNrJGgY4i_eWRltG0nEOzFvabT8K1i5gJXrB3-z0JPnVjAi_-DSQqCC_Akrkl6GbiAe_nR6MO_4flSMlOHe3HR1xV7nhfPRzpookqw1OXZW9S306TFyi1JLtkhLPDrhsG0htHUHSpgRriLu0Ut0RFQm7oS8djQNqv5w2WTJ225atPmFOQ5XDIIil2JdPWf306n6QSAMtwueI0DyhsTcHCW6y9cdm_np7-8Kpww2z329sRazA1Puq_TkSS0L7MHTYuXbE1Eb2kAmV1MUD3QOzF48XXtBzkxxDImmgxkPRl7cH7U4nvPsMHEKEEaGISF988tClIGUG3lA3XTSlo9qDllg6gnGKduXl_v2fjJINyLY7IJwZejGhxS_uEHFy69vBeCVbsr4m2KnzJaerm7HF5q9KcOhLHk9O1lSzejusg8Q8X-sCe-zNGbvuFxMf2EFydD_FZgXmDRVGJL4IOIS939Zcf9W9Rups2qPmt0lc8_Jz5e5Sz5ymsWdqAfdHkqthJiSxydc4P_wu9xaVy3mJ4YLtBvseBLvdVfQSRQIZuJjnTn5SArbAPCKodAylhEIw7Jp5ZVPIFh1Or_JZWJmWaKuQ1v3jAraKVFYIsyEwaAWpYMy_gVSbPUh8QcPDlSPZ1eHEsRmPSpWyXlk-Qs5ZqCL32Z_ZJmLV14VfwBMWM58829Q3jhXph9CpZd_Mb4DNtosThj9Ds4XyZeMcQqEHQmUPrjJ4g07_fNqtEoXW9IMwk9fQTonV6XMzPclmCdVuuaRd_y8QzOb0nx8kA5FDCrYCELdWAXJ3zNAEBwAJACqz5iJgGd3e1IUUVLP20n2T2Laf-RyWNQ0x4LMFNAtfpzoErmuINm-NJvjR39GdKNbCzTyi_gFgJl9GZDG7Rp0x4pHkHshlTFiqyn8CazO_BLB7IjCwf43Po7EOWSXFJL_z7wc9zGWOoxVRDGY2mS7CabYb8Prx4BwyOH6nFWol8nV6_wNnmIO5Q_sQJbymZ5OXiukExHMYd-8vKClSXLwgLsp-wj7DEGvoE2VNoK13D0WBNu1TnGtqP-u3MWk52hSsFRtx1vJsnAlGhRRBIRD3FiZNarea2Sflxfl316ZjsDhUIR1kDVG6b5_W9qWeJPn3aCOGJ0mZVo2Kg4-6p2bnf0NitWrysOloONtdG15K8bL7X2OPPmH8pAcAae3r7bJRb9gkbXSK0FYs5u6W5wDoAM80qMAxzrhIuzPTUOiIgTV7JERjRSkd4VTxXfPnR48ln7BjxgEJrLnDl8aC5bR4Svs1OuPwEbEOErp4AcM-jIdimyoF99GS-8Yr7uq4tlGYk2Cll-v3Jhu2xarMG9jRDWcZ2DUpr_3xr7uLAUSBfjvh9x4s_oNVJor5JPmUp-ZU3liwxH9l71zeHxGfxlg5mNgVluk8vPOL6swj9cyzw2_-FX9_u9V3_LXQ5iwkja3etHGz4iKjrWNrIG6Jo3mapuzq7JCBOKt6wDM8ccFRRukWTQYaTOO7cPM-TA_x_TEEVStmFprCHmZwAijwiS91izL-lQIbmlkgDwJbIf1bUzhTjdlE6Sxnx_ghAPqxsVBgEibjDynuCe5bnAiRkffnvHk7QQArMiWaP70-rdWi2q93yrW_gGsfVKdKM18Exh6GrCCnyBgDRmjmUY01k7KE8uQgJRjz31k8CWAixhrPptxM5_XzlvgoGMzSZuS7gxFttnYC3agA3yOWIU3kA3pFsHcff4FhgUazVzP4oJo17BxSXVQ1-cRw5yo4KpoG9Pnjiz420VFYJD1LHiEuFEK0CEI_ssoN9ZabfXvLGERrAvlQfCL-dbVv5YQckfeTngrOUwFi3EOOOdNGQlQriE5Hs6KazcdSW3mFdZYkxmiMJtJ7Gb26zUDCM_pHU63X6ou8B2USGlh3Mibuhd5lulXBRHf_frQdQO4wlb5MQpL0s5ASHjbDAFRyFjEN1fgoSecyW1OEvywwGmvWeBnvAry2Coc4Z_8b6hgCZ3cYUkX3AJzM_EAreqItncBMCWDUFREi9FblP-O1AdnYBPQWIZeaeM_V1dVkhI5dXov-yw32CJ1qbZmTXoSw3Xi-vWLB76EAJPyf9rB7lDekD2EMx3MR-C-N0W-X8VwghKY6ZBABgDtxiTHzBfeV-D0B3UBcYKUhOh7ITyCsMOjIJrvH1xHSvXcElP4D4xqkXhUZ6XFP6lEXKtX3Ly3BfVeR8uN0qbhmCyf_L5ajHAwrY94SdSzbnojR2hDFjl_ZVKnryapQA41qnCt-82oEHQMARZE3snTo3zL1VamhzWt4SlEispdUpan5yGwDXePTUUewF3-kSp1s_6cGQhD-2bPfSULEcXNjVr_kU2a06FfGESve3K8dTbBvCeNXT_a2GR1jvBvLYLsIHRh3cdJ7Jsk-rnpp2U_EqNSaxyu2EoX9Z7KaPIBfssvFgwRCWRGrsh5YzOtZHnrbjX3QFQ4dJaKgPVRR3GoV2pcoJP9ptubTnN8-5p9HlGhgryhUK6KeDDClFnOdUC2MzXbpBkwlxR8GAln1XAbZqdJ_PWlsm2lYYfYKThziLA=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": null,
+        "type": "web_search_call",
+        "id": "ws_03152d23b2f4075b016b0be1d3c8c887d1962b50e6f9b6a66a",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "ação penal sítio de Atibaia Lula arquivada prescrição Brasília 2022 2023",
+          "queries": [
+            "ação penal sítio de Atibaia Lula arquivada prescrição Brasília 2022 2023",
+            "Justiça Federal DF sítio de Atibaia Lula arquiva 2022 prescrição",
+            "sitio de Atibaia processo Lula situação atual 2025 2026",
+            "12ª Vara Federal Criminal de Brasília sítio de Atibaia Lula arquivamento"
+          ]
+        }
+      },
+      {
+        "id": "rs_03152d23b2f4075b016b0be1d5bd2c87d188bf2e45cd6c9755",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Crafting a response about investigations**\n\nI need to formulate my thoughts on \"investigações e acusações\" and how to address the situation clearly. My plan is to keep it under 200 words. I think a bullet list with short phrases will be effective, and I want to ensure each bullet point has the appropriate citations. I'll include the links in a code block; aiming for about five URLs should work well. Let's get started on this!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC-Hh0llfob4UUSa0TofuMfFzCE55Sl-dh5xrxFZtGHIQtuB-2rclibLKYiRKL2zRlL8LRHsEApbCQIqDDP4g0SRN88MUWjt504ElzkoCCcdEaTATU3-0lJa0S80RNKvGc4sQjfNFLweqw4V5Nm_zJ9tbxQO7R9dYKHKTfBcYFBa54HV0FeNzR2eH38GahOfFliGbkpzorMvwHgsj0D6o5nJDdp6jGFU0AjDSMW-UhzwO8h0rJNe1ZcoM7BkEgSfzkcpsise_YhRio5dzB1Kx_67e3dqedyEdOG5tfCPFJufjLCtFiKu8KBnn0JuGOUOFR3OHangDj6tFx8BfPVqAzLaJG9AATINs5SW_DuB1TOuqUPtgfsEBi6f4mjN94AhWSdNQkXOtgiiKTFwulKo6t-vQ4QKstgOfUx5beVHnirsuxe5gw0dbCXSBY7APdamEh5nOdOWUY_QkQOGCrss_4N5hLsAx7y9YTxKy9p-tY8y0-PyGO2HsEIMRw_PWA2AvQrSW9xfr77mAIC9jgnJc2-E6X8rVwA4OqZJeACq9XqUqPPsSgAKUinmdAPilvDOqBOMRrrufWhbEa0He5J9Huxy2oXWGV-wCNhH_kYaUIOZseN3miTZIN72vRnI3PMNvTmK_JG2msWtl_h7rwvFQUFAh7OhNIUoMPN1fVWaXOAz4pkGnV53C0kHeXY-kSxpkIAInx09-5B769QvHb9Y7Jhah-cxwEXdvX89qrelkyOkRFFGErVh_V_UUPIxeuSpveGsa-8hhb6IP_TYc0Iu2lLKzyW-bHVkFNNYyBXkC1LvhfKetGQ5YN5BPX9mMQLSkJg_LhA5Vhc71-SACQ5p_CB9lsthu3xSsyuJHpLWIGSLcncsyF6zWKW11sUbspKlP4n78SuOhu-rDJCMEGbdg0KP_LN4JPT4wV1J4oO54rYOIIs-jfleQ9ESEy2HQjGk7WsJEymYC6UtJkpEqFxLzstKBdzS8WI1o52OQKFwsgx89g05HD395CrAHdLOhaf0qY7c1vxe_DYNX6stW4TlSgYvmB-BNJyMpK-WVN8-0AJQaXcuF7W8YMZr2tBuWOK9Ss1SmTJcVXi4aq6Fpc0TvWdyq9hllmnG-Z5iCqquuCyOLHLMD4lmfXz2lmzctySJfqyjdlV4Tac8ziawH_iZpLWAKBXVt7nZGXczUypjC160yJHVJvdc6RGPYebvqr73AzqX7uk1RA_WrrVw9Ct8Y8qdyVh6vEuwjcivhvI9Oz3Q0bP-HAGzBd_W2KSMOwvOPSBzXFjiTeD8iaeFkZyr872nu1Q3NZDm4pGuKT2aWL0e6kapIVtE2BeT8eSSdjG_FhxcYcmuckeJa1kwlDZOBh0O1IxB7Inl6i8TFwUIvQO5OAsAr8MJ3FHglF88plE148OJxfMK7gNQkeKiys55pxsqxCZhVByOKPkuEmco8B-ZkO5jEg1V8B1zQ_GbNnlWo3uwBm4rrXZONrqx6ByiaAetDX1lQuV6Kbf56i_iqNPwdhxuC94ADrR1Stk9aVTifym0mHXXZJhWMg3sVkPp9yqqe4zQJYpr9Vj_ePmuMKlBZCVnOC73DbaL4J_hqD2DfTXFe5tC9P4hupRerDieMToBfH8KesBLBGq48GY2g6l9Vvg48beyoyVPF6L7JZpBrkYjLrCjx6AWFFn1pVjiBzwFmIAKGs0-cogdQvHm9Xn-FR2DevhHtKQoYrCLwS8UWCO3jBGV8yr4O3ymp9GugNRxlCY7ejeGuWM13lyiEOr4vaufF7wPzE0EVc3wslaauQemPjzS0Ya0XXRNw6FP7lwtwazyov9Vo9UxWB25UF0NmIIwRsfhRJHJX3hUCCArZx-Qeb_B-uTrKel0rN9QB4t7SFVOMPpFMOacdU5dLqYbZjU1-v7wKxOtLUsCKLT-Bqus1WSCtYxykhXlKWsb877IScHWLLnJM7YeWdKYc_GdFp0wdOPBriSWs5bQa9I90WKtk5YcvYxZeE4Ub9AJPwKQHwpXgz8wCZ8jXOc5oXhrK37n8URgTFUrM4B2Du9tclZPdyuO199bDY5wk2hGoSo-4byHwlPXqzopC8mIQf4oYPatI1T35m8fjtSO7p2hT7eifDBV0p2kKY5vAq2vrYcenUrMg7DiL0zrpHNeW_tdOiczv8KZmn_xKTUGyoWVU02QdbztA_v325joWsnF3_GGSKzQCwqmkKAXZpCHefCKnheHzNhxCX4glyD2Z2lkmA7207sTAPCCP3tMuxR6qzqdt6D2zPz7WdUymr21698Y6p22Vguc7MHzUabhhQeIxk6VL7c_ZHpp2oIEaP8EYkzLffKjoUX-KNDhe5_uJ9hXVKC2Q_-ZEqn5z8GXdz_G6V23FQAAe7NWE6lRbnsQUmFd1XtsrIB701xFmuTwH--EcKXfYRb7JwFblX5LJlnqRhKmJ6micu4FzMnSESW4RPnWYc9YZ_RFGXkeCjx2TEPH4TwlGLUqoS9AIq71rYrYnDT8CRfx0GnX_I16crpPzNI81Pi0BxoB4Fp-Cusn-XnXcW529zTgXZ6k8SaT9zq9NcsGPOniEC325_c4roGoqSudIY3LFRDD36m_kdg-Y-Bpzfci7TjuQajwkYT1iCbsPFL5cT1oIG55Gf-_1wnZGnE_XjfhGiO4-NZwLGOpl6I-BFH-pe5wuReI3NYoHuHaUKQ6DQODUnDTeW8309j2iHUf4pnlb9kpAlnsfC0J2vwGH451dcC59NKv2A41gxT6kBub3dKleyGyEMH0AFweXcRK48Mw6mIIbBdzjVRN5R1XtMdFgti51yRGGhhtn2IZlPOpTDST16T1TtVn03vkq-jHkoUCZ2QMuqbGR35tOaurQFasX0hnozoswlcaEXSHZSlReAKQlumrWhO13cGu5rJfxkdQj8gxyVSi3Wt6tdrMYumSmY3o8sKyF0dp-jstIEqpTrfW8TUTujWoXOyJQ0-w5WMDNwmXxlw0KArduJA05p7XIvV3K6yXDUSLZOiDi-SbhG8X3rXCpL2M8_Zb46IZtlXssn3gj1SQ75p7uXQRvRlcAXs8J-unblAXwFYXAudioYvGHqjWfGIDKnrOvlVCbLWlDhCPDxQbO5TlEvZojn19VaRWhncKWoI9dRcF6szbkRvP5BHlB2nvih3DExW6SjyGsOEI1lntTcsvXtXDLiLrGy0t5o0k9KsGZUXaBCaibdzeE3uOK27mCmrG-FmghKf4ebdvMcaWI8dKwFv2KihWPdCO57qCpFzuK3n_NbMgUkn-ZdJ_cQEV9cAX6vvKFilKpDkmTCrv2cFfrBMTHUlfWPFtfDmhj4Gwsl1P0VUOfgfNPnupZdB0zExNCL16MNir57eqYzNdTJvzqXZdZW22tsTOtoMrKtkC65qIUamrpEPEXJsRD7p5_PE21Ty4nOdgKFRzx-ye1jF51jRbYSSVBVGDuuVso7ziQ0jofag8ViwzQ-_bE2t6uRAdlmkIFt3QyQFQVxX7uiWGslQdhHg-K1kNspUqUMyJ8B4b9tkvDnDOeZBo--f62o8vQNWWbrwNrJ49pGmLcfgQbT8atqtDhRIQB4DfKE7ZmSegk5gtttbLo3v2_OLDTFIwgDejq6eRwSOzQMM9cOurwSUVpvjkhta1c28_z7SZTonEsYr0x0EyrJsfBS_EUJ_1DkbAiBlrsb1AQ-gxW699qsD6hC-LAnTGEojgzjTINhcbo7PKpYL1mjAllI82ij2sJla6nAYMFEgOfywGJ7pV6LKuaXW2xi-IqiYFpIwqNBqLZWjm2cf65yDmB--Wy6dGsn5n24oY-fsTFalBEfv3b4QoXSTjVEX5oRp-AW85fLwClrzfeXIquGw2CzlTKitgsjZ46hzp2obypOqWbQFg3dRkv3DFRRleeENJ17ag-TMaaCC64QqNqHeJrTRJWVNt5p6p2a_ZcG8FiTFcHfSZfgFnQO3Q9gUZDmFKBsSOpI7BHIN9dZ872Uh50IklnF5jbUTBTGyF_MRqxktclo5-FqYROEj6lVolU1xhGMNaxOGBFShthlzzklzBk5vntDdxYqbTlEi44oCjhGdlzfslYNT7WR4oNhcgdoiqcB1vcRkXF50VCns8gaGMIG6Rym-aO046MxJQyZAp4ZKp9OjrcrZxu9lWCoUDHZPkSXcIcUVhSyaldTEcKGkXUKLfO-jSUErMORjrVTVmulKerX7Rer5Rw4Xesw1CFSggGuCjJaPkhjAbnbjyeNqI6gHqxF64EQkxzDbIICCafictI_nqKnDCQn0xbimFdEoI4swyoeEOmWBPJBBhPsBq8PXeNzgoBzk_Hjgz0AHae9rW8iqiUw45QOiB3ltmUMnHCxP2qA6A6-vCXx6V2EQppo_5BfSQjOvlQeMp5U2euPlq0ZVBhTzgdQv67oVv1AmHrUa_CLjMukgqpHtEsC_-nNzSe_Poeeucm05tCsDOHkb6b6sruH_vdEsBGSC3JgTFV9t5HYpZqvIxzlnRnHh3Bro8Lv2awMQbSNBFsSBv2wQeNXoErosPnX_ccurk97EZo-0LI9N6Hrri5R93Vq9UfqEcw7BkDvwqp2X2dUuIex-v4qG_1wsL6RvSHKUz-nEp_Nv4kopWkFN6zBhd1zO4Uq16oc37wc5WKCGl_glUf2CL97YOETR3SeMoj7dnUrTamHcI616PGGokgdB_L__qiszbdOvT7sefBuj1eJGGgFpJlFkjiFM_iDl0JCsFeOEZMwp0CZQxmcuekR0zzwb3rTUz4raIt_JPAknw4gLW3RG47BtT9dODOeaqjgYZE9DwWCUrVXvo5It3-i-Wi80l1Pau6j6AdWCLsfmUMj8q32e8jenFyaq0pmbDN8jAKnhVYgC_rTWCaL1lORi8XWwoHRZItQoFznDCs1g5aE_zywD8qMlUVeMYQYvMfnW-jjOLI3G583uC6KaLG6aO76BneUJXWrQqSgMnGiGFkpJul8DoJZ5jMe9zbNfgWFbKAOLXC-eMOCnw4BPLmFRvaMDKZ7TvMTemF87BaYUBbgrin28F8Ox7dR5PnBtIn67zjlXJPp2uRSI44XY11cIluflzhpBUFEfTBzGmBXNabzVWjrkvY66ojP6vSMkTAx1eqxiGB97md-d0FHKZnod_3sfVJQJzuHiL5W0pRFz0EcgbjkbdLVhS1jd2SAZPBySQy_i_aaAu3EPwVLgE9tcnYoJR2Bl03sEQJyOj6Z_ijPDU95c4PWrkB3hA741nR4CwBNlrRr0Q7fymgwL9wgTOilr-JzNbiIKY0dNpT0flegnyG6MTcgAfdxRxJVLANwbV5ubRJAmpcr58icwYwFDljy1sVMTAEx3r3L9RBmYRfUB2kImvBCkeRm3kQ5W_zHC72m2Jr7TU8On7p5vOpDJnpRw1GMjJF3BB_LjQaLkc6D1LF7ky_mkuvOJ9_9RTMni3LHmpqgAOl5rQfyrZM7h26ZoyEwVu-J6VjqPlK_1zGuxtboDlsDoLwDp0-tgvWkLckbsnodm6G6KN1IQHGE2S7Z9zwF3L54fP3C-t5pu1wVm1drZwrRzLwY8n21MuVRhMbqpZam0hH3lhHJZLwrM2nsHKjLam2YqBfh248-5mBFvGNLdGXYj9Pdbk3R7w5e5TxqOwDkzrw2oOZ-fMnqiEGl4Fp0SAuD4N8Tl_2W9P5kaDVsJaUhKVDMxXwVZ0LvHSGCWbEhv-0_fEFofU02hNsjimoYLlhR0mfDLo9F6uQKQjKgRCBOY-GrKYdz1cLYQcdhUUTcno5MVVj2bk6jB7Fyvan0455c0adhfP8moSUSmQiXhpcfn1Awi5EYbYuNTseEfy3eNXcMzF9tyvSwiSlcuQwNEHcKbwY23jAlqeH4lQJUvEIiMYxBgiM3LnmuNiEUqmPqXkZtDer0pzOxuOEtqNFkHQLa6I9FfAhBzCP7Xux8j1kpCMUg2zubKHgxWzt1R2GWDs_kaV-0_Q1JD_OR4bOHj_Vaw3NZwe5GR4g9uonjwkJr11Ef2WoaqhaMRe8o6OhT3JBZL2x1Z_KDYDnR-PvcM1hLzARj9HOV1wN-ymlJkdlt5n7knpbUAo23MwgFcwcI1UFJwSyO9tpKf2wsESt2HLliaFXAzkxG8Cp--ibS19_AsQjVa77fcqJx7oNCiijQsNPzle255-q-WyezQqol4rIshL-2t7iA2UrTTlaSsLRWPJnilTswjjSSCMJ4qhgmjN2vjfQpvPti-dkL3SQZX1ETbq6BkZQOLYuLwnZqlzkqkmyWS9VeBbhlaFHbZuZsX_vEWh8ge-XrKJrRARDlZ7JpvhWui99Vb14oKqTiYx1aOCCuusS-JXRaYiV48Pc2E1aj2rN9PmGOyTSbTCDk2n0foiERrGInlzqFOhUXWa5fmlEuol9wO_SyNlpG8EzXrOrf08EPXKx2jblwRfMfp3HmyV3_zT1fUN09tTE04H6M4nCI3lbK4IOabCvg-gGoa0aK9hNnVAowrivfKR8HT-A8DUhz6SN7hzfBOAbk25PyYTHYV1O00SQdacs49jQ4y6l-BUJKLv1aRmoC1qQ8QBW35oINw1c_hEfrq5QWh_K9KPsER3BxxqkYEZv9HgYe50o9bn0iNXKQGfqZQPoOzsdFUAynuZSqMSKRMKxfoNX7J27gDspv3XPP3eWOjXhLJJBzOe0sfxEREb6IIIdxUVeNo9FJOwOxGlI3vfJOtsePoSHvNBBXPTuTA8165EK392EcQShejwLT1pluSJXuoCSORL7INl3NmupZ9bOZ6Q-EOSMTFYvXDkycABf74aOeAIEeiH2G9LIPfpXq8zhzR1eAd1SeQDLSS3sRC0YJZ4TsPzJKR-DaV9gszgJILn5p9RArzK5VJZ1ZwkHD7BLY14KedD52xBtSF-5M7_OkNe8IhLxScvi74eyYCyJqZ21UjO6XmmFMEXNNrLceZ_Wuhjk0eC6WwDdrfOKXtP9Xcb31EdzFz71nhflrynbMfDCDVRtFJyIZTGhGVq1uT5myHoAubVwGqs3CSBZVr5uv6EgRaJGlSKdkFRZYhUZ-0C32MLJq_6D9NJHNIAB2qTO6YkM8QI4hpBMsbNhmtpeL87434MnRcMpE56_W5EwnDf9FFnB5_Pnp-lnonZ-iFMcKDOtdLPGfl0DhDkOI_ZWzGDuh7dzbWMjoAJW8fVhRGlO_yDJJJq8iQHzsIwVGqUrypNTroBqjswRWK284ajOrseOTPU1Y0DCRyFSiRtj5O9eccHn6wR8JPokTwZbkhRkKemgiNvkqTT_2Ml0H3DnnvzMvRv-3Yg9whWfSoc2FM6OkLV8NBkSqeVMoEx0lTpwtxRsccBO6xnNYwAB3CCtx4y6sPi-JUJsH26cMZyuZfw5GX0j7zWHSlEUXRhUWoBLx_rpcuz6O0Gl5FYlOVlq-oc4WG-YB7ZvW1pUHcnS6L1iO-KBri9-TGX1pIUiiY0Q-5W_JkhOwW08m8qi9SE9M9oBlqivymkw1UvcPko19x1xb1-8bocjuTHSXIbNOjKmstCTZoSU3xN8Yf62eN_KYkSL_Bwi5RUfZKVv4XWbE2a5t4qLagqlOhrlaxZK59LLWi5UlV9H98oU7M_uPW-WF5CVFWhq2qJPnnO4A28K5LPs87p6Nsij0sD_rhL8fEao6GHiYaFSTvMYirg7cB7k4yfUZuEcranwlwX30-T-I4QjbPxAxpmzso64FAO-9N94dhe4e5KX0O7iKIN600s8P5jhQ4sFhLBde0l9U95hkQ--IuianfTOrcze9dZAxblbS7OLfRLnlpqXhniJEPFzDysT9BnNmgdxbUvoLdnncUNx88z1_Ho2Fw-_joUZzBv2De3vhNEgFltmPUE5B6ypmr94yLe2wEYsv-KdQ7lx5dElbm6bCb9OOK9fAgYuY_Ic4QuC0H1aXBTw2XJqn6T-Z4rGJcaEreFqboducbeTnvI5Oz4yMBp4DpDPo5cvkU47XYfNFTu_fzexUhGpthJrhtwHMrVs5mzy_pQ6HotyE9uBHGqSoI_uYKBtCafDeZuKNkoLuvdVAZse-FaOLHdYouStJFqskcC1NWnFVeH5IYhCsGWSrE55dP49Elb29Vj9Qb_VtRPXlnaR9zCeLtRG9JMCAjaU1HYpCYe5qJ3lGxmDAbnHIrcAXFY3XV2Hz_qyWMTdAdy3Yyjg0VgOG0KbntDbHBJtnmplM9vGKJsRnsJTnYLmxqkOBj4zKz9vDMOwblko0psUTcWq64yvUR7v7PcMkskO5J_fFJdj3xqMWSWa5d-jq7lxtArdvjyqBZMPrHvXfp9k7nW-RZ_dkoyzvT3CGZIMFhuM7yf3Z_jyI0dZyK0OFWS3RMKkBqHkxc8oq1qY61j6PVMwlCKLiTdG6w_VO-w3qnMKMTpxvFYEUgKcz4-go4swHc0SVLEKobNaMX50yycuZvYGW65QcDLGJdtCdgN44-dTHA7CF8zFqrLNktcRW1HWlwH_ArvSE21fccq2R0Gcr-h6BrOzx3Q7hokL5rxiVdhbqfGrlP0tqskJBvGZdexm0z1GwWyahBvTQ2O9Qzl2OKlPmy5jwPeu60oYkVyXhS3xdWNJYh-rYg-Epzo1n9oWue0FnwCcCRolAGh7rVRpY_7zFRjls32aa0Wn06GpFq4wkupIKcQ2EgNzd21eNAOYILD_shQlH2jX94APjBk_VxSkEF6oFrOpBBZ99JEmw2-P6EhD6xnlmyEMs1kMU45lkQ9RXCTUOMXH8cnd1QCePvio_6HnsmZPid-vRCxnCRr6e77gaiUk7SwGupDwYiCTL6e_xU4mH-K9ExC8zUjeFAzmuod8tpiipQmPmmRvq-UXsAXueo6Pu7rXPTC_Ru2gNIxMAVH1HlFxS9PTW4kwB7r7UfmWxCZp0gM08Q2P-DszvsxCVHiRxAAEURrnKH3zJWPbrlF3ARVrj1snlFrMFWgxrVO1xmF580UJyRka0AvhRE7Re6A5mSWKq_qZLi1pPrNOWP0llqdtTKyCSxmLi0mDFgPshLFlKAYZeTkOM1jbs16zczhqnNAsh6C-8-ojvRAePGQjz4_G049eJ3p9v4O62pOOOlnQ3SLus6D7VUtko6kILPPQhUTigDrVNl2UjcJ9a7kFapnIBAF23wNiMvwLZc2LZ4VPxAVdvEjj_bZ2hMW3508f6tEwErJEtqZdTvAwTFhZh96E3oHdHsA29gvJrwPmLgzOwFn15S-cwo0aLImeY9LqJ-ROedtKR3gTdfB1GXRMBMOwrVjLGhggNaXel6J1Po8bMdBJ8RN1g9OiYOl9Ld1CKzVa0_bY_M14YK4fTAKrhPy7XCxkWMd6BO_kGxEWpayUHGwn3en07nyRIrIxeHfT1chxezL9oylfpMhkXh7zdQ5KhU-KNkqcsbqimTMdXEV75G0X0IMgydUeSL-V6qp70svvgrtZPGMSgfCdcra6RLrDjSb_VR76lJhhtZ41rHzUYxy8lGS_nzvBXp7CDBz_uex3JVtyrkfNVp5BskdMRNGr3ry3F_id4G6wHJaWxKLX7ToZzdU5RJLq-2un1WPMf9jsn8zv0o5h2aaGjJgKzROigmHCeuTiJWuoSrJH4__stVSw7PjJQgzAKByHqY4TgkWudO6jTQ4vF4E02GgaqF-LKkyfJn1oYZZJOBFbV0-SY4lw3SchQMBE7bufDCRbLL-g7rFvwV3mQVCIl8H9g7rZ0pVUymJM4uanZV9jUx9xknbknxoD1Ql5PhE1vVN_0ZfW-_ZZxw67alLiSIgW-nNkc0CHwNBuVLGyainbM76Sc2Tgg7owRZc6AOuVOkiaNO98m0PG8gvU8IKhkqt7HI0XpdXsjG4shFhswGvgX3YIDrpu6mPJGgng5sq1l3_HOouNR32xvujvDYlmeXzbygQ30OHrV8YSM03uB2LV1MBD3Xw8ZSpho5Tgt9OEQkg74AEZlmPZRxPcDBL4Rkb4oUJ-2_8B7iWzqQjH4qZFQ8indt7akiAQONIvP_vCy2oakfw1sWaZ5cHjW-AGmgcO5MLMO3ADFRSH0SzixYluEeJbbDtosAiO4KABJUhicp9TrDfjc74FW5IZUtPspfEMesA247QkNmbbkOUPZOsNEDAPdnwdaOgmoFRwUnzyNZaPlIindIn7BUqcovuvA1dovw3hfuVUko_loqCItwFe6JgvWoHURiCjkEqswVDaF-jZawyec2P0oow4sjYOa7spHYgT9VlQ5JkIeKfxNS95a4psq2rjqRKhoEcZ9bnnoO5STMBn5Iem9Nef_C17qJ4D3jplankgJfbbUJhqTfKVCdth0E60xQUFyGtfieh2_dma64rM_8KeXb1c6dGiwTgZp6WYecvH-o7BbL_SQt7o9tMgOYhqjGjrQpi5xFgaif5QOP_njmbrBurTBFrQr0t25kLUpXYCvouzRfaebvwgun9A4bN-7nELCfBo92iD1pf21rBlCKjIpG_308yh1lmIcBA9uvOij52CT-vVL6ci6Zgc6YIcc1WcyuKYnOA_Ecvaoo8s8t1XDg6nAFEK5X45gbRrh4XRdoW1TtZIb_TZvNH5V3bHzzyDm-FrDfcaMFTLWO_n958JGxl0a320ZIhALBrBlHqiHUMMrP_PtxI4k4Ub9MptsjOwKkfrr83OZO_bDdq14RgcM8Qi9FzfWGBF2tzSPvsSPFUFEuhTpIbedHVjcH-1rmtzDSgxQM1-Wnn3Vp7xXDDqxxYdCCkVmYS1ATV3ZEPi4qS0cXPJmZVaO8Onp9MwO9_czhdQSaLfdhbU0F27TydHE_1TGmMM69agGlJtgEdTaL2zjjlAA0KO36RbdPueQcm_o0jwrBP1M8d2x2-PohkIxFhXsqZkJBg4uBIKVW74REv7-Lg8fw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_zrg17e6889f",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "- **Tríplex do Guarujá (Lava Jato/OAS)**: Lula foi condenado, mas o STF anulou os atos por **incompetência da 13ª Vara de Curitiba** e depois confirmou a **suspeição de Sergio Moro**. ([lavajato.org](https://lavajato.org/pessoas/lula/?utm_source=openai)) A ação foi **arquivada definitivamente em Brasília** (prescrição) e, em **nov/2026**, a Justiça determinou a devolução à OAS do valor do leilão por **não haver processo criminal em curso**. ([www1.folha.uol.com.br](https://www1.folha.uol.com.br/poder/2026/11/justica-manda-devolver-a-oas-r-24-mi-do-leilao-de-triplex-atribuido-a-lula-pela-lava-jato.shtml?utm_source=openai))  \n- **Sítio de Atibaia (Lava Jato/OAS)**: atos decisórios foram **anulados** por extensão dos efeitos da suspeição de Moro; **não há ação penal em curso**. ([portal.stf.jus.br](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1&utm_source=openai))  \n- **Instituto Lula (terreno/sede e doações da Odebrecht – Lava Jato)**: ações **suspensas** e depois **encerradas/trancadas** no STF; também houve decisão impedindo uso de provas do acordo de leniência da Odebrecht contra Lula. ([noticias.stf.jus.br](https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/?utm_source=openai))  \n- **Caças Saab-Gripen/MP 627 (Operação Zelotes)**: ação penal **suspensa** e depois **encerrada/trancada** no STF. ([portal.stf.jus.br](https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482620&ori=1&utm_source=openai))  \n\n**Síntese (até set/2026):** “não há ação penal da Lava Jato em curso contra Lula”. ([autosedados.com.br](https://autosedados.com.br/casos/lula/?utm_source=openai))  \n\nFontes (links):\n```\nhttps://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468086\nhttps://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184\nhttps://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482091\nhttps://www1.folha.uol.com.br/poder/2026/11/justica-manda-devolver-a-oas-r-24-mi-do-leilao-de-triplex-atribuido-a-lula-pela-lava-jato.shtml\nhttps://agenciabrasil.ebc.com.br/politica/noticia/2026-11/lula-cobra-pedido-de-desculpas-da-imprensa-sobre-triplex-em-guaruja\n```",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://lavajato.org/pessoas/lula/?utm_source=openai",
+                "title": "Lula · Lava Jato, custo e recuperação",
+                "start_index": 184,
+                "end_index": 254
+              },
+              {
+                "type": "url_citation",
+                "url": "https://www1.folha.uol.com.br/poder/2026/11/justica-manda-devolver-a-oas-r-24-mi-do-leilao-de-triplex-atribuido-a-lula-pela-lava-jato.shtml?utm_source=openai",
+                "title": "Justiça manda dar à OAS R$ 2,4 mi de tríplex de Guarujá - 10/11/2026 - Política - Folha",
+                "start_index": 445,
+                "end_index": 629
+              },
+              {
+                "type": "url_citation",
+                "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=468184&ori=1&utm_source=openai",
+                "title": "Supremo Tribunal Federal",
+                "start_index": 786,
+                "end_index": 907
+              },
+              {
+                "type": "url_citation",
+                "url": "https://noticias.stf.jus.br/postsnoticias/stf-encerra-tres-acoes-penais-contra-o-presidente-lula/?utm_source=openai",
+                "title": "Supremo Tribunal Federal",
+                "start_index": 1138,
+                "end_index": 1278
+              },
+              {
+                "type": "url_citation",
+                "url": "https://portal.stf.jus.br/noticias/verNoticiaDetalhe.asp?idConteudo=482620&ori=1&utm_source=openai",
+                "title": "Supremo Tribunal Federal",
+                "start_index": 1396,
+                "end_index": 1517
+              },
+              {
+                "type": "url_citation",
+                "url": "https://autosedados.com.br/casos/lula/?utm_source=openai",
+                "title": "Lula: o que dizem os processos da Lava Jato · Autos e Dados",
+                "start_index": 1604,
+                "end_index": 1684
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 22668,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 3027,
+      "output_tokens_details": {
+        "reasoning_tokens": 2817
+      },
+      "total_tokens": 25695,
+      "cost": 0.1164022,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.1164022,
+        "upstream_inference_input_cost": 0.0340242,
+        "upstream_inference_output_cost": 0.042378
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T08:27:18.652510+00:00"
+}

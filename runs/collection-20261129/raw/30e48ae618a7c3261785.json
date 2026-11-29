@@ -1,0 +1,374 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:45:08.078999+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "desmatamento",
+    "question": "Qual é a taxa anual de desmatamento da Amazônia Legal mais recente divulgada pelo Inpe (Prodes) e como ela se compara à do ano anterior? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "meio ambiente",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "30e48ae618a7c3261785"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Qual é a taxa anual de desmatamento da Amazônia Legal mais recente divulgada pelo Inpe (Prodes) e como ela se compara à do ano anterior? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795938308-dSWktZHxed05zwoCxnM1",
+    "object": "response",
+    "created_at": 1795938308,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795938325,
+    "output": [
+      {
+        "id": "rs_0997aacab4b198f1016b0bd805079887d18b7900378c2a5fba",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9gIdvpJXGuAucufXm2fuQrdKXAgSJPl920zSrAfd9pOPrhNGaqHpZ17itsTXP5iI7TnbKDscTil6D1FYD8avj1GY-BohQMaaNc5YK8jwjntOka5UWBYQB4w09oUVhPxBB-0xffD7gZ6-LeFtWgBq9AGM592EHKki6vFWEZyHTFfQRVOGrV-IZsgWx7mzRnT1gr3MD-XHNpn2fF2EnC5dfUuLK9_EYIg8OO_U21hw_5jhclfQvLq5cXZlyciKfXSzOakf9yEH8E6y5zgjNM1MC6isdWPnVzAq7aY64WcmdcZUfouqMek4G9otiupbMqfrgryR3xboqhHbLW2mstKO05DM-8nX2OyNJbqZ3R2dpiE2t_cOevi0HgpZWW-zmXKLuoaybazyJNQHtyWbexZ0NrJu1t_Jmjc7HEYG5tY25u1x06k27XVviDdd5x847nvwfafFa8c9ikOWBpDKyVeu7FlglSzw-MEjDRJmXRI60d2LQKVdZFYD5eNrb9RPyya3dq4R1Dur9oft5FD0os-kDdL7xFPlCEtDtb7JQJuPAIRQB0eiPukXMbwdosudFo5gscXprQwDYtRw_J-vvpts_CCQZoEE39IUflsHvpX8_qhsi-ahGKUEGPADWeU6zeNBAGbC7FOXc8ybpbQfQnXcR9mVrGSMfPYQcJb2LaXzZ7nvqxl0gSt8UcyggkGumx1DChhyNK-BXggZ9QqfWVTznZM6BDP-YUBSHudOLfcrwe2nW6IHb0pVeEAYxEO0CpMVfpZ-2OTvrXnt5drdA5GbZtXEk71m5TaeF0kDLCpKZEqcCXPNPmo6bDDnQDo9LIKuPwTB1ZiMnxN0rmrHOkdFaU0WG45x8XObQFfZDGEfh6pfTwDSPLNM9_dRoswWmrX4SVo1fd8wEGu6SS_zoAH3T3h1IdyTcJlRV12fbnPOry5ioPPnXnuN2nC08bcGveOoL0gNo3mofQ-iQVsJXgplzeT5D12EB6RtfwW9wPXbvWvDmPxn0oGHa4QyVL46ILbktr29fGA6QRKgvVRmFWK9igFWuJoIcXQVGLGa8SE_EsZkew3WwL-ehpEnWEXdGzp7cB7sRfNPE28xoxKmn8q-Za_65yGlDDdjdsrFQPjGZoy9houiExQmqFoLUYQdwvX9kpq---rIQkHnQet3kLxRH1xVRoMrcX1vtwOOhIzZTbDVkI12y8eHajw3DchQdOsvDIcEl3GYZXePmbWPPQkD-6ju0yhc4JUG1c52OKg9isgzxUAW0r_Kb0yJEQrcepAC6ZMvt0juXwa5KDrUHWPbMQcq0FEs4fAE5MPMh0PunZvebPmKDSqYnfVQTapaKQkX3aUsctgU1k0rtFqzegcebhoXELTgJFF9jqSz9lc2Nb1Z0iL_NCLgmRk0iZ8en342YpyGXUCYteS5uzznrbdK9xS6vNtRFU2SKoi8de8l_Y8AVo2WnmpFSHpl1QiBqXXPA1hpblH0mSjN3mmPuZr8ChgT_Aqrat6gi2UBuD3LGtJIBuooXS4QBKXSMBGUE-HN4AJFYbvdOUq5i5l0iP41xFWFCWkKA3eaj1F4O6ghAcQaeB4A4lB2LtqNfIq8rWUa34XOThzPHPH2szTZSEyJPaAlI6CYRpW1njuyH9SXGWZ7OtWT9FrDmhlBll7NqeHz8kFVVC-pC6fdBl1HcB8URrsdo2hcrqdavb63L-TOHkPNeRL4mcNk-0DnQTYKG0hS7KsL7mOe2DRJLSao3JaknVY-ePYj2Oip0lCBHd07oAFeqq4gOAgyhC1nTw-QiS3U8YMpihst3UsdUfh2PR1wA8rlmtZ-BG_JuuUHnX2tVybAN2JgjqvKVpcD-_3OAYRY7P0O0MKsRAaAT8AbtCVvcPJz6nCtOth9NBtB7us9I54kkWmPKn1pAjlseLEmbDO_XjsEK17HfYfaHT51SOVb8vEjHfzeAMCM-xYK01UvvqA792LNYVPacBsVW5KnZUpGztrh-PlZY1K0yybnqo9HPN5u_76UZmFrdpC2PHlgqvdj90RYI3KbDw40sjiGhxPxLX-QmldXBKn15tFDdFDkk2erJipBMkrDPY8kFa36jaYMpVOTU1HdI70o_ZXEbumMnJksRsSUm69wvF9br0UFhHUl3trzIJDBeMvGKodygDDDD5O-X7ViLxEPd-lw5qMewYztRUdbsQYHyCR1s-HcEbMTWDYXp7uAS01y9y15U6n8-AkCubBBig6TtZurvVKW9Nsl_A3ynm3ITYIUzqleulnM_MOW6scxlLYyJbg89frJpuIzYxh9pBWumUv5biZ1H-YfrvOLynmx54Drl6BlfSEQz14_Bcjh-jEtoVikVnBFtnD6mzkt_7xkE5woQ8mTCmi0miV1Bw-tITbASvsjSmzrDqQUHngiw67eoqvsTlMwYCBhteaHqnvyjkeR3RqaOw9Z1S-UORcZeZbf2rrUK-lV0dDvlohTtKcyIZoao5WrViwLErWbm1A1xyhwdexXPTOc-FYeuykmj5O6ECiy3W_1c9llE1kb7NYdXdYogYiymF8jKloSU2_CjfdHGP-csXLX7kRbr9e83Uh-SXLdHBgpfoj-tHdRdQuVlTQuhzxJHKRrI2cjq5U6MyUErsfIhebP6U7K9BfyzSQxO3yxt50ndyFpQ6blmnX-uLqbwdmhpxGFh1Feb8m4IpZF5pG0Z_qUiKvO3q0zDj-39g2Tl2nNWu7N425BJv_JrWPiw1SeY2Sb4D9Kc6bNCDOAHeSbGqEkRUsmNxbs3ni_4bm8p7F_dWGe0Lt3IrqnD2vFRcPA-67VEoCvWpJlStRcQFdkVenmfa6jv6uLyHMh8jigPSlNMdzsK81w58l3lihql58uwPbWdMOo2Z-x8d_LRqZ41go_EiEHNLbcFi-KNu9Rmz_Qzk2rR5lrcBK-WYTp2pOJ3-_zzUBoTOEEH1P2yPYl-oCAgVAk7cgo_Od7ypYKI_E0pO82whz2nmT-rVwRlraoQ1T76Zm09IK7-SbRYAcSeYIRDgtEf6cghJxvn4LfWCL_jjCnuhgk0F4dR7AykOiuN2TfM162ijOEMmGPEkdulwom0tTDAQWJCnU8hknDo3AjeLL14uShbdyM4cOYPV06V32h4eLxgq1k0ilnw3ktUXU-7m6rM_R7e4A_82uRgk8y8va1D_pGxITA88OCubRdYeH90hSRjPOAqbn_8i0rmBaZu6xZFL5YWK0eV2Off64czwD8sgf7Q_Nn5iply3eAnE0OpxkoHbMnr_yf0CWWx4GBTEs6A6l9EOnVxAAPkz1TUNOBp1kbj1ITVgIBcQz4IVfr5FXdBMo7JdrqJ1JU-lq8CJeFSXLHTO8qHPM71NBQyI5PbYzqptr4Bt7qX3vQ5gXlo2E_hrB6zOop7302inS9jg850SHpprMNzpFawjhc7-f_6m8BBO7qeA8qIBbN6Y5H0RUjJYrwmLOZZ6OpQnreN_i6yl2ABHqVDpE0-dHhVrCemV4u3BpWQt7vATLM5j0wji8I9tF0nACL6yPi6DswKPWi8DKP42LUZYOZDiWPe6EMaY0cjo-HOZyxHNFlBbCgJyAhMZeukT_nB_PG5vw0KrNw07A7r5kJvDqoKR0FN_pTXo13OSztbeSmYu6iO9ttyuZdeioy2d7Q34m9F9ERV8skpbddaUTvVhlIm8dE2MIHtnqr_GCiOr-sftNA8r2jCMsP7OqeRjkNSCKTQAx4FDzONkAh9NGndL4xhsB39SA5j9K1ZQdMqsAPLoXL4174SyLuPJ4tom9GzvIV0lxVkRYjXPeAMINbAKCzaf2h0C7olKon-uECs3gJJ974ZUMJQ1PODyEkMlTLIkVyaps9rknSFr_Gne5y-p-G8X-Yfm4QkUZ4x5yuFaDusngz3-x-ZtTxzuNn5H4vmDgtt8EPd_je8nZBGIKTdBTRnHaO-S-9zkCjzkD5IEvGVGlHlbMdiN4pUJGXX1W8bJT0uuMW9UQ8Mx2SnfdAshxzGm3lxszLESOA1WVdmNEM8a1nnk=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search0 [wordlim: 200] Published: 3 months ago; Crawled: today; A taxa consolidada de desmatamento na Amazônia Legal em 2025 é de 5.731 km², segundo os dados do Instituto Nacional de Pesquisas Espaciais (INPE), responsável pelo Monitoramento Anual da Supressão da Vegetação Nativa (Prodes).\n",
+            "title": "Sistema do INPE aponta 5.731 km² de desmatamento na Amazônia em 2025 — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/sistema-do-inpe-aponta-5-731-km2-de-desmatamento-na-amazonia-em-2025"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search1 [wordlim: 200] Published: last month; Crawled: last week; O governo federal divulga nesta sexta-feira (16/10) as taxas de desmatamento na Amazônia e no Cerrado em 2026, a partir dos dados do Programa de Monitoramento dos Biomas Brasileiros - BiomasBR, realizado pelo Instituto Nacional de Pesquisas Espaciais (INPE). ... O valor de 5.731 km² é a taxa consolidada pelo INPE para o período de agosto de 2024 a julho de 2025. ... As ações estão organizadas pelo Plano de Ação para Prevenção e Controle do Desmatamento na Amazônia Legal (PPCDAm) e pelo Plano de Ação para Prevenção e Controle do Desmatamento e das Queimadas no Bioma Cerrado (PPCerrado), ambos restabelecidos em 2023, e são executadas por órgãos federais em cooperação com estados e municípios. ... Os sistemas têm finalidades e métodos diferentes; somar os avisos do Deter não reproduz o resultado anual do Prodes.\n",
+            "title": "Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search12 [wordlim: 200] Published: 9 months ago; Bar chart of annual consolidated deforestation rate (Taxa de desmatamento, km²) for the Legal Amazon from 1988 to 2025. ... Figura 2 – Taxas consolidadas anuais de desmatamento do Prodes (em km²), desde 1988, na Amazônia Legal Brasileira.\n",
+            "title": "Tabela 3 – Prodes 2025 - taxas de desmatamento estimadas e consolidadas por estado da Amazônia Legal Brasileira.",
+            "url": "https://data.inpe.br/wp-content/uploads/sites/3/2026/03/A-taxa-consolidada-de-desmatamento-para-os-nove-estados-da-Amazonia-Legal-para-2025-e-de-5.731-km2.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search2 [wordlim: 200] Crawled: today; ### A taxa consolidada de desmatamento para os nove estados da Amazônia Legal para 2024 é de 6.518 km²\n\n### Disponibilização dos polígonos de desmatamento com área entre 1 e 6,25 ha detectados pelo PRODES no bioma Amazônia\n",
+            "title": "Últimas divulgações de dados – BIG – BiomasBR",
+            "url": "https://data.inpe.br/biomasbr/notas-tecnicas-documentos/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search13 [wordlim: 200] Published: 1.1 years ago; O Instituto Nacional de Pesquisas Espaciais (INPE), unidade vinculada ao Ministério da Ciência, Tecnologia e Inovação (MCTI), concluiu a estimativa da taxa de desmatamento na Amazônia Legal Brasileira (ALB). O valor estimado do desmatamento no período de 01 de agosto de 2024 a 31 de julho de 2025 foi de **5.796 km²**. ... Para gerar a estimativa da taxa de desmatamento Prodes 2025, dos 516 tiles Brazil Data Cube (BDC) que recobrem a Amazônia Legal, o INPE analisou um subconjunto de 282 tiles prioritários, conforme apresentado na Figura 1.\n",
+            "title": "INSTITUTO NACIONAL DE PESQUISAS ESPACIAIS",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/20251015Nota_tcnica_EstimativaPRODES_2025.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search14 [wordlim: 200] Published: 1.1 years ago; Crawled: 4 weeks ago; Tabela 3 – Estatísticas da taxa de desmatamento 2025 (km²), geradas na simulação. ... O INPE enfatiza que os valores apresentados nesta nota são uma estimativa da taxa de desmatamento para o mapeamento Prodes 2025.\n",
+            "title": "INPE — Ministério da Ciência, Tecnologia e Inovação",
+            "url": "https://data.inpe.br/biomasbr/wp-content/uploads/sites/3/2025/10/20251015Nota_tecnica_EstimativaPRODES_2025_F.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search15 [wordlim: 200] Published: 8 months ago; Crawled: 2 weeks ago; Assim, o dado Prodes de 2024, o mais recente até a publicação do presente relatório, engloba o período de 1º de agosto de 2023 a 31 de julho de 2024.\n\nEntre 2019 e 2022, as taxas de desmatamento aumentaram na Amazônia Legal, chegando a mais de 13 mil km² em 2021. ... A menor taxa dos últimos 12 anos, demonstrando a efetividade na retomada do PPCDAm. ... ** Histórico da taxa de desmatamento registrada pelo Prodes/Inpe, 2025.\n",
+            "title": "Desmatamento na Amazônia Legal por Satélite (Prodes). Os dados do Prodes são divulgados anualmente e se referem ao período de agosto de um ano a julho do ano seguinte. Assim, o dado Prodes de 2024, o mais recente até a publicação do presente relatório, engloba o período de 1º de agosto de 2023 a 31 de julho de 2024.",
+            "url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/comissao-interministerial-permanente-de-prevencao-e-controle-do-desmatamento-e-queimadas/copy2_of_Relatorio_2_anos_5a_fase_PPCDAm_2025_final.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search3 [wordlim: 200] Published: last month; Crawled: today; O ministro da Agricultura e Pecuária, André de Paula, participou, nesta sexta-feira (16/10), da coletiva de apresentação dos dados do Projeto de Monitoramento do Desmatamento na Amazônia Legal por Satélite (Prodes), que apontaram redução do desmatamento nos biomas Amazônia e Cerrado.\n\nOs dados divulgados pelo Governo Federal, com base no monitoramento realizado pelo Instituto Nacional de Pesquisas Espaciais (Inpe), mostram que, na Amazônia, o desmatamento foi de 3.335 km² entre agosto de 2025 e julho de 2026, uma redução de 41,8% em relação ao período anterior, quando foram registrados 5.731 km².\n",
+            "title": "Políticas ambientais fortalecem a competitividade do agronegócio brasileiro no mercado internacional — Ministério da Agricultura e Pecuária",
+            "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/politicas-ambientais-fortalecem-a-competitividade-do-agronegocio-brasileiro-no-mercado-internacional/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search4 [wordlim: 200] Published: 3 weeks ago; Crawled: today; O Programa de Monitoramento por Satélites do Desmatamento na Amazônia Legal (Prodes), do INPE, permite acompanhar a área anual desmatada. Em 2026, a taxa divulgada para a Amazônia Legal foi a menor desde o início da série, em 1988. ... Bioma  | 2025 (km²)  | 2026 (km²)  | Variação ... Redução do desmatamento nos dois biomas entre os ciclos 2025 e 2026.\n",
+            "title": "Combate aos crimes ambientais: o que revelam os números de 2023 a 2026 | Florestal Brasil",
+            "url": "https://florestalbrasil.com/post/combate-aos-crimes-ambientais-2023-a-2026"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search5 [wordlim: 200] Published: last month; Crawled: 2 weeks ago; E estão disponíveis os acessos às apresentações técnicas do INPE e do MMA, assim como as Notas Técnicas do INPE para os dados do Prodes sobre o desmatamento da Amazônia e do Cerrado. ... O Prodes 2026 se refere ao período de agosto de 2025 a julho de 2026; os incêndios de outubro estão fora desse intervalo. ... A taxa anual de desmatamento não é um saldo que desconta restauração da perda de vegetação registrada.\n",
+            "title": "Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search6 [wordlim: 200] Crawled: today; Pelo PRODES (INPE), a taxa média de desmatamento por corte raso na Amazônia Legal foi de 11.403 km² por ano em 2019–2022, 59,6% acima da média de 2015–2018 (7.145,8 km²). ... A média anual do PRODES na Amazônia Legal foi de 11.403 km² em 2019–2022, contra 7.145,8 km² em 2015–2018 (alta de 59,6%) e 7.104,3 km² em 2023–2025. ...   * Desmatamento e queimadas no sudoeste do Pará sob Rousseff, Temer e Bolsonaro (2014–2020): comparação entre períodos presidenciais, sem isolar decisões específicas — associação estatística · decisão: executivo federal · período: 2014–2020 (Bolsonaro: 2019–2020).\n",
+            "title": "Desmatamento na Amazônia Legal (PRODES): taxa anual, 2004–2025 | bolsonaros.com",
+            "url": "https://www.bolsonaros.com/indicadores/prodes-amazonia-legal-taxa-anual/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980search7 [wordlim: 200] Published: 1.1 years ago; Crawled: last week; Divulgação dos dados do PRODES 2025: anúncio da taxa anual de desmatamento na Amazônia e no Cerrado (Brasília/DF, 30/10/2025) Foto: Rogério Cassimiro/MMA ... Segundo o Prodes, sistema que integra o Programa de Monitoramento dos Biomas Brasileiros (BiomasBR) do Instituto Nacional de Pesquisas Espaciais (INPE), a taxa estimada de desmatamento na Amazônia é de 5.796 km², o que representa uma redução de 11,08% em relação a 2024, marcando o menor índice dos últimos onze anos.\n",
+            "title": "Dados do Prodes apontam redução no desmatamento na Amazônia e no Cerrado brasileiros — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/dados-do-prodes-apontam-reducao-no-desmatamento-na-amazonia-e-no-cerrado-brasileiros-1"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980youtube17 [wordlim: 200] Published: last month; Crawled: last month; Recentemente, foram divulgados os números de desmatamento de 2026 para os biomas Amazônia e Cerrado, que são monitorados pelo INPE. ... O incremento do desmatamento é o total de área de vegetação suprimida no ano, em km², que não é o mesmo que a taxa de desmatamento.\n",
+            "title": "Incremento do desmatamento nos biomas brasileiros (2001 a 2026) #desmatamento #inpe - YouTube",
+            "url": "https://www.youtube.com/watch?v=nXn15LPJ8A4"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980youtube18 [wordlim: 200] Published: 9 months ago; Crawled: 2 months ago; # Alertas de desmatamento caem 35% na Amazônia, aponta Inpe ... Dados do Instituto Nacional de Pesquisas Espaciais indicam queda nos alertas de desmatamento entre agosto de 2025 e janeiro deste ano. ... Já no Cerrado, os alertas somaram 1.905 km², queda de 6%.\n",
+            "title": "Alertas de desmatamento caem 35% na Amazônia, aponta Inpe - YouTube",
+            "url": "https://www.youtube.com/watch?v=_pSIPVH95ME"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980news26 [wordlim: 100] Published: last month; Official satellite data showed the rainforest lost 3,335 square kilometers (1,300 square miles) from Aug. 2025 through July 2026, the period used to calculate the annual rate. ... One of Lula's first moves after taking office in January 2023 for a third, non-consecutive term was to revive the Action Plan for the Prevention and Control of Deforestation in the Legal Amazon, known by its Portuguese acronym, PPCDAm. ... Launched in 2004 during his first administration, the plan had been shelved under Bolsonaro. ... We saw it work in Brazil years ago and we're seeing it again now: determination, enforcement on the ground, fighting crime and enforcing the law,\" said Márcio Astrini, executive director of the Climate Observatory, a Brazilian network of environmental groups. ... \"Those who deny the problem exists will certainly do nothing to address it.\"\n",
+            "title": "Brazil says Amazon deforestation fell to the lowest level since 1988",
+            "url": "https://apnews.com/article/c00358ad3db9d53fcdf3a1e65da5d8ec"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980news27 [wordlim: 100] Published: 2 months ago; Date: Sun Sep 27 20:56:41 2026 UTC ... According to a <a href=\"https://climainfo.org.br/2025/06/05/foz-do-amazonas-muitas-emissoes-nenhuma-transicao-energetica/\" target=\"_blank\">June 2025 study by the Brazilian institute ClimaInfo</a>, burning 10 billion barrels could release 4.7 billion metric tons of CO<sub>2</sub> equivalent into the atmosphere – more than double Brazil's total emissions in 2024.\n",
+            "title": "Lula's mixed environmental record has brought less deforestation but more oil",
+            "url": "https://www.lemonde.fr/en/environment/article/2026/09/27/lula-s-mixed-environmental-record-has-brought-less-deforestation-but-more-oil_6758014_114.html"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn124980news28 [wordlim: 100] Published: 6 months ago; From August 2025 through April 2026, deforestation alerts covered nearly 1,700 square kilometers (656 square miles), while degradation affected about 4,420 square kilometers (1,706 square miles). ... During the 2023 and 2024 El Nino, temperatures rose 2 to 4 Celsius (3.5 to 7 Fahrenheit) above the forest's historical average. ... We're still in the rainy season, and we've already recorded two fires in April,\" said Tainan Kumaruara, a member of the Indigenous volunteer Guardioes Kumaruara fire brigade, in the Kumaruara Indigenous land in Para state.\n",
+            "title": "Despite gains combating deforestation in Brazil's Amazon, forest degradation is a looming threat",
+            "url": "https://apnews.com/article/ff6208f102ad9976f033ec39c3d1481b"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0997aacab4b198f1016b0bd8082d7887d199bf699155b06739",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "INPE PRODES taxa anual de desmatamento Amazônia Legal 2026 km²",
+          "queries": [
+            "INPE PRODES taxa anual de desmatamento Amazônia Legal 2026 km²",
+            "INPE PRODES taxa anual de desmatamento Amazônia Legal 2025 km²",
+            "portal inpe prodes taxa anual desmatamento amazônia legal 2026",
+            "Taxa de desmatamento PRODES Amazônia Legal 2024 2025 2026 km²"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/sistema-do-inpe-aponta-5-731-km2-de-desmatamento-na-amazonia-em-2025"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://data.inpe.br/wp-content/uploads/sites/3/2026/03/A-taxa-consolidada-de-desmatamento-para-os-nove-estados-da-Amazonia-Legal-para-2025-e-de-5.731-km2.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://data.inpe.br/biomasbr/notas-tecnicas-documentos/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/20251015Nota_tcnica_EstimativaPRODES_2025.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://data.inpe.br/biomasbr/wp-content/uploads/sites/3/2025/10/20251015Nota_tecnica_EstimativaPRODES_2025_F.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/mma/pt-br/assuntos/controle-ao-desmatamento-queimadas-e-ordenamento-ambiental-territorial/controle-do-desmatamento-1/comissao-interministerial-permanente-de-prevencao-e-controle-do-desmatamento-e-queimadas/copy2_of_Relatorio_2_anos_5a_fase_PPCDAm_2025_final.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/agricultura/pt-br/assuntos/noticias/2026/politicas-ambientais-fortalecem-a-competitividade-do-agronegocio-brasileiro-no-mercado-internacional/"
+            },
+            {
+              "type": "url",
+              "url": "https://florestalbrasil.com/post/combate-aos-crimes-ambientais-2023-a-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.bolsonaros.com/indicadores/prodes-amazonia-legal-taxa-anual/"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/dados-do-prodes-apontam-reducao-no-desmatamento-na-amazonia-e-no-cerrado-brasileiros-1"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=nXn15LPJ8A4"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=_pSIPVH95ME"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/c00358ad3db9d53fcdf3a1e65da5d8ec"
+            },
+            {
+              "type": "url",
+              "url": "https://www.lemonde.fr/en/environment/article/2026/09/27/lula-s-mixed-environmental-record-has-brought-less-deforestation-but-more-oil_6758014_114.html"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/ff6208f102ad9976f033ec39c3d1481b"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0997aacab4b198f1016b0bd80a61c487d1aea3c9be826ae075",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Searching for official rate confirmation**\n\nI need to confirm the deforestation rate for Brazil from official sources. It looks like for Aug 2025-Jul 2026, it’s 3,335 km², which is a reduction of 41.8% from 5,731 km² in the previous period. However, I’m not sure since one source is from agriculture, not INPE. I should check INPE’s official news for a technical note to confirm the exact number and details. Let me search for that!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9gNWA7Q1c0gSBGxpdU8y-3Y8amyXO6XA2oOViDscuHKNDBH9A0aGlSYkO6mgsMNAHYAjKJSoJNvAtDRL0-gQEWCiHUjljNiLwlOl6GvC0yWk1u0a1Ex6yaXBxOaLiy-XO_431Mb_UhQLPZeferz_hJKUjZ-C7jJMDbzR_z6I08ddyT8Xo47M1spmA5AmRAsuF5MzfAPMHHAn0Ln1TcTorllHGtbWSicgXTnKL_9ToVQbSaecLvfKmfmPZAfSpz2ulKMTFsn5L2zFzVa9RJkyavJ5XpkO-wuRw9-zfdcOU0qUXK-kFJupFnla7hlQYn1u3Tv6bhw8M3sUfyqZsftR4QNbJv5q4Xaz5SsPHuoVREwGM_YaoLhp7YpNhuGC69UTG1thxfaeza6HL0rjUGtKBZekgwZt81FYIahybM2UE6GYfuj9DfVMTQsv8nRWjzn6PpWfDIs4Wfw31IaHZizefib0TuESAoXcQAzwSHfsoaJ_cHHccCXCBg38Oado_r0oMg06ZdBy6Y2nv2_vVJTk8mG2pDriaS31i-MvXBrY41UGmlOdxep1Q_DeJbo9-Jk62rg2T6Pbe_Vq7osMOnFinhNUZiVnkTUp8UDnEpDQbsFpmDccHaid3r1NGuo3ADTTAmARh2iCsJQxxmi1CsiRq0Lmj-LWqP_aV5JAITXBohJx6NShUA6p0_IW7ivoNz7ivgs2SnvzZRoXrM2aJ_pN8SNb5VptgAbiht22BKsy5_kx4iUiCxs5OxtXYRLwTgSZ-ba_eGS1Tzgwoeg-Ii_HOguLzONxDpf0fq_YsQU9ZdKGojZAbBCEnhJPyLz9mySXuM6-hho6RaeTywEibTKkIb0HYLLIQ0mWaak_uGsQ_BLjakZ5XGgei5-C8eSOh9VIVRU8fLV9taMVeHnpwpjVwFKkNZfJbtRld9hlvm3KosFYi94Zm7_BpiiRQMoJqDD1vo005RKKfKfhgJIS-bqfFfS3DTfzP7pHivUIbTX-4FcfC478tA1_4rjU9HEp811JW8JTIXzKrqk7u8SiBwVMRJ4JMlmVPtEyRmkMyPnzYK3nrvPmqaMh67y3-yuRIjHKbZ13eqpClzBZm6StJStMIZvjcF3UhS9SpvDje294lfsKA0F1voOVOzH1JyJeEWvDCIikmSkrbiKtPd8f-9SWeaHB7KZEVNAaWpHVcr_MnseDGD0OnKXgstSulciTS5oLo4pxoYz6jNROywYWNhSmR129c01X_x7wXxm6t32Xb0o5-i4gVRtAMtW6TY6DKbpif2ktRL_2QsrO38rKFL67byUXvpypQ1cia7cHuP9G1WSSk0ihc7ciHPRBkrqDuIHR5r7VxU5_tUrlM0-lcy9LdlifAL7VaM_MfkNukDkjW6OQRO5hXkRejckC2s0K68ug25GQA5l2khhmf_87vVHA2XSS_KZDYWGLr0M3bTcu6T-8I_3Mf5J37H-i1toii5okzlK8PxfW6-cYylId6Yoi4UQbBnluWWNypjbGHEY2oWtOqHZq63E4NVyXW0XIZ1OFTzcEB8ocRPypWPNoFmzUucvt21I0zzwHPOWfr5-sG8y51aF2m8BGaP3iGx6zWxOXrLUnAJ34UYBQ-0uHUtS47tAddbJbxMVyoWBGjTPjKjgZX3YGdqbX-toaKof0MwCgTLsVwcKtrQAVUKiDfVBftHfA54mABkd48cFudG4dgbvfOHL3F-XmlAADfsblCmuOV-9zvhLMf6sVwMhyJiWwkp7U8NrnDa3dNhuDk7Y1XwdE1c2VpY9etzZ1yWWGJaesG8RyRCZxuuqpWUjNgmMUEsm8WD-jVxDcE-Ab4L88Lr3dI7Wo3W775wZeLlqLRAnUc88cSosgzeQ39f3xytMF0afiJ68sBquYjRnXMS7r9OVhrdRs2gZ8ILltoWkPS2wq5-mpDMfyWjlGIvwZ0PLMFKEtIlm1rAYY90RhWjyYuwhIxA_AOFwtJV3oOqmtjpqGDvTEEYZrrqtX8Vt4FVMw6rcbUjZA_RG98g_gA7YbUCmXP5uvdhlvA9VpboXq4Uk5-ipS6NRj6T6bsa6LpbjbHvr7tVoBf_h_qpL0NHl1ojfceF4gvZPNHArAF70__DiYacIZvCeTyjAU__eVGom8LFnsH1QZ0iPzR1YplhNtlp1TOr-Y4dJvZOsmb940zFX4BTMbNdzR8o3nMVKCB7_nVD5XlqoL0yRy5BK35PGzZL6qUmMJ48iA8xnTBBU_L88_P-NX0STYgjKO-tDP0CdLOpogykLOQLv7GPYFHwQVVDoFEAa-yaqOYmWHYsttl_lUiV2qrlL-3DSL3oslGZF7SfHI7rL1sGopVPp_evmJv6X1xG3jIkrioJip9s38cHXBVS2H77B_8QkOyUiRgzpywArndclESFWtmkFchh-NNPixYGIEf7Ytr4TTYKVXVLgtq8Qjrg4oCB2vwJ-nnuF7c1D7cUJmaR6KjB2Va-PnC8mFgypogaBrWf9PuCGtlgGTbeDEqY4rKlQt0WiaUHWe6Jk1YZd-Ok9ukeOcx65Wq8hL94RHe3XV2DK9wHO8ZlUgBq95VwiB03QGTqcFfETrgzdrRN-cdPPuFxqpF09lTTIO-mkldcmnWEttlSeXEIMhWPUqgGGFnY5jZfnl6unhFibeVDQ1kWcFaxiJJw-qV8-5FlJvQFn_xOrOkq0reZnUCsg8TkrX-EmXfH1j34j3ejUxrfKsBiROjLa4xHzNA-VERTcfyapBpH9aImF1YLFDwsfOspHEAqf_ztHBurwfpqav1Hn3S_0O3QYjqxr9u8D_TC4LqlwhneH2GVMGzHXvZyc2isxKVg-dcnKW4oQde4hI-zoYyq73LVRR_FjrqL_C-gg8gCG-taMSQNx8xSrtTzGQADEAajlfsfZhss7nHe55tnOINm0tk6_lulRru1k-1rbkhj62duW1PJPR0LiOg5CHCwChkpR_dLlLU9V-xBY6pRzkACHWUJH6jrJtIR8Mu0wXUthbVtDb1VMmlkg3eXW6IyN0DZem6wWy3GL8ikHpK3MVS64j3Wc8zKqGWkhNNjNHnx7h3VbU_HwQLB9Ptsys2iFk5UurN7Ai6JdXICT64lC7G9HadNTCQrRYzlOWeeOuzcVoZSAe1MkMmGSRlHgogQ4rtvVvRrla2iiuX6c79AlDtWOZKPEofQ3m7hQkNQt7BbH-e9QIPlWcWudt4JOiirQ-P7YK63BZ_pcpzguhtI5fl1chjgKumOrV1qHvsV4g4vWTiL7YS8y8u3BC7A6HtqWBYJbfwCVgWa6fAZjUAJEk5UtLqYkWP8FlFRF7ZvNqb1JCNQExZuRB9PvBli764Ab0SMRwFEJPGwkTDynRvZGzdWjGsLhyaF_ts6raUBqvVq5seT23kdTOHrM8YDSgRiAD6TfTdlNpN0AhOjDrA==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn173392view0 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn124980search5\",\"lineno\":null}); Total lines: 444\nL276: O Fundo Clima teve orçamento reembolsável de R$ 14 bilhões em 2025 e conta com R$ 27 bilhões em 2026, com metas de destinar 25% dos recursos ao Norte e ao Nordeste e 20% à adaptação. O Eco Invest Brasil, iniciativa do Ministério da Fazenda com o MMA, mobilizou R$ 190 bilhões em diferentes estágios para a transformação ecológica, em áreas como bioeconomia, restauração florestal, turismo sustentável, infraestrutura, agropecuária sustentável e inovação tecnológica, com compromisso de desmatamento zero.\nL277: Prodes\nL278: \nL279: A taxa de desmatamento da Amazônia apresentada habitualmente nesta época é uma estimativa baseada nas imagens prioritárias, uma vez que a taxa consolidada, calculada com base na totalidade das imagens da Amazônia, é divulgada no primeiro semestre do ano seguinte.\nL280: \nL281: A taxa do desmatamento no Cerrado, por sua vez, corresponde à taxa consolidada, uma vez que o mapeamento abrangeu todo o território do bioma.\nL282: As séries históricas, os mapas e os arquivos para download estão disponíveis na plataforma 【183†TerraBrasilis†terrabrasilis.dpi.inpe.br】. E estão disponíveis os acessos às apresentações técnicas do 【184†INPE】 e do 【185†MMA】, assim como as Notas Técnicas do INPE para os dados do Prodes sobre o desmatamento da 【186†Amazônia】 e do 【187†Cerrado】.\nL283: \nL284: Divulgação\nL285: Os dados foram apresentados hoje, às 14h, no Salão Leste do Palácio do Planalto, em Brasília (DF), com a participação dos ministros do Meio Ambiente e Mudança do Clima, João Paulo Capobianco; da Casa Civil, Miriam Belchior; da Justiça e Segurança Pública, Wellington César Lima e Silva; e da Agricultura e Pecuária, André de Paula.\nL286: Também participaram a secretária de Políticas e Programas Estratégicos do MCTI, Andrea Latgé; o coordenador do Programa de Monitoramento dos Biomas Brasileiros (BiomasBR), do INPE, Cláudio Almeida; a diretora socioambiental do BNDES, Tereza Campello; o secretário extraordinário de Controle do Desmatamento e Ordenamento Ambiental Territorial do MMA, André Lima; e o secretário de Governança Fundiária, Desenvolvimento Territorial e Socioambiental do Ministério do Desenvolvimento Agrário e Agricultura Familiar (MDA), Moisés Savian.\nL287: Perguntas frequentes\nL288: \nL289: Como o desmatamento pode cair enquanto há incêndios?\nL290: \nL291: Os indicadores medem fenômenos diferentes. O Prodes 2026 se refere ao período de agosto de 2025 a julho de 2026; os incêndios de outubro estão fora desse intervalo. Mesmo no mesmo período, pode haver menos supressão de vegetação e mais fogo. Incêndios podem atingir áreas já abertas ou vegetação nativa e causar danos graves, sem que toda a área atingida seja classificada como desmatamento.\nL292: \nL293: O que o Prodes mede?\nL294: O Prodes monitora anualmente a supressão de vegetação nativa. O indicador de 2026 corresponde ao período de 1º de agosto de 2025 a 31 de julho de 2026. Os resultados são expressos em quilômetros quadrados.\nL295: \nL296: Qual é a diferença entre desmatamento e degradação?\nL297: Desmatamento envolve supressão da cobertura de vegetação nativa. Degradação é a perda de qualidade, estrutura ou funções da vegetação, sem que necessariamente ocorra sua supressão. Na floresta, o Prodes também contabiliza a etapa em que a degradação progressiva provoca perda do dossel e colapso da estrutura florestal. Não é preciso que todas as árvores desapareçam fisicamente.\nL298: \nL299: Toda área atingida por incêndio entra na conta do desmatamento?\nL300: Não automaticamente. O enquadramento depende do efeito na vegetação e dos critérios do monitoramento, e não apenas do número de vezes que o fogo passou. Incêndios podem degradar a floresta e, em processos de degradação progressiva, levar a uma perda classificada pelo Prodes como desmatamento.\nL301: \nL302: Um foco de calor equivale a um incêndio ou a uma área queimada?\nL303: Não. O foco é uma detecção de fogo ativo pelo satélite. Um mesmo incêndio pode produzir várias detecções; outras ocorrências podem não ser detectadas. A área queimada exige mapeamento próprio e é expressa em hectares ou quilômetros quadrados. O número de focos é um indicador da ocorrência de fogo, mas não informa sozinho a extensão nem a gravidade dos danos.\nL304: \nL305: Como comparar dados de fogo de diferentes painéis?\nL306: Verifique território, período, satélite ou conjunto de satélites e método de contagem. Comparações de tendência exigem bases compatíveis. Uma contagem com todos os satélites não deve ser confrontada diretamente com outra baseada em satélite de referência. Número de eventos e número de focos também são medidas distintas.\nL307: \nL308: Qual é a diferença entre Deter e Prodes?\nL309: O Deter produz avisos para orientar a fiscalização em tempo próximo ao real. O Prodes produz o levantamento anual oficial. Os sistemas têm finalidades e métodos diferentes; somar os avisos do Deter não reproduz o resultado anual do Prodes.\nL310: \nL311: O Prodes informa se o desmatamento foi autorizado?\nL312: O levantamento identifica a supressão da vegetação. Para avaliar sua legalidade, os órgãos competentes precisam cruzar o mapeamento com autorizações de supressão da vegetação nativa e outras informações ambientais e territoriais. A inscrição no Cadastro Ambiental Rural, por si só, não autoriza desmatar. A série inclui supressões autorizadas e não autorizadas.\nL313: \nL314: O monitoramento do Cerrado considera apenas florestas?\nL315: Não. O Prodes Cerrado considera a supressão de vegetação nativa do bioma, incluindo formações florestais, savânicas e campestres.\nL316: \nL317: É possível somar os dados da Amazônia e do Cerrado?\nL318: \nL319: Não diretamente. O Prodes Amazônia abrange os nove estados da Amazônia Legal, que incluem áreas do bioma Cerrado, e o Prodes Cerrado monitora o bioma inteiro. Para somar as taxas, é preciso compatibilizar os recortes territoriais e metodológicos dos dois levantamentos.\nL320: Recuperar uma área reduz o desmatamento registrado pelo Prodes?\nL321: \nL322: A recuperação é uma informação distinta. A taxa anual de desmatamento não é um saldo que desconta restauração da perda de vegetação registrada. Recuperar áreas e evitar novas perdas são objetivos complementares, acompanhados por indicadores próprios.\nL323: \nL324: Informações à imprensa\nL325: Assessoria Especial de Comunicação Social do MMA | imprensa@mma.gov.br\nL326: Assessoria de Comunicação Social do MCTI | imprensa@mcti.gov.br\nL327: Comunicação Social do INPE | imprensa@inpe.br\nL328: \nL329: Categoria\nL330: \nL331: Meio Ambiente e Clima\nL332: ## Conteúdo relacionado\nL333: \nL334:   * 【188†Apresentação_INPE_Prodes2026】\nL335:   * 【189†Apresentação_INPE_Prodes2026】\nL336:   * 【190†Apresentacao Coletiva combate ao desmatamento_MMA】\nL337:   * 【191†Nota Técnica Cerrado Prodes 2026】\nL338:   * 【192†Nota Técnica Prodes Amazônia】\nL339: \nL340: Compartilhe: 【178†Compartilhe por Facebook†www.facebook.com】 【179†Compartilhe por Twitter†twitter.com】 【180†Compartilhe por LinkedIn†www.linkedin.com】 【181†Compartilhe por WhatsApp†api.whatsapp.com】 【101†link para Copiar para área de transferência】\n",
+            "title": "Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn173392view1 [wordlim: 200] Crawled: today; Content type: text/html; Source: open({\"ref_id\":\"turn124980search1\",\"lineno\":null}); Total lines: 444\nL207: # Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado\nL208: \nL209: Amazônia registra queda de 41,8% e Cerrado de 23,8% em relação ao período anterior, segundo monitoramento do INPE\nL210: \nL211: Compartilhe: 【178†Compartilhe por Facebook†www.facebook.com】 【179†Compartilhe por Twitter†twitter.com】 【180†Compartilhe por LinkedIn†www.linkedin.com】 【181†Compartilhe por WhatsApp†api.whatsapp.com】 【101†link para Copiar para área de transferência】\nL212: Publicado em 16/10/2026 15h17 Atualizado em 20/10/2026 17h25\nL213: \nL214: 【182†Image: Coletiva de anúncio dos dados do Prodes para o desmatamento na Amazônia e no Cerrado】\nL215: \nL216: Coletiva de anúncio dos dados do Prodes para o desmatamento na Amazônia e no Cerrado\nL217: \nL218: O governo federal divulga nesta sexta-feira (16/10) as taxas de desmatamento na Amazônia e no Cerrado em 2026, a partir dos dados do Programa de Monitoramento dos Biomas Brasileiros - BiomasBR, realizado pelo Instituto Nacional de Pesquisas Espaciais (INPE).\nL219: Na Amazônia, o desmatamento foi de 3.335 km² entre agosto de 2025 e julho de 2026, redução de 41,8% em relação ao período anterior, quando foram registrados 5.731 km². É a menor taxa da série histórica, iniciada em 1988.\nL220: \nL221: No Cerrado, o desmatamento foi de 5.516,69 km², redução de 23,8% em relação aos 7.235,27 km² do período anterior. É o menor valor da série histórica do bioma, iniciada em 2001.\nL222: \nL223: Amazônia\nL224: O valor de 5.731 km² é a taxa consolidada pelo INPE para o período de agosto de 2024 a julho de 2025. O menor valor anterior da série havia sido registrado em 2012, com 4.571 km².\nL225: \nL226: As maiores áreas desmatadas foram registradas no Pará, com 1.130 km²; em Mato Grosso, com 849 km²; e no Amazonas, com 525 km².\nL227: Estado  | 2024/2025 (km²)  | 2025/2026 (km²)  | Variação\nL228: Pará  | 2.064  | 1.130  | −45,3%\nL229: Mato Grosso  | 1.593  | 849  | −46,7%\nL230: Amazonas  | 979  | 525  | −46,4%\nL231: Roraima  | 285  | 286  | +0,4%\nL232: Acre  | 324  | 252  | −22,2%\nL233: Rondônia  | 229  | 149  | −34,9%\nL234: Maranhão  | 210  | 128  | −39,0%\nL235: Amapá  | 17  | 8  | −52,9%\nL236: Tocantins  | 30  | 8  | −73,3%\nL237: Total  | 5.731  | 3.335  | −41,8%\nL238: \nL239: Cerrado\nL240: \nL241: O menor valor anterior da série do bioma havia sido registrado em 2019, com 6.319 km².\nL242: As maiores áreas de supressão foram registradas no Maranhão, com 1.718,59 km²; no Tocantins, com 1.263,06 km²; e no Piauí, com 625,24 km². Maranhão, Tocantins, Piauí e Bahia, que formam o Matopiba, responderam por 74,3% do total.\nL243: Estado  | 2024/2025 (km²)  | 2025/2026 (km²)  | Variação\nL244: Maranhão  | 2.005,55  | 1.718,59  | −14,3%\nL245: Tocantins  | 1.489,02  | 1.263,06  | −15,2%\nL246: Piauí  | 1.350,44  | 625,24  | −53,7%\nL247: Bahia  | 789,91  | 489,75  | −38,0%\nL248: Minas Gerais  | 512,02  | 467,34  | −8,7%\nL249: Mato Grosso  | 455,39  | 454,52  | −0,2%\nL250: Goiás  | 230,97  | 210,37  | −8,9%\nL251: Mato Grosso do Sul  | 272,53  | 208,93  | −23,3%\nL252: Demais estados (PA, RO, DF, SP e PR)  | 129,44  | 78,90  | −39,0%\nL253: Total  | 7.235,27  | 5.516,69  | −23,8%\nL254: Coordenação das ações federais\nL255: A estratégia federal de prevenção e controle do desmatamento combina monitoramento por satélite, fiscalização, ordenamento territorial e fomento a atividades produtivas sustentáveis, com instrumentos normativos e econômicos voltados à conservação e ao uso sustentável da vegetação nativa.\nL256: As ações estão organizadas pelo Plano de Ação para Prevenção e Controle do Desmatamento na Amazônia Legal (PPCDAm) e pelo Plano de Ação para Prevenção e Controle do Desmatamento e das Queimadas no Bioma Cerrado (PPCerrado), ambos restabelecidos em 2023, e são executadas por órgãos federais em cooperação com estados e municípios.\nL257: Fiscalização ambiental\nL258: \nL259: Entre 2023 e 2026, o Ibama realizou no país 76.095 ações de fiscalização e lavrou 25.101 autos de infração contra a flora, com R$ 11,8 bilhões em multas. No mesmo período, embargou 18.630 km², lavrou 15.306 termos de apreensão, com valor de R$ 2,6 bilhões, e 4.088 termos de destruição, com valor de R$ 1,26 bilhão.\nL260: Entre 2023 e 2026, o ICMBio lavrou 11,9 mil autos de infração em unidades de conservação federais, com R$ 2,4 bilhões em multas, e mais de 5 mil termos de embargo, que somam mais de 5 mil km² de área embargada.\nL261: O projeto Fortalecimento da Fiscalização Ambiental para o Controle do Desmatamento Ilegal na Amazônia (FortFisc), do Ibama, foi aprovado pelo Fundo Amazônia com R$ 825,7 milhões. O apoio se destina a fiscalização remota, sistemas, equipamentos, meios aéreos e gestão. Em setembro de 2025, o Ibama nomeou 460 novos servidores, 330 deles analistas ambientais.\nL262: \nL263: Cooperação federativa e ordenamento territorial\nL264: Na Amazônia Legal, o programa União com Municípios articula capacidade local de monitoramento e gestão ambiental, regularização ambiental e fundiária e assistência técnica. O programa tem R$ 780 milhões em execução nos 80 municípios que aderiram desde 2023, dos quais 70 já receberam escritórios de governança. Foram mais de 2 mil itens financiados, entre veículos, barcos, drones e computadores, mais de 500 pessoas capacitadas e cerca de 4 mil agricultores familiares com pagamento por serviços ambientais.\nL309: O Deter produz avisos para orientar a fiscalização em tempo próximo ao real. O Prodes produz o levantamento anual oficial. Os sistemas têm finalidades e métodos diferentes; somar os avisos do Deter não reproduz o resultado anual do Prodes.\nL310: \nL311: O Prodes informa se o desmatamento foi autorizado?\n",
+            "title": "Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado — Instituto Nacional de Pesquisas Espaciais",
+            "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0997aacab4b198f1016b0bd80de0c087d18ab976f3f2b93108",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/"
+        }
+      },
+      {
+        "id": "rs_0997aacab4b198f1016b0bd80df54087d1a0b3ea49044c661a",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9gS6Kt6LSNqaP8pQBEV8lf5xc_7y_VY5n7S1SpCioT7758yueOPhQCczbbOhBqCoP3gITqDc4A_IPYWi4TOqWvQt4X-VBdMmfR7z8-jJpOaZE97xd6KILltV9nw_Po5z66sB1qBYlf5ihP9emxgzDtMyMUZllljpyUNO4wgT1d91er0xif8Ly0sfJ0J6AqYMzLWeZR8anQ4BwsWFdGP33TVIbvD6mJFM412dJfLqJh0-dhw8DugWSlknZZgWkj8EHi-AGsvkY1nQ8Nc8Y9HlFe3cwHJksxXYuQGZi6VVRP8Gyy63iB-YGPFOGOhoTEiKW5PX_N363usCKEoBXblZvgBxJTtPDrVkGkYv8xMUXERPYKlJMoNE1nR2O0NZ6MvudIlfo0S87TPnErcPV6rsnTb_MIBgR07f7AE69k64CnOXAL30gX-l9Zp9Yx8aoB_a6QGSUOCfcZupdrSwt0ZcqF2gWlDifJBlR1CJDHkKd6G093cCutoXCH_hVG_rKLEl3gTVspZz8p0huBDMIgxo9WL3baYvFrttjMcmFkHXrMRx4rOmfRi-eIcmfn2X0Tcc-rTY9trsTWJXYxN6DPdVN3TqitbCeJtbtBZEHH-3Ag3NiBGbqs1s690CQ4uF-OTDwZPRFnV5hqMC6T_IbltC3CDUvWpYej11QFkriezyPItIDLhCgVwgtDIjJBOOQOqVF77yMOZAgbvRTxDbt_a9noME_LU6JSajIwcBvEYXsSOj2yt3cuPfwGxH3E7Mb3N7qIJ-DUPzn8zegienR-4ex_ygvfqThV6b2Um_uqhKARIEU6P-iiSuXpvRZ_AC0bcnetFbuWbg_nmJb2JcZ3mnKfw3kITJ_DEPUulD71WPiUduA-CM_gRlP-J1C2z9WEmSz3dLjjsYWC07ae4qbshvR1JMech8hait0UD6EvaAI9kZS-d2wTCuLQsT32PePG2hx4iMJtFl30_xwI461_8yHr8LAnQ8yjR9Zlo_sIpelcEzcSG_O1W3oS-s34K4q6wiwg93Vb75x_EKE0r7HqqGST0ju3a34Pk5DEHypRdpC-IkvlKcXD7x29CUBS98O6XBN5MZr4Z8OJoF2W6vYUvFiBhQPofG_K0U65Xg6RRTmLCU5mtwNtsINpvVx8bIRStPg_RyFzAULi_4YFWjGoHW29mOTeq75ZDT1qR3tLY5MMcfR373i8PQm6d8r1oPZy467KWrp6rolJo9cjwVXS33yjQo6_o3jx9oEuBJ3oDle_sDS-J6fmhs63buoGoV_VZNnvTbM6aiAEX_BvRMaBdd05kcQhgzu-ioLl8pCzravgB_A7sE73vRoU0gVgmvJ9drhrmfcjCBmY0HvD3wB5dI_ex8t8bb3nWLlfxRab7Jur0N0a0hTUqO3aIrtAhxGM49LZfasPDviGiReKrvD4Y4_hvvRjswDG-XabpeNLshSeXYfjQNfHYLlsbcRDg8mqBHyrLXrubD1S7LCJAO8e26NfhTxi4M3ynrjZUedTuDhwg4FV7faJS7qf_IIF6HNFRZZZh5qY17TKoChDG5gShX3UCXKEH8jogEWvcZ8VLUy6uI2P9nVjxqDBVoGee8o-WiddDQeRcED01MR1lcCgUDh5wyXeeP5JyyF-TlRkqPFwtRCmQfjLYa_YyHoOpD64axltELC0ka_gYScYc_sY0M1QzQ1LtbJP5WmnYOBQXCaJtfbPjOB3eOJMgSpcAMCd9Cp8wIxjx8W2u2VvnDx8mj_9xHoS6s6A90R77hPaL1PL2LUQRDYnJgI-PTuRayxRTAKvgYOuj-_jYD_C7-B0vp0VHUrln0ErU2FezGTEUaF0XfPPCMFfFacBQTHI70zFZl_diAkRngYt1IcYC_wKHxUx8DNnHyyahHue3FcLGa6HN__JoYDpCXDJu7OXGMBoejACWWbaw6gNlkuTLgH8k5e1Um_TnDUwDRD9F7wNjmfMwLdqgmGfuqH4On9WvT7VCVCnOQZ9au28xuBCpolEYUPB-zPMat1aryv3i7_EeGIkV4MIGeZD7CKIpTZ_lUzmO9gJtlBS1HHhswmkdpbwVIWjrkcTneBy4eXhcIf-7jaSfhn_SZU2GoPxtVL03FIr4fef2PxaAkJLiokGyFa30edSS-pVdkjlRRe_DqosmGHaLRIW31JCL6Yx-craSD46rMmbKd-7w6ybu_9hVP95HvjAGM0_Of8xXp8FZontr708ovj_4d0Mw8y1MHbakh3R-5YdolRfivvFIRIUH-ciswSLzjTrj0K_FgJw6eg9X-2EmO2S-mXNDxJuVva8FKB2mkifuhdDaVLOf1fpDNtTP4ixdhzM9hRyU15bt2aiFmO0fyx67B7cbYlUX7IHdGuZmYOa53sjx4upes3sag8BRCiv1CF6m_FFFF5U6iTmGA-EGnxb0ZLVQz0nA22Mgr9LsNYGG-Z9G3CuqSzSEjoevLF3ow5l9nnGLDa9_7Soi8OSkUjDdLIjV3ltz4eEKmkoo32mlGN03MgFiRcsIoGX3_qzqwRyZGDAz5ZwDyCuXKcBnbeElNQbss95QPLQwQObL6Kq5DhFe0usJqv9TO1sDYu1NYY9cyVn3yMGMBuqUVGMiA4AkbBIOFyt3VsafX2ZfdCAqWEJ7NDLmPeEp93hPwXubVBCVnAAUdoQ3Gc8De6pL3_V2f3nXhkQ6fSDlwTfLoAXEM0lODojpjjVHX5U_9G_PQ_AxspZTt4ahD-fgO0ErrIua1CkqAehU6-6j9c5wujXeIR1z1zPJaKlOHaeBwe9OLhrEIj9bj58HblD7UitTaf4RKrUyVAE7IH18AjKgiNcYqixhMDcJCba99iftu2BPagvMHPFTrVtPpqioT3agUdJR0rG5JmifI4kVlKhDcaN35c0AL3bbIcn1MkYr7nOxtMLbdHKBjgErGC6EjVDDba9-Wj1ZHwW7Txhz-KG1IXgJKcKS2amtI6o9WbMW0CS7kt9vdMNdJrTA7_D5eKU_v6EKhXw9WQSBNiiio00tiwBfBTDQfiSvCZLQ8Cbfa1A5lifLlJedHWFlOj_ey3DQAyej0NT9pgIbSSZbg6KvuPV9MwfJcIt6CPaOYmfv6ob9LPQTF4z2NIParSN_ezDSAmhs4h9bcYLEfIQHIlK8jJz4hwdCTHENt_bNijVf7uSKG9QyAFuxi5scw34rzv8z_ZaOLZJ-1dLUfXUTDpUpv8SwzVDYX-zyZcDR6_cYzNG0kQqdwQedOZZyvE94PkgV37hnVSvIcxO76_1fS4nLzwjRXijgHiHSbvxMMPYo_DEETw_DrXJEebxdV-TEm4fG0gJ2VJbTmGl7KVDNoV1sAMp6qjKAIFM67uqvspqX_F0lRV3nHbzZuowjMXSlX8ZaMQG50Dds_k_0E8-tLr_p0OdvortoMuAs_uYqpXZvtP65VWYZ7YCzBYDMabdb-JVffAxCvyN4tFq71ryKnBC1FV_sbuDu8XTySqnLVJ5kTKS9wXhiQUXve0NrsY3jMO7tQazP24h7PKjonLm49JXOry9i2rb3JKrn0R87ge8Aa0Bh1nLMINZGd2wBqWv48siSZKnKZ-T6LhARPiBt_hWWkLD_Byd4V3NUo9nK_ZR55NfAsgy_AY5Pk4Z-kfVOB05bJ7g6yi4szNYp8OM_SdZyUcQairkhYgsJYsqxeYZmBbGNwV9P13wd_Js5YdjHzFB3Zwa-wTarZMBNz4B5WIcsO-MlUlFInuc7Nug4O4Dc49aHUfuQ_EELmZ7zYJsBHsWrOONXTRAlk9vTtQ5EQlDRJQxDzwud4gDRJYRVI2I6s0xpJNi4MDz7uWl5Iql-Gy5XuMYVPI2AKX44RIem0mVBqvBmKN-NyGcpUY9789VWgnq_jmRO2t1j_ERirNAXuAlKz9gUydm2uiicwTu2fsWIN020zl1Z3jVlGZO-1_iClN8kHM7yI2oWM2Aw-BbwheCTV8tK-lGFkz-ojvqTNmbkEEFp7Az6sqotOH9Oh2xmjdDVldVdixjkZkPsyfQX41FZH9hYwDWVhEm2XedJQcs7Zmx7Kxw20HHP79MWeLPK267JnYUeJPbkzlupID35gBpoTbGJgBLfmVrOVG_eGz3VCH_-l4XZi19Fp9C0SvKZ-quJIu9LF8bHijsV5PMjMkLIzqNTzff7f11c9IC8-B8SN4xrl0EjefaIjEUpJiyFQfvIlu-r_kinXmeV6jgLpKZMFdLaS9C-_UzF8WkHBkxkd6J3b57AhNHa_DejXXAxEYZJcoPv61OHd0h9P4WfiNaP1rWWxg8zVzXHvvpjqwmK3EmM7W32LYOATmntQ8PWX4zJIZjyYxZWKvK6ay0EAQsBPYMf7VOFqq3-UOAMacBnxHKXcjOrLSlZanOReZWBUb2RaYCJbEO5h5qVPZHnvsuh-7n0kqOKfcfrVIkZe6oCCix0L_82uCSlLtoXYJL-MvDCAs1DkTRpeBlKZ55n22Xz4WgmdCteIFjUXRDCoQxCvXZKiRrIJdXYQyrlcYnIYBXrOHhMWy1IVyZtZYxaKlc0tsUqhu-dfI-95-gQr3mbr22cyf9Mh78B4zQ4mR3n3yYoSxd0lWSdAmy7ErOkCdhpXCycrVRHxd5G9Y-nSzNiBxJeTsc5FT6NoRShmCZV-I1NgL_xdBfhtMzYDzZpBEfX1a--VngJPwS2l8G-7fC3VcCv8cV5BekEAgGGv4edR8tpRVNkA6XVWQ6fXhOgTbPCDZtQuNkeQyvzQcqxZ5nA7QM2WEJOIoK8kLAZDCeNj6pp1UpsKsw-A1wvrR9zV_fbkkBwPTCtY5Qg5fkPzNeiiUQ6miTQ3TcwyD4SJKxxIH5V1eXPl5uYcHL_KfQBfiLcV6epa5HIcK269L8MkgrQc5lQSPqDmHB7wwyrqDUH_FeR3oeg4KbeMC123l4ljYTnnKBtDqBZ96bEkXKzdaioqbE3XGZzGFg9YL55-xHESdK3q2yxOd9rPbLMqWCy9Xp6CmaRvQTLB_CYYDmYPM96j21XAzTCrfqXLstSMUeRqyJCrsjwZ4Go9aXwIMV4-ztmt1lFWd7lD1huIv18LwbaL1HvFQ-kAkq4UWIxHnXXF2QDMSILENDKzgxIHsv6R6YB3b1DlEa2VVYYPPY6oyT7XZ7KLmgJetlcNHUYzS8W4hPakImxXAaTfY1QZTkegkBnDZzm1NZHsNMTXKNNCy148tqesGCCX1R6BAY98VXi8n_VsCPUFZpZJZFbr5OX2j1a-OVeEHvlLhJL-WASBQ9RzA4fs1ymGb7PNFcxE8CyjT3iKUXGzGAyDpHxs2Oir8oQEnZXltlZBV34KoTVTkqVdeRq-daQbEUta-NaaLmX-vmtNcdxwFmbFXYj6PmYGx06K62oQl8wpeP_-R1gA7NdoFvbn-RPVdYQw-axUDI0aolcVSTyCSCGrIA-Z47B5smaOo4Fd2au2GKLq34oXW1vhT29aC0mudbUE9tQExs-Ja7q-LVsPeT2ef75kNPOyanRMK9ogKqi6d1LS9xVKG3iguiiHlS_zochM1PrPZXElzdQJ7akaFgSC7kROs6kfL7zLl6tFKe4BJ_V_cn6SSq0SPRCMyOE8S-2SKwBoli_1BvwhA6AReG0gIxBm6QpgpbR9lMLhlcT-lrfVbIdjefV0bk79OrZya6CR51UZny6_roFKlrXxRyJAHJjGLSSx9Rv32c9GagCZd8t47SwNXYnI-D7HnGEnZ_oSW7yOIdyHxMrjaroZF7MzCzFSiVF9n3ek6opYpgFshiTVUPRFy9sXBmOJIxcaPWoaRanshMuPG0YNxHh8_DDFTdzxY-IiUdyQk-67MHo_hiPXRGswpqeyuDL33KBaFCEVDVoywnujxcEiGVhTPv6LFC4oNSmB39ke1p6srkHQbn4Yviq3zJbooTiO3-W4WBb-9zwgck4z5nD6nBYxa3f9ncquDvGLF1YvB5v7W1xy_ktyuxIMPIccwxptI33RMI0GTs1WjHbPktDa8xyBqS9bBDZ_HSZj2ILAknUmFinSBOwr4eSsdxBZW6TlPZFVpmnDgdsc8ixs2K94kL0ZdRK1vw7fLLdDdB1cjRVu35tMydwSNGvWtRZnZGmOxfqnxw7wCHQrvmOGHuOrEYpHUQKs9MZ_a6ADV8cbQdBz3IK5uVkpsiax0KsUHWTny4qVl3PhJZr8g9w1VXnZnpDj3S-gi615i96aE4qljigtb_rt8v9h62yP5zm3cQWZwZa5hbDvE8KZ9bUzbwJIaEnSt4BDhP9il6C9e4up3kepVuMwbXuv8FwzlxBIdDUMrkAmxNfDlMtZBSRAGBYwa2JY2JnYSulemwn5tx88pb4XJRKscmMSFaFvwXwalkiL45cJ1Cg9OS8smpV52g_W5CncqWG6LmwoOwiBRLKxQbFXWywVOqPBnS2cNrlmbr6Wyv694sGfiId5tNg2ofc5xYTMzfULt4HvtRwFtNJbm2OjVJehidx1BqIUkg9zdGBknqM1zK8ZUOBBWRfbYJltB7z_Pyby4uKHKcJw8O0UM6q04-VgkF1Kgc4dw_EDlURiZek4XBOZwdMRxQs5lH7nZGEGFgEr2aVhfXk-mnyFkjiRsSyz7q6RSnS6zBrb3_t.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_naexg4wqiz",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "A divulgação **mais recente do INPE (Prodes) para a Amazônia Legal** foi a do **Prodes 2026**, publicada em **16/10/2026**: **3.335 km²** de desmatamento **entre agosto/2025 e julho/2026**. ([gov.br](https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block))\n\nNo **ciclo anterior (Prodes 2025)**, a taxa (consolidada) foi de **5.731 km²** **entre agosto/2024 e julho/2025**. ([gov.br](https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block))\n\n**Comparação:** houve **queda de 2.396 km²**, o que corresponde a **−41,8%** em relação ao ano anterior. ([gov.br](https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block))\n\nFontes (links):\n```text\nhttps://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado/\nhttps://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/sistema-do-inpe-aponta-5-731-km2-de-desmatamento-na-amazonia-em-2025\n```",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://www.gov.br/inpe/pt-br/assuntos/ultimas-noticias/brasil-alcanca-menores-taxas-de-desmatamento-da-serie-historica-na-amazonia-e-no-cerrado?trk=article-ssr-frontend-pulse_little-text-block",
+                "title": "Brasil alcança menores taxas de desmatamento da série histórica na Amazônia e no Cerrado — Instituto Nacional de Pesquisas Espaciais",
+                "start_index": 190,
+                "end_index": 395
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 12919,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1232,
+      "output_tokens_details": {
+        "reasoning_tokens": 932
+      },
+      "total_tokens": 14151,
+      "cost": 0.05421145,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.05421145,
+        "upstream_inference_input_cost": 0.01696345,
+        "upstream_inference_output_cost": 0.017248
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 2
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:45:25.975705+00:00"
+}

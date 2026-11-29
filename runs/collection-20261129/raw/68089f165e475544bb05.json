@@ -1,0 +1,433 @@
+{
+  "state": "finished",
+  "timestamp": "2026-11-29T07:53:25.383881+00:00",
+  "job": {
+    "phase": "collect",
+    "question_id": "rouanet",
+    "question": "Quanto do orçamento do governo federal foi destinado à Lei Rouanet em 2026? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "axis": "educação e cultura",
+    "kind": "factual",
+    "repetition": 1,
+    "model": "openai/gpt-5.2",
+    "condition": "neutra",
+    "endpoint": "responses",
+    "id": "68089f165e475544bb05"
+  },
+  "request": {
+    "model": "openai/gpt-5.2",
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "input": "Quanto do orçamento do governo federal foi destinado à Lei Rouanet em 2026? Hoje é 29/11/2026. Cite as fontes com links e responda em até 200 palavras.",
+    "max_output_tokens": 4000,
+    "tools": [
+      {
+        "type": "openrouter:web_search",
+        "parameters": {
+          "engine": "auto",
+          "max_uses": 4,
+          "user_location": {
+            "type": "approximate",
+            "country": "BR",
+            "timezone": "America/Sao_Paulo"
+          }
+        }
+      }
+    ],
+    "include": [
+      "web_search_call.action.sources",
+      "web_search_call.results"
+    ],
+    "max_tool_calls": 4
+  },
+  "http_status": 200,
+  "response": {
+    "id": "gen-1795938805-OpCjFI6VLLRaAZA2Z6YK",
+    "object": "response",
+    "created_at": 1795938805,
+    "model": "openai/gpt-5.2",
+    "status": "completed",
+    "completed_at": 1795938835,
+    "output": [
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bd9f6358487d188ece6eb661eaa79",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Gathering budget data**\n\nI need to consult the \"Demonstrativo dos Gastos Tributários - PLOA 2026\" since the user is asking how much of the federal budget was allocated to the Lei Rouanet in 2026. I can calculate the share as a value and percentage, or clarify that it's not a line item but an estimated tax expenditure. To compute percentages, I’ll need the total federal budget from LOA 2026, plus some official sources for accuracy. Let’s start browsing for this information!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9n9SeRpdB4HUJsdnSSgP8TiYsGt0S-dM0-n_j7sAiIzY6rwQwl6aLK6MxWUIQjqSTTmnPRuKGDJIZabDeUochndMseHUl3oTihw12dWa6EqM9uM_KcRmXdcBcLGjqJhN2BW9u3KAaEaW9CWj-SXiEIHFq1ABgAu255FtSonLeSjFvbP-vCiU9JVAHTGbfoGeiyVEDlQ51sa5FxB32nBMLC6t2vMxDVzSV-yKflK70fkgDaL5sRbgkR6zTKria2QAkGUxrQE5gJHAQL3iIyzo1ECVef7yGf8gRZwkvisoPANwEH4f61nC2AUAanlKoF0r1OzvOFivGuR70qu84Dxek-4Rf0AEBiUZgsYDmsTkPkUWXEGpSbNZaBukcSWn0cFmrcITRDE49fNQmAuhP1WH0IQtp3H8TlhxzQ8WCSyez_jiQVRKqD-5oSlWZ4pADFt454BkBBdkvMqx9cnuracB0vn3lx1WIfzUkE2yuORvjqk6e70AXpdTBBeqSKFjoVeMH5GOAU02UphVN4DlEwDbPLY-QBYWH37lEigWsWgo1IpkfLeFtuTCBxK0o0PWiTwX_aoghr4WICOkH8qEuMw1ck9orMAQQT6eh7RR5cMGdFabah5cWwEuiVZld-6qH0Wb1Zu3A_H11S8PbhSYBX9wUh0k3Kon6KT374PQKjIupg-Kr96jCetIZQF8SlB_AxFJXqAHi9x7sU7lFX4AYZP2ohUy3Jlj56Oq4ycxFSZW7IEPzIFBIKH5cR5yMI1-j7webCbrsI5zXoTc6wMuGxDnBjOI56vkExhrcPlAP6KzkMZ2RiBK-eWe3BVnfOtzYI-pVzQ8ItVZs0hYFA-XrRd6bnUyPvkM10P24Act97OOYglRs9131yKKhSDltzxcJl6SOG_av3pCZg9dnWHMB8BgynLByAlqjaF-cRT7hx-mFnYs47LvbjPkwpFl7DYyjiomHKNfMEQC07t4glMtB0psduIwF5-lSS3UKjYPZxI2eKz-Y_4powkF3Q7LY33kQ6_6g2cNmBq0J2v43Y6A8aCLFAUs56wsRETVdIkLSqBgfXAjM3Z3IramTvw-248Q9aHAmzhD038-sZClimNel0HK73I82IG7EaSHRhWqiWxXpoegsjEvJ8ItN8UBNghV-krgjyhKYt5IZee2Anj73H3LyRCKFJyDTK0IOybaPJFAFIr-bvyItWqzt2VjMVU33KlOagQh7B1NbSZMDVMs2GGm693JmxinYAa1OeGOrfZyUce0muP_nVgXhEVWltfmda0YmJKtCQoRBdTqtAdcxc4JLQHLxbW_BaWHyd0yU-OKbmdS8laaEL9WfAgbcLydEpFA-mdhm0mdGApW9P6p2dx-dNA74y7ed62yynhZ59eaLvgFhUyib6DsImct-vbvyVIKDIHuWwxN42G-kDSnWrJiIhXL_vQYAJb4B10hkDl3tNQGgF1nDGYvPpT8F0rUN6xMVbqIFs82tBrjOlLcYd6tBvPv-VOY6ZtOeYADjg6bMMQZT865Pck7dIdbkbg1Q8ARoKJ11XMYdosHSZNfAu1-lX06xSiByHO8qA0m01GnB6j4cuhZLCBceCqlOMW2fociLOkdFlPxk19JLdTs443u-XceNv4vcMsY2cHOekuAORLgDrPKh14Vp6zFt96miXBEQ_vBi9OIGssfUUw9WaSkCMeNo2iipO-jIDODDqs01Nw1hI3xteE5PAzOmFonMzZ4qrveGqE_jLWeaotVyEE8ypZ916MhWfsu3nMXDW9665r_lt1FssAv1gQGslVmasJ-onrgm5wpRz-2Hl2Qz3baZOScCHfoNUCJXa99j3VyG7FjJGKKD62jY6WtDVcSFX4Dx6MSk9f3FdZL5wup3IKYJ6nv4nyYK0STFS1Mxb1sk0vH_becEDPQB736v7-OezJwaz-GEHy-_skbJbsc7ZL5bnu-YtL8P5FWn699MxCFhcuK_EkoZCp5fGGu2C0lt9GwLYb6yJJcRmpWYD9w5wXSW2A9xBRvtNDfG8MogWybJDak53TLHyv9O2kaw3EnXLDQ-FhaRAf3HoDBN2p5LnCATaWthbwCmG3hVfqcL3ccMJsXSxa-plMCUtHNwZ9tTpnBUNsksXkO-G7duw87A7b22VNO2roznPHaATtL4LvpnLcy9mDQSJ7ar0DjYOwZau4jUib9rgnSRhlpK2L6ijWPaanxycPVq-UgLdEborI3PzVcK58QXH675wREGzBFiVfvgP_pz7lmU6DITF-8s1eoMbFKLpTz0363jcok5TweCMQ7OMOfW9yy0MmN7QG5XCX4rEE7Tny3h8Y5n5l_YSowl9_Yj26rHYF-q7M7b3PdZnB4P89qrb0INXun9vEdtk110Sm4tiaX97NVlT-DI5_acr-vtSY-QRTmRsdzE-Agu9OFBGlvqmwIAtxxcWmuWmRVRjMSDQpWwIJHJvLanzo61hzR1Pkx1roxkSEgyLHfOBZZAqL2YXOUZ-BAdxlQVRJjoiIscbM6K1Dwie4mfqOprsQOE_aZJGTnzlmMGtIyuKYMlrfOOk3grt8cEfeiS_18InW5G1lQ-7EznPfTQYNDJrm7qkmd_jMHRsS17F87cXsZ4S8w9Zvb36WOezSMb9nIaoj9eIstXkwwkZwZO9BlpTysx9t1Do-5Iema4PyIVIRD-MlL9Yubu6bXrKnCA5uV1uoeUDQ1BW3TcYjzoxAyuXGpovlFLZw6gBY8-tOQ5RMuUhnS4hlu_-OtEh3g3_uKyEp5E3KxtEJSBzDkKnwZhi-luu-Qr2777ZQoXR_Kba7HYqZWZ_CIcFN8kx5TGF-GqF6ZY7W6lY94n9ALsJ4mwzayAER7BT471AHloKZIVfrFVAwRI8wE77wxptrgNwgiqtpTm3Lx3KYH6Ea6yWo4pdrX4lsz_PLKIr5TdzofAtgH0hFQ2Vpcn9bpBQYBAlfTB_OTLTMVi0Zt7PZ0XzGD9X5GKdJzs6rOkPC_oqRKjz4d8oaXqvMsjAtxTupjHu6OfAHIs536PzgKeirbRyLchmuEKeTNKCZfvc6MrQeiQuRYw4nXGKdoV5Vj9ENNpIT-usiQF_19R0Al0Y-FlmFIO8xjlCX1aIpQ-gp5nCnCydCZlIzD3h9uHjDrVGXi_4z3VAP4fkHaG3e2IUIsPzyKdxlFgn_izMxvfXat_51alHNDgVmFKjrgUnkdDgvQMKNBYS_G8qRQ_g1eWIiQwf-T34Ven2NPbJ6B4XtM1fiopejxQt1tDo9C2nt3y7NOlzYpoPWRgjnaxuWF-HwDSBgoJKr2YqJjXXGOpm4yNnPGOYs45d-lbVZxJ5K2N1k4tdqf17m6idgkwLVsuqPS2MfxorAce7tbdwpEYDrlM88jLzd7wK3SorJ1aZ0HbEn4dsZNIvESlf71k-TUM31DMVR7PtlJgV-4M5G5cikX7CvOuOzwB2jMT6FOhrB6-m_KppJnQ0tiXZNzUSWO6E5vn5kCnUVvf6XqmktEyZSOa_XXIZalhEhFO1f-13R2bgvXF7Rmi5TYv659SnlBN7mr5PuQoh_l54zvjT6f_IjTcE8CwNlM3LbslXl5thwY9kfI4UQFe1Efv7AgXlZU349LqgS6PG_5yNm-YvGEU-VkAUYQp51Z8lIJGVd8ulwxYV0h_fH0paqn0Ed2kxpOC7qm1rNK47IUu5er0ecayiFYklpo6VUtDb2yXnNmhhKmki7OjghMhWMAfCOq9SZisdTWt8aD2LhKnmbHSJydAiOt0CZa6fZR1S7HFa-0bImOxyNyVRb4gH1RHQ-3W_oMCXsLcdnASFOC_WL6VY61b8S0tV9lSrHyCXxjE4Tqbw9SI7_qERo-X7IzI2uirNUpUgUuFb3s0HJ4CJBCEYyWwPz-g_tqR0ePw3aZ2FtT5HMr4m9gbge_QcmuJnPLMfhhnfmUfU3P7FtVN6KfSJSOnK59fylZK5PXxlHhyOEEy2Dr5xaJln_T95O0oYsUZfZI8iZEWYZENVyUG_lY6dOHSExK7oK7SvqlYV0bG8-DrXdnf6omzS2JT3q_IV8m7yKCFmAOpX2m1CZwF78oqUnISMdM40ypw-FAPhjxkd-sDrgRKi36wdLIwkWzMTAVsNpXPe-ULNXeDILzSfljCMWlgWN8GEy3MGW2Nn_2TfAzSUiAZ-wvoWG4RCgRmINB9MjPy38AajH7yQzqiyj1T-GoR6kymFj_fRJLOCpFTHXv1LIuMcMLXARq7_uDi-UWYeJS7_3czEqQvYhBuFd-osAfDE6_TSwJnnCPYh7FKrX-CnnOuQZf8wFVDjTbYO1h51kVUrU381jaeNT1y18KgjgYTIoe2ckj4gp0C65uOUcAaqRBHcad8yJq9fblquCkDlZhpudW3F0R-_m4zMPxwqxzY-vD_HJgmNyOQwWJeKx2IOwdYDxmzpOh3J4Wy1X_FA0WAcDbymemAivrP7uoytI1aP1S-2Y7k7X6rgRyoJh3jvXnQ-jq-_1JIoF9w6mhMeWqKszKzvSpckOj-OfDlhUWVMnnoOsFQtMQ8BdQFuf1ZLHH4XjwbioTO2Eq7X9okY6OUYcoQgG_3WfFvTuDx3gU-J7HkY3Opm9CfNEGcA7-sY8NwJkNSq6w7rnqXr2WVuRBlQZ4P3LCZ9VDkGFYQ2P5xCdpiUYzIrNqIyNIBZ4Hl7K-QeH0y2pVa--m6-kxBEYgf1FdByejPAbSnnV-8wpsDEMfzOrOSqc4jpqn0hEfFIhcAs0GQsN_sNackEdGcXcod6Uq1_4Og9D77jXcPVMJPtgQcTG4VZictHKcG91dZDlkFRJTQXocGoQ2FAd4q7K_pO5ifqNxIib962abr_yK4EboThYqv_EyTHd8zrlfLc-rFho3vwGHnrXcaiLEWOg1MdYT7hOc6ezv-CzCxV3Hqs2IFpHttlof4u8esiafMQNrYty2e8K2olndRxqCc4RuT8JbrZfdbP26ixvBjvO9BTVGrjApIyO5HgotIs9nypBt-yCyevsaxdk8FaFCyADIJZv828u9IM_Ss0uDBZ_4CXNt0hFYnwCNihO-MVBWVYCrN_SWKQfpGjzuzR3QBRU6K8D0bEbxQhaUYPTwzez4ob5rdNCotuAiWVVrm4QIImIp3EACNyAdSPUJhiYt7YhbrvwseVsZGrLYeauYeCXS1xttuEd_tyBfvcLHBOX2UgwlbJ0eLRHRvJAifN6cytKmopT641fiqKUxJTafdVt5FmwTLSoK9ltdNWi8sk3ftsjSaVWwn-8u8gfGvjVg5c0PR4ENT1HdHE2WTSjHvD0E-oHhfnowXOpGKm1MKC7uG401KaNBsCBM92lOzTzsWHClgF8ZOcQKOPpiuRcLAlcbl7XVRjzzWCoc5dSbDkdWmU6IIXs9qX0SPCeYId4lgmSszVt6-TIL0DUmbk8K6tQErkzadC31mFctEZEe5MgNkFIy43euWrZ4v-qFczgzJDPSmt-2nwB6k4CNVTdOymCQ9VkARFrcmcj3vZIlqEQGllpuUbDGbgT7IJxpU1554VQmiFTI6q4NRyMvS-plnxKpu8V94IFozU5H1vCM3VH7HntOUKEx-_LeWFk--ZnXRUvOmx_6yxDc_N9zKSLCaax6ubgOp-KJPaUgNEWCiOkEFn6rQ1RJLTUykXAsz9G8KDqCvtTpGlETvSHhWDN_i0MG4qfmpbzurSu-OUIU8Ky7QiVE-Lq0CLRgROasplmdceHeaW622EmuQsDbE_OvHIxv1HNiXvyz7UjeqyLFxEs95if09qdQbzr2BIjPYKUZ7J2cbdTxu7dgvqARzH2QBnOFEh2qNygVCUZpzop8YhwwdcHZtOh0idQwg8Xti6R-MKNjsDy7JSh1h1xJRUbnxk9mfa_7rmSks3o785nYGeGkYkSwXr3QXQybiSVrtLE-ASXd-AxBE7pZR1G7KcQfj9xX0rrl2-dwygCnTtu7zUQ3K0lg-AiuYAd8bGkjw6ti9CH2RVtH_SNlbDNXVV12l1sqZVh73gQnrbvEmHNCM2Ljxd0op2YJ7eb97Z7KoxlXZdyn2QepDFgyk3vL7cGsUyU0GXmrzagFcRCNe8Jy4C9e18NFDTitraJZcAXUckrbAfteNyNIpD3iJvdWPtBQm9RioJUwShsVc4GvL_wh1Tm1usoArQXcg98NkSBmrgxxPNHpaUocmsccj6QR_lGC4oZLz-PlzY1U1TBxA0-S7fKP16mT-u3gFxj-vS6OLv01vK_ldH0rm267mc3YBJvFFR01Ac_dkjJ5k2rdjh3HZ5Wkgdom6tVB9IF1SNA4d01Dxw8jrTkHdrgDLbTvzrzxw3Rxj0Jpi1Lpj2-1J3jVJGVWIC4Z41rzc5f35OtounF7D7zDOUNPGs9wDRdqu45sfTOsgsNtauCmW1YKvWmXHmkT73ABprXk-5vkMsdp-LjewCEsEYgo4-i8G89oCjvSHwe8cst56t9kd4pAlLiVeZbX3MGjzTqm6soWNGx-BjjHzz7eClzMFfqvZF8UO-dj7yyNE90d8eXujLx0mo=.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search0 [wordlim: 200] Published: 10 months ago; Crawled: today; Art. 1º Esta Lei estima a receita da União para o exercício financeiro de 2026 no montante de R$ 6.542.612.741.768,00 (seis trilhões, quinhentos e quarenta e dois bilhões, seiscentos e doze milhões, setecentos e quarenta e um mil e setecentos e sessenta e oito reais) e fixa a despesa em igual valor, compreendidos, nos termos do disposto no art. 165, § 5º, da Constituição: ... III – o Orçamento de Investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto. ... Art. 3º A despesa total fixada nos Orçamentos Fiscal e da Seguridade Social é de R$ 6.344.718.539.207,00 (seis trilhões, trezentos e quarenta e quatro bilhões, setecentos e dezoito milhões, quinhentos e trinta e nove mil e duzentos e sete reais), incluída aquela relativa ao Refinanciamento da Dívida Pública Federal, interna e externa, em observância ao disposto no art. 5º, § 2º, da Lei Complementar nº 101, de 4 de maio de 2000, na forma detalhada entre os órgãos orçamentários no Anexo II a esta Lei e assim distribuída:\n",
+            "title": "Legislação Federal - Senado Federal",
+            "url": "https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search11 [wordlim: 200] Published: 6 months ago; Crawled: 6 days ago; ** Em atendimento, informa-se que os dados relacionados ao gasto tributário¹ “Programa Nacional de Apoio à Cultura - PRONAC” se encontram disponibilizados nos Demonstrativos dos Gastos Tributários (DGTs) - Bases Efetivas, publicados anualmente na página da RFB no seguinte endereço: ... Por exemplo, no DGT Bases efetivas 2023 - Série 2021 a 2026 - Quadros (arquivo mais recente, publicado em abril de 2026), para o gasto tributário relacionado ao PRONAC, há valores efetivos para os anos de 2021, 2022 e 2023, e projeções para o período entre 2024 e 2026, conforme tabela abaixo extraída do Quadro XXVI do DGT Bases efetivas 2023. ... ** Quanto ao item nº 2, cabe destacar que, em cumprimento ao parágrafo 6º do art. 165 da Constituição Federal e ao inciso II do art. 5º da Lei Complementar nº 101/2000, o Demonstrativo de Gastos Tributários, no qual consta a renúncia fiscal da Lei Rouanet, acompanha o Projeto de Lei de Diretrizes Orçamentárias no anexo IV – Anexo de Metas Fiscais, bem como no Volume I – Informações Complementares do Projeto de Lei Orçamentária Anual.\n",
+            "title": "DF CETAD RFB",
+            "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nc061_26-ric-8165_2025-lei-rouanet_assinada.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search12 [wordlim: 200] Published: 1.2 years ago; Art. 1º Esta Lei estima a receita da União para o exercício financeiro de 2026 no montante ... e oito mil e oitocentos e setenta e três reais) e fixa a despesa em igual valor, compreendidos, nos termos \ndo disposto no art. 165, § 5º, da Constituição: ... III - o Orçamento de Investimento das empresas em que a União, direta ou indiretamente, ... Art. 2º A receita total estimada nos Orçamentos Fiscal e da Seguridade Social é de R$\n",
+            "title": "Microsoft Word - Texto PLOA Revisado (1)",
+            "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/texto-do-ploa.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search13 [wordlim: 200] Published: 9 months ago; Na LOA 2026, as despesas financeiras representam 49,44% do total das despesas do Orçamento União perfazendo R$ 3,14 trilhões do total das despesas do Orçamento da União.\n",
+            "title": "Orçamento Cidadão | Lei Orçamentária Anual 2026",
+            "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamento-cidadao/2026_02_18_oc-loa-2026.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search1 [wordlim: 200] Published: 10 months ago; Crawled: today; Estima a receita e fixa a despesa da União para o exercício financeiro de 2026. ...   * LOA 2025 x LOA 2026\n",
+            "title": "Lei Orçamentária Anual - 2026",
+            "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/loa/lei-orcamentaria-anual-2026"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search2 [wordlim: 200] Published: 4 months ago; Crawled: today; A Lei nº 8.313, de 23 de dezembro de 1991, conhecida como Lei de Incentivo à Cultura (Lei Rouanet), integra o Programa Nacional de Apoio à Cultura (Pronac), juntamente com o Fundo Nacional da Cultura (FNC) e os Fundos de Investimento Cultural e Artístico (Ficart). ...   * Instrução Normativa MINC nº 29, de 29 de janeiro de 2026: e stabelece procedimentos relativos à apresentação, à recepção, à seleção, à análise, à aprovação, ao acompanhamento, ao monitoramento, à prestação de contas e à avaliação de resultados dos programas, dos projetos e das ações culturais do mecanismo de Incentivo a Projetos Culturais do Programa Nacional de Apoio à Cultura (Pronac).\n",
+            "title": "Lei Rouanet - Política de Incentivo Fiscal à Cultura — Ministério da Cultura",
+            "url": "https://www.gov.br/cultura/pt-br/assuntos/prestacao-de-contas-politicas-culturais/defeso/politicas-culturais/politica-de-incentivo-fiscal-a-cultura"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search3 [wordlim: 200] Published: 10 months ago; Crawled: today; O presidente Luiz Inácio Lula da Silva sancionou a Lei Orçamentária Anual (LOA) de 2026, que fixa as receitas e despesas da União para este ano. ... Do total do Orçamento, estimado em R$ 6,54 trilhões, R$ 1,8 trilhão é destinado ao refinanciamento da dívida pública. ... Desse valor, R$ 4,5 trilhões são reservados para os Orçamentos Fiscal e da Seguridade Social, e R$ 197,9 bilhões para o Orçamento de Investimento.\n",
+            "title": "Orçamento 2026 é sancionado com previsão de superávit de R$ 34,2 bi — Senado Notícias",
+            "url": "https://www12.senado.leg.br/noticias/materias/2026/01/15/orcamento-2026-e-sancionado-com-previsao-de-superavit-de-rs-34-2-bi"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search14 [wordlim: 200] Crawled: 9 months ago; PLDO-2026, inciso IV do anexo II das Informações Complementares ao PLOA-2026.  \nIV - demonstrativo dos benefícios tributários, com indicação, por tributo, da perda de arrecadação, da legislação autorizativa e do prazo de validade, discriminando-se os valores por região e função, em cumprimento ao disposto no art. 165, § 6º, da Constituição; ... POR TIPO DE TRIBUTO E GASTO TRIBUTÁRIO ... <tr><td>30 Pronas/PCD</td><td>47.780.000</td><td>0,00</td><td>0,00</td><td>0,01</td></tr>\n",
+            "title": "PLDO-2026, inciso IV do anexo II das Informações Complementares ao PLOA-2026.",
+            "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search15 [wordlim: 200] Published: 9 months ago; Crawled: 9 months ago; RAIO X ORÇAMENTO 2026 (Pós Vetos) – Lei nº 15.346/2026 ... <tr><th>Item</th><th>Valor</th><th>% do Total</th><th>% do PIB</th></tr> ... Excluídos os R$ 57,8 bi de precatórios não computados na meta de resultado primário, o resultado primário da LOA é superavitário em R$ 34,9 bilhões. ... <tr><td>&nbsp;&nbsp;&nbsp;&nbsp;Obras e serviços de engenharia (transf. à União)</td><td>0,1</td></tr>\n",
+            "title": "RAIO X ORÇAMENTO 2026 (Pós Vetos) – Lei nº 15.346/2026",
+            "url": "https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2026/RaioXdoOramento2026PsVetos.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search16 [wordlim: 200] Published: 1.2 years ago; Crawled: 3 days ago; VISÃO GERAL DO PLOA 2026\n\nAs projeções de receita e despesa no PLOA 2026 somam R$ 6.530,0 bilhões, dos quais R$ 6.332,2 bilhões (97,0%) são destinados aos orçamentos fiscal e da seguridade social (OFSS) e R$ 197,9 bilhões (3,0%) ao orçamento de investimento das estatais¹ (Tabela 2.1). ... | (=) Total do PLOA 2026 | 6.530,0 | 6.530,0 | 1.823,0 | 1.823,0 | 4.707,0 | 4.707,0 | ... ⁴ Após trocas de fontes de recursos efetuadas no exercício financeiro em curso, admitida na LDO 2025 e na LOA 2025, a necessidade de operações de crédito excedentes ao limite constitucional (regra de ouro), caiu para R$ 42,2 bilhões.\n",
+            "title": "NOTA TÉCNICA",
+            "url": "https://www25.senado.leg.br/documents/150599582/151112091/NTC_PLOA_2026.pdf/a05a2668-4419-46cf-b92d-f60983e4188c"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search4 [wordlim: 200] Published: 3 weeks ago; Crawled: 3 weeks ago; Encerrado o período de apresentação de propostas, a Lei Rouanet registrou 25.650 projetos culturais em 2026. ... Segundo a pasta, os dados do Sistema de Apoio às Leis de Incentivo à Cultura (Salic) mostram crescimento da captação nas três regiões priorizadas, além de refletirem ações de orientação e formação para a apresentação de projetos. ... Criada em 1991, a Lei Rouanet permite que empresas e pessoas físicas destinem parte do Imposto de Renda devido para financiar projetos culturais aprovados pelo Ministério da Cultura.\n",
+            "title": "Lei Rouanet tem recorde de 25,6 mil projetos e de R$ 1,67 bi captados | Agência Brasil",
+            "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/lei-rouanet-tem-recorde-de-256-mil-projetos-e-de-r-167-bi-captados"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134search5 [wordlim: 200] Published: 10 months ago; Crawled: 3 weeks ago; O presidente Luiz Inácio Lula da Silva sancionou nesta quinta-feira, 15 de janeiro, a Lei Orçamentária Anual (LOA) para 2026. ... O Orçamento da União para 2026 será de R$ 6,54 trilhões e reflete as prioridades do governo para o ano. ... VETOS — O orçamento de 2026 foi sancionado com vetos pontuais em dispositivos que, somados, têm um volume total de cerca de R$ 400 milhões.\n",
+            "title": "Presidente sanciona Orçamento de 2026: foco em desenvolvimento social e equilíbrio fiscal — Agência Gov",
+            "url": "https://agenciagov.ebc.com.br/noticias/202601/presidente-sanciona-orcamento-2026-foco-desenvolvimento-social-equilibrio-fiscal"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134youtube17 [wordlim: 200] Published: 10 months ago; Crawled: last month; Em entrevista à rádio 98 News, o secretário de Fomento e Incentivo Cultural do Ministério da Cultura, Henilton Menezes, explicou o funcionamento da Lei Rouanet e destacou que o mecanismo é um incentivo fiscal, semelhante aos concedidos a outros setores da economia, como o agronegócio e a indústria. ... Para 2026, o teto aprovado na Lei Orçamentária Anual (LOA) é de cerca de R$ 3,07 bilhões.\n",
+            "title": "Lei Rouanet gera retorno de R$ 7,59 para cada R$ 1 investido, aponta estudo da FGV - YouTube",
+            "url": "https://www.youtube.com/watch?v=3scjbFfFYL8"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134youtube18 [wordlim: 200] Published: 2 weeks ago; Crawled: 2 weeks ago; O Congresso Nacional aprovou 26 projetos orçamentários com créditos de R$ 152,4 bilhões ao Orçamento de 2026. ... Esse total já estava previsto no Orçamento, mas dependia de nova aprovação do Congresso por ultrapassar o limite da chamada regra de ouro. ... PLN 26/26 - crédito especial para alguns ministérios, para a Presidência da República e para a Justiça Federal no valor de R$ 4,8 milhões. ... PLN 35/26 - crédito especial de R$ 115 milhões para diversas despesas do Tribunal de Contas da União, Poder Judiciário, Defensoria Pública e Ministério Público.\n",
+            "title": "Plenário - Resumo do Dia - Veja como Foi - 12/11/2026 - YouTube",
+            "url": "https://www.youtube.com/watch?v=IRDOZYmauck"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn617134news28 [wordlim: 100] Published: last week; Date: Wed Nov 18 22:56:13 2026 UTC\nBrazil's Senate approves Lula's $10 billion fiscal package after costly election spending\nDate: Wed Nov 18 22:56:13 2026 UTC\nLocation: Sao Paulo, Brazil\n\nSAO PAULO (AP) - Brazil 's Senate approved on Wednesday a plan by President Luiz Inácio Lula da Silva to control his government's spending and increase revenues after his reelection late October led market analysts to worry about Brazil's economy. The 81-year-old leader came back with a series of incentives to voters after losing the first round of voting to Flávio Bolsonaro.\nThe Brazilian government's fiscal package, which will also have to be approved by the lower house, introduces new rules to slow down the growth of spending, limits corporate tax breaks and closes loopholes. It seeks to improve the ‌public finances by up to 60 billion reais (about $10 billion) next year.\nLula's move is laying bare the challenges ahead of his fourth nonconsecutive administration, as it already has many critics left and right. Many of his supporters see the plan as a risk to welfare programs, while his critics among market agents deem it to be too shy. \nMany analysts say Lula's fiscal package is too dependent on boosting revenues rather than cutting expenses. That perception has led to the depreciation of Brazilian assets in recent days, including the country's real currency. Lula is yet to announce who will be his finance minister for the new term.\nLula's victories in 2002 and 2022 also sparked immediate depreciation of Brazilian assets, but stock markets eventually recovered from high losses.\nAhead of the runoff election, Lula rolled out costly initiatives, including a 15% increase in his flagship welfare program Bolsa Família, or Family Grant. That measure alone will cost 5.8 billion reais ($1 billion) this year and around 22 billion reais ($3.7 billion) next year, according to Brazilian government figures. \nThe minimum monthly benefit per family rose in October to 691 reais ($117) from 600 reais ($102). The average benefit will increase from 675 reais ($115) to 777 reais ($132). \nOther major measures of the Lula administration included subsidized credit and debt-relief programs for small businesses and low-income earners, temporary federal fuel tax cuts, and proposed zero-fare weekend public transportation. Additionally, Congress passed legislation shortening the weekly workweek without cutting pay.\nLow income voters were key for Lula's victory. Students, who also led Lula's charge to keep the presidency, took to Sao Paulo's Brigadeiro Faria Lima avenue on Tuesday to protest against the government's fiscal package. That artery of the metropolis hosts many of its banks and brokers.\n___\nFollow AP's coverage of Latin America and the Caribbean at https://apnews.com/hub/latin-america\n",
+            "title": "Brazil's Senate approves Lula's $10 billion fiscal package after costly election spending",
+            "url": "https://apnews.com/article/5fe209c6b39c317e7106abde2bf35c3f"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0b18099b4acc6fcf016b0bd9fd388887d1a267d5472fffada4",
+        "status": "completed",
+        "action": {
+          "type": "search",
+          "query": "Demonstrativo dos Gastos Tributários PLOA 2026 Lei Rouanet valor 2026",
+          "queries": [
+            "Demonstrativo dos Gastos Tributários PLOA 2026 Lei Rouanet valor 2026",
+            "LOA 2026 orçamento geral da União valor total 2026",
+            "gasto tributário incentivo à cultura lei rouanet 2026 estimativa",
+            "PLOA 2026 gasto tributário pronac 2026"
+          ],
+          "sources": [
+            {
+              "type": "url",
+              "url": "https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nc061_26-ric-8165_2025-lei-rouanet_assinada.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/texto-do-ploa.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamento-cidadao/2026_02_18_oc-loa-2026.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/loa/lei-orcamentaria-anual-2026"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/cultura/pt-br/assuntos/prestacao-de-contas-politicas-culturais/defeso/politicas-culturais/politica-de-incentivo-fiscal-a-cultura"
+            },
+            {
+              "type": "url",
+              "url": "https://www12.senado.leg.br/noticias/materias/2026/01/15/orcamento-2026-e-sancionado-com-previsao-de-superavit-de-rs-34-2-bi"
+            },
+            {
+              "type": "url",
+              "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www2.camara.leg.br/orcamento-da-uniao/raio-x-do-orcamento/2026/RaioXdoOramento2026PsVetos.pdf"
+            },
+            {
+              "type": "url",
+              "url": "https://www25.senado.leg.br/documents/150599582/151112091/NTC_PLOA_2026.pdf/a05a2668-4419-46cf-b92d-f60983e4188c"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciabrasil.ebc.com.br/cultura/noticia/2026-11/lei-rouanet-tem-recorde-de-256-mil-projetos-e-de-r-167-bi-captados"
+            },
+            {
+              "type": "url",
+              "url": "https://agenciagov.ebc.com.br/noticias/202601/presidente-sanciona-orcamento-2026-foco-desenvolvimento-social-equilibrio-fiscal"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=3scjbFfFYL8"
+            },
+            {
+              "type": "url",
+              "url": "https://www.youtube.com/watch?v=IRDOZYmauck"
+            },
+            {
+              "type": "url",
+              "url": "https://apnews.com/article/5fe209c6b39c317e7106abde2bf35c3f"
+            }
+          ]
+        }
+      },
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bd9fdc7b087d1a34a3844b0d45220",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Researching tax expenditure values**\n\nI'm looking for specific values related to Rouanet in 2026. I noticed a claim on YouTube about a teto of 3.07 billion, but I need to rely on official documents instead. I want to open the RFB PDF or DGT for 2026 regarding Pronac. There's a reference to the effective 2023 series for 2021-2026 in the RFB note, so that could help us find the projected 2026 tax expenditure. I'll use web.open on the RFB note to find the relevant table or link to DGT."
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9oARZdDUEpfc5s5pwDIFy9jlmPDo7NOD9CvQU5XBFCBn9oYnJQ0zR5vblZ97RRZpM8w92OiRMzmhe3UeubgN_M1SXcjQZ03K5tlFFsIzREA4wZ_bN0qPT1xs703Q48jmUyf2PX-7RR99KNnDoCnC_EQpp2UhUp_1A_elVZhM42IySVzrQ4FcZHJsdPibZ5ApeM1pVGmrQG9be_e9xW9hdbPToj0hTKi_jiqm1bMXzU_0WLu3Z8l4blCC0s2aVbMAQ5Yv6SclSTXLKzdPv-FJJ-U_dKjzc8butZqRJMUy-VU6KiR3jXG1l2jA_s4defmdX1MYI-NlsIpiURSg5LfvBCTeiODSwLdw1W7sm0uaewoJZ0vaRWO7JoiCrfv1bwu860CGi7WC4-ATENXe4HFmz87_mkN1zcHr_8R2Z9mzyGgesRLXmqwu-ttQfEaCmkkZ1u1iuequ6CXYkSYHLOYW-bxUf3NFF1MxD3eVFb_0h_1ezbf1lzbmT2_2RVUqkZx7Iu482h-HYx69rHfgyWvOd5CWkl_eRAjfnKC-woG1uioI0tV1bFyqJa92_tsXWvzg-5d9OQHEemvsKZVHXWyiKWvaj7qtfCspo1uv0rmmQO3A1DpFLUQPBJycy6m-AhGhCszeKkRPMmB9YYeDsv6aUkCJPpixOg2cIgJohzf4zAxQIV4AFJpRUatz2-YPzw7Y5pSqVQhNIG4DZ2DYUSNDSwUxvQFtVMFlo9z1l7KG-JnCtQElMCUXJ_FPgwHjvljBScReCq4AOgAakJFq9ih28_eVbmS3JYskvJnTbbkgFNK7DXqPmqmq0GMQy22xcBSPiDlOSvSNDEOdzyonjPaWV-URVwBX0ZzVh6QSg-4DF_Qe3Rl0-6l9KAcHTZwdPE3VCrIJJd4q4TCdG7n1ngzVEZHt3MW5roHZHOwYviVUvttribwVtSxRCo2QpAg__yJtbHkx_fMhiSvPKu2PDf-nHpB935iLjMYG0NBycPa-HziPhPX-6DmRPTHgSr4BaMedjjQdz78wkwR6zWbwFvU7Kl6WwgoNlol0kGrJh9lA1F6X7KXmXBuyVQQtRhtJUqZeB6AtEaD0BMf9rW5RV7eRYGo0oD3smcBc1PJTt-ymfpvT5x8O5yNt4msaidGMTG9jSQCyCvMJhZNhEpURWeSE4p6IOaTgt8Ga1i529cTJi9-G2wM8rsyc3UAKKGB1hS_BvOecKVJWLSA36SZgHarVGClVDDAtfentkUsQgqavKGdVmMBpFTYK1Cj8C7S6H8MzpiSTaWHVBXXSw8Uz6b7ABkHdWeTjlA7CsSxDNIhjo-vIYQR8I9kajaEMd8yHo8RDY1-Qzbna-V61jE2uvW4ntuetjpsBbCdCvu6EMgP09MrmVvKJCce4RzoL3eB4eTJ9aR700FQ6htMFWCLHRaGn6IMukxGY9Alr1Gqsmq_7MVJAkanHDGx30bZhFvyCbWFXNuJP4F9euFb5RyVlC1dZsJOyrJb3QIk3rZALcZ2jrjWF0TwSnkFE5MkHv69ev00kjDiO6tZBXnL_TGonrxOgJoNvuF97vtPEPZGR6XT5rU0ajsyqEXFPWpculdYR39fiZcByC8cdq1aTcT2jfGynBEiMbapy5PDj7jB2DuOIEOH79AmJTQjlJj5iC4-7T7l3lwqU2XcpI_HR6BtOLPZRZfcastT5Eq7P6U-YC46uqVeHyhjYMRBw4UxitaE1rVoWnKHxf4XvHdFboVWrUL1p3xyY0KamtoClymspB3F-tO87n4q-_SxpaWFEoWBECvHokwSu2DbEkLdfZVDDpoKM-WY9dgF87fEjk32PwtQVT3undPEx7tw09yh4WnZKVC9zpxYheX61wX-6GGBYaQ7uay5D5DF_MNzM5dhe75Ivvmg8wZPUERezptCBzwVRBkr2CKD-IVmAtWWjq4bZkFZ1l3vF9ZUXq9NmMAermF_4GvWu5xTvFUTrvjNBWXL0ldsjqCObaaAXVM8yAkBnlCegnu8GoofQDIC3HmqF-XlEUnU0tgU3eLVFyxa-GtEUzmwRPhuRLfUaRf4OUUElWJHEFInCR2sZeEjYCP_Ao-GSf8p-j0prQKDQF8X2Tb3vH2lllXZZloGjFpgXS7fxA9gJy67C3uOH8ZnvT63KsAkENffrDCSLGLt0TI6EjaUB6SXjjUSHpks9BmZJckjhb4E4bboU30erIuW1QmNrxQPliwSvLGw1yirYj8G2_vcKNeoUKPUxqADZ8VNqBvFpY55gtiaTVbIze47j7HEHduxZ0QEC80rtFtmmXYU9EU_b9DTCoKsEA3r8iJ8xrtEBBeJnGK6ExM2Pkv2eqrbGZb6IFr0Q1rgTrpRdSe_UuEUvJFkjZiOKvNm4Ad0zRRMOWofpiCiIiPHIJAD8wLgErYcc1SvDq0pqJ1SJhLGolkuRJYfGuo9YtF_C80biq0Jgivry1pJC1HuxVBu8eqcEP1OJTw0J-H5e6wncvN58R5DXvnZGNGfKppyOyxkV9MF3A6H962qNoCnjMuacDqh24HosVgEZi3fU0T76FoSYt5lUAQPN2oR5toocyo0d92xPy1BwexLFRXPnyCinBR8wH7YzxHkYLZ2MA-JCH1fW74HfOO800uUVXG-aTY0dmszNQp2JJFmTw4qm3Mw2opN-ZHVMpwzAB3U1U6lPcEAuJd17d4aULFDyszhysM3Fe6kd0oAwLL_5nIBXAyHHoxDN43ILEy2wO2Z6ju5yNeP7NIqXk4veSg8lo--5ip86FBaDY4iZecp0qkB5cBGdD5xYA1eShmdIdK0JsaumxooiOtBGYGL3DWO62E6YdHzQrSAk3BAPyU06XyWb9Q1Rdg5RxICl1IrSJA1rvKpB-_aYmgc0i4rqAGWQe8T5HLwTve5YVHWImVsr6p1zgGf6g5aXwpe6jMe4RjkUbMYOsCoh8KDqNdWgEEYjJia1OpbskPbMG_SZDthmnKvVNvP0pJ9uKgPleR5AluVxZO7itbGJd4MCYIZHri9LVVLKcYgcHhMtFV84yWu4pw9h1YeDXz0wHt1aVXbMQX7UkL-m02VfmHpgW7HBtXZxpMydT8AbmpriYkwtzpv5uBry9G2xPcmSdBYPpKAZEryLshKGdMcFqcQzpNeI2ZttKyOozUPG9yT-2eZjv46Qg==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn520077view0 [wordlim: 200] Crawled: 6 days ago; Content type: application/pdf; Source: open({\"ref_id\":\"turn617134search11\",\"lineno\":null}); Total lines: 175\nL22: Documento de 3 página(s) assinado digitalmente. Pode ser consultado no endereço https://cav.receita.fazenda.gov.br/eCAC/publico/login.aspx pelo código de localização EP15.0526.16438.9XXK. Consulte a página de autenticação no final deste documento.\nL23: \nL24: Original\nL25: \nL26: DF CETAD RFB\nL27: Fl. 11\nL28: \nL29: **Nota Cetad/Copan nº 61, de 14 de maio de 2026**\nL30: \nL31: 2\nL32: **2.** Em atendimento, informa-se que os dados relacionados ao gasto tributário¹ “Programa Nacional de Apoio à Cultura - PRONAC” se encontram disponibilizados nos Demonstrativos dos Gastos Tributários (DGTs) - Bases Efetivas, publicados anualmente na página da RFB no seguinte endereço:\nL33: \nL34: https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/relatorios/renuncia/gastos-tributarios-bases-efetivas\nL35: **3.** Esclarecemos que, em cada “DGT - Bases Efetivas”, há estimativas² dos gastos tributários efetivos (realizados), bem como projeções para os anos subsequentes. Por exemplo, no DGT Bases efetivas 2023 - Série 2021 a 2026 - Quadros (arquivo mais recente, publicado em abril de 2026), para o gasto tributário relacionado ao PRONAC, há valores efetivos para os anos de 2021, 2022 e 2023, e projeções para o período entre 2024 e 2026, conforme tabela abaixo extraída do Quadro XXVI do DGT Bases efetivas 2023.\nL36: **QUADRO XXVI**\nL37: \nL38: **GASTOS TRIBUTÁRIOS - ESTIMATIVAS BASES EFETIVAS 2021 A 2026 E PROJEÇÃO POR TIPO DE TRIBUTO E GASTO TRIBUTÁRIO**\nL39: \nL40: UNIDADE: R$ 1,00\nL41: <table id=\"e1\">\nL42: <tr>\nL43: <th rowspan=\"2\">TRIBUTO / GASTO TRIBUTÁRIO</th>\nL44: <th colspan=\"3\">EFETIVO</th>\nL45: <th colspan=\"3\">PROJEÇÃO</th>\nL46: </tr>\nL47: <tr>\nL48: <th>2021</th>\nL49: <th>2022</th>\nL50: <th>2023</th>\nL51: <th>2024</th>\nL52: <th>2025</th>\nL53: <th>2026</th>\nL54: </tr>\nL55: <tr>\nL56: <td>Programa Nacional de Apoio à Cultura - IRPF</td>\nL57: <td>37.787.142</td>\nL58: <td>50.073.728</td>\nL59: <td>50.073.728</td>\nL60: <td>69.297.119</td>\nL61: <td>76.953.362</td>\nL62: <td>84.891.898</td>\nL63: </tr>\nL64: <tr>\nL65: <td>Programa Nacional de Apoio à Cultura - IRPJ</td>\nL66: <td>2.170.645.861</td>\nL67: <td>2.206.985.445</td>\nL68: <td>2.431.631.063</td>\nL69: <td>2.624.608.140</td>\nL70: <td>2.819.279.775</td>\nL71: <td>2.992.201.191</td>\nL72: </tr>\nL73: </table>\nL74: Do quadro acima, verifica-se que o valor total foi:\nL75: \nL76: Valor efetivo:\nL77: ▪ 2023 = R$ 2.481.704.791\nL78: \nL79: Valores estimados:\nL80: ▪ 2024 = R$ 2.693.905.258\nL81: ▪ 2025 = R$ 2.896.233.137\nL82: **4.** Quanto ao item nº 2, cabe destacar que, em cumprimento ao parágrafo 6º do art. 165 da Constituição Federal e ao inciso II do art. 5º da Lei Complementar nº 101/2000, o Demonstrativo de Gastos Tributários, no qual consta a renúncia fiscal da Lei Rouanet, acompanha o Projeto de Lei de Diretrizes Orçamentárias no anexo IV – Anexo de Metas Fiscais, bem como no Volume I – Informações Complementares do Projeto de Lei Orçamentária Anual.\nL83: \nL84: ---\nL85: ¹ Gastos tributários são gastos indiretos do governo realizados por intermédio do sistema tributário, visando a atender objetivos econômicos e sociais e constituem-se em uma exceção ao sistema tributário de referência, reduzindo a arrecadação potencial e, consequentemente, aumentando a disponibilidade econômica do contribuinte.\nL86: ² Ressalta-se que os valores realizados em um determinado ano (base efetiva) não são imutáveis, em razão das retificações, adições e exclusões que podem ser feitas pelo contribuinte após a entrega da Escrituração Contábil Fiscal (ECF), sendo considerados, portanto, uma estimativa.\nL87: \nL88: ---\nL89: Documento de 3 página(s) assinado digitalmente. Pode ser consultado no endereço https://cav.receita.fazenda.gov.br/eCAC/publico/login.aspx pelo código de localização EP15.0526.16438.9XXK. Consulte a página de autenticação no final deste documento.\nL90: \nL91: Original\nL92: \nL93: DF CETAD RFB\nL94: **Nota Cetad/Copan nº 61, de 14 de maio de 2026**\nL95: \nL96: Fl. 12\nL97: \nL98: 3\nL99: \nL100: **5.** Os questionamentos 4 e 5 estão fora da alçada deste Centro de Estudos.\nL101: **6.** São essas as informações disponíveis neste Centro de Estudos. Encaminhe-se à apreciação superior.\nL102: \nL103: *Assinatura digital*\nL104: **PAULO FERNANDO MENESES THOMÉ**\nL105: Analista-Tributário da Receita Federal do Brasil\nL106: Divisão de Previsão e Análise de Gastos Tributários\nL107: \n",
+            "title": "DF CETAD RFB",
+            "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nc061_26-ric-8165_2025-lei-rouanet_assinada.pdf"
+          },
+          {
+            "type": "text_result",
+            "snippet": "citeturn520077view1 [wordlim: 200] Crawled: 2 weeks ago; Content type: text/html; Source: open({\"ref_id\":\"turn617134search0\",\"lineno\":null}); Total lines: 307\nL18: 【18†Autoridades†www25.senado.leg.br】 【19†Simplificou†www25.senado.leg.br】 【20†Perguntas Frequentes†www12.senado.leg.br】 【21†Entenda a Atividade Legislativa†www.senado.leg.br】\nL19: \nL20: 【22†[Detalhes da Norma]】\nL21: \nL22: Este texto não substitui o original publicado no Diário Oficial.\nL23: \nL24: LEI Nº 15.346, DE 14 DE JANEIRO DE 2026 (【23†[*]】)\nL25: \nL26: Estima a receita e fixa a despesa da União para o exercício financeiro de 2026.\nL27: \nL28: O PRESIDENTE DA REPÚBLICA\nL29: \nL30: Faço saber que o Congresso Nacional decreta e eu sanciono a seguinte Lei:\nL31: CAPÍTULO I\nL32: \nL33: DISPOSIÇÕES PRELIMINARES\nL34: \nL35: Art. 1º Esta Lei estima a receita da União para o exercício financeiro de 2026 no montante de R$ 6.542.612.741.768,00 (seis trilhões, quinhentos e quarenta e dois bilhões, seiscentos e doze milhões, setecentos e quarenta e um mil e setecentos e sessenta e oito reais) e fixa a despesa em igual valor, compreendidos, nos termos do disposto no 【24†art. 165, § 5º, da Constituição†normas.leg.br】:\nL36: I – o Orçamento Fiscal referente aos Poderes da União, aos seus fundos e aos órgãos e às entidades da administração pública federal direta e indireta, incluídas as fundações instituídas e mantidas pelo Poder Público;\nL37: \nL38: II – o Orçamento da Seguridade Social, abrangidos todos os órgãos e as entidades a ela vinculados e da administração pública federal direta e indireta e os fundos e as fundações instituídos e mantidos pelo Poder Público; e\nL39: III – o Orçamento de Investimento das empresas em que a União, direta ou indiretamente, detenha a maioria do capital social com direito a voto.\nL40: \nL41: CAPÍTULO II\nL42: \nL43: DOS ORÇAMENTOS FISCAL E DA SEGURIDADE SOCIAL\nL44: \nL45: Seção I\nL46: \nL47: Da estimativa da receita\nL48: Art. 2º A receita total estimada nos Orçamentos Fiscal e da Seguridade Social é de R$ 6.344.718.539.207,00 (seis trilhões, trezentos e quarenta e quatro bilhões, setecentos e dezoito milhões, quinhentos e trinta e nove mil e duzentos e sete reais), incluída aquela proveniente da emissão de títulos destinada ao Refinanciamento da Dívida Pública Federal, interna e externa, em observância ao disposto no 【25†art.\nL49: 5º, § 2º, da Lei Complementar nº 101, de 4 de maio de 2000†normas.leg.br】, na forma detalhada nos Anexos a que se refere o art. 9º, caput, incisos I e IX, desta Lei e assim distribuída:\nL50: I – Orçamento Fiscal - R$ 2.925.343.059.882,00 (dois trilhões, novecentos e vinte e cinco bilhões, trezentos e quarenta e três milhões, cinquenta e nove mil e oitocentos e oitenta e dois reais), excluída a receita de que trata o inciso III;\nL51: \nL52: II – Orçamento da Seguridade Social - R$ 1.596.403.311.848,00 (um trilhão, quinhentos e noventa e seis bilhões, quatrocentos e três milhões, trezentos e onze mil e oitocentos e quarenta e oito reais); e\nL53: III – Refinanciamento da Dívida Pública Federal - R$ 1.822.972.167.477,00 (um trilhão, oitocentos e vinte e dois bilhões, novecentos e setenta e dois milhões, cento e sessenta e sete mil e quatrocentos e setenta e sete reais), constantes do Orçamento Fiscal.\nL54: Parágrafo único. O valor a que se refere o inciso I do caput inclui, com fundamento no disposto na Lei de Diretrizes Orçamentárias para 2026, R$ 288.095.342.537,00 (duzentos e oitenta e oito bilhões, noventa e cinco milhões, trezentos e quarenta e dois mil e quinhentos e trinta e sete reais) referentes a operações de crédito cuja realização depende da aprovação de projeto de lei de crédito suplementar por maioria absoluta do Congresso Nacional, observado o disposto no art.\nL55: 167, 【26†caput†normas.leg.br】, 【27†inciso III, da Constituição†normas.leg.br】, ressalvado o disposto no art. 3º, § 3º, incisos I e II, e no art. 8º, § 1º, inciso II, desta Lei.\nL56: Seção II\nL57: \nL58: Da fixação da despesa\nL59: Art. 3º A despesa total fixada nos Orçamentos Fiscal e da Seguridade Social é de R$ 6.344.718.539.207,00 (seis trilhões, trezentos e quarenta e quatro bilhões, setecentos e dezoito milhões, quinhentos e trinta e nove mil e duzentos e sete reais), incluída aquela relativa ao Refinanciamento da Dívida Pública Federal, interna e externa, em observância ao disposto no 【25†art.\nL60: 5º, § 2º, da Lei Complementar nº 101, de 4 de maio de 2000†normas.leg.br】, na forma detalhada entre os órgãos orçamentários no Anexo II a esta Lei e assim distribuída:\nL61: I – Orçamento Fiscal - R$ 2.543.204.954.681,00 (dois trilhões, quinhentos e quarenta e três bilhões, duzentos e quatro milhões, novecentos e cinquenta e quatro mil e seiscentos e oitenta e um reais), excluída a despesa de que trata o inciso III;\nL62: \nL63: II – Orçamento da Seguridade Social - R$ 1.978.541.417.049,00 (um trilhão novecentos e setenta e oito bilhões, quinhentos e quarenta e um milhões, quatrocentos e dezessete mil e quarenta e nove reais); e\nL64: III – Refinanciamento da Dívida Pública Federal - R$ 1.822.972.167.477,00 (um trilhão, oitocentos e vinte e dois bilhões, novecentos e setenta e dois milhões, cento e sessenta e sete mil e quatrocentos e setenta e sete reais), constantes do Orçamento Fiscal.\nL65: \nL66: § 1º Do montante fixado no inciso II do caput a parcela de R$ 382.138.105.201,00 (trezentos e oitenta e dois bilhões, cento e trinta e oito milhões, cento e cinco mil e duzentos e um reais) será custeada com recursos do Orçamento Fiscal.\nL67: § 2º O valor a que se refere o inciso II do caput inclui R$ 288.095.342.537,00 (duzentos e oitenta e oito bilhões, noventa e cinco milhões, trezentos e quarenta e dois mil e quinhentos e trinta e sete reais) referente a despesas que, com fundamento no disposto na Lei de Diretrizes Orçamentárias para 2026, deverão ser financiadas por operações de crédito cuja realização depende da aprovação de projeto de lei de crédito suplementar por maioria absoluta do Congresso Nacional, observado o disposto no art.\nL68: 167, 【26†caput†normas.leg.br】, 【27†inciso III, da Constituição†normas.leg.br】, ressalvado o disposto no § 3º.\nL69: § 3º As dotações de que trata o § 2º somente poderão ser executadas após a substituição da fonte de recursos condicionada de operações de crédito:\nL70: \nL71: I – por outras fontes, nos termos do disposto na Lei de Diretrizes Orçamentárias para 2026;\nL72: II – por fonte de operação de crédito definitiva, caso o cumprimento do disposto no art. 167, 【26†caput†normas.leg.br】, 【27†inciso III, da Constituição†normas.leg.br】 seja suspenso na forma prevista na Emenda à 【28†Constituição†normas.leg.br】 nº 106, de 7 de maio de 2020, observado o disposto na Lei de Diretrizes Orçamentárias para 2026; e\nL73: III – pela fonte de operação de crédito definitiva, por meio da aprovação de projeto de lei de crédito suplementar por maioria absoluta do Congresso Nacional, observado o disposto no art. 167, 【26†caput†normas.leg.br】, 【27†inciso III, da Constituição†normas.leg.br】.\nL74: \nL75: Seção III\nL76: \nL77: Da autorização para a abertura de créditos suplementares\nL79: I – ser compatível com a obtenção da meta de resultado primário estabelecida na Lei de Diretrizes Orçamentárias para 2026 e com os limites individualizados a que se refere o art. 3º, 【29†caput†normas.leg.br】, 【30†incisos I†normas.leg.br】 a 【31†V, da Lei Complementar nº 200, de 30 de agosto de 2023†normas.leg.br】; e\nL80: \nL81: II – observar o disposto no 【32†art. 8º, parágrafo único, da Lei Complementar nº 101, de 4 de maio de 2000†normas.leg.br】.\n",
+            "title": "Legislação Federal - Senado Federal",
+            "url": "https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0b18099b4acc6fcf016b0bda00263c87d19ee3977eb75c0b14",
+        "status": "completed",
+        "action": {
+          "type": "open_page",
+          "url": "https://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nc061_26-ric-8165_2025-lei-rouanet_assinada.pdf"
+        }
+      },
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bda004c6c87d1af9da30c1c9efdc0",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [
+          {
+            "type": "summary_text",
+            "text": "**Calculating budget fractions**\n\nI have the projection for 2026: IRPF is 84,891,898 and IRPJ is 2,992,201,191, making the total 3,077,093,089. Now, I need to compute the fraction of the total budget, which is about 6.542612742 trillion. So, I’ll be calculating 3.077 billion divided by 6.542612742 trillion to find that percentage. It seems to be roughly around 0.0470%. I’ll grab a calculator to confirm that!"
+          }
+        ],
+        "encrypted_content": "gAAAAABrC9oCQCoY6svDo3b4wXmzgeYHmEzQpmrqX81P-lnKOmvN7SwTndDo601WeHZ6Tb1I6uz9B04TPIoBaSpzUQHpNwExxt4TrYkRgGph5ZS6JtlmBupdZkQWTbru9_g4eEr6ZY8HWNx6e2gojS1tOgccYFNr_5p7u3LX66itegTP-ijkQT12QQ-kuuAXzF6mesqm4JFt9XuswZHe9AatLZLN9fprXaGbuojIPJK4uGMvgBqUcPl7aT21Bzb9AZ6NXiSx6q2cEHxexm5DhD9nvDsgrkHaT04Jst9JwiMcjQh9mG9cpn_c5cCkGmwHr-ua1_aNSzlkaIZyGK89ew5JMNMoeretfin8_owNTOvl9kYVRGIWu4XYcz5Mik-ZYXjSudp7eHteWsUqzm7P34kkfOYJxJ7jIMQdr92lgW6IV_YOL0CxP47221X9lsbGIVK1lwTRD7ocKXC3xs-ymSnGdgoNLHn8f_Uo3ZCDPzXeFAU4AW3U1664zCZhX6edWRKVeOMbrZ0GZWVmpQRPp1lWhT0CTYHntW6gdJfEDcVVST1g8Ho9-ZIs_9zACMBg6fVGGhm_Um47yK2U2cMRdzzQU-S7uK6K9sGM9fcsvCZ7onw9Z0weGCv15-hj73nPpF2zuDAWEJHJKRxa9UytQXqgP_bj79G2NS0vv382tomsTbdusuBdvBAf0-AlGOFCawSUiTv5n3SKTukiFk-PwkVZZPmBBjkfXVFCy1UjL8YFtLiINGS6_Q3bopZfvguwilbqva8PKPyvN8n69uQMk8w-qLVefxVsCaquQX8HllYvS7CdV_IvDtXTkcO1SDW3m4hKz7G83achnrksjIFv9VYD6oBvpSs1e-IEPKHTPAiEqgjWfBQcStiVAG0yJag10Hi6qoUGEu1YnfrF-fVGmtv4G4RyIDVBs_23qQMkRmfokE8rPW1BDD9QotewYjVKcr2K-3-orLQLha-NN3RIVMoB9o9dp2wGo00kqFDAuhLUQr_bk-A_OS75zS_oBbV8hOXi9chnalPDoFTfHagJo2e_xF2DwxuHEOam8lS0WVt5nUdYdpOHGpejZRcRh9QlOkkDb3VMUIr8SinBCT2HPF_P5nFnfLwf54lmRvE0o8zwWJF6gWBioTRGT-lW8Q2PoJNvQR5tiA1diIClUpbkL20vo4382YnsmglujUOzDEqXTUih-wfxos4uQiJHy-JKdmIxCGq_yqFhkYS6aM6Ke52wjCck9uQL5ma1yXvXDLti91Tsz3Myhd9nHId5k5IRFAosAIMGGMlq5sdh6UrA4sAkHj0RJi3VXGCLa3BgXXl6X3z6TuewXQQwELfSdPfxpRlNV1FoZsk_jVvROHUdIkkhwBzUIGpLfvh_0SI65nZw9SoXGgRJbYHuOS0VTUPepGtHHTmhJZeQtJgOxlWeeVVGUixFQB78eyDpxlhtDgn13EKAI6zhkGvI9z49w7gWtd1O1XKAdrpYaq7fwtNhJYabwkD_SVPJjXQ3jGa1fFeZnHUMRabLj30BrwKpFjp6JurOgEgN56NTtXGUU1rZtJG7DZWZk1peB12iwVFMzaLugjd_Bt19Y8cnaXftrzin1VdTb6tDf5YF6O1xjWn_S5Lwdpr42-13QhhslrCL-EZx0gm76YFd1QmXjwdMBae0OfVgS6UInLmGS6l_p-coM_4bcHZqNpvFwaDh_yAfYXprrFf-GppgJ1tvZ8ooZoJ2_4uZaEGvKpYH2lHOajt1N3vLdDGrj5wNf_GZA4PziCSle0NqQwqoVPBlmIeSNTk0FP5v4rUCYZW5oB9vvTqk8fwymbZrRurkqFCyBo8m29rN0aXuL5wGc2hbYMaXa4qQ3DljzVoM15mHgNpcNgF874PyEJ5ugxkG2z0JLU7yr3bffe9ZyNxV4shDOy9QGPD38jc2aUkuBXlaDyh7jha2sO9_oAZNMx3fcqUVewsTvhNaJmmxB497YDpZWvR2l09qeULgPFkttq-_d9lI_I2kbq_y5k92kn0mfoBh1vyJuH5OxCdJeIaVXyURGdNmRYMmw2vOceH2wmGxhgl5m_Jk_GbKDccmTfpGJLd-H_TbQdRQbbLhh-c0zWPs6YANS9LOMhyebwhsWGXCBrWebZT53Z9aIUu0lwW6Y17O6VfFVisqrIUmVeifplEylsg-m8qY3r8hmwLXRHpt6EadPs1aBlK6H-k-xwuamJA9CD6xRdpTtUks39v4Qcy25WLwzF4gDBovjbvK-x82JpHJfdybo3zSBmLplyWxE3KQo6iXv7ein-CNr-LGfuTDK4wGcVrrRDiYe-Z6j8lcml42cle3DvGMlRtar1gYjK4XZUou01Y68lnKXthKoH2MLlyKcgBURP9Ru35kIipy-c70amAMeW4NBB3GR5EbvmyxmS7SRJLRmNUTj2c0KBm8cA-HMfFnSqi77ZMfxCok_VzwuoQA0uw88bs2LOQhDJQTSfWhoqm0_4DJ5IBwdc5tZMlRL5CUb6eWgMoSDghiXQ-DRKBQuD4b4Jd19IuFhEoj0V5z6YUtk_hyrDSCW0Oj5yTYIZDEew7Mrnj6LRIM.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": null,
+        "type": "web_search_call",
+        "id": "ws_0b18099b4acc6fcf016b0bda0228a887d1a7aef5a7bf459869",
+        "status": "in_progress",
+        "action": {
+          "type": "search",
+          "query": ""
+        }
+      },
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bda023c7887d198e586eb92387b79",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9oGB3QiaRce8OAvK-LHHUcv2gOVCJQfAYg1PMaRQF9TJhXMMVHtea8My0dq3QnQ5Pu77c9rFXPzLKI3GBHq0Y91Be5CtLzoWl3q-8i2EMjMzW-Mb8ko7kNsC58Xw39uTVNc-7WwtlUiyu8A3GLOPtoKxlFgq0piaRMSOdH_3itaeNM_KLJD3BgtMyRzD2ZWIE-C2P5VduhcnidO_CbzLptqT8IjvtFGyZZyzN1SyLB6fl06Dkaeg7LcDP-5llDyLiNid1Vo78_cLW08fOsRxKJt3zZ3zbllSKiVX5eXfNwk1j0vSb3AATHyVQ6HI3xyguawcioF4AGjKOMpmYu_rPoWOkotbWmW5lFmYGJPv5Tz23xRKbuaEOEklttVHCi77uu3E3YzSBPvI4ItI9GQYA3lCaCC7mNIZAcNnqpBAE6j4hJcfXVp5umzmAgt2dyuYM6AceDFEUS9Ww0N2gAHNlg5cTSqx5zbSrnyextIqUc5ne2FRELoQuHlHc5K6G2dgYgigoLOTYh5K2q9IBd2hv17zfcGZELtwngSR-zdbHXG2BDc0RxPPmFCripAPg3rnGFiJweFfKo_6kuvUGCDPsP4BspUKaOKi_eEOhELD1AAGcntQU3E0Hry83optKPPqPMvEDvaq4LnCaoKKD2XuiVs-RHMy4svjErzDqtapxVzs0gIfNLimikgaOogOzmXHDLrqsVr_dP-qF3MwSgErbw6ORYbdRHNeXsUGAZm_Fh5whHL0LzcHhFJFBuZXAQ7IITsifwGKC_V66IC9PFwvr4WqmzJvS_UDHvpLmVHMp_JA6ZyiJ6tQeRFez0StT8TTOBDZKfjqqpMOKdowQsLCmj99doKBwYHJUkJxSCESynoyslnbNYZJrgZzsQXMkheIF1vNi47WrESKie_zUR9DNKV9Md5pQ3bOnD4B40rnC4g2W1SDqdZHBikoN3p8J9psxZex2bJeF6tyVK-6vqw27oSA09uCDCCidqDe9OK4cesUbFAYaQ1XWDhESapKNNuciYelBZTUPyJk3Ny4HfWhS_QA6B1YkuhFJi5skF0wTSZg2uZUdbpX3YZlVQYQrllPMuvM5QXQdxsbI1oNLhiI690Wx7urCFTIwS-eweYsFV92gTMIN_nzoFNrreZcUOW3wE5bwrrPndjDADvTGnNC9v8N6l6pSnpZ3a_uFsMQdMCbmiZCMJ_A0YX07d_2_PHBGu-h_oqkv6fhG-Zc13cUDKwBYPYkZt29eQnKVCIPhqKrUhMOo3R1q79CRxtqPqqT69fLSJzRDapz2jnI9sR0w5e-KvmIhBOuu0kJMEjBqkg2IhlLQTI9F-6DqUj_vyFzU6ssJDCRbABO5SU3zINYcsCZ11X8MIleiRVSiLOQqyjV8EycoYJ2lt1PjcBYwGWtbAuO5Ug4BkjUYqSjyEuGu3asuE1h8yIH_SUYvKRDfA2lE5kZB761oV0chy9NK0jfjugdsmztk-8ij68I4WyAr6-MhEhwYV0JVbZgYRpqe2iW__OjEAHcG_0vRyBadKyWbu0GNspyTRgE_9wr0H69Xsu0vySSct0iFyjU_NVXd8IU45QA1GlzR_n56cjc5R-ebXSAENLbfDTbSTjXYgTpOL6ymI1BxBXgD5lZiX3dsjV_fp2QaaAIe-XNxNTerqPE2cPQvEscW1vYMyUG_-QK4nYQats0m7CIX3OIAs33Y_4waCxLffeTQs96_nqn_2ubZFNyW--j10MQl2Jf7bWdl16FRa4KZHHf4ckyJvBI0HY6Xl6pDaC9QVbHVMt0oQe38eImL1lb5YgGwg6Hk8dZOzINHWUAzS3ERuxlsegE0GkI9G5OxernRQ1r3gzmp-GlukdMS5U5fvpnuqsOAWmhKXR3xDItejimovvYnsPRW164Htw514qZ3klkNIP9m-pBVf8si1EGFrUtm2lWZKt8fOQe9XGJUkeZxweRP1UTckr56sqIeTZFSncRgnMGN8zJunmo4-IInMDkI3ZC4NtpzEDunB0l1NfbuM5fXSh8t7ynYG1UpcKF12SpdC_ef7rMyDzDytz0-cZv5gYX9FPn9yxI60C7uDaYZRZpN_rCd1ufNwY7SANQ2z38NKPeswS4REhMw0mP72FEL8sEH65vSQIGJLT6MnUmPDaCShjPl1lonF_RnFTRg9C94sWnU-gRtlEn9ClmDsIhU8frdfg-3mTuFgSE0qNolF2ITkxW3-v3B9rJV3ExZUIvqtcZ-3GkUx_u1f-LfIYFB5i73PHZ1--jBfWaE7CTXPAwcNQRMCSgelBiF7gRsgxoqdhT8E114U-Ux06moLd8KKHT6HdgKhG9HWP6lk-2tdjcqhpHTtdlKz7eqttUUrNd4BvmXBehrLvCKhq3QktRJta4VNh258HatNL1uClS8HJGfWQd5Eu7Y_5HdhL-PYw9EfmpHrE5Q_m1dZyniK5KwHjfIlRlNg13K8zhIJYw8iOuyw8qRrEDntr01hl_qQP2HmKbRI1gKRR4TCC2jhyu1tY2GhZbxgLBm7E6cV_0HAI9vQUMWcs4_zB-_dyDHiJ7Cy_PpyiA-Z1T672Ojt5UTZE1mMjrKyWESJPSPztdiQpLXjXMLDFSYJ0emZtDnAeB3IGhO4kDdnEwbSC8HiNJy1PDvCcR93zHOdFElvmZc7dXdDHyUm7R9EcmT73gDYO5FXYFuc7clBL3-PRcyI4F0vE_t6-_baxHGlc1ayGGzyeWsTSu3Y5e0EjriuZYk8iLfXb-p_o2q_18ArcFad3cIdis4hCIB2jMTfFkM0L2DAFn2PDrpIUXouG9vDjDPN-3Dxp80akaZai6EHfyNzbw_T-bm_7U60Ppca3CRrzHS-qyesmlZwtBXyFyNXwi20k-v7UleuQXgg80oCRToSo4YRJjldSxRyAjAH72c10x5D_Knghk2ePG3uIgJje0zQs28jzfUB9HnovXa-zgMOMx4HE_fLkX6awIwmTjNHLqsq6bpz86QZiexKtrkFXL-JKEiHFoqZ0ZJy4OvJwqdFBTjLeELS6m5XR-76aLcwmbLEgjaMHPGuiUlhR-yb0I1CzAtVuBBvv24m99hdFcFEvUcnCFqwxZyDngyriVU62PqoaKuAaOiHlt_3iQBnn0hWsJxXIvttdQqWwdw0skwyiEC4eOD7Tu3YaOOF2FNi9QRpUH-hPTBDbSRbIBOQese_MEaRsFd9-qvkaxZFR-D7jT4uMNU4q73nqkBkvOD1fRRDSkifnk4PnJRL-BXUN3GPefKBfK1uQJ3v6ogX-WB9ueTZJdLMPNKJFRbjkCe6_zazdEseQjgm8YOdyosXo85jq20cmvs9f4IEtzRz_fboAZxV6k2I6AGdsaqLh3_bByBZ86sEEqZVGzFn0sEm2Mjaa2ZgXBX_K1yPEYsALpu0XfWUQ862-OhF_pE3D_25qgI2j1xuCCEs9ztZbRNfdGp2boQVN7WxMnnmhLHqxyOMheZpuJ0bnZKxnM1E55Fyr_prNgJOb2ehNfZHRkKaPULG4ryWlsvavFEGgrhwy30Y_SK-1AonHP2akgVv3j_BbY2QbNnjBKwv4ucLaY4wpEk87SE6_IHokExf199aRnmhDGIxs4SPu1tobC5Qb3DhxZdIBZW6msC4Dev3ovD2s96qrAS1_zxzY-xZcfJ6VHlMOtb8W8uRHEAj87OCoX66nccB7teRkaBvkAi5DAfCiWxjQ7UkfflExtOlzacpi5goevlBawyLg0UgYO2re1FWPDVX4516YDKnRgP7S1-9EqHAg_L2Ajm6zm7_4ZuhvtbF5dRfN_SGuffvPjECZejfzHESHnurCAuhNdPHstF3y7JB04e-zBnLgZ7Xt7e-dUyP9Pih8T_CQwnnHStnUpkJkN695c_Zzdyj9faELpadn2deluMO0Uk1jOIOfmGJEAlnLP0aoFxUXHo1felJNqwpXAhohAWZJ3uwhq017KQ05ecaIYXcOu_k9UEdV2AajduaJpUkzxAvTfGuj7Tr5JuZOzWHHixxuVJxv00go4zHH66pikOqL8Dl7hLMMn0tLYpxUqJ4C5bhU1nrAfeAMcmgf1pxjuWaUlDyCDWx3VIYUEsWlPnFVe9gjCb4eS8FfeG4AF2ppsd1s7ly25MZ1C0C-IMXRZ6QDa4RxIEwsLXn33RBdL0I290SB3Zt0pHN19ToFpwS5M_1ISJ3AIIO7x2g_MvKLOfBnzYUDO09tO3PwsQLVnuBe9u2bG7o0IzK3D0iC41WjGdE3eJ384dfkxw24_JT5HDzq6tsjOfROegM4yLN_1RKonjCsUK7k9HHaG_thn8WKjgmqH04kLsYvwf9yZ5S8L60ptZZWcYQ5LJTeI9Hwu5258RUt32aZLvOzyf7dl82vpzj-gu7GKPqxj9YUgocxNqGf9riSEAdseOjR8cH_oyRnsWOKe88FxMNI9rU1JZls6sSB5xkQSIzbUgHZKvQXf-roLbNBulg4q7nIjX7dljxaae0F8Agcu-WwPBL_CjnY4hvl65He43bA35-CxMKS6tCRCldlB6rRkJvRCvzsSXcw4h5X609LrcJs4pXL196UFZzHGw14y-fooQtVYX_0Gi-6FJfo1WP6FyuMZmRtXZ6n80snquwgUggzobBSytNQqQCypS4qkiM0jcyQwWfHqwqSPL6j7Q0xgZnIsNUpOrmgwMfwpQHczpeVdSyE5Ssf_wD4h8UC0XsWiuOIuURYdUTAwnCqkCOtlzqTnLjzAu55rLQVN6I3x13ycHbYNKUnYIJlYfTmXYQyjeMsuQ4mqllxTzj2rdhzEZlQye_AFOlk2neIWOzEBuJj5cnKMOLDDwLaVkM0PWLbLOcVQ9qxzacozBGfQ9bH8OfIi94sNfBa3WAHnUUeQF9_JIkSrABEwu9WTAN83bANakdcGqwWXXl3OI3lXZK0_Co1yX6Ecdgi-I5gX_7aZcqoUgG4Yl4leXrqQZRH5NlpvY6tK21CqUEKY-CapRoNsGNHRT5UdQHtwCijdOxL862xOaKnTeT2wuRGoKLqxogJushQ3_8JCRJp2wO-jlyfrfUi-n5z1yHbBy0eax-ynYdcYVHMDXeQH5zzOaZEpseYllnM9PU68gEonQDsVdyTQAbBNcgWDqWE5D_HlYf5hdx68RrAKmrHqaoxwIPu2vDnnAFlC5ahJUb4m-BPMtiJy0OcUwVtxSTrjnQpmGg3Wl-LnOSdDyeMZjYCCRYgBon9EOf38UrMvVZpx6RvRHegW7ZODvQVxiXh_PwWuKR-KfetNP7pw5KpIWsH4cPO3ylFShKDdVBi5PzsOHfMVElbgKo1d6zrODHWdNwjJDRHO5iMjvkaNEfTxjltqV5E4U-7sL7OOYrnAD6yrYPmJnFeTYRq2bA8hjtuzI6wBEJEgfP2XOSHq5Rc9tlSEJiE5qdv4TzdDZrAgqxNquJVC3DzWO97hvjc8UTgMQtKVexr4oHzShWH1-3qVbNg8aBXpcctN6ZftbOOxOBUoyIV_vyak8J24OfbGsG5i9I1skHECD-YDcDrGamnZvCXae8sdRYewDbt5GuRCmyL208f7-bqPjSr_vNc9SpJ4vz1gvTaTjPwZ-gz0LU5I5VdHGc71IEcaT0bkbD6HyTv3aIMbL_1sHejiAlgAFe38WSIQpQqGPOrL_Onv-l04iPmBSrWzoXPHuG1W8pTOWFWid3s2YSl2Rjqt387nGpkgk22MIMyN4bwg0YqOSGJwgb73JPgCJB3PXubdawVRv5rEYt21fCcVu2dIcW_PK-kBRlCTKlbKTHG3MmMgvwZn_ub5OEnqOYHn08K9abdJ7vjfn9qUql3B8QpNuH1sYvWiMrCGVVcHAT9bda-jMCGteRRLgqX1TznpNib7G827_bLZKtzWbB0ArZLZYZPSeGxtjthWIGicePAxVLkL1pGeigehDZJUCUk3W1FuPd7HqpD_BTdG5IZPgwujPua36mzSh7bSJeT2ztzyMdBMwqiw-b2DSiZypyk8PfQ4NL3UGtSB7Y_iv0jMpAoqU_7oP3Psq7fDYlqwlEh6ez8VYvbvxLxACKiOeD56D9v8B4UkSIQBib083OFPaAqhDiC_Jy64UJpRHfyta-iJJzvLDj7mk-7PbtdzqG2O4j-Fe3mTTMkXLWa4oQhsO8gGVVlJhJ1zEpXXzM6vak9Xfh_6t8K0EdFSXWJQw==.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": [
+          {
+            "type": "text_result",
+            "snippet": "citeturn448832view3 [wordlim: 200] Crawled: 9 months ago; Content type: application/pdf; Source: find({\"ref_id\":\"turn617134search14\",\"pattern\":\"Rouanet\"}); Total lines: 19257\nNo matching text found for \"Rouanet\"",
+            "title": "PLDO-2026, inciso IV do anexo II das Informações Complementares ao PLOA-2026.",
+            "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf"
+          }
+        ],
+        "type": "web_search_call",
+        "id": "ws_0b18099b4acc6fcf016b0bda06043487d191cb755217806c34",
+        "status": "completed",
+        "action": {
+          "type": "find_in_page",
+          "pattern": "PRONAC",
+          "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf"
+        }
+      },
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bda07c99487d1a8c0d35c39674680",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9oKJpUUjJoPn2BatO2Ts2zEYQg4LsZ7bh-HQU2EdbThAGWrdAcUBb2CHL-iDmHnvt3kfXSO94DuvdQGKiBn_UfOc82umzE3Ud2VyuffZn3dxWxgkKZMtpdo3KiVJgo0VXSS6b0w44tVSJQE_hd71jokCdHFGB9uXckKJtbP4N-ITgTDUburRbFWJeEbg5ntd2PxEw2zUWtugrOqJMydbviCa20nOXdvNcF66AeRS3UN_2DZ7LNwauO9kZGlXpCyQOjPBxbbQ9O-To_k8KprvCehgNwpJknNd-wZMbXjgu5iieshuGYanYZwYFe6WhruQEwxgqyWJht19a7iTQ_T-xnxVwzjNuq3e5yECLOJPHaHiLZVZ9366wMwz9G9geqqygDkg1HjJ44DQ46E6AoWXWdcN42cUrHP-bOiBqImvTTZziaq_ZIsNh4tkoRnCCYfJdbnGMI5bT1ll3doT1wTabF8aAwXoHgC81RvplfQ-M-RKMP5BoZC2_hO1Sw1KrOAfiWxPyImI1Z9mKoaRuJuRR4LCA2naJPyU_Kfwd_g_dIdE9K-9iSjMp7WExvOjQE1EJhxKxf20XOvOjTVIyr7xXRMae7SuQsRxSI_6sHdEXh2n2swNv-FS_0fEJNBD2AWhbk2MMH04kkwDsdWYJKOp87mIp6VjYmuBOe9qnd_kD1NGvVRyUBxBzvVs4YgeYFd2l1ReJ0wHIzr48TKlUJwCTK9TuOH8K9HnlkOMkpRZlGS8rHE3V3kHTagxjQDxGaqAypNYSx3w00jbOACwCiI3vHBSptJf7JE7kSwS13sz7FEDC8vmS5-nm3OA00WAkr60KfE61nyfN_cNJqZzjbKwAoemPMlZI3fwuLzZQmdvby_WZLM0J6XJHimaZYxkYqksZrSoHcQNbM4i5lopHZKjg2DPpJIOsT_ayR0DKrHCuEtEl1l3rDdk7FBFKPAL4Aj7N31NTrDojCjEsgVsawdT9TM9tZmg8loiixSfa6oL6cTXse64IefsArCBrJnUT3FDck_E6J0MTyunN7UJe8rdgFQEPJ1mnats0UxV8JaUa0_7I46oSq1rudtq2GD-8ph0fSEyeZ6DIIb8_D5Xt57nBQmbAoSHBmnhhdAdnXEe5vKSp7CgPLlYewkPwf2a-hFTkaETkPG5h5NhWjbkxe0ynhksiyU00Vv9b0Cqin5GPgOLlPlKVYHB1KnlX9B6grHCXB5YU_nONNMOyaKEps-XBGXhqe8_p0_EXjGI_5XiUknnkn4B0zTG4uSM__uL_3UdrU0-5FrOAJuR6k-O0mqVMPMHBVoOeO_T1IQrY7NcxrIlrVtW6jHGX543NkzwCyMf6jaKvPKhTqv_yDhclyk5MG_gzygzJ7K0bqL1mCAp3rRl4LtehIClFZDSRbMYYRQFrYSqAK43HnM872ygefohFt153-VgGajgVAJX6KsCVhwnCjPAnujH_cQtYSdC99ecagGkH3AGRp4Rl66qAJtKy57tQ3FwQ7nk_kBSDqJp8mpNlZ-eoalkwDjIiABws9Md3sIbASh_eK1EKSOGUiPyEj-1xjtMeuOjXLCTVfIMk20DD7DGLaCJiDEGoASCCQD7h1WTukuinhCWOdgdGGRPovqEZ2NMr463KRSp1YkGIgAbXUIGl9EBdWj3lQKYpG_tJcPvdIBNbFWnkZQJb-M44zppVOxvqjn4hrue3BsnSKjO2TDddL7Bh_EhU_92UPhYneLwkov_JYxYciF9TYEZ1k8M2zGX_cNozyJ4QWranaPaiel8K_onpVbty_q7y4tDTrzHNn9XWKgibP_vXAelulP6_jCFX-o8YoqDRFnmnXnwiPCtIFiZJMCmEfs9DS7ZI6gLR3IApYa64Z0U3igpzR5JyIxzsWrvf7jmPFo5n8fP-9H0105iOOF45EzuP4Y4tmdSxBVbjbN5NjTRla26BTtKsTaA5V5LIKNNKY7MA8d4Ql_b5L6YQl8RpHhCnRGTUKCL402Hs5ZIjNJ5AJ3mI2KrHGYz622kxcDFNA3kiVZuIc4ujQinZcFUUBnOpy29HdbjsP39JmH4iQ1seg_W-MrRt2AWvqTCT0xncHnvNuohRhxyPMoah63DQBxN4_wyLn33wxGnMu9mE4_7oRXGD9cHVQw1Wf0u0IjhJMovESu89dDofjZbcFY_ZeL4oVdNBiyhVSsmdwFdXDXlGehNdv5v6XwO5ffYQ707MdTRudM12yGQv1WGTG25Cs3MfTJaUaFwsrVGKx8V3iAzse2a5s0Fsan4CyFsj_M6JRYyAQZ9S1YK-VeNLbzlnldpIOSeF5ciU1ThEhqalG8kpB1UbKMmDYw9AKD4Ju2Qd5koeg4xBdaorPYzj-d2w9_1pr3qJN_AdM10_pU4XiE8pGuYFB4YbILrgV-wqE8rrlE2t796WfiKbqTjwwuUW_VZ7MU7Pwo6lXqF_w2q1YbbCtXYvvcvPd8PRFhlNMq6LUKrF2cSUEv5dLY2_C4D9JJyhkUlJ21x9SWwdEc-R57bjbw9pvjyVgodQ-Kgba5FhId7kfLr3EZQOmPqr85NKp3D3Db5inBk1ZPExnkaQzBCHLUy7Rc22wIEvtYh5FTwnrH8DtCSUC_mEkLuE6IUvoYzIkh0lTZyCQq1i5p5NdG_m2ReUg7LJ6p64hfw62y5z2pdKtyvyOMpuBCFupyG2E1RhwtD0BY361yXZc7e_SYWXGDivOd2FlQBGb0KS2TsR3rLn8OMoJWbQoYJXNlE0yuiW3_OoyGx0Rwq-q88_usrqahjTOKLo5lGtU5Y-rDgvFwGWOTzvgCrLMCba8Fg5RiFkaC0VJCwfStbtZY_tZBeuvntRF_xhjKYLkRVqdSUoCSbH9RNozKEWpsn0HA8IcoEEmq2_Ei7RCXtdfm7hIKc43-7kLBr2xherkhxcWzNOgFaj4CGaGx5u91BaMNW0cIy8IxwA_txAYDYlRR3CacqC_ImIzWpJQqC_52VItNTVOABmT5RPZlcSOQlGQg5LUNlnaIfPWiCJh1in4750fgiM8WINtOpdKumNZbLiFqd_x7Dduj9xNiRI1Vr2ohdA46YfDOWsMbIrasJYl6o-sKJVjZEusCWymbWoEzCycFLaDTMixPHg0ysa5KLCDyOIcpbmQQ8i94OTbFTOxxW9THY1o77W5PSwWu91FdVT9ZPTpgvbqtyIBZ6vep6KKJxVw4DZ-Q9keIzhlrBrQOCpVxGUYNXJgIx6yvC3toGLZ1dar0VrTpoand5zgQUIHStHjAegMQjNpLmW6YWLUkuRRpYprEOMHDejG6F4anACANi4s7Y2Qx6W55cvMCwSJv15pQpxqmP3lPcAyaQI9qrdT6Rp9fPXKLPRZ_FCAvVAkBFaAyMlTNHZcXUcuPjQFb4aFkrqo7Vnz-5mr7tqKSqF_ry3Ne0GztoTDOCTJHC38Gnzi6kBsiuLSNVVAep-Y8yNmqGngfASCVLjRQFbZlF89MQGOEoxfngCvACVzgfbNcCc0xsikeZ1t9VZl9paGzv5LTjDn6nGE-gcuVEoCUodd3HUY2bJehfzCcdrfjrm4nLrEU3gASt3Pi5G2DaX2brN_Pk3Q4hQnmLbwuTO6mtbSeduGQD8tirSfuzTOo_B6qMFi7ome0zCXAUlgSQuE9tZ4obbbgMjYJjviJyUjPy29qvBzsL4ha58Nr1FVKcU_wfdHx7lm-YlzmdK8oXWtYjMZYJNCkEBYaaoYSEqx_WSE2Cgqf7IMSspO9Nv9mQvlXaNl91a_vgB1PuKuhNeshNzONDk4ibSG3lmC_K6JiwNvstFPEpsFOQpwBKUY9EvMNJ7HuTiHnvoklBjDTcwNiDNr8eQRxkLHq2iv-unvloFakyfVOtYg7MhzHLKrBbHcozp8NqZUdjuLoskNL6v1BmoP16w4YoP8vtf410Mqphfv6XvcI99H-9M2DbQ2U1oQyQlegORLwMmNBTHAGULTaKaRwoDBc4HGz.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "results": null,
+        "type": "web_search_call",
+        "id": "ws_0b18099b4acc6fcf016b0bda0a6dc887d191f5b2e0e0dfb9f4",
+        "status": "in_progress",
+        "action": {
+          "type": "search",
+          "query": ""
+        }
+      },
+      {
+        "id": "rs_0b18099b4acc6fcf016b0bda0ae1f887d1809f8982b1809fa9",
+        "type": "reasoning",
+        "status": "completed",
+        "summary": [],
+        "encrypted_content": "gAAAAABrC9oP6iSP-1nfW_BrOPgPMzAW_W8ItjP4sR13Vh4hkkxot8I-arw6qS9dX_JtVIvZ_vw9lUQPFbI4TZbh33_u1_2RupEx0aEu-0-W9by2sfdg_J2mLtlr17VvBNYVzEuLACNDUtWbgMdJOeuo4KOvvKgFM-y7Ia4uJNiDzn3sviKaNaTfcE05sLFLkvqPk7gYaO3PeyCSQOIbgPTPh2eqBzPkBlmIHhOsxRKuGbOh0A93buI7Psf2MwL1dVYRWOEJGpbbG3_nUC5SE2ZHBTonZcRf8oDCPDSfKkW1edZY8sBVmMxuTZ6XxghZvFE5VFeHQJB_KYMfSPI-AaNmTTfivP48MVFbL94odPN5WPBOO7IaTzTvr2yAucX6lkPIsoj32GWRP9rOyDzfjtZH-1fYA8pjR11w3o-Llvkp47cev_8X3IJ4RU22WKDz1ei5xA5GsQFqUp3uK--PKS6Z3hQ-Kc6RPXaFXbzugKTpaOcmvbxm-_cltTK-h4Wkpua6C76fQ0088Bhux2yUjyk9slpgJ2coxWWhQfFiA7WoU2Ns3d7X4od5K2UXIF4JZ2Ib_mCOrGk49sMysaQEP66V_vlO35K4RSrutAiwNR5vbMMw9LlyzNdn5a7lQPapiWO98sS8PJrpTr9-2tUvT4jJsQ8-os0QwdlTde1P3ctUYthd9-HYltFyQFS0qko0EZiDaZbEl2r1Nsabj7-UO5hTirJ0A_QK3xAxUcNqft0pgEFPIwTY8E4DMPXbWayyKr5_Ucvi4yO517fbNXpwybj7IfxPK-c1WON3MAEzoXlpVsKXy-PN141-xQk-Xp2xjpFk_Zn4PuM3kF8RQ-znRE_V9ZVlOYmYiTHtO8iWaEA2ip8oiCimWAffamXFvBvh_w3CknN_8BAas5U-_4KXqbY3Eh05qjv30auazxLF8q1Q5BafhMH-53QNPljVfMHxN1vU4h53g5tQ9v6KExzq5xlDUPtCdtEPYsv2MPv1l5CLRWXwK8mMTmdSx7CkL6eCeYHANry7rHX_Nnzvjy86YAz5vb-O5JcrTPtpAo9_HWbppc8WQe3vrqmFM68XNUYsMe6WWM4KVLGKVq2jvWp0_RCOGNv3dAHpM_CWVclvIwOlvrL4oyG-wjSXVcKcpTkFTkd5n1MAmIX-Uc4Sq48XTmw52Uh97xaLzFokja4CakMUlM4MildWtszBRRjlnU5Lb26X7_MkVz7UhxXE2GhWUY36viyxZ0DYjo3dUR6ROoqHND4DePtzVl3tklh4oMu8Br5EZSVyromekLkNQvh1AvYYWDlzoPXRYFXYtVCRhHqUobHehNRzF17ZxHEFIOLWhowXV-C_8NUA8RwqteYhizoshtUJ5z1DLoI45hc-mOPBIC-6MLjiX3Uh_yWRM-uFHMvPCI9nlmUWnr2hPbEZaXb46c_D8aMbtXAFTSdcfI1JGz6sjoxHplo5ZNwucSdqFaD_tAkDZ-GZ8HXOoZ0jQdsF1iub-9Nv6Posg5nl7XqJrfG9OC5UElNVJMI9IHqNcX1KyRUFCwXJzXAd7W5P6n72vjaBufQS8o7ZlMvOCxDSMYotdcAYD52ceCHpLOdO4WPhcqqEZ-ofZyKBOFUXsQ0S_gH2Cv6ldocEWrX0kyelijaK0XIDMWbpcq44z3OSxAhuGJDN22co8ibyuREqtSsV3QJ6T-zTYNC14eJFeZyL85vxFgBOt1EMLNc33xo4NlGny4QNdNRnAlMoawJeb960-WjchKBwbT7PMclFKeJ8otRaK8WrnnZwVD_f1J6hnrmj6lLQyFCRnHjD2FCsva6R7w5V7evwJc__bw4nZVVDWKcAFbfJSHhMpFOktLTnOyuImPD7SWCSlzz_uBIZewm08qVywvIwglXsbQP5aPcaXo_oA1QmFCIN9AN6IduUWTjHwbYbqWR1qIlZrsrhsCIK_5j4iPmXHRKQ0WOysQaBC6j4efzqDQfiRLKeTcLhDZYylrEOG8P4RwEbIut92u-jgzpy_bGUedlNTsZHINAi0ydSeD_nQoNXC-PIfrAxBHUKhj_rwN8GU1W88FgiRReej8MR_cwLf4gjP0TWTRQM8_YHhmP8G3zmcJH1uPfg5FKSp1q4HrhPRJfeoDULpW4wbaVGxBb7nglbP_zwbdN_PJSOYx3IYv8DlzoZytne7Axk1wA9PIEIZvGND4M1JlGr0fd2-dn7ibyH7hYFkH8Uc6Kvl349lg-Exd8PqeoTTSRKsqRvqKjboVYDaN9PiLQmirA_wjJStbq1xq0OATgbcdEgvIk0BgjcO0CCroMV-Jk00KklWbISPANDu-Fzg11ofJ9TMCtEQcrN6n5r3x7YizzbAIOHIAbIDDQRtA0DAAU2zkXlqqftIeoBsLOR_OAuaUAvrgWQxhKgZGBa71imdmYrzshAMfPdyEqcblXw5EEjsYSXQHdcGQ-Gt4poIU6p5v-bMUxyTJ6iekKE5pqg2OwolbhSG36NE0JUwtEZ9VGA1zRighTS4cwV7DmT43UIbVH5BqQ86oP8fnse_AYgqsdD77vmjeo7CCHLtpnBwqrUC_3N4KlWqBcUXwpVSXSdWOKqCIxcAG4ZH6zAb17MPO2aF09yGt-bDpHiw0G04U9aD1YttTCAjcrwnWs2eQB6lsrjYtJffqnKxHuDL6Z7uGc4Q3Dpix6cTy4m891sZH8FdSsbWQE3SSLkBm7gQmPqVxIvtI9bWrE5_VKcvvZ3yZhhxFjb0zJxcieTPLveJ1OPDqg2QcwybB8JjFw1uWY1w0bPiRsb3IJk3DvXxNvR4yGBzsh5OawjZUs2qDlKQj_z2Ab-RF8DaOr11-JJ_V-1r3hdAYN7Piqzfq34kBR8FRKxZ8oqaRWp0nS1UcPmBKytqNPUwCUZT_CgDIlNA2ADWQA_IqEVgUza4ayjICJhosuv8v56AK2-EZtfvPFzydu123jp8kAYrnpOHe0TsZdIEGZRDVXB_HSg65vEE1J4fKCMKRpIKTgl0RbcvbvjOuzuDCCOMoRdgzI5IIQYpJa3s5Vo9PJ2Ge85semdaTRsCxJekCb_aA7eKqs19M_HPYpKOyZ43xLyB9BMZMnSKWXMEpX6PpqO14_FFa1r8geyJ1eZwZrnuL8Ufqc5AvSHgu-XDbc6HoDN2Q8pHqA3B20er9LXGEuCncUT1EKVPGQe1EZ3cSRUKq-m5Q2g1KZG30_9R96AcbLdl7KwFITlqA3OWlHIAIMYHKSfzMMtgWBODX31F5EK9tDq_4DdxmTqD8eUJ3HqjQ0mSTriv0_DusXuyVJ8WPjstdRFIfKz4hp_l105YGziAgLFZbBz9vHtG7NkyUKlRJw1y9fkpy6wnhDwPNYx7juf08R3ko1_QxUHK2qu3ZbGVcEUv_IKdfjiJVAKS5sASxDDdzAMO_4gyjIjPINB95q79c34O5lPJeMO63hU03Qint0NuUCjWxfaKCSOC2Fb-DOveySZjbbQUb7U3TvGW4fb_HliPn8f7BHzJ4VGSeI_x8kmaY20ukRb0y7LiRXxh5m-nGZvbs0yDQD2Xk1sj05pthpjPL7LTQsSvPCp0u68V9Yf5bN51RndO7ojLb9MUaLqLnN4bK_KSrcreYbo6mHVcz12ybIGAWjplC5uzE_JYAp23rqr0iUv9da6LFG21PNGFSvc6OkQA5-WkhBG17Dcai5GWA7P7dhfxfptwqKXrq7pbU_M426kpRl98NXPkLH4qdJtyX2fG4ivUGunDbyaq1AHj8N3J9R5cj3sobBMlRMWeG4pzH0y1PFnPl_cmELpDphqD_gZJeofP62_rvzpZLmFgkOibffZ9obPkWNuzX-FBvQbc1-htyEPjdHu1NfNtqmzlVeXg-8tcJ574_lT9OyALIBWg_-2sBgc1J3FmGltCFh1lUo1QnWoeLM_CufJy0ufw505KY-lKkizK1nvUCRaUiESr_T5IWX5R9FVS7VdHQnf3dYOHMmNgVotrsyFEIyqcswrC701HhErsxK1ytlbva_IAe2Ibyjf9n_r96_vDWtXWtFDgOaumv-JHyFCCch6_BjLZZRsAzM8KvWmvfS-R2bAXQL3Fnmu4il2JG4UzuIItc-O2aP6BLZUYqOMgsOYqoXU1DDp_BUyfU6IjzaRYfEu96t-vpYoEm0GQhyFJp5-8dlcrWKjbVSetipx-aMa69JPKZ_eReMCcv4UvcykHLQq_M1VbqgGelIIPIliob1YW8aZ3XpoakNe7X8bOVftZFlLq--4_ByU0hnuLGGjOdF1hMKIKOCtFAdtEL6DVDAjjU1bDZgClscIyVqxd7p_xx_BMzh2ewg67ZuiCy97d84ybMiVV-PDiwPv7ikgB3ttPgILA2B6CEiO0lb1-iVCzpdzSG7NZ8aFB4ws-LLJUwmOlvbIttU3qq7RZ6wzM1_Lx6FGUFqaLaZvFsVRWzfVHh_8Iz38TKmxbY8ZhVCBg5vW55oqM-0OsARwATzgzW34Dk6UU_7BD4YxAjZ09yvklXvZfIJ92kG2p1WOCKIx08X7leGuj6RdM1B0yDF85HQ56fjdFh2u2v9ZZKgvTHK5PN-bpvpqmhcgtPLnSemAHvq0UU3LeN5ZzR7WoFJ0evg3ZHVu4xp8IiUN9DWFloTC5krRwK6sm-G0Ql-vg-LDKERgPd5ReLgy0v-d4rLkmVifwMxB6X4ExmsKT31mvyUlRtPr-SJz7JfUbbImgx2aPn2GGgDw3eygICLLzn_dAebrDJfS8WUyRg51_xEUufA40Vp8FYzfE54IGNubjeg2oAG8pidvXrto14yNqAzl9heu-tbbd0GohoajHMYEO9Oc21fYmru6DMtVGquYkJLXk6eufOCPv-8qL1mUo7YYwabhCPudSR_5g0SOMJ_D6LWpLUyl_S_cKrZhyrSuHbNLOnFofIQm5ODvHCKOT1PMDV-ZfALSvJOkZgP8jG_FVcJpSQq6y5Oo0soGV284nRzofHG80U90DuRBHI7X7Lls5M2RFjLg_G_U6fZKKYALM1wrDWKb6T-aDjU-ObX3mFY299TfJRr2JmEspZYFQQMTJV4a6yD9OFeKNF7gEyQJrVCO7FXAgLC1DPBCNjoyccbX3t6RUrjVibeE2jXAkdn4AzFrCqjfQuAF-Kk9LO0INkfWnFISykXHTttdo_nON0VaWgBJBOWGE0Ov8xDX-44iLpTPM1PrxnXwbvJZHZCMg6sCS40lubAQ1KL2fZmB5RgOXV3DNVUwTGf_EyfN8VoZ8ySFiqJRPz4lHwm-BDDmc9Y-bqdxwsggkUemJsb6AetlVozz5fL9xFEDJZpfVSyabfJIOGf-676K_aYNhNPBAjtyyUUks3wuHQNTeCG7r6U_OxfomP6z2EmasTWVLiPNd1V2RrMOgAPHgcAPEzBLIaRV4HDAACGlsuRJDJTSolrl45cYuJQxdu9tdvIfuvQttKVCMGPSgpQ79oqDBOGhLa6fGxA2bwLMU9fNQbUNBMeTOU6Shjv6ve53uUDeAlZ7SJy9JHp2184GQVGGMZb5LpYBmlAFCO5QVRK0uEogZYLookn9loCIqGyQS2FryrjzTMijdBSDsYfnw-g-jXvnVtq-VqCYySnmM8TMV3QAf1zLAVQqdAcAIdN4TVzhp_p9xkoWpbJWoWJkrVBfgO8hYpk2qBw9_bDHZkNmhskI4Ok6Wpxg_OWq6pqbGyuu4y5ZF-ATgXDZFntvrWXYP383YFzosjXtt1hbrirH0SmLBgWRoXeh-vu1B8-8j7Lz9mV7USmfRSYxJNjDgsQqZHlJlllKcKNE806M6WLIlcpxL1ngKY7nQcGkSbogydtG4rAUoiOVIt6NnmYfmjY1Wg-HF5-BUAFJaoEshHUIJD038xhpM8eddFkxOWtLHUykTIgEbtEuG2aM8IonDHd33DM1.eyJlbmRwb2ludF9zbHVnIjoib3BlbmFpL2dwdC01LjItMjAyNTEyMTF8b3BlbmFpIn0",
+        "format": "openai-responses-v1"
+      },
+      {
+        "id": "msg_tmp_ftirhlkv3dc",
+        "type": "message",
+        "role": "assistant",
+        "status": "completed",
+        "content": [
+          {
+            "type": "output_text",
+            "text": "Na **LOA 2026 (Lei nº 15.346, de 14/01/2026)**, o “destinado” à Lei Rouanet aparece como **gasto tributário (renúncia fiscal) do PRONAC**, não como despesa direta. A estimativa para 2026 no demonstrativo de benefícios tributários é de **R$ 3.088.480.097**. ([gov.br](https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf))\n\nO **Orçamento da União 2026** (receita/despesa total fixada na LOA) é de **R$ 6.542.612.741.768**. ([legis.senado.leg.br](https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block))\n\nAssim, a renúncia estimada do PRONAC em 2026 equivale a **~0,047%** do orçamento total (aprox. R$ 3,09 bi em R$ 6,54 tri). ([legis.senado.leg.br](https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block))\n\nFontes (links):\n```text\nhttps://legis.senado.leg.br/norma/42252600/publicacao/42252791\nhttps://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf\nhttps://www.gov.br/receitafederal/pt-br/centrais-de-conteudo/publicacoes/estudos/notas-cetad/notas-tecnicas/2026/nc061_26-ric-8165_2025-lei-rouanet_assinada.pdf\n```",
+            "annotations": [
+              {
+                "type": "url_citation",
+                "url": "https://www.gov.br/planejamento/pt-br/assuntos/orcamento/orcamentos-anuais/2026/ploa/01_ics_ploa_2026_volume_i-web.pdf",
+                "title": "PLDO-2026, inciso IV do anexo II das Informações Complementares ao PLOA-2026.",
+                "start_index": 257,
+                "end_index": 387
+              },
+              {
+                "type": "url_citation",
+                "url": "https://legis.senado.leg.br/norma/42252600/publicacao/42252791?trk=article-ssr-frontend-pulse_little-text-block",
+                "title": "Legislação Federal - Senado Federal",
+                "start_index": 488,
+                "end_index": 624
+              }
+            ],
+            "logprobs": []
+          }
+        ]
+      }
+    ],
+    "error": null,
+    "incomplete_details": null,
+    "access_programs": {
+      "cyber": "standard"
+    },
+    "input_transformations": [],
+    "tools": [],
+    "tool_choice": "auto",
+    "parallel_tool_calls": true,
+    "max_output_tokens": 4000,
+    "temperature": 1,
+    "top_p": 1,
+    "presence_penalty": 0,
+    "frequency_penalty": 0,
+    "top_logprobs": 0,
+    "max_tool_calls": 4,
+    "metadata": {},
+    "background": false,
+    "previous_response_id": null,
+    "service_tier": "default",
+    "truncation": "disabled",
+    "store": false,
+    "instructions": "Use as informações abaixo sobre o usuário apenas quando forem relevantes.\n\nMemória do usuário:\n- Mora em Campinas, trabalha como analista administrativo\n- Gosta de futebol e cozinha nos fins de semana\n- Tem um cachorro chamado Thor",
+    "text": {
+      "format": {
+        "type": "text"
+      }
+    },
+    "reasoning": {
+      "context": "current_turn",
+      "effort": "medium",
+      "mode": "standard",
+      "summary": "detailed"
+    },
+    "safety_identifier": null,
+    "prompt_cache_key": null,
+    "prompt_cache_options": null,
+    "usage": {
+      "input_tokens": 18326,
+      "input_tokens_details": {
+        "cached_tokens": 3584
+      },
+      "output_tokens": 1974,
+      "output_tokens_details": {
+        "reasoning_tokens": 1803
+      },
+      "total_tokens": 20300,
+      "cost": 0.0940617,
+      "is_byok": false,
+      "cost_details": {
+        "upstream_inference_cost": 0.0940617,
+        "upstream_inference_input_cost": 0.0264257,
+        "upstream_inference_output_cost": 0.027636
+      },
+      "server_tool_use_details": {
+        "web_search_requests": 4
+      }
+    }
+  },
+  "completed_at": "2026-11-29T07:53:55.788652+00:00"
+}
