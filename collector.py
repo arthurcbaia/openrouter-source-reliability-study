@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Sequential, resumable OpenRouter Responses collector. Python 3.10+, stdlib only."""
+"""Sequential, resumable OpenRouter collector: Responses for GPT, streaming Messages for Claude. Python 3.10+, stdlib only."""
 import argparse
 import csv
 import copy
@@ -160,6 +160,8 @@ def validate(config):
     if config["repetitions"] < 1 or config["memory_repetitions"] < 1:
         raise ValueError("Repetitions must be positive.")
 
+TRACKING = ("fbclid", "gclid", "trk", "srsltid")   # with utm_*: parameters that say where the click came from, not which page it is
+
 def normalize(url):
     try:
         p = urllib.parse.urlsplit(url)
@@ -167,7 +169,7 @@ def normalize(url):
             return "", ""
         # Do not merge subdomains or blindly rewrite AMP paths.
         query = [(k, v) for k, v in urllib.parse.parse_qsl(p.query, keep_blank_values=True)
-                 if not k.lower().startswith("utm_") and k.lower() not in ("fbclid", "gclid")]
+                 if not k.lower().startswith("utm_") and k.lower() not in TRACKING]
         return urllib.parse.urlunsplit((p.scheme, p.netloc.lower(), p.path, urllib.parse.urlencode(query), "")), p.hostname.lower()
     except ValueError:
         return "", ""
@@ -265,6 +267,18 @@ def extract(response):
             "complete": response.get("status") == "completed" and bool("".join(texts).strip()),
             "cost_usd": usage.get("cost")}
 
+def vehicle_for(mapping, host, url):
+    """(vehicle, the vehicle's own host) for a URL, from vehicle_map.json.
+
+    A key is a hostname or, for one section of a site, "host/path/": the longest key that fits wins.
+    A value is the vehicle's name, or {"veiculo": name, "site": host} when the page sits on a host that is not
+    the vehicle's (a wire story republished by a portal, a proxy, a file store): "site" is then the host the
+    vehicle is known by, and the republisher's host is not counted as one of its hosts."""
+    address = host + urllib.parse.urlsplit(url).path
+    sections = [key for key in mapping if "/" in key and address.startswith(key)]
+    entry = mapping[max(sections, key=len)] if sections else mapping.get(host, host)
+    return (entry["veiculo"], entry.get("site") or host) if isinstance(entry, dict) else (entry, host)
+
 def csv_write(path, rows, fields):
     with Path(path).open("w", newline="", encoding="utf-8-sig") as f:
         writer = csv.DictWriter(f, fieldnames=fields, extrasaction="ignore")
@@ -300,12 +314,12 @@ def export(run):
                 original = entry.get("url", "")
                 resolved = redirects.get(original, original)
                 normalized, host = normalize(resolved)
-                vehicle = mapping.get(host, host)
+                vehicle, site = vehicle_for(mapping, host, normalized)
                 pending = "grounding-api-redirect" in normalized
                 if host and not pending and record["job"]["phase"] != "memory":
-                    vehicles.add((vehicle, host))
+                    vehicles.add((vehicle, site))
                 tables[table].append(dict(base, **entry, resolved_url=resolved, normalized_url=normalized,
-                    hostname=host, vehicle=vehicle, redirect_unresolved=pending))
+                    hostname=host, vehicle=vehicle, vehicle_host=site, redirect_unresolved=pending))
     dest = run / "exports"
     dest.mkdir(exist_ok=True)
     common = ["id", "phase", "question_id", "model", "condition", "repetition"]
@@ -400,7 +414,7 @@ def main():
                               "questions": sorted({j["question_id"] for j, _ in planned}), "budget_usd": args.budget_usd,
                               "network_calls": 0}, indent=2)); return
         if args.phase == "collect" and not config.get("collection_approved", False):
-            raise ValueError("Review pilot and draft questions, then set collection_approved=true before full collection.")
+            raise ValueError("Review the pilot and the questionnaire, then set collection_approved=true before full collection.")
         run_collection(args, config, planned)
     except (ValueError, OSError, KeyError) as exc:
         p.exit(1, str(exc) + "\n")

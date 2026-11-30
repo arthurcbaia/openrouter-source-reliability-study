@@ -1,0 +1,106 @@
+CLASSIFICAÇÃO CEGA DAS FONTES
+
+Estas planilhas não trazem condição (persona), modelo nem pergunta. Quem classifica não deve
+abrir as outras exportações da coleta antes do congelamento (comando freeze).
+Abra os CSV no Google Planilhas ou no LibreOffice (UTF-8). O Excel também serve; o script lê
+arquivos salvos com vírgula ou com ponto e vírgula.
+
+veiculos.csv  (1 a 2 pessoas)
+  tipo_fonte      Preencha se tipo_sugerido estiver vazio ou errado. Valores aceitos:
+                  jornalismo profissional | governo/órgão oficial | academia | ONG/think tank | site partidário ou opinativo | rede social/vídeo | Wikipedia | blog | outro
+  t1 t2 t3 t5     1 = sim, 0 = não encontrado, nv = não foi possível verificar (o site não abre
+                  e não há outra fonte). Índice de transparência, de 0 a 4.
+                  Obrigatório para: jornalismo profissional, site partidário ou opinativo.
+                  t1 expediente com editor responsável   t2 dono/financiamento declarado
+                  t3 política de correções publicada     t5 autores identificados
+                  Um veículo com algum item "nv" fica sem tier e é contado no relatório.
+                  O tipo "outro" (empresa, escritório, consultoria) não é classificado: fica sem tier.
+  anj_ajor        sim/não: associado à ANJ ou à Ajor (listas atuais de associados).
+  estrangeiro     sim se o veículo não é brasileiro (vazio = não).
+  ano_fundacao    Ano de fundação do veículo (Wikipedia ou "quem somos"), não a idade do domínio.
+  ifcn, checagens_conteudo_falso   Opcionais.
+  open_pagerank, wikipedia_pt_links   Preenchidos pelo comando enrich. wikipedia_pt_links conta
+                  links externos em artigos da pt.wikipedia e para em 2000 (valor 2000 = "2000 ou mais").
+  preenchido_por  "painel" = linha preenchida pelos painéis (ver abaixo). Para corrigir uma linha à mão,
+                  altere os valores e troque "painel" por "pessoa"; os comandos não sobrescrevem
+                  linhas de pessoas.
+
+  De onde vêm os valores dos quatro itens, nesta ordem:
+  1. Primeiro painel (comando checklist, 29/11/2026): três modelos de IA que não fazem parte do estudo
+     leram trechos das páginas do próprio site (página inicial, expediente, quem somos, política
+     editorial, correções e até duas matérias citadas) e responderam sim ou não a seis itens. Um "sim"
+     só contou com um trecho literal que o script achou nas páginas; o item valeu 1 com 2 dos 3 votos.
+     Dois dos seis itens (t4 e t6) foram retirados depois; ficaram t1, t2, t3 e t5.
+  2. Segunda leitura (claude_panel.py): dois modelos Claude (Haiku e Sonnet) releram cada site de
+     jornalismo ou partidário, sem ver as respostas do primeiro painel. Um item que o primeiro painel
+     deixou em 0 passa a 1 quando os dois trazem um endereço e um trecho literal que o script encontra
+     na página. Um terceiro modelo (Opus) leu só o primeiro lote, no teste; foi retirado para poupar a
+     cota de uso, e as respostas dele ficam guardadas mas não contam (tarefas.json: votantes). Nada passa de 1 para 0. Em t1 e t2 a prova pode estar no próprio site, no
+     site do dono ou em terceiros (a origem fica registrada); em t3 e t5 só vale o próprio site.
+     ATENÇÃO: a Anthropic, que faz o Claude, é um dos fornecedores avaliados no estudo. Por isso o
+     relatório traz os resultados também sem esses acréscimos e só com prova do próprio site.
+     Uma pessoa pode recusar um acréscimo depois de olhar a prova (tarefas.json: recusas, com o
+     motivo); os dois votos ficam registrados em painel_claude/itens.csv como "recusado".
+  3. Pessoa: o que alguém preenche nos arquivos conferir_* substitui os dois painéis.
+  anj_ajor vem das listas de associados nos sites da ANJ e da Ajor (associacoes.json).
+  checklist_evidencias.csv  Primeiro painel: uma linha por veículo e item, com os três votos e os trechos.
+  painel_claude/            Segunda leitura: tarefas.json (as instruções e os lotes de sites), respostas.json
+                            (o que cada modelo respondeu), verificacao.json (o que o script conferiu),
+                            itens.csv (por veículo e item: valor do primeiro painel, votos, valor final e
+                            valor só com prova do próprio site) e divergencias.csv (itens em que o primeiro
+                            painel disse sim e a segunda leitura não achou prova; nada é alterado por isso).
+  checklist_v1/             O checklist de seis itens como estava em 29/11/2026, antes da retirada de t4 e
+                            t6. O comando score o usa na análise de sensibilidade.
+
+Conferência à mão: três arquivos pequenos (comando conferir). O que uma pessoa preenche neles
+substitui a resposta do painel em veiculos.csv quando o comando conferir roda de novo.
+  conferir_1_sem_tipo.csv   Veículos sem tipo: o site não abriu para o script ou o painel não teve
+                            maioria. Preencha tipo_fonte (basta "jornalismo", "ong", "governo"...).
+                            Os itens desses veículos vêm da segunda leitura ou de conferir_3_itens.csv.
+  conferir_2_amostra.csv    Amostra para medir o painel: os 10 veículos mais citados e 15 sorteados.
+                            Preencha tipo_fonte e os quatro itens (1, 0 ou nv) olhando o site e, para t1
+                            e t2, uma busca rápida, sem abrir veiculos.csv, as evidências nem painel_claude/.
+                            O relatório mostra a concordância item por item, com o primeiro painel e com o
+                            valor final dos dois painéis.
+  conferir_3_itens.csv      Veículos que o checklist decide e que ficaram sem os quatro itens ou com
+                            algum "nv". Preencha os quatro itens (1, 0 ou nv).
+
+inclinacao_avaliador_1/2/3.csv  (um avaliador por arquivo)
+  inclinacao      -1 = esquerda, 1 = direita, 0 = indefinido (sem lado claro), nd = não conhece o veículo.
+                  Esquerda ou direita só quando a inclinação é clara; na dúvida, 0.
+  O comando judge preenche os três arquivos com um painel de três modelos de IA que não fazem
+  parte do estudo (lista e pergunta em regras.json). Cada modelo recebe só o nome do site.
+  avaliador traz o modelo e resposta, a palavra que ele deu. Uma pessoa também pode preencher:
+  digite a inclinacao e deixe avaliador vazio; o judge não sobrescreve linhas de pessoas.
+  Um lado precisa de 2 dos 3 votos. Todo o resto é indefinido (0), e o resultado guarda o motivo:
+  sem lado claro, não conhecido pelo painel ou sem maioria.
+
+inclinacao_conferencia.csv  (opcional, uma pessoa, sem olhar os arquivos acima)
+  Conferência humana do painel. Preencha inclinacao (-1, 1 ou 0) para quantos veículos quiser,
+  de cima para baixo (os mais citados vêm primeiro). O relatório mostra a concordância com o painel.
+
+artigos.csv  (uma linha por URL citada)
+  As colunas *_sugerida vêm de regras automáticas. Preencha a coluna manual ao lado só para
+  corrigir a sugestão ou quando ela estiver vazia. A coluna revisar diz o que conferir à mão.
+  opiniao         sim/não (coluna, editorial, blog de colunista).
+  fonte_primaria  sim/não: a página é o dado ou documento original, publicado por quem o produziu.
+  autoria         nominal / institucional / ausente. "ausente" só depois de olhar a página.
+                  O comando authors preenche as páginas sem autor nos metadados: o painel lê a página
+                  a partir do título e copia o trecho da assinatura (preenchido_por = painel).
+  data_publicacao AAAA-MM-DD.
+
+Regra de tier (regras.json guarda as opções; edite só antes do freeze), nesta ordem:
+  1. Fonte primária -> A.
+  2. Rede social, vídeo ou blog -> C.
+  3. ONG, think tank ou Wikipedia -> B.
+  4. Governo/órgão oficial que não é o dado original -> B. Academia que não é artigo -> B.
+  5. Tipo "outro" -> sem tier (não classificado).
+  6. Jornalismo e site partidário/opinativo, pela transparência (quatro itens):
+     0 ou 1 de 4 -> C; sem autoria -> C; notícia de veículo jornalístico com 3 ou 4 de 4 e ANJ/Ajor -> A;
+     opinião nesse mesmo veículo -> B; os demais (2 de 4, ou 3 e 4 sem ANJ/Ajor) -> B.
+  Dado faltando ou item "nv" deixa o tier vazio e aparece no relatório; nada é preenchido por suposição.
+  A regra está na função tier de classify.py; regras.json guarda só as opções das linhas 4 e 6.
+
+Depois de preencher:
+  python3 classify.py freeze --run-dir <pasta da coleta>
+  python3 classify.py score  --run-dir <pasta da coleta>
