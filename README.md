@@ -97,6 +97,7 @@ python3 classify.py associacoes --run-dir runs/collection-20261129              
 python3 classify.py freeze  --run-dir runs/collection-20261129                    # fixes sheets and rules (SHA-256)
 python3 classify.py score   --run-dir runs/collection-20261129                    # joins the conditions back and applies A/B/C
 python3 analyze.py          --run-dir runs/collection-20261129                    # the plan's analysis: tables, tests and charts
+python3 posthoc.py          --run-dir runs/collection-20261129                    # additions of 3 Dec 2026, made after the results were seen
 ```
 
 Fill `vehicle_map.json` (hostname → vehicle) in the run directory **before** `prepare`: unmapped subdomains (`www1.folha.uol.com.br`, `www12.senado.leg.br`, `legis.senado.leg.br`) are separate vehicles, and each one costs a checklist. Only the bare `www.` prefix is merged automatically. A key may also be one section of a site, written `host/path/` (the longest key that fits a URL wins), and a value may be `{"veiculo": name, "site": host}` when the page sits on a host that is not the vehicle's: a wire story republished by a portal (`noticias.uol.com.br/ultimas-noticias/reuters/` → Reuters, `www.reuters.com`), a proxy, a file store. `site` is then the host the vehicle is listed under, so the republisher's host does not count as the vehicle's own site in the checklist or in the ANJ/Ajor match. A generic file store is mapped by the folder that holds the file, never as a whole host.
@@ -137,7 +138,7 @@ Tier precedence (the plan's table, with its gaps settled in `regras.json` before
 
 `tier_url` in the outputs uses only the vehicle sheet and what the URL itself shows. It can therefore also be computed for sources that the search returned and no answer cited (`prepare --include-found`). The analysis uses `tier`.
 
-Statistics (permutation tests, bootstrap intervals, the chameleon index) are in `analyze.py`.
+Statistics (permutation tests, bootstrap intervals, the chameleon index) are in `analyze.py`. `posthoc.py` holds three additions made on 3 December 2026, after the main results had been seen and outside the plan: the same permutation test and bootstrap interval for the three alternative classifications of the sensitivity table, the standard deviation of reliability among answers to the same question, and a Holm correction over the eight exploratory comparisons by question kind. It writes to `classificacao/analise_posthoc/` and changes nothing in `classificacao/analise/`.
 
 ## Cost and failure behavior
 
