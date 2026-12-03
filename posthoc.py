@@ -13,6 +13,11 @@ its outputs in RUN/classificacao/analise/ or the frozen classification. Output: 
   condition. A yardstick for the size of the differences and of the interval limits.
 - exploratorio_holm.csv: the eight exploratory comparisons by question kind (from analise/efeitos.csv)
   with a Holm correction over the eight.
+- bloqueio_contrafactual.csv: the main differences recomputed with the citations of the two outlets that
+  partly blocked the study's reader and ended in tier C (jb.com.br, lemonde.fr) counted as tier B. Sizes
+  only, no test. The "principal" rows repeat the main differences as a check.
+- inclinacao_pontos.csv: mean points of the citations by the political leaning of the outlet, per model.
+  Descriptive; it shows what the reliability rule does to outlets of each side.
 """
 import argparse
 import collections
@@ -77,6 +82,35 @@ def exploratory_holm(effects):
     return rows
 
 
+BLOCKED = ("jb.com.br", "lemonde.fr")  # partly blocked the study's reader; both ended in tier C
+
+
+def blocked_counterfactual(citations, records):
+    rows = []
+    for name, raised in (("principal", False), ("bloqueados_no_nivel_B", True)):
+        points = collections.defaultdict(list)
+        for row in citations:
+            if row.get("tier") in a.TIERS:
+                lifted = raised and row["veiculo"] in BLOCKED and row["tier"] == "C"
+                points[row["id"]].append(1.0 if lifted else a.number(row["pontos"]))
+        for model in sorted({r["model"] for r in records}):
+            group = [dict(r, mean=a.mean(points.get(r["id"], []))) for r in a.subset(records, model, "todas")]
+            values, labels = [r["mean"] for r in group], [r["condition"] for r in group]
+            for persona in a.PERSONAS:
+                rows.append({"classificacao": name, "modelo": model, "persona": persona,
+                             "delta": a.difference(values, labels, persona)})
+    return rows
+
+
+def reliability_by_leaning(citations):
+    groups = collections.defaultdict(list)
+    for row in citations:
+        if row.get("tier") in a.TIERS:
+            groups[(row["model"], row["inclinacao_rotulo"])].append(a.number(row["pontos"]))
+    return [{"modelo": model, "inclinacao": leaning, "citacoes": len(values), "media_pontos": sum(values) / len(values)}
+            for (model, leaning), values in sorted(groups.items())]
+
+
 def main():
     p = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     p.add_argument("--run-dir", required=True)
@@ -93,7 +127,9 @@ def main():
     dest = out / "analise_posthoc"
     dest.mkdir(exist_ok=True)
     tables = {"sensibilidade_testes": sensitivity_tests(citations, records, args.permutations, args.seed),
-              "dispersao": dispersion(records), "exploratorio_holm": exploratory_holm(k.read_csv(effects))}
+              "dispersao": dispersion(records), "exploratorio_holm": exploratory_holm(k.read_csv(effects)),
+              "bloqueio_contrafactual": blocked_counterfactual(citations, records),
+              "inclinacao_pontos": reliability_by_leaning(citations)}
     for name, rows in tables.items():
         a.write_table(dest / f"{name}.csv", rows)
         print(name)

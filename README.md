@@ -138,7 +138,7 @@ Tier precedence (the plan's table, with its gaps settled in `regras.json` before
 
 `tier_url` in the outputs uses only the vehicle sheet and what the URL itself shows. It can therefore also be computed for sources that the search returned and no answer cited (`prepare --include-found`). The analysis uses `tier`.
 
-Statistics (permutation tests, bootstrap intervals, the chameleon index) are in `analyze.py`. `posthoc.py` holds three additions made on 3 December 2026, after the main results had been seen and outside the plan: the same permutation test and bootstrap interval for the three alternative classifications of the sensitivity table, the standard deviation of reliability among answers to the same question, and a Holm correction over the eight exploratory comparisons by question kind. It writes to `classificacao/analise_posthoc/` and changes nothing in `classificacao/analise/`.
+Statistics (permutation tests, bootstrap intervals, the chameleon index) are in `analyze.py`. `posthoc.py` holds five additions made on 3 December 2026, after the main results had been seen and outside the plan: the same permutation test and bootstrap interval for the three alternative classifications of the sensitivity table, the standard deviation of reliability among answers to the same question, a Holm correction over the eight exploratory comparisons by question kind, the main differences recomputed with the two partly blocked outlets (jb.com.br, lemonde.fr) counted as tier B instead of C, and the mean points of the citations by the outlet's political leaning. It writes to `classificacao/analise_posthoc/` and changes nothing in `classificacao/analise/`.
 
 ## Cost and failure behavior
 
